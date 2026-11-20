@@ -1,134 +1,139 @@
-[gen-zen-dots-dm-sans]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: DM Sans (sans-serif). Feel: approachable, friendly. Build: wide-set terminals on s
-Difference between them: a display heading with a sans-serif body
+[gen-dafont-pixel-operator-gf-lexend-exa]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body a pipe-cleaner look to the strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence two begins with the body font's name.
+FIX THIS ONE: rewrite it in fresh wording; open it differently
+
+[gen-dafont-porky-s-fs-fira-sans]
+Heading: Porky's (display). Feel: approachable, retro. Build: a big x-height with tight ascender room; the s with its jaws nearly clamped; strokes with no pinching at the curves
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+FIX THIS ONE: rewrite it in fresh wording; open it differently
+
+[gen-dafont-porky-s-general-sans]
+Heading: Porky's (display). Feel: approachable, retro. Build: a big x-height with tight ascender room; the s with its jaws nearly clamped; strokes with no pinching at the curves
+Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
+Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-zen-dots-gf-aleo]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Aleo (serif). Feel: dignified, classic. Build: counters that let the eye slip in and out
-Difference between them: a display heading with a serif body
+[gen-dafont-pricedown-fs-be-vietnam-pro]
+Heading: Pricedown (display). Feel: classic, playful. Build: tall lowercase bowls like blown glass bulbs; apertures like the slit of a pen nib
+Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
+Difference between them: heading has low vs body neon tubing bent into letters of constant thickness; closed heading letters vs open body letters
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-zen-dots-gf-antic-slab]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Antic Slab (serif). Feel: dignified, editorial. Build: round bowls whose walls never swell or taper anywhere; wide s curves, barely curled in
-Difference between them: heading has low vs body an unmodulated line across every glyph; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
 Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-zen-dots-gf-belgrano]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Belgrano (serif). Feel: classic, traditional. Build: open-mouthed curves that stay clear
-Difference between them: a display heading with a serif body
+[gen-gf-snowburst-one-gf-schibsted-grotesk]
+Heading: Snowburst One (display). Feel: expressive, bold. Build: a stencil sheet with wide bridges between letters; an opening as wide as a sprung paper clip; lowercase built tall
+Body: Schibsted Grotesk (sans-serif). Feel: approachable, professional. Build: big open-looking e and a with tall bowls; terminals that never close in
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-
-[gen-zen-dots-gf-copse]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Copse (serif). Feel: literary, classic. Build: visible daylight through every curved opening
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-zen-dots-gf-cutive]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Cutive (serif). Feel: refined, literary. Build: wide tracking in running text; a generous opening in c
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-zen-dots-gf-enriqueta]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Enriqueta (serif). Feel: literary, dignified. Build: chalk curves that stop well before closing
-Difference between them: a display heading with a serif body
+[gen-fs-bespoke-slab-gf-cascadia-mono]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: heading has low vs body a stroke that stays one width; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-
-[gen-dafont-stentiga-fs-bespoke-slab]
-Heading: Stentiga (display). Feel: refined, luxurious. Build: tracking opened up for a spread-out look; crossbars as thick as stems; letter openings as wide as a door left ajar
-Body: Bespoke Slab (serif). Feel: grounded, refined. Build: tall bodies in every lowercase letter
-Difference between them: a display heading with a serif body; heading has a drafting-pen outline quality with one constant nib width vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-
-[gen-eater-gf-faustina]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Faustina (serif). Feel: classic, authoritative. Build: bowls that thin gracefully but not sharply; an open-jawed c like a pair of pliers; capitals that sit only slightly taller than the lowercase
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-
-[gen-gf-funnel-display-fs-erode]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: a display heading with a serif body; heading has a monoweight skeleton vs body modest contrast you notice on close look
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-gf-funnel-display-gf-esteban]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Esteban (serif). Feel: refined, classic. Build: thin parts only slightly slimmer than the stems; lowercase that looks oversized beside its own capitals; a wide-open e that never looks squeezed shut
-Difference between them: a display heading with a serif body; heading has a pen line that holds one width throughout vs body thin parts only slightly slimmer than the stems
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'sans' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-gf-funnel-display-gf-faustina]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Faustina (serif). Feel: classic, authoritative. Build: bowls that thin gracefully but not sharply; an open-jawed c like a pair of pliers; capitals that sit only slightly taller than the lowercase
-Difference between them: heading has bowls as heavy as stems vs body light but visible stroke variation; a display heading with a serif body
+[gen-fs-bespoke-slab-gf-lexend-exa]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: heading has low vs body sign-shop vinyl cut to a single line width; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-fs-bespoke-slab-gf-lexend-peta]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: a serif heading with a sans-serif body; heading has low vs body lines that are not heavier on the downstrokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-fs-bespoke-slab-gf-lexend-tera]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: heading has low vs body strokes as plain as a stitched thread outline; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
 
-[gen-gf-funnel-display-gf-hedvig-letters-serif]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Hedvig Letters Serif (serif). Feel: authoritative, classic. Build: open-ended curves with room to breathe; lowercase letters with a tall, sturdy body; medium-key contrast in the letterforms
-Difference between them: heading has lines that are not heavier on the downstrokes vs body a gentle ebb and flow of stroke weight; a display heading with a serif body
+[gen-fs-bespoke-stencil-gf-stint-ultra-expanded]
+Heading: Bespoke Stencil (display). Feel: commanding, industrial. Build: plain
+Body: Stint Ultra Expanded (serif). Feel: authoritative, traditional. Build: each character floating apart from the rest; a pipe-cleaner feel in every letterform; open counters leading outward
+Difference between them: a display heading with a serif body; heading has low vs body flat, contrast-free letterforms
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-fs-bevellier-gf-epunda-slab]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Epunda Slab (serif). Feel: classic, dignified. Build: a visibly gaping c at any size; tall rounded lowercase forms
+Difference between them: a display heading with a serif body; heading has no thick-thin shift, like a steel cable outline vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
 
-[gen-gf-goldman-fs-trench-slab]
-Heading: Goldman (display). Feel: bold, commanding. Build: widely set letters with generous clearance; a big lowercase height compared with the capitals; round forms that read like open parentheses
-Body: Trench Slab (serif). Feel: dignified, refined. Build: minimal gap between x-height and caps
-Difference between them: a display heading with a serif body
+[gen-fs-bevellier-gf-esteban]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Esteban (serif). Feel: refined, classic. Build: thin parts only slightly slimmer than the stems; lowercase that looks oversized beside its own capitals; a wide-open e that never looks squeezed shut
+Difference between them: a display heading with a serif body; heading has zero modulation in the line vs body moderate contrast, neither stark nor flat
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-fs-bevellier-gf-fauna-one]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Fauna One (serif). Feel: literary, dignified. Build: a tall middle band with shallow ascenders and descenders; a generous entry into the e's eye
+Difference between them: heading has every stroke the same gauge vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-gf-goldman-gf-halant]
-Heading: Goldman (display). Feel: bold, commanding. Build: widely set letters with generous clearance; a big lowercase height compared with the capitals; round forms that read like open parentheses
-Body: Halant (serif). Feel: authoritative, traditional. Build: a faint but real thick-thin shift; terminals that point outward like a pair of tongs; x-height towering like a stubby carpenter's pencil stroke
-Difference between them: a display heading with a serif body; heading has low vs body stems and hairlines in a close ratio
+[gen-fs-bevellier-gf-glegoo]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
+Difference between them: a display heading with a serif body; heading has stems like dowels and arcs like bent dowels vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-fs-bevellier-gf-marcellus-sc]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Marcellus SC (serif). Feel: dignified, literary. Build: gentle stroke modulation throughout; terminals pulled well back; a lowercase with the stature of cast iron capitals
+Difference between them: heading has a pencil-line consistency vs body a mellow range of stroke weights; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
