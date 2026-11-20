@@ -1,199 +1,199 @@
-[gen-gf-noto-serif-armenian-montserrat]
-Heading: Noto Serif Armenian (serif). Feel: traditional, editorial. Build: a slight pressure shadow like a worn charcoal stick; bold-looking lowercase because the bodies are so tall
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: heading has a middle-of-the-road contrast ratio vs body strokes like thin plastic tubing bent in a loop; a serif heading with a sans-serif body
+[gen-gf-fuzzy-bubbles-gf-noto-sans-old-italic]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Old Italic (sans-serif). Feel: contemporary, professional. Build: very little gap between x-height and cap height; curve endings kept well apart
+Difference between them: a handwritten heading with a sans-serif body; heading has thin joins that are no thinner than the stems vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Traditional charcoal pressure marks Noto Serif Armenian in a tall lowercase. That middle-road contrast shouts in a heading, while Montserrat, a sans, does tubing-like strokes with oversized counters that glide like wire.
-
-[gen-gf-noto-serif-balinese-archivo]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: a serif heading with a sans-serif body; heading has a subdued contrast across the alphabet vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Bookish round bowls mark Noto Serif Balinese with a slight thick-thin you can see. Archivo then does outward-opening curves and a commanding x-height, while the heading keeps that subdued contrast.
-
-[gen-gf-noto-serif-balinese-fs-epilogue]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a serif heading with a sans-serif body; heading has curves whose thinnest points still carry real weight vs body joins that stay as slim as a pipe cleaner
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Noto Serif Balinese keeps big round bowls with a slight thick-thin. Epilogue then supplies the punch, a sans of pipe-cleaner joins against those still-weighty thins in the heading.
-
-[gen-gf-noto-serif-balinese-fs-fira-sans]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a serif heading with a sans-serif body; heading has thin parts that are clearly thinner yet never fragile vs body a texture like neatly bent pipe cleaner
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Big round lowercase bowls mark Noto Serif Balinese, a slight thick-thin over Fira Sans. Fira Sans's pipe-cleaner texture against those sturdy thins is the hook, a plain sans under the heading.
-
-[gen-gf-noto-serif-balinese-fs-public-sans]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a serif heading with a sans-serif body; heading has bowls that thin gracefully but not sharply vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Traditional round bowls mark Noto Serif Balinese with a graceful, unsharp thin. Public Sans then does a hefty lowercase with broad open counters, while the heading keeps those graceful bowls.
-
-[gen-gf-noto-serif-balinese-fs-supreme]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a serif heading with a sans-serif body; heading has a brush stroke with only slight pressure variation vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Traditional slight thick-thin marks Noto Serif Balinese in big round bowls. And Noto Serif Balinese holds that brush-light contrast best, while Supreme, a sans, does a heavy middle strip held open.
+CURRENT TEXT: Noto Sans Old Italic plants near-cap lowercase, a sans, with endings kept apart through paragraphs. And Fuzzy Bubbles' drafting-pen hand sits over those apart endings through paragraphs.
 
-[gen-gf-noto-serif-balinese-manrope]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: heading has a comfortable midpoint between flat strokes and dramatic ones vs body no pressure swell where a curve turns the corner; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Big round bowls with a midpoint contrast mark Noto Serif Balinese at once. Manrope then carries a plain sans column of one-width strokes, so a longer column keeps moving under that heading.
-
-[gen-gf-noto-serif-balinese-switzer]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: a serif heading with a sans-serif body; heading has thin strokes only slightly lighter than the thick ones vs body a smooth drawn-wire feel across the whole sentence
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Swiss tubular reading in Switzer shows c tips that stay apart and a tall waist. And Switzer supplies the punch, a sans of drawn-wire letters against Noto Serif Balinese and its slightly lighter thins.
-
-[gen-gf-noto-serif-balinese-work-sans]
-Heading: Noto Serif Balinese (serif). Feel: bookish, traditional. Build: big round lowercase bowls; slight but visible thick-thin variation
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a serif heading with a sans-serif body; heading has hairlines of reasonable sturdiness vs body a thin-free, swell-free stroke
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Big round lowercase bowls mark Noto Serif Balinese, a slight thick-thin over Work Sans. Work Sans stays clear if the heading shrinks, and takes over if the copy grows, a swell-free sans-serif.
-
-[gen-gf-noto-serif-bengali-fs-asap]
-Heading: Noto Serif Bengali (serif). Feel: refined, literary. Build: thick strokes only slightly heavier than thin ones; a large-eyed lowercase
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: a serif heading with a sans-serif body; heading has a modest, readable difference in weight across every curve vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Thicks only slightly heavier than thins mark Noto Serif Bengali, a large-eyed lowercase over Asap. And if the heading shrinks the literary shout fades; if the copy grows, Asap takes over.
-
-[gen-gf-noto-serif-bengali-fs-epilogue]
-Heading: Noto Serif Bengali (serif). Feel: refined, literary. Build: thick strokes only slightly heavier than thin ones; a large-eyed lowercase
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a serif heading with a sans-serif body; heading has the soft, steady variation of a lightly tilted nib vs body contrast-free strokes from stem to terminal
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Literary serifs and large-eyed lowercase mark Noto Serif Bengali over Epilogue. Epilogue still holds if the copy drops a size, a one-nib line under that lightly tilted nib.
-
-[gen-gf-noto-serif-bengali-fs-public-sans]
-Heading: Noto Serif Bengali (serif). Feel: refined, literary. Build: thick strokes only slightly heavier than thin ones; a large-eyed lowercase
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: heading has the slight heft change of a stone-carved inscription vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Literary stone-carved heft and a large-eyed lowercase mark Noto Serif Bengali through every word on the line. Public Sans then does a hefty lowercase against that inscriptional heading.
-
-[gen-gf-noto-serif-bengali-general-sans]
-Heading: Noto Serif Bengali (serif). Feel: refined, literary. Build: thick strokes only slightly heavier than thin ones; a large-eyed lowercase
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: heading has the slight heft change of a stone-carved inscription vs body no shift from heavy to light within a stroke; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Refined inscriptional heft marks Noto Serif Bengali in a large-eyed lowercase. A column would ride General Sans, a sans of unshifting strokes, under that stone-carved heading without a heavy-to-light flicker.
-
-[gen-gf-noto-serif-bengali-montserrat]
-Heading: Noto Serif Bengali (serif). Feel: refined, literary. Build: thick strokes only slightly heavier than thin ones; a large-eyed lowercase
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: heading has subtle thick and thin modulation vs body strokes pulled like solder through a nozzle; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Montserrat glides like wire, oversized counters under Noto Serif Bengali. And Noto Serif Bengali does the short literary line; Montserrat does the long stretch on solder-even strokes, a plain sans.
-
-[gen-gf-noto-serif-devanagari-archivo]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: heading has a gentle ebb and flow of stroke weight vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Tall lowercase against small caps marks Noto Serif Devanagari at once. Those finer crossbars shout in a heading, while Archivo, a plain sans, does outward curves and a commanding x-height.
-
-[gen-gf-noto-serif-devanagari-fs-epilogue]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a serif heading with a sans-serif body; heading has a middling contrast like a flat brush held half-turned vs body a wire-bent sign look with constant thickness
+[gen-gf-fuzzy-bubbles-gf-noto-sans-old-sogdian]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Old Sogdian (sans-serif). Feel: clean, approachable. Build: a tall x-height that nearly reaches cap height; wide-mouthed letters that stay crisp when shrunk
+Difference between them: heading has vertical and horizontal strokes of identical weight vs body low; a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Unclamped wire-like reading in Epilogue shows a tall-bodied lowercase with stubby tips. And Epilogue, a plain sans, sits under Noto Serif Devanagari, whose half-turned brush contrast rides that constant-thickness sign look.
+CURRENT TEXT: Wide-mouthed crisp rounds mark Noto Sans Old Sogdian, a plain sans, near-cap through paragraphs. And Fuzzy Bubbles' drafting-pen hand sits over those crisp mouths through paragraphs across the page.
 
-[gen-gf-noto-serif-devanagari-fs-fira-sans]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a serif heading with a sans-serif body; heading has thicks that stay fairly mild vs body thin joins that are no thinner than the stems
+[gen-gf-fuzzy-bubbles-gf-noto-sans-old-turkic]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Old Turkic (sans-serif). Feel: approachable, clean. Build: open-mouthed curves that stay clear; chunky, tall lowercase letters
+Difference between them: a handwritten heading with a sans-serif body; heading has no thick-and-thin contrast to slow the eye vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Mild thicks, finer crossbars, and tall lowercase against small caps mark Noto Serif Devanagari at once. Fira Sans then does one-weight joins, while the heading keeps those mild thicks.
+CURRENT TEXT: Noto Sans Old Turkic keeps open-mouthed curves clear, approachable beside handwritten Fuzzy Bubbles on the sheet. Copy in Noto Sans Old Turkic stays chunky through packed lines.
 
-[gen-gf-noto-serif-devanagari-fs-public-sans]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a serif heading with a sans-serif body; heading has a restrained thick-thin rhythm vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: A measured serif over hefty lowercase, Noto Serif Devanagari against Public Sans. And Public Sans likes a notch down, a trustworthy plain sans with broad counters on c.
-
-[gen-gf-noto-serif-devanagari-fs-supreme]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: heading has slightly thinner curves at the tops of rounded letters vs body low; a serif heading with a sans-serif body
+[gen-gf-fuzzy-bubbles-gf-noto-sans-osage]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Osage (sans-serif). Feel: approachable, professional. Build: lowercase bowls that fill the line like inflated shapes; sweeping curves that never close up
+Difference between them: a handwritten heading with a sans-serif body; heading has round letters drawn like bent wire vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Authoritative is Noto Serif Devanagari, with lowercase crowding the small caps. Supreme holds a heavy middle strip of held-open letters, so running copy stays crisp through many lines of sans-serif.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Bent-wire rounds, drafting-pen steady: Fuzzy Bubbles sits over Noto Sans Osage's inflated bowls on the sheet. Drop Noto Sans Osage a notch; those sweeping unclosed curves still hold.
 
-[gen-gf-noto-serif-devanagari-general-sans]
-Heading: Noto Serif Devanagari (serif). Feel: authoritative, traditional. Build: tall lowercase against small caps; crossbars a bit finer than the main stems
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: a serif heading with a sans-serif body; heading has thins that never turn spindly vs body strokes with the steadiness of a drawn string
+[gen-gf-fuzzy-bubbles-gf-noto-sans-pau-cin-hau]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Pau Cin Hau (sans-serif). Feel: clean, modern. Build: open-ended curves with room to breathe; a short step from lowercase top to capital top
+Difference between them: a handwritten heading with a sans-serif body; heading has joins as thick as strokes vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Open-ended curves and a short cap step mark Noto Sans Pau Cin Hau, a sans, through paragraphs across the page of copy. Noto Sans Pau Cin Hau stays clean under Fuzzy Bubbles through paragraphs across the page.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-phagspa]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans PhagsPa (sans-serif). Feel: contemporary, approachable. Build: c openings you can see through; a gentle bump up from small letters to capitals
+Difference between them: heading has horizontals and verticals of identical thickness, like rod stock vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Fuzzy Bubbles keeps rounded inviting letters on a drafting-pen line, with horizontals matching verticals like rod stock. Noto Sans PhagsPa sits under that handwriting as a sans of see-through c openings.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-sc]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans SC (sans-serif). Feel: neutral, modern. Build: chalk curves that stop well before closing; ascenders that barely clear the x-height
+Difference between them: a handwritten heading with a sans-serif body; heading has strokes like thread stitched along a path vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Approachable thread-stitched strokes mark Fuzzy Bubbles, personal and handwritten. Noto Sans SC, sans-serif copy, stops chalk curves before they close, and the hook is that stitched stripe over a compact skyline.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-sharada]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Sharada (sans-serif). Feel: clean, professional. Build: open c forms that never read as closed rings; bulky lowercase proportions
+Difference between them: a handwritten heading with a sans-serif body; heading has a round bowl whose outline never swells or thins vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A round bowl whose outline never swells marks Fuzzy Bubbles at once. Fuzzy Bubbles keeps the personal shout, while Noto Sans Sharada holds a plain sans column of bulky lowercase and unclosed c forms.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-syriac]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Syriac (sans-serif). Feel: approachable, modern. Build: tall lowercase bowls like blown glass bulbs; s shapes with wide, easy turns
+Difference between them: a handwritten heading with a sans-serif body; heading has a unit-width stroke throughout vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Unit-width handwritten ink, mouths left open: Fuzzy Bubbles looks personal and relaxed. And drop Noto Sans Syriac, a sans, a notch; blown-glass bowls still hold under the heading.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-syriac-eastern]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Syriac Eastern (sans-serif). Feel: approachable, contemporary. Build: tall lowercase against small caps; curve endings that never get near each other
+Difference between them: heading has monoline from stem to serif vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Monoline from stem to ending: Fuzzy Bubbles looks personal and handwritten. If Fuzzy Bubbles shrinks, that monoline still holds; Noto Sans Syriac Eastern, sans-serif copy, still holds grown large with unclosed curve endings.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-syriac-western]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Syriac Western (sans-serif). Feel: modern, clean. Build: terminals held far from the stroke body; small letters thick with height like bundled cable
+Difference between them: heading has lines that hold their thickness vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Lines that hold their thickness, open rounded letters: Fuzzy Bubbles sits over Noto Sans Syriac Western. The hook is that constant handwritten stripe over sans-serif copy.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-tangsa]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Tangsa (sans-serif). Feel: neutral, approachable. Build: a wide, inviting opening on round letters; short ascender stems on tall lowercase bodies
+Difference between them: a handwritten heading with a sans-serif body; heading has strokes that look traced with a marker vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
 Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Noto Serif Devanagari keeps tall lowercase against small caps, with finer crossbars that never turn spindly. General Sans then carries a sans column of drawn-string strokes under that heading.
+CURRENT TEXT: Fuzzy Bubbles traces marker-like strokes through rounded open letters, personal and handwritten. Noto Sans Tangsa, plain sans copy, keeps round letters inviting through a packed column of copy.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-thai-looped]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Thai Looped (sans-serif). Feel: clean, professional. Build: bold-looking lowercase because the bodies are so tall; spacious gaps at curve terminals
+Difference between them: a handwritten heading with a sans-serif body; heading has no shading from thick to thin in the strokes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: No thick-to-thin shading is Fuzzy Bubbles's personal handwritten trick. And Noto Sans Thai Looped, plain sans copy, leaves spacious gaps at terminals under that unshaded heading.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-vithkuqi]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Vithkuqi (sans-serif). Feel: clean, modern. Build: a, c, e, and s with open throats; a minimal cap-to-lowercase step
+Difference between them: a handwritten heading with a sans-serif body; heading has zero modulation in the line vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Noto Sans Vithkuqi shows open throats, a sans, barely stepping to caps through paragraphs of copy. And Fuzzy Bubbles' drafting-pen hand sits beside those open throats through paragraphs.
+
+[gen-gf-fuzzy-bubbles-gf-noto-sans-warang-citi]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Noto Sans Warang Citi (sans-serif). Feel: contemporary, clean. Build: words that read as solid blocks rather than skylines; wide channels leading into each counter
+Difference between them: heading has a drawn-with-a-ruler-and-compass feel to the line vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Noto Sans Warang Citi reads contemporary, solid blocks with wide channels. Fuzzy Bubbles traces a ruler-and-compass line, while Noto Sans Warang Citi, sans-serif copy, keeps a packed column moving.
+
+[gen-gf-fuzzy-bubbles-gf-numans]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Numans (sans-serif). Feel: modern, clean. Build: an s whose ends hang far from the spine; lowercase letters swollen like rope coiled tight; tracking pushed well past normal
+Difference between them: a handwritten heading with a sans-serif body; heading has strokes like fine rope laid in letter shapes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Relaxed fine-rope strokes mark Fuzzy Bubbles, personal and handwritten. Numans, sans-serif copy, hangs s ends far from the spine, and the hook is that rope stripe over wide tracking.
+
+[gen-gf-fuzzy-bubbles-gf-orienta]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Orienta (sans-serif). Feel: modern, neutral. Build: counters that breathe like a hollow reed cut open; little height difference between cases
+Difference between them: heading has a single-weight outline feel vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: A single-weight outline feel through every glyph is Fuzzy Bubbles's personal mark against Orienta on the sheet. Orienta stays hollow-reed-open through a packed column of copy.
+
+[gen-gf-fuzzy-bubbles-gf-piazzolla]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
+Difference between them: a handwritten heading with a serif body; heading has one fixed nib width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Piazzolla shows near-matching cases, a classic serif, through paragraphs of copy. Piazzolla stays refined under Fuzzy Bubbles' drafting-pen hand through paragraphs across the page of copy.
+
+[gen-gf-fuzzy-bubbles-gf-pt-sans-caption]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: PT Sans Caption (sans-serif). Feel: professional, contemporary. Build: a line where the bowls feel unclosed and inviting; big-bodied lowercase letters
+Difference between them: a handwritten heading with a sans-serif body; heading has horizontals matching verticals in thickness vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Unclosed inviting bowls and big-bodied lowercase mark PT Sans Caption, a sans-serif, through paragraphs across the page. Fuzzy Bubbles shouts drafting-pen rounds while PT Sans Caption stays professional.
+
+[gen-gf-fuzzy-bubbles-gf-puritan]
+Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals
+Body: Puritan (sans-serif). Feel: clean, approachable. Build: rounded forms that stay clearly open to the side; oversized e and a counters
+Difference between them: a handwritten heading with a sans-serif body; heading has n arches as thick as the stems beside them vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Puritan shows side-open rounds, a plain sans, throughout titles of copy. Puritan stays approachable under Fuzzy Bubbles' drafting-pen hand through paragraphs across the page of copy.

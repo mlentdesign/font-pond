@@ -1,199 +1,199 @@
-[gen-gf-noto-nastaliq-urdu-montserrat]
-Heading: Noto Nastaliq Urdu (serif). Feel: classic, dignified. Build: small letters that stand almost as tall as capitals; the thinnest strokes still sturdy, the thickest still restrained
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a serif heading with a sans-serif body; heading has a moderate thick-thin ratio vs body sign-shop vinyl cut to a single line width
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Restrained serif stress over geometric wire: Noto Nastaliq Urdu against Montserrat. Montserrat glides on one gauge with oversized counters, so heading and a plain sans share the sheet.
-
-[gen-gf-noto-nastaliq-urdu-work-sans]
-Heading: Noto Nastaliq Urdu (serif). Feel: classic, dignified. Build: small letters that stand almost as tall as capitals; the thinnest strokes still sturdy, the thickest still restrained
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a serif heading with a sans-serif body; heading has a calm, moderate stem-to-hairline ratio vs body a y whose tail matches its arm in thickness
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Small letters almost cap-high mark Noto Nastaliq Urdu, thins still sturdy, thicks still restrained. Work Sans answers with matching joins, so heading and sans-serif share the sheet.
-
-[gen-gf-noto-rashi-hebrew-archivo]
-Heading: Noto Rashi Hebrew (serif). Feel: traditional, bookish. Build: slightly thinner hairlines; a dense band of tall lowercase across the line
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: heading has a soft difference between fat and slim strokes vs body low; a serif heading with a sans-serif body
+[gen-gf-delius-unicase-gf-open-sans]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Open Sans (sans-serif). Feel: contemporary, modern. Build: a smooth read with no clogged curves; bulky lowercase proportions
+Difference between them: heading has a single constant stroke width vs body low; a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Archivo reads editorial, curves opening outward, a commanding x-height under Noto Rashi Hebrew. Archivo keeps copy moving on that large x-height, a sans under the bookish, slightly thinner hairlines.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Delius Unicase shouts rope-ladder spacing through titles of copy. Delius Unicase sits relaxed beside Open Sans, a sans, whose bulky lowercase never clogs a curve through paragraphs.
 
-[gen-gf-noto-rashi-hebrew-fs-public-sans]
-Heading: Noto Rashi Hebrew (serif). Feel: traditional, bookish. Build: slightly thinner hairlines; a dense band of tall lowercase across the line
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a serif heading with a sans-serif body; heading has a quiet shift in line weight like brushed watercolor vs body low
+[gen-gf-delius-unicase-gf-oxygen]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Oxygen (sans-serif). Feel: contemporary, clean. Build: curves that never close back on themselves; lowercase nearly matching the capitals
+Difference between them: a handwritten heading with a sans-serif body; heading has a stroke like toothpaste squeezed in one steady line vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A squeezed-tube stripe with no taper is Delius Unicase's mark. Drop Oxygen, plain sans copy, a notch when the heading stays large; those never-closed curves still read.
+
+[gen-gf-delius-unicase-gf-piazzolla]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
+Difference between them: a handwritten heading with a serif body; heading has a single-weight line like a plotter pen draws vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Piazzolla shows near-matching cases, a serif, whose e opens like a pried clasp through paragraphs of running lines. Delius Unicase shouts rope-ladder spacing while Piazzolla stays refined.
+
+[gen-gf-delius-unicase-gf-preahvihear]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Preahvihear (sans-serif). Feel: contemporary, modern. Build: an open letter mouth like a pried oyster shell; a lofty x-height
+Difference between them: heading has a bent-paperclip look with no swelling vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: A pried-oyster mouth and a lofty waist make Preahvihear a plain sans that reads as contemporary and modern. Bent-paperclip Delius Unicase against that open body is the punch.
+
+[gen-gf-delius-unicase-gf-puritan]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Puritan (sans-serif). Feel: clean, approachable. Build: rounded forms that stay clearly open to the side; oversized e and a counters
+Difference between them: a handwritten heading with a sans-serif body; heading has a lowercase a with no thin hairline strokes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Side-open rounds mark Puritan, a plain sans, oversized through paragraphs. Delius Unicase shouts rope-ladder spacing while Puritan keeps those open counters through running lines of copy.
+
+[gen-gf-delius-unicase-gf-questrial]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Questrial (sans-serif). Feel: professional, modern. Build: open c, e, and s shapes; a flat, stencil-cut feel from strokes of single weight; a tall band of letters with short stalks above
+Difference between them: a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Spacing like ladder rungs is Delius Unicase's handwritten signature. Questrial, sans-serif copy with a stencil-cut single weight, keeps a packed column moving under that handwritten heading.
+
+[gen-gf-delius-unicase-gf-radio-canada-big]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Radio Canada Big (sans-serif). Feel: neutral, contemporary. Build: terminals that finish well clear of the stem; an x-height that fills the line; a monoline skeleton
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
 Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Public Sans sits as a sans of a hefty lowercase body and broad open counters. Public Sans then fills the column, while Noto Rashi Hebrew keeps a quiet watercolor shift in weight.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Terminals that finish apart from the stem, a filled line, and a monoline skeleton make Radio Canada Big a sans. Delius Unicase sits above on that filled monoline column.
 
-[gen-gf-noto-rashi-hebrew-fs-supreme]
-Heading: Noto Rashi Hebrew (serif). Feel: traditional, bookish. Build: slightly thinner hairlines; a dense band of tall lowercase across the line
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: heading has modest contrast you notice on close look vs body low; a serif heading with a sans-serif body
+[gen-gf-delius-unicase-gf-readex-pro]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Readex Pro (sans-serif). Feel: professional, neutral. Build: broad gaps at the terminals; tiny gap between lowercase and caps; a calm, unvarying weight from word to word
+Difference between them: a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: No tapering where strokes meet is Delius Unicase's inviting habit. Readex Pro, plain sans copy with broad terminal gaps, keeps unvarying weight through a packed column.
+
+[gen-gf-delius-unicase-gf-roboto]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Roboto (sans-serif). Feel: clean, contemporary. Build: generous mouths on the round letters; a low contrast between capital height and body height
+Difference between them: a handwritten heading with a sans-serif body; heading has no hairlines to squint at in small sizes vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Supreme sits as a sans of a thick mid strip and letters held open, not curled shut. And Supreme holds that open strip, while Noto Rashi Hebrew locks a bookish, modest contrast.
+CURRENT TEXT: Inviting handwritten Delius Unicase leaves no hairlines to squint at. And Roboto, a sans with generous mouths, still holds if Delius Unicase shrinks or the body grows.
 
-[gen-gf-noto-rashi-hebrew-work-sans]
-Heading: Noto Rashi Hebrew (serif). Feel: traditional, bookish. Build: slightly thinner hairlines; a dense band of tall lowercase across the line
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a serif heading with a sans-serif body; heading has a middling thick-thin difference vs body no pressure swell where a curve turns the corner
+[gen-gf-delius-unicase-gf-ruda]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Ruda (sans-serif). Feel: approachable, clean. Build: a sizable x-height for screen reading; a wire-like monoline skeleton; wide-mouthed rounds in the lowercase
+Difference between them: a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wide-mouthed rounds mark Ruda, a plain sans, wire-smooth through paragraphs of copy. Ruda stays approachable under Delius Unicase's rope-ladder spacing through running lines of copy throughout.
+
+[gen-gf-delius-unicase-gf-sono]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Sono (sans-serif). Feel: professional, approachable. Build: tall lowercase relative to capitals; wide default spacing between letters; each lowercase a with its mouth left ajar
+Difference between them: a handwritten heading with a sans-serif body; heading has strokes like fine rope laid in letter shapes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Fine rope laid into letters: Delius Unicase looks handwritten. Sono, a sans with letters standing wide apart and each a left ajar, stays easy through a packed column.
+
+[gen-gf-delius-unicase-gf-stack-sans-headline]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Stack Sans Headline (sans-serif). Feel: professional, approachable. Build: wide gaps that keep tiny sizes crisp; a deep middle band between baseline and mean line; a monoline skeleton
+Difference between them: a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Stack Sans Headline keeps tiny sizes crisp with wide gaps, approachable beside Delius Unicase. And that plain sans copy, a deep middle band on a monoline skeleton, stays quick through packed lines.
+
+[gen-gf-delius-unicase-gf-stack-sans-text]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Stack Sans Text (sans-serif). Feel: modern, neutral. Build: a marker-like constant line; curve endings kept well apart; big-bodied lowercase letters
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: A dense band of tall lowercase marks Noto Rashi Hebrew at once. Noto Rashi Hebrew locks a middling thick-thin, while Work Sans, a sans-serif, keeps unswelling corners.
-
-[gen-gf-noto-sans-adlam-unjoined-fs-erode]
-Heading: Noto Sans Adlam Unjoined (sans-serif). Feel: professional, clean. Build: lowercase with outsized proportions; wide mouths on round forms
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body bowls that thin gracefully but not sharply; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Erode sits editorial under Noto Sans Adlam Unjoined, wide mouths on outsized lowercase. Erode loses some dignity if the heading shrinks, and takes over if the copy grows.
+CURRENT TEXT: Relaxed handwritten Delius Unicase meets a marker-like constant line on the sheet. Stack Sans Text, sans-serif copy, keeps curve endings well apart through a packed column.
 
-[gen-gf-noto-sans-anatolian-hieroglyphs-fs-karma]
-Heading: Noto Sans Anatolian Hieroglyphs (sans-serif). Feel: neutral, modern. Build: a very tall x-height; curve endings that never get near each other
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: a sans-serif heading with a serif body; heading has low vs body a quiet contrast between strokes
+[gen-gf-delius-unicase-gf-vend-sans]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Vend Sans (sans-serif). Feel: neutral, contemporary. Build: a ruler-drawn, constant-width line; curves with wide, unclosed terminals; an x-height that fills the line
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Karma sits as a serif of quiet contrast between strokes, with terminals finishing away from stems. Karma carries modest modulation, while Noto Sans Anatolian Hieroglyphs holds a very tall, unclosed heading.
-
-[gen-gf-noto-sans-armenian-fs-karma]
-Heading: Noto Sans Armenian (sans-serif). Feel: professional, approachable. Build: tiny gap between lowercase and caps; an open e with a clear gap
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: a sans-serif heading with a serif body; heading has low vs body slight but visible thick-thin variation
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Tiny cap gap, an open e: Noto Sans Armenian looks approachable against a slight serif. And Karma, a serif of slight thick-thin variation, sits under that near-cap heading.
-
-[gen-gf-noto-sans-avestan-fs-erode]
-Heading: Noto Sans Avestan (sans-serif). Feel: contemporary, clean. Build: curved letters with wide, unclosed mouths; large open counters in tall a, e and s
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body slight but noticeable stroke contrast; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wide unclosed mouths mark Noto Sans Avestan at once, contemporary and clean. Noto Sans Avestan holds those open counters, while Erode, a classic serif, carries a faint, readable modulation.
-
-[gen-gf-noto-sans-avestan-fs-karma]
-Heading: Noto Sans Avestan (sans-serif). Feel: contemporary, clean. Build: curved letters with wide, unclosed mouths; large open counters in tall a, e and s
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: a sans-serif heading with a serif body; heading has low vs body crossbars a little slimmer than the vertical stems
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Unclosed mouths, tall counters: Noto Sans Avestan looks clean and contemporary. And Karma, a serif of slimmer crossbars, sits under that contemporary heading on the sheet.
-
-[gen-gf-noto-sans-balinese-fs-karma]
-Heading: Noto Sans Balinese (sans-serif). Feel: neutral, contemporary. Build: c tips that never creep toward touching; a dominant x-height
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body a soft thick-thin difference; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Open c tips, a dominant x-height: Noto Sans Balinese looks contemporary. Karma holds a classic serif of soft thick-thin, while that heading locks an unshaded, tall waist.
+CURRENT TEXT: Ruler-straight ink, handwritten rungs: Delius Unicase stays relaxed and inviting. Vend Sans, sans-serif copy, fills the line with unclosed terminals under that handwritten heading on the sheet.
 
-[gen-gf-noto-sans-bamum-fs-karma]
-Heading: Noto Sans Bamum (sans-serif). Feel: approachable, professional. Build: generous lowercase height; the e's open channel
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body a gentle thick-thin rhythm; a sans-serif heading with a serif body
+[gen-gf-delius-unicase-instrument-sans]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Instrument Sans (sans-serif). Feel: clean, modern. Build: the c's two ends pointing apart like open pincers; a minimal cap-to-lowercase step; stroke weight that never varies
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Karma sits classic under Noto Sans Bamum's generous lowercase and open e channel. And if the heading shrinks the sans shout fades; if the copy grows, Karma takes over.
-
-[gen-gf-noto-sans-bassa-vah-fs-erode]
-Heading: Noto Sans Bassa Vah (sans-serif). Feel: clean, approachable. Build: terminals that never close in; a dense band of tall lowercase across the line
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body mild thick and thin variation; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Never-closing terminals, a dense tall lowercase: Noto Sans Bassa Vah looks clean. Erode against that unshaded heading, a serif of mild thick and thin, is the punch.
-
-[gen-gf-noto-sans-batak-fs-karma]
-Heading: Noto Sans Batak (sans-serif). Feel: modern, approachable. Build: lowercase that stands tall against the capitals; wide-mouthed round letters
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body thin strokes slightly lighter than thick; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Modern is Noto Sans Batak, an approachable heading of lowercase that stands tall against the capitals and wide-mouthed rounds. Tall wide-mouthed heading against Karma, a text serif, is the punch.
+CURRENT TEXT: Delius Unicase, inviting, keeps untapered joins, a pronounced x-height, and spacing like rungs on a rope ladder. Instrument Sans, a sans, carries pincer-open c shapes; Delius Unicase holds the shout.
 
-[gen-gf-noto-sans-bengali-fs-erode]
-Heading: Noto Sans Bengali (sans-serif). Feel: neutral, professional. Build: big-bodied small letters; distinctly open letter mouths
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body a restrained thick-thin rhythm; a sans-serif heading with a serif body
+[gen-gf-delius-unicase-inter]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Neutral is Noto Sans Bengali, a heading of big-bodied small letters and distinctly open mouths. And Erode, a classic serif of restrained thick-thin, sits under that heading.
+CURRENT TEXT: Relaxed is Delius Unicase, untapered joins and rope-ladder spacing against Inter. And Inter, a sans-serif, sits as a tube-like column of big counters beside that handwriting.
 
-[gen-gf-noto-sans-bhaiksuki-fs-erode]
-Heading: Noto Sans Bhaiksuki (sans-serif). Feel: clean, contemporary. Build: terminals that stay apart like open scissor blades; a mean line set high
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: a sans-serif heading with a serif body; heading has low vs body stems and hairlines in a close ratio
+[gen-gf-delius-unicase-mulish]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Noto Sans Bhaiksuki keeps scissor-apart terminals and a raised waist over Erode. Erode does the long stretch with a close stem-to-hairline ratio; the heading does the short, contemporary shout.
+CURRENT TEXT: Mulish, modern, keeps horseshoe-magnet apertures and a large x-height with short ascenders. Mulish against Delius Unicase, rope-ladder spacing, is the lock of the pair today now.
 
-[gen-gf-noto-sans-bhaiksuki-fs-karma]
-Heading: Noto Sans Bhaiksuki (sans-serif). Feel: clean, contemporary. Build: terminals that stay apart like open scissor blades; a mean line set high
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body a modest thick and thin rhythm across each word; a sans-serif heading with a serif body
+[gen-gf-delius-unicase-poppins]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body
+Difference between them: a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Noto Sans Bhaiksuki keeps scissor-apart terminals and a raised waist over Karma. And the two share the sheet: a low-stress sans heading over a modest thick-thin serif.
-
-[gen-gf-noto-sans-brahmi-fs-erode]
-Heading: Noto Sans Brahmi (sans-serif). Feel: contemporary, neutral. Build: a tall x-height that nearly reaches cap height; pen-lifted curves that leave the loop unfinished
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body heavier verticals like a gently tilted nib leaves; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Pen-lifted unfinished loops, a near-cap x-height: Noto Sans Brahmi looks contemporary against Erode, a text serif. Noto Sans Brahmi shouts in openings, while Erode carries the column.
+CURRENT TEXT: Delius Unicase, relaxed, keeps a pronounced x-height and spacing like rungs on a rope ladder, no taper at the joins. Poppins can sit a little smaller under that handwritten line.
 
-[gen-gf-noto-sans-buhid-fs-erode]
-Heading: Noto Sans Buhid (sans-serif). Feel: contemporary, clean. Build: short ascenders above big bowls; glass-clear gaps between terminal and stroke
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: a sans-serif heading with a serif body; heading has low vs body a faint pull between heavy verticals and lighter horizontals
+[gen-gf-delius-unicase-rubik]
+Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
+Body: Rubik (sans-serif). Feel: clean, soft. Build: lowercase letters that look big next to capitals; open round letters that read clearly at small sizes
+Difference between them: heading has contrast-free strokes from stem to terminal vs body low; a handwritten heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Rubik keeps lowercase looking big next to the capitals, round letters still clear when small. Rubik prefers a smaller size under Delius Unicase, a handwritten line with no tapering.
+
+[gen-gf-domine-fs-epilogue]
+Heading: Domine (serif). Feel: literary, authoritative. Build: tall lowercase bowls like blown glass bulbs; curves that thicken gently at the shoulders; open c, e, and s shapes
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: heading has the moderate thinning of letters stamped in soft metal vs body a pipe-cleaner look to the strokes; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Short stalks above big bowls, glass-clear gaps: Noto Sans Buhid looks contemporary against Erode, a classic serif. And Erode fills the column, while that heading locks unshaded openings.
+CURRENT TEXT: Domine packs tall lowercase bowls like blown glass with curves that thicken gently at the shoulders over Epilogue. Soft-metal thinning against Epilogue, a sans-serif, is what ties them.

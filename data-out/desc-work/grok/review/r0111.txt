@@ -1,199 +1,199 @@
-[gen-gf-finger-paint-fs-fira-sans]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Tall bodies crowding the capitals mark Finger Paint at once. Fira Sans, a sans-serif, carries a toothpaste-steady column of open s curves and a larger-than-usual x-height.
-
-[gen-gf-finger-paint-fs-merriweather-sans]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a display heading with a sans-serif body; heading has stroke ends as wide as the middle vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Commanding is Finger Paint, tall bodies, chalk-wide gaps, matching crossbars, and a bold thick-tubing outline throughout. Merriweather Sans, a plain sans, carries a sturdy tall-lowercase column without snagging.
-
-[gen-gf-finger-paint-fs-public-sans]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: heading has bowls drawn at stem thickness vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Bowls drawn at stem thickness mark Finger Paint, a bold display, at once. And Public Sans, a sans-serif, sits with hefty lowercase beside that thick-tubing heading.
-
-[gen-gf-finger-paint-fs-supreme]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a display heading with a sans-serif body; heading has bowls as heavy as stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Chalk-wide gaps and nearly cap-high bodies: Finger Paint, commanding and bold. And Supreme holds a sans-serif column, while Finger Paint lives in a short, large line.
-
-[gen-gf-finger-paint-gf-noticia-text]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
-Difference between them: heading has a single track width like a neon sign tube vs body low; a display heading with a serif body
+[gen-gf-bellota-text-gf-habibi]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Habibi (serif). Feel: traditional, editorial. Build: a clear channel leading into each round letter
+Difference between them: heading has a single constant stroke width vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Habibi, a serif, sits traditional and editorial, with a clear channel into each round letter under Bellota Text. Bellota Text does those constant-width titles, while Habibi holds the editorial running line.
+
+[gen-gf-bellota-text-gf-hahmlet]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Hahmlet (serif). Feel: editorial, dignified. Build: a slight pressure shadow like a worn charcoal stick; a c and s that stay widely parted
+Difference between them: heading has monoline from stem to serif vs body a smooth, modest weight gradient; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bellota Text holds open rounds with no calligraphic shading at all. The display does unshaded command best, while Hahmlet does a charcoal-soft text-serif column with widely parted curves.
+
+[gen-gf-bellota-text-gf-inika]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Inika (serif). Feel: classic, traditional. Build: a gap you can see through in each s
+Difference between them: heading has a sensation of tracing a single thick thread vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Bellota Text arrives commanding and distinctive, open curves with no calligraphic shading, like a single thick thread. It does those thread-traced titles, while Inika, a classic serif, does the running line with a gap through each s.
+
+[gen-gf-bellota-text-gf-julius-sans-one]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Widely spaced letters with open-ended curves and almost matching cases give Julius Sans One a clean, easy read. Julius Sans One prefers a smaller size under Bellota Text, a distinctive display with unshaded strokes.
+
+[gen-gf-bellota-text-gf-kay-pho-du]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Kay Pho Du (serif). Feel: traditional, classic. Build: counters that breathe like a hollow reed cut open; the single-width trail of a rolling-ball pen
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Open c, e, and s, Bellota Text has no calligraphic shading to guide the eye at all. Kay Pho Du, a text serif, then trails a rolling-ball line.
+
+[gen-gf-bellota-text-gf-labrada]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Labrada (serif). Feel: dignified, bookish. Build: wide openings on small letters
+Difference between them: heading has curves and stems in lockstep vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
 Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Wide curve entrances and a hefty lowercase make Noticia Text a serif that reads as literary. And Finger Paint holds neon-tube titles, while Noticia Text carries the column underneath.
+CURRENT TEXT: Wide openings on small letters make Labrada, a classic serif, read dignified and bookish under Bellota Text. And curves lock to stems in the heading, while Labrada holds the running line on the page.
 
-[gen-gf-finger-paint-gf-piazzolla]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
-Difference between them: a display heading with a serif body; heading has curves as thick as the straight stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Chalk-gap breathing room is Finger Paint's commanding, bold mark. Drop Piazzolla, text serif copy, a notch; that pried-clasp e and nearly cap-high lowercase still hold under the display shout.
-
-[gen-gf-finger-paint-gf-pridi]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Pridi (serif). Feel: classic, refined. Build: generous space between curve ends and the stem; small letters standing proud and almost capital-sized
-Difference between them: heading has no calligraphic shading to guide the eye vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Bold chalk-gap letters in Finger Paint keep crossbars matching the stems. Finger Paint shouts without shading, while Pridi, a serif of proud small letters, carries the column underneath.
-
-[gen-gf-finger-paint-manrope]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Bodies so tall the capitals seem barely taller mark Finger Paint at once. Manrope, a sans, carries bright gaps at every curve, while Finger Paint holds the thick-tubing shout.
-
-[gen-gf-finger-paint-montserrat]
-Heading: Finger Paint (display). Feel: commanding, bold. Build: bodies so tall the capitals seem barely taller; gaps wide as a chalk line's breathing room; crossbars as thick as stems
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Crossbars matching stems, chalk-wide gaps: Finger Paint, a commanding, bold display. Montserrat holds a plain sans column, while Finger Paint belongs up top, huge and brief.
-
-[gen-gf-fira-mono-fs-merriweather-sans]
-Heading: Fira Mono (monospace). Feel: precise, structured. Build: c openings you can see through; wide white channels between the letters; words that read as solid blocks rather than skylines
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: See-through c openings and wide white channels: Fira Mono looks precise, words as solid blocks. Merriweather Sans, a sans-serif, brings the snap: that grid against a sturdy unclosed e.
-
-[gen-gf-fira-mono-fs-supreme]
-Heading: Fira Mono (monospace). Feel: precise, structured. Build: c openings you can see through; wide white channels between the letters; words that read as solid blocks rather than skylines
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wide white channels turn Fira Mono words into solid blocks. Supreme, a sans-serif held open in a thick middle strip, still holds if Fira Mono is made small, or if Supreme grows large.
-
-[gen-gf-fjalla-one-fs-karma]
-Heading: Fjalla One (sans-serif). Feel: professional, contemporary. Build: short distances between letters; short ascenders above big bowls; a slit opening like a mail drop flap
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: closed heading letters vs open body letters; heading has low vs body modest hairline thinning at the curves
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Mail-drop slits and short gaps close Fjalla One's contemporary sans at once. And Fjalla One stays closed and low, while Karma, a text serif, thins hairlines modestly around the curves.
-
-[gen-gf-flamenco-fs-bespoke-sans]
-Heading: Flamenco (display). Feel: distinctive, bold. Build: bowls as heavy as stems; closely fitted letters; a c that looks like a wide-open ring
-Body: Bespoke Sans (sans-serif). Feel: sharp, refined. Build: generous space between curve ends and the stem
-Difference between them: heading has no hairline-to-stem shift vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Distinctive is Flamenco, with closely fitted letters and a c that looks like a wide-open ring. Bespoke Sans, a sharp sans, carries a longer column of copy without snagging.
-
-[gen-gf-fontdiner-swanky-gf-stint-ultra-expanded]
-Heading: Fontdiner Swanky (display). Feel: distinctive, commanding. Build: considerable room between adjacent letters; a light modulation visible mainly when you look closely
-Body: Stint Ultra Expanded (serif). Feel: authoritative, traditional. Build: each character floating apart from the rest; a pipe-cleaner feel in every letterform; open counters leading outward
-Difference between them: heading has a moderate thickness shift you feel more than see vs body a ring of an o with a constant wall; a display heading with a serif body
+[gen-gf-bellota-text-gf-laila]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Laila (serif). Feel: editorial, traditional. Build: generous space between curve ends and the stem
+Difference between them: heading has a monoline skeleton vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Distinctive is Fontdiner Swanky, letters standing well apart with a light modulation you feel more than see. Stint Ultra Expanded, classic serif copy, stays pipe-cleaner-steady through a column.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Generous space between curve ends and the stem makes Laila, a classic serif, read editorial under Bellota Text. Laila does the running line, while Bellota Text does those monoline, unshaded titles.
 
-[gen-gf-fragment-mono-gf-lexend-giga]
-Heading: Fragment Mono (monospace). Feel: precise, technical. Build: typewriter-like even-width letters; short ascenders barely poking above the lowercase; gaping curves in lowercase
+[gen-gf-bellota-text-gf-lexend-exa]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Lexend Exa, clean, holds stubby ascenders beside a big x-height, thickness unchanged by direction. And Bellota Text plants unshaded open curves as the sharpest mark against that body.
+
+[gen-gf-bellota-text-gf-lexend-giga]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
 Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
-Difference between them: a monospace heading with a sans-serif body
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bellota Text opens its curves with no shading to guide the eye. Next to Lexend Giga, a sans of flat linework and generous tracking, that unshaded display feels commanding against a high lowercase.
+
+[gen-gf-bellota-text-gf-lexend-mega]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Lexend Mega, approachable, draws with one nib and a near-cap body height. Bellota Text plants unshaded open curves above that modern body, a visible gap at every c.
+
+[gen-gf-bellota-text-gf-lexend-peta]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with how the body font reads. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Lexend Giga reads modern, flat linework and letters standing wide apart. If Fragment Mono shrinks, those typewriter slots vanish; Lexend Giga, plain sans copy, still holds grown large.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Unshaded curves and a commanding display: that look is Bellota Text. And Lexend Peta, a plain sans, carries a column with wide-mouthed curves and tight ascender room.
 
-[gen-gf-francois-one-fs-erode]
-Heading: Francois One (sans-serif). Feel: contemporary, professional. Build: big-bodied lowercase letters; tiny gaps where the curves should open up
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: a sans-serif heading with a serif body; heading has low vs body understated stroke variation
+[gen-gf-bellota-text-gf-lexend-tera]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Tiny curve gaps close Francois One's big-bodied contemporary lowercase at once. Erode, a classic serif of understated stroke variation, is the punch against that low, closed sans.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Distinctive is Bellota Text, open curves with no shading to guide the eye. And Lexend Tera, a sans-serif, carries a column with plotter-pen lines and letters like stepping stones.
 
-[gen-gf-fresca-fs-karma]
-Heading: Fresca (sans-serif). Feel: modern, contemporary. Build: a generous gap where each curve ends; a sensation of tracing a single thick thread; capitals that sit only slightly taller than the lowercase
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has uninterrupted monoline strokes vs body subtle thick and thin modulation; a sans-serif heading with a serif body
+[gen-gf-bellota-text-gf-lexend-zetta]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Lexend Zetta, contemporary, tracks wide with tall-bodied small letters like cut ribbon. Lexend Zetta carries the long run, while Bellota Text shouts in unshaded open curves.
+
+[gen-gf-bellota-text-gf-montaga]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Montaga (serif). Feel: editorial, bookish. Build: pen-lifted curves that leave the loop unfinished; strokes like thread stitched along a path
+Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Contemporary Fresca traces a single thick thread, with generous curve gaps and capitals only slightly taller. Karma, a text serif, sits under that uninterrupted monoline stroke.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Montaga, a text serif, sits editorial, with pen-lifted unfinished loops under Bellota Text. Montaga is the standout: thread-stitched copy under an unshaded, open-curved, commanding display heading.
 
-[gen-gf-frijole-gf-graduate]
-Heading: Frijole (display). Feel: expressive, commanding. Build: tiny gaps where the curves should open up; wide-open letter intervals that lengthen every word; light contrast between verticals and curves
-Body: Graduate (serif). Feel: dignified, bookish. Build: a generous amount of white between letters; minimal difference between capital height and lowercase height; no contrast between stems and joins
-Difference between them: heading has a calm thick-thin difference vs body a constant-width line, like a marker; a display heading with a serif body
+[gen-gf-bellota-text-gf-montserrat-alternates]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bellota Text, commanding, keeps open curves and no calligraphic shading. Bellota Text sits as a distinctive display beside Montserrat Alternates, a sans-serif of paperclip-open c and chalkboard lowercase crowding the caps.
+
+[gen-gf-bellota-text-gf-noto-serif-sc]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Noto Serif SC (serif). Feel: literary, refined. Build: rounded letters that thicken slightly at their sides; c openings you can see through
+Difference between them: a display heading with a serif body; heading has a rope-like consistency in every stem, bowl, and tail vs body a slight pressure shadow like a worn charcoal stick
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Distinctive open rounds, no shading, mark Bellota Text before anything else. And Noto Serif SC, a literary text serif, walks a long column with a slight pressure shadow at the sides.
+
+[gen-gf-bellota-text-gf-podkova]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Podkova (serif). Feel: bookish, traditional. Build: a c with a broad, welcoming opening
+Difference between them: heading has curves as thick as the straight stems vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Bellota Text throws commanding, distinctive titles of open curves with no calligraphic shading, curves matching the straight stems. Podkova, a text serif, carries copy whose c has a broad, welcoming opening.
+
+[gen-gf-bellota-text-gf-quattrocento]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Quattrocento (serif). Feel: classic, traditional. Build: horizontal strokes slightly slimmer than vertical ones; visible daylight inside every curve
+Difference between them: heading has a flat, unswelling line along every curve vs body slightly thinner connections where curves meet stems; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Expressive is Frijole, commanding display with intervals that lengthen every word. Frijole does mild thick-thin in the shout, while Graduate, classic serif copy, holds a marker-flat bookish line.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Flat unswelling line along every curve: that's Bellota Text, a commanding display with no calligraphic shading at all. Quattrocento then walks a classic-serif column without any snag.
 
-[gen-gf-funnel-display-fs-gambetta]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
-Difference between them: heading has lines that hold their thickness vs body the tempered contrast of a lightly flexed spring wire; high vs moderate lowercase height
+[gen-gf-bellota-text-gf-rhodium-libre]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Rhodium Libre (serif). Feel: editorial, traditional. Build: brush ends lifted away before the curve closes
+Difference between them: heading has a rope-thin outline with no thick or thin parts vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Spaghetti-like, same-width strokes mark Funnel Display at first glance. And Gambetta, a serif of wide counter channels, sits under that unvarying heading with a tempered, spring-wire contrast.
-
-[gen-gf-funnel-display-fs-hoover]
-Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
-Body: Hoover (serif). Feel: refined, robust. Build: a generous entry into the e's eye; compressed ascender length
-Difference between them: a display heading with a serif body; heading has counters outlined by a single steady thickness vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Spaghetti-like same-width strokes mark Funnel Display, with c tips that never creep toward touching. Funnel Display shouts in one thickness, while Hoover, a serif, opens a generous e and shortens its ascenders.
+CURRENT TEXT: Bellota Text keeps open c, e, and s shapes. Rhodium Libre lifts its brush ends before each curve closes, so the heading wants more size than the text serif.
+
+[gen-gf-bellota-text-gf-rokkitt]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Rokkitt (serif). Feel: bookish, traditional. Build: a c as open as a bent paperclip
+Difference between them: a display heading with a serif body; heading has strokes like cut ribbon of constant width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Rokkitt, a classic serif, leaves a c like a bent paperclip, bookish and traditional. Rokkitt then sits beside Bellota Text, ribbon-flat heading against a quieter serif.

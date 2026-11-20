@@ -1,199 +1,199 @@
-[gen-dafont-exoplanet-fs-supreme]
-Heading: Exoplanet (display). Feel: cosmic, sleek. Build: a stroke like toothpaste squeezed in one steady line; a large x-height with short ascenders; a tightly shut look on c, e, and s
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+[gen-dafont-chinese-rocks-switzer]
+Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
+Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wire-cut strokes packed tight mark Chinese Rocks, expressive, at once. Switzer, a Swiss plain sans of tubular letters, carries copy while Chinese Rocks holds the packed shout.
+
+[gen-dafont-chinese-rocks-work-sans]
+Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
 Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Supreme reads crisp, a thick strip through the middle, letters held open. Exoplanet shouts in closed cosmic display, while Supreme holds a sans-serif line that stays unclamped.
+CURRENT TEXT: Work Sans leaves c tips that never creep toward touching. Chinese Rocks shouts in wire-cut strokes; Work Sans holds a high mean line, joins matching strokes.
 
-[gen-dafont-exoplanet-switzer]
-Heading: Exoplanet (display). Feel: cosmic, sleek. Build: a stroke like toothpaste squeezed in one steady line; a large x-height with short ascenders; a tightly shut look on c, e, and s
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+[gen-dafont-chrome-fs-merriweather-sans]
+Heading: Chrome (display). Feel: heavy, authoritative. Build: a measured, spaced-out beat through each word; a sudden collapse from heavy bowl to thread-thin curve; a skyward x-height line
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: a display heading with a sans-serif body; heading has bold stress with hairline counterstrokes vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Toothpaste-smooth and clamped shut: Exoplanet looks cosmic, sleek, and a little alien on the line. Switzer opens the column with tubular letters, while Exoplanet shouts in closed display up top.
+CURRENT TEXT: Merriweather Sans, clean, builds tall lowercase that makes words look sturdy, an e whose eye opens clearly right. Slide Merriweather Sans a notch so it rests under Chrome.
 
-[gen-dafont-exoplanet-work-sans]
-Heading: Exoplanet (display). Feel: cosmic, sleek. Build: a stroke like toothpaste squeezed in one steady line; a large x-height with short ascenders; a tightly shut look on c, e, and s
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Clamped, cosmic, sleek: Exoplanet looks poured in one smooth toothpaste line. Work Sans then opens against that shut display, and that closed-to-open jump is the punch here.
-
-[gen-dafont-fenwick-montserrat]
-Heading: Fenwick (serif). Feel: graceful, literary. Build: lines that keep their width through every turn; apertures like the open end of a horseshoe magnet; bowls that fill the line
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Fenwick draws horseshoe-open serif bowls that fill the line, sitting over Montserrat on the page. A longer stretch of that plain sans still glides on screen.
-
-[gen-dafont-fenwick-switzer]
-Heading: Fenwick (serif). Feel: graceful, literary. Build: lines that keep their width through every turn; apertures like the open end of a horseshoe magnet; bowls that fill the line
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: a serif heading with a sans-serif body
+[gen-dafont-chrome-satoshi]
+Heading: Chrome (display). Feel: heavy, authoritative. Build: a measured, spaced-out beat through each word; a sudden collapse from heavy bowl to thread-thin curve; a skyward x-height line
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a display heading with a sans-serif body; heading has stencil-bold stems with filament-fine bridges vs body horizontals as thick as verticals
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
 Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Tubular wire-like letters with a tall waist read as Switzer. Fenwick holds unchanging serif bowls, while Switzer carries a sans-serif of unclosed c tips through a high waist.
+CURRENT TEXT: Satoshi reads approachable, a soaring x-height, every stroke cut to one width. Chrome shouts in heavy bowls collapsing to thread-thin curves; Satoshi holds one width underneath.
 
-[gen-dafont-franchise-fs-bespoke-serif]
-Heading: Franchise (display). Feel: strong, clean. Build: tall small letters with a narrow ascender strip; characters jammed up against their neighbors; c shapes with tips pulled well apart
-Body: Bespoke Serif (serif). Feel: authoritative, dignified. Build: thin strokes about half the weight of thick ones
-Difference between them: high vs moderate lowercase height; a display heading with a serif body
+[gen-dafont-chrome-work-sans]
+Heading: Chrome (display). Feel: heavy, authoritative. Build: a measured, spaced-out beat through each word; a sudden collapse from heavy bowl to thread-thin curve; a skyward x-height line
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: a display heading with a sans-serif body; heading has heavy strokes that nearly disappear where they turn vs body letter parts that carry the same visual mass
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Letters jammed against their neighbors mark Franchise at once. Bespoke Serif supplies classic serif contrast, thin strokes half the thick, so drop the copy a point.
-
-[gen-dafont-franchise-fs-sentient]
-Heading: Franchise (display). Feel: strong, clean. Build: tall small letters with a narrow ascender strip; characters jammed up against their neighbors; c shapes with tips pulled well apart
-Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
-Difference between them: a display heading with a serif body; open heading letters vs closed body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Sentient reads contemporary, a classic serif of pinched, closed-in apertures. That body carries a column under Franchise's jammed, open-tipped letters without snagging through a whole column.
-
-[gen-dafont-franchise-gf-marcellus-sc]
-Heading: Franchise (display). Feel: strong, clean. Build: tall small letters with a narrow ascender strip; characters jammed up against their neighbors; c shapes with tips pulled well apart
-Body: Marcellus SC (serif). Feel: dignified, literary. Build: gentle stroke modulation throughout; terminals pulled well back; a lowercase with the stature of cast iron capitals
-Difference between them: a display heading with a serif body; heading has letters outlined with one steady thickness vs body a lightly pronounced swelling in each rounded letter
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Strong Franchise jams characters together, a tall lowercase and a pulled-apart c. One-thickness heading against Marcellus SC's light swelling is the hook, a dignified classic serif under the shout.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Heavy is Chrome, an authoritative display of spaced-out words whose bowls collapse into thread-thin curves. And Work Sans, a contemporary sans-serif of high mean lines, is the unvarying-mass counterweight.
 
-[gen-dafont-galaxy-fs-technor]
-Heading: Galaxy (display). Feel: cosmic, commanding. Build: uninterrupted line width on every letter; a dense, tall lowercase band; loose letterfit with lots of breathing space
+[gen-dafont-college-fs-hind]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Curves matching their stems and a tall lowercase mark College. Hind walks a longer sans-serif stretch of string-steady strokes, the lowercase nearly matching the caps without a snag.
+
+[gen-dafont-college-fs-paquito]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Paquito (serif). Feel: confident, approachable. Build: minimal gap between x-height and caps
+Difference between them: heading has stroke ends as wide as the middle vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A short cap step and a confident serif read as Paquito. College punches unshaded display with full-width stroke ends, while Paquito holds a classic serif whose lowercase nearly matches the caps.
+
+[gen-dafont-college-fs-pilcrow-rounded]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Pilcrow Rounded (sans-serif). Feel: neutral, warm. Build: spaces between letters shrunk to a thin crack; big counters in a tall lowercase; curves that refuse to close
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Dynamic unshaded curves and a tall lowercase punch College. Pilcrow Rounded packs a warm plain sans with unclosed curves under that athletic display, crack-thin spacing against full-width strokes.
+
+[gen-dafont-college-fs-rowan]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
+Difference between them: a display heading with a serif body; high vs moderate lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Rowan opens every curve wide, thin strokes half the thick ones. College shouts in display letters with huge counters, so a few words of it sit fine above denser Rowan copy.
+
+[gen-dafont-college-fs-technor]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
 Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Technor reads cool, neon-tube letters glowing, cases nearly the same height, and bowls held wide open. Galaxy shouts in spaced-out display, while Technor holds a geometric sans.
-
-[gen-dafont-gobold-fs-alpino]
-Heading: Gobold (display). Feel: commanding, geometric. Build: curves that refuse to close; short ascenders and a big lowercase body; letters spread far apart along the line
-Body: Alpino (sans-serif). Feel: cozy, casual. Build: short-looking ascenders because the body is so tall; spacing as stingy as a drafting pen's thinnest line; curve endings kept well apart
-Difference between them: heading has every curve as thick as a straight stem vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Far-spread letters, unclosed curves, a big lowercase: Gobold. The geometric display punches matching curve heft, while Alpino holds a cozy sans-serif of stingy spacing and open curve ends.
+CURRENT TEXT: Dynamic is College, an authoritative display of unthinning curves and big counters in a tall lowercase. If College sits small, those counters flatten, while Technor still holds when grown large.
 
-[gen-dafont-gobold-merriweather]
-Heading: Gobold (display). Feel: commanding, geometric. Build: curves that refuse to close; short ascenders and a big lowercase body; letters spread far apart along the line
-Body: Merriweather (serif). Feel: cozy, refined. Build: a middle band so tall the line looks stocky; a soft thick-thin difference
-Difference between them: heading has a monoline skeleton vs body the modest taper of a sharpened carpenter's pencil line; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Unclosed curves and a big lowercase, letters floated far: Gobold. The monoline display punches spaced geometry, while Merriweather holds a stocky classic serif with a carpenter-pencil taper.
-
-[gen-dafont-good-times-fs-epilogue]
-Heading: Good Times (display). Feel: commanding, geometric. Build: an open e with a clear gap; small letters thick with height like bundled cable; a middling spread between the heaviest and lightest parts
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a display heading with a sans-serif body; heading has a subtle gradient of weight along each curve vs body no swelling mid-curve
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Good Times leaves a clear gap in the e, small letters thick with height. It shouts in a mild weight gradient; Epilogue then holds a wire-like sans, unclamped curves, stubby ascenders.
-
-[gen-dafont-good-times-satoshi]
-Heading: Good Times (display). Feel: commanding, geometric. Build: an open e with a clear gap; small letters thick with height like bundled cable; a middling spread between the heaviest and lightest parts
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: a display heading with a sans-serif body; heading has stems and hairlines in a close ratio vs body a wire-like monoline skeleton
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Satoshi sits approachable, a soaring lowercase and a wide-open e at one width. Good Times then shouts in a close stem-to-hairline ratio; Satoshi holds the sans-serif run as a wire.
-
-[gen-dafont-groovy-fs-erode]
-Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: closed heading letters vs open body letters; heading has a ribbon of constant width forming each glyph vs body a gentle thick-thin rhythm
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Groovy plants funky letters, a nearly shut c and loosely tracked lowercase of constant-width arms. And the running line of Erode, a text serif, can sit a notch larger, a broad aperture on g and a.
-
-[gen-dafont-groovy-fs-technor]
-Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
-Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
-Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Funky is Groovy, a nearly shut c, loosely tracked lowercase, and constant-width arms and legs on the line. Technor can sit a little smaller under that cool display.
-
-[gen-dafont-groovy-fs-trench-slab]
-Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
+[gen-dafont-college-fs-trench-slab]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
 Body: Trench Slab (serif). Feel: dignified, refined. Build: minimal gap between x-height and caps
-Difference between them: heading has the flat line of a fineliner on paper vs body low; a display heading with a serif body
+Difference between them: heading has horizontals as thick as verticals vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Funky Groovy plants fineliner-flat letters, a nearly shut c and loosely tracked lowercase. And those titles earn their keep big and brief, while Trench Slab, a text serif, holds nearly cap-high lowercase.
+CURRENT TEXT: Dynamic monoline titles, that's College over Trench Slab, a text serif of nearly cap-high lowercase. And the hook is those horizontals matching the verticals against a dignified running line.
 
-[gen-dafont-groovy-gf-noticia-text]
-Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
-Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
-Difference between them: a display heading with a serif body; closed heading letters vs open body letters
+[gen-dafont-college-gf-cascadia-code]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Cascadia Code (sans-serif). Feel: modern, neutral. Build: distance between neighbors that is hard to ignore; a wire-like monoline skeleton; a smooth, unobstructed path around each bend
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Noticia Text reads literary, a big entrance into each curve and lowercase taking most of the height. Closed funky Groovy over that open classic serif is the hook.
-
-[gen-dafont-groovy-gf-pridi]
-Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
-Body: Pridi (serif). Feel: classic, refined. Build: generous space between curve ends and the stem; small letters standing proud and almost capital-sized
-Difference between them: a display heading with a serif body; heading has no swelling or thinning, like cable bent into shapes vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Funky Groovy almost shuts the c, a loosely tracked lowercase with arms at constant width throughout. Cable-bent heading over Pridi's proud, almost capital-sized lowercase is the hook.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Authoritative unshaded curves and a tall lowercase mark College. Cascadia Code, a wire-like sans-serif with hard-to-ignore gaps, is the open grid under that athletic display line.
 
-[gen-dafont-guttural-fs-asap]
-Heading: Guttural (display). Feel: dense, commanding. Build: brush-pressed curves that fold nearly shut; no visible difference between up and side strokes; a tight letterfit
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: a display heading with a sans-serif body; heading has stems and arcs in lockstep vs body low
+[gen-dafont-commodore-64-archivo]
+Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: heading has a light modulation visible mainly when you look closely vs body low; a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Dense Guttural packs brush-pressed curves that fold nearly shut, with a tight letterfit and no shift from upstroke to side. Asap then carries the rest in open arcs that keep going.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Shuttered lowercase, fixed-width code letters: that look is Commodore 64, nostalgic. Archivo then sits under that snug mono, outward curves holding the column without crowding copy.
 
-[gen-dafont-guttural-fs-epilogue]
-Heading: Guttural (display). Feel: dense, commanding. Build: brush-pressed curves that fold nearly shut; no visible difference between up and side strokes; a tight letterfit
+[gen-dafont-commodore-64-fs-chillax]
+Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
+Body: Chillax (sans-serif). Feel: casual, relaxed. Build: a line like spaghetti laid out in letters; pen-lifted curves that leave the loop unfinished
+Difference between them: closed heading letters vs open body letters; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Chillax reads casual, spaghetti lines with loops left unfinished. Commodore 64 keeps shuttered monospace letters above, and shrinking Chillax a notch still leaves those open curves intact.
+
+[gen-dafont-commodore-64-fs-rowan]
+Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
+Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
+Difference between them: closed heading letters vs open body letters; a monospace heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Shuttered lowercase and hairline-free thins now mark Commodore 64. Rowan walks a classic serif stretch with generous openings, while those closed code letters stay nostalgic and brief above.
+
+[gen-dafont-conthrax-fs-technor]
+Heading: Conthrax (display). Feel: geometric, clean. Build: a wide mouth in the lowercase a; bodies so tall the capitals seem barely taller; reading that feels like following a single thread
+Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Technor, cool and geometric, glows like a neon tube of one thickness, little height difference between cases. Conthrax earns its keep up large and brief here.
+
+[gen-dafont-cookies-fs-asap]
+Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
+Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
+Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Asap reads readable, c forms as open arcs, body height nearly matching the caps. Asap remains clear in a long setting under Cookies' razor-cut apertures still.
+
+[gen-dafont-cookies-fs-epilogue]
+Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
 Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
 Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Cookies, sweet and inviting, keeps razor-slim apertures and a very large lowercase eye. Epilogue, an unclamped sans of stubby ascenders, then sits open under that closed heading.
+
+[gen-dafont-cookies-fs-merriweather-sans]
+Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Guttural jams dense brush-pressed curves that fold nearly shut. Epilogue's unclamped wire-like letters keep a tall lowercase moving through paragraph after paragraph without any pinch at all.
+CURRENT TEXT: Razor-slim apertures and a very large lowercase eye mark Cookies, sweet, at once. Merriweather Sans, a sans of tall lowercase and a right-opening e, then carries a column under that closed heading.
+
+[gen-dafont-cookies-general-sans]
+Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
+Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
+Difference between them: heading has low vs body no hairlines anywhere in the alphabet; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Sweet is Cookies, an inviting display of razor-slim apertures and a very large lowercase eye. General Sans, a sans of steady pen pressure, is the open counterweight under that closed heading.

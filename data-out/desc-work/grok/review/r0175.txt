@@ -1,199 +1,199 @@
-[gen-nixie-one-gf-yuji-boku]
-Heading: Nixie One (display). Feel: nostalgic, retro-tech. Build: open curves with clear gaps; a constant stroke from top to baseline
-Body: Yuji Boku (serif). Feel: editorial, dignified. Build: each stroke holding one thickness like a drawn cable; a wide-open c like a bracelet pulled apart
-Difference between them: a display heading with a serif body
+[gen-gf-martian-mono-archivo]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a monospace heading with a sans-serif body; heading has no pinched joints or flared ends vs body low
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: A constant stroke from top to baseline, open curves with clear gaps, marks Nixie One over Yuji Boku. They share a page as retro-tech display over a cable-drawn classic serif.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Archivo reads editorial, curves opening outward, a commanding x-height under Martian Mono. And the mono grid stretches wide over that sans-serif, both holding joints without pinching.
 
-[gen-nixie-one-mulish]
-Heading: Nixie One (display). Feel: nostalgic, retro-tech. Build: open curves with clear gaps; a constant stroke from top to baseline
-Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
-Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+[gen-gf-martian-mono-fs-merriweather-sans]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: a monospace heading with a sans-serif body; heading has wire-bent s curves that never thin at the spine vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Technical is Martian Mono, a structured heading of open g and a bowls, wide tracking, and unvarying strokes. Merriweather Sans then fills a tall sans-serif column under that heading.
+
+[gen-gf-martian-mono-fs-supreme]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
+Difference between them: heading has a tube-like, constant-width stroke vs body low; a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Open curves with clear gaps and a constant stroke mark Nixie One as a nostalgic, retro-tech display. The distinction is that moderate display against Mulish, a high-lowercase sans.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Crisp is the look of Martian Mono, a structured heading of wide tracking and constant strokes. Supreme holds a sans of a thick mid strip, while that heading locks the shout.
 
-[gen-nixie-one-nunito-sans]
-Heading: Nixie One (display). Feel: nostalgic, retro-tech. Build: open curves with clear gaps; a constant stroke from top to baseline
-Body: Nunito Sans (sans-serif). Feel: neutral, soft. Build: open-mouthed curves in the small letters
-Difference between them: heading has straight-edged, constant strokes vs body low; a display heading with a sans-serif body
+[gen-gf-martian-mono-gf-lexend-zetta]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Structured is Martian Mono, a broad aperture on the g and a. Lexend Zetta, a sans, prefers a modest size, with cut-ribbon strokes in widely tracked type below.
+
+[gen-gf-martian-mono-gf-montserrat-alternates]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Straight-edged, constant strokes from top to baseline give Nixie One its retro-tech look over Nunito Sans. The heading shouts in short bursts; the plain sans holds the longer run.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A broad aperture on the g and a marks Martian Mono. Montserrat Alternates, a plain sans, matches rims to stems under that technical, wide-tracked monoline title.
 
-[gen-nixie-one-roboto-slab]
-Heading: Nixie One (display). Feel: nostalgic, retro-tech. Build: open curves with clear gaps; a constant stroke from top to baseline
-Body: Roboto Slab (slab-serif). Feel: precise, structured. Build: a texture where the middle zone dominates the line; a, c, e, and s with open throats
-Difference between them: heading has a rhythm of identical bar thickness across the line vs body low; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Nostalgic Nixie One holds open curves with clear gaps and a constant stroke from top to baseline. Roboto Slab, a slab-serif, holds a high middle zone, while Nixie One holds identical bar thickness across the line.
-
-[gen-nosifer-fs-be-vietnam-pro]
-Heading: Nosifer (display). Feel: dark, commanding. Build: a relaxed, widely tracked rhythm; lowercase strokes as tall as a thick crayon mark; pinched mouths like a sealed envelope flap
-Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
-Difference between them: heading has low vs body strokes drawn at one weight; closed heading letters vs open body letters
+[gen-gf-martian-mono-manrope]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Dark is Nosifer, pinched mouths and crayon-tall lowercase, widely tracked. Be Vietnam Pro, an open sans of steel-rod strokes, sits under that sealed display without crowding the column.
-
-[gen-nosifer-fs-merriweather-sans]
-Heading: Nosifer (display). Feel: dark, commanding. Build: a relaxed, widely tracked rhythm; lowercase strokes as tall as a thick crayon mark; pinched mouths like a sealed envelope flap
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Pinched mouths like sealed envelope flaps mark Nosifer, widely tracked and dark. Merriweather Sans, made large, still looks sturdy while those pinched mouths would smear shut.
+CURRENT TEXT: Stretched mono beats in Martian Mono, then a bright-mouthed sans. Manrope still holds if the copy drops a size, a one-width pen under that grid throughout.
 
-[gen-nosifer-satoshi]
-Heading: Nosifer (display). Feel: dark, commanding. Build: a relaxed, widely tracked rhythm; lowercase strokes as tall as a thick crayon mark; pinched mouths like a sealed envelope flap
+[gen-gf-martian-mono-satoshi]
+Heading: Martian Mono (monospace). Feel: structured, technical. Build: a broad aperture on the g and a; words stretched by wide tracking; stroke widths that stay put from stem to curve
 Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: heading has low vs body horizontals that are not thinner than verticals; closed heading letters vs open body letters
+Difference between them: a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Pinched mouths like a sealed envelope flap, widely tracked, mark Nosifer, dark and commanding at a glance. Satoshi, an open sans, sits under that seal without crowding.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Wide-tracked Martian Mono letters keep stroke widths put from stem to curve. And Martian Mono shouts in slotted tracking, while Satoshi, a sans, runs a soaring x-height with one-width strokes.
 
-[gen-noto-serif-archivo]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: heading has a light swell in each bowl, like pressed glass vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Noto Serif holds modest weight shifts in rounded lowercase over Archivo. Archivo then holds outward-opening curves through a full column under that literary heading on the sheet.
-
-[gen-noto-serif-fs-epilogue]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: heading has medium-key contrast in the letterforms vs body curves and stems in lockstep; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Modest weight shifts in rounded lowercase mark Noto Serif over Epilogue. Epilogue likes a modest size so those unclamped curves stay easy through running copy on the sheet.
-
-[gen-noto-serif-fs-public-sans]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a serif heading with a sans-serif body; heading has subtle but visible stroke modulation vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Literary Noto Serif holds modest weight shifts over Public Sans. Broad open counters on a hefty sans-serif lowercase against that readable heading modulation is the spark.
-
-[gen-noto-serif-fs-supreme]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a serif heading with a sans-serif body; heading has a slight pinch where curves meet straight stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Modest weight shifts in rounded lowercase mark Noto Serif over Supreme on the heading. Supreme then holds a heavy mid-strip of letters, held open, under that literary heading.
-
-[gen-noto-serif-general-sans]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: a serif heading with a sans-serif body; heading has a friendly, mild contrast in the stroke vs body a tube-like, constant-width stroke
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Pressed-glass bowls mark Noto Serif over General Sans on the heading. General Sans then holds a tube-like stroke, a sans filling the line under that mild heading contrast.
-
-[gen-noto-serif-montserrat]
-Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: heading has hairlines only somewhat lighter than stems vs body no variation between thick and thin; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Wire-like and geometric, Montserrat, a sans, sits under Noto Serif, whose hairlines stay only somewhat lighter than the stems. They share a column, modest serif contrast against a sans with none.
-
-[gen-orbitron-bitter]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
-Difference between them: a display heading with a slab-serif body; heading has bowls as heavy as stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and a large eye on every e over Bitter. Bitter then holds the longer slab-serif run, while the heading stays sharp as spaced, precise display.
-
-[gen-orbitron-fs-bespoke-serif]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Bespoke Serif (serif). Feel: authoritative, dignified. Build: thin strokes about half the weight of thick ones
-Difference between them: a display heading with a serif body; heading has a steady, marker-like line weight vs body a quiet variation in line weight within each letter
+[gen-gf-matangi-fs-erode]
+Heading: Matangi (sans-serif). Feel: neutral, approachable. Build: curves whose ends stop like brush strokes lifted early; strokes as thick as a drawn wire throughout; lowercase whose tops press close to the ascender height
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has lines like a bent straw in letter form vs body a medium amount of weight change along each stroke; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Letters spread far apart mark Orbitron over Bespoke Serif, a large eye on every e. Bespoke Serif likes a modest size so those half-weight thins stay easy through copy.
+CURRENT TEXT: Brush-lifted curve ends mark Matangi, a wire-constant sans over Erode. Erode adds a medium weight change, so heading and serif share the sheet without flattening out.
 
-[gen-orbitron-fs-gambetta]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
-Difference between them: a display heading with a serif body; high vs moderate lowercase height
+[gen-gf-matangi-fs-karma]
+Heading: Matangi (sans-serif). Feel: neutral, approachable. Build: curves whose ends stop like brush strokes lifted early; strokes as thick as a drawn wire throughout; lowercase whose tops press close to the ascender height
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has a pen that never changes pressure or angle vs body a calm modulation that never snags the eye; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Quiet modulation and terminals held off the stem mark Karma, a text serif of trustworthy classic copy throughout. Matangi shouts wire-thick titles while Karma stays classic.
+
+[gen-gf-matemasie-fs-karma]
+Heading: Matemasie (sans-serif). Feel: neutral, modern. Build: long pauses between letters; glyphs traced with one thickness; counters sealed up like a stitched seam
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: closed heading letters vs open body letters; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Minimal Orbitron spreads letters far apart, with open apertures over Gambetta. Gambetta then holds the longer bookish run, while the heading stays sharp as spaced, precise display.
+CURRENT TEXT: Karma feels classic under Matemasie with quiet modulation that never snags the eye. Karma, a text serif, meets Matemasie sealed counters and long pauses between letters on the page.
 
-[gen-orbitron-fs-neco]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut
-Difference between them: high vs moderate lowercase height; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Precise Orbitron keeps a large eye on every e, letters spread far apart over Neco. And the spark is spaced, open apertures against a measured swell that never pinches shut below.
-
-[gen-orbitron-fs-sentient]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
-Difference between them: open heading letters vs closed body letters; heading has a pipe-like body to every stroke vs body curves that thin out modestly where they turn
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Orbitron stays precise, with open apertures and letters spread far apart. Sentient, a serif, then pinches its apertures shut, so a longer run feels contemporary and a bit closed after that pipe-like heading.
-
-[gen-orbitron-gf-glegoo]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
-Difference between them: heading has an engraver's single-depth cut, no deeper in places vs body low; a display heading with a serif body
+[gen-gf-maven-pro-fs-erode]
+Heading: Maven Pro (sans-serif). Feel: clean, professional. Build: wide gaps between curve ends and stems; lowercase letters swollen like rope coiled tight; a thickness that does not change with direction
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has a wire-like line quality vs body tame contrast, never razor thin; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and a large eye on every e. Glegoo then carries a classic serif column, while Orbitron holds an engraver's single-depth cut.
+Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Wide gaps at every curve end mark Maven Pro, a clean heading of swollen, unvarying lowercase forms. Erode then carries a classic serif column of gentle weight flow.
 
-[gen-orbitron-gf-lexend-giga]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
+[gen-gf-maven-pro-fs-karma]
+Heading: Maven Pro (sans-serif). Feel: clean, professional. Build: wide gaps between curve ends and stems; lowercase letters swollen like rope coiled tight; a thickness that does not change with direction
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has every stroke drawn at one thickness vs body joins that thin gently without turning spindly; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Maven Pro coils rope-tight lowercase at one thickness throughout titles of copy. And Karma, a classic serif, sits classic under those unchanging strokes through paragraphs throughout.
+
+[gen-gf-mclaren-fs-bespoke-sans]
+Heading: McLaren (display). Feel: distinctive, expressive. Build: an easy-to-read c with a big opening
+Body: Bespoke Sans (sans-serif). Feel: sharp, refined. Build: generous space between curve ends and the stem
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Minimal spaced apertures, a large eye on every e: Orbitron. Orbitron does the short precise shout; Lexend Giga does the long plain sans line, flat and widely tracked.
+CURRENT TEXT: Bespoke Sans, refined, leaves generous space between curve ends and the stem. Bespoke Sans against McLaren, an easy-to-read c with a big opening, is the snap of the two.
+
+[gen-gf-mclaren-gf-stint-ultra-expanded]
+Heading: McLaren (display). Feel: distinctive, expressive. Build: an easy-to-read c with a big opening
+Body: Stint Ultra Expanded (serif). Feel: authoritative, traditional. Build: each character floating apart from the rest; a pipe-cleaner feel in every letterform; open counters leading outward
+Difference between them: a display heading with a serif body; heading has low vs body an unmodulated line across every glyph
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: McLaren opens an easy-to-read c with a big mouth on the page. And Stint Ultra Expanded, a serif, floats each character apart under McLaren with open counters throughout.
+
+[gen-gf-medievalsharp-archivo]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Tall body with short stems above and below, wide-mouthed letters: MedievalSharp. And Archivo carries running text under those letters, curves opening outward instead of curling in.
+
+[gen-gf-medievalsharp-fs-asap]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Asap, readable, keeps c forms that read as open arcs, body height nearly matching the capitals. And MedievalSharp against that near-cap body is the snap of the two.
+
+[gen-gf-medievalsharp-fs-be-vietnam-pro]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
+Difference between them: a display heading with a sans-serif body; heading has low vs body glyphs that look cut from strips of equal width
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Be Vietnam Pro, clean, keeps curve endings that never get near each other, a bent-steel-rod line. Be Vietnam Pro carries running text under MedievalSharp, wide-mouthed letters that stay crisp.
+
+[gen-gf-medievalsharp-fs-epilogue]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: heading has low vs body a drawn-with-a-compass-pencil consistency; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Wide-mouthed letters that stay crisp when shrunk mark MedievalSharp at once. And Epilogue, a contemporary sans of unclamped curves, sits under that heading in a column.
+
+[gen-gf-medievalsharp-fs-fira-sans]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: a display heading with a sans-serif body; heading has low vs body no tapering where strokes meet or end
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: MedievalSharp, bold and commanding, keeps a tall body with short stems above and below. Fira Sans, a plain sans of unmodulated strokes, sits beside that wide-mouthed heading.
+
+[gen-gf-medievalsharp-fs-merriweather-sans]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: MedievalSharp, commanding, keeps a tall body with short stems above and below, wide-mouthed letters that stay crisp. Merriweather Sans against that display is the snap of the two.

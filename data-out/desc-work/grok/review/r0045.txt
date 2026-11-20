@@ -1,199 +1,199 @@
-[gen-dafont-upheaval-fs-supreme]
-Heading: Upheaval (display). Feel: bold, authoritative. Build: a tightness you feel in the throat while scanning; letters placed well away from each other; a tall, sturdy lowercase
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+[gen-dafont-over-there-fs-literata]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Literata (serif). Feel: sophisticated, bookish. Build: sturdy thin lines paired with slightly heavier thick ones; curved letters with wide, unclosed mouths
+Difference between them: heading has a pencil-line consistency vs body slightly thinner curves at the tops of rounded letters; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Authoritative is Upheaval, letters planted far apart, with a tightness you feel in the throat while scanning the line. Supreme, a plain sans, holds letters open, not curled shut.
-
-[gen-dafont-upheaval-general-sans]
-Heading: Upheaval (display). Feel: bold, authoritative. Build: a tightness you feel in the throat while scanning; letters placed well away from each other; a tall, sturdy lowercase
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: closed heading letters vs open body letters; heading has slightly thinner hairlines vs body no calligraphic thinning
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Far-apart tall letters, then General Sans with a smooth path around each bend. Upheaval clamps shut at the top, while General Sans, a sans-serif, never thins the line.
-
-[gen-dafont-vcr-osd-mono-fs-hind]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Lo-fi code letters and a towering lowercase stamp VCR OSD Mono at once. Hind, a sans-serif with near-cap lowercase and string-steady strokes, sits beside that unvarying grid without inward-turning c tips.
+CURRENT TEXT: Commanding Over There plants vintage-military letters, a fixed-width nib and plenty of white space. Literata walks a longer stretch with sturdy thins beside slightly heavier thicks, mouths left unclosed.
 
-[gen-dafont-vcr-osd-mono-fs-paquito]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Paquito (serif). Feel: confident, approachable. Build: minimal gap between x-height and caps
-Difference between them: heading has a single-width stroke in every glyph vs body low; a monospace heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Lo-fi fixed-width letters of unvarying weight mark VCR OSD Mono at once. VCR OSD Mono holds the retro-tech shout, while Paquito, a serif of near-cap lowercase, carries copy.
-
-[gen-dafont-vcr-osd-mono-gf-cascadia-mono]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: VCR OSD Mono locks lo-fi code letters at a towering x-height, weight unvarying. And Cascadia Mono, a sans, plants letters like pins on a wide board, curves matching the stems.
-
-[gen-dafont-vcr-osd-mono-gf-julius-sans-one]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Lo-fi code letters at a towering x-height, then Julius Sans One. Julius Sans One, a sans-serif, leaves big blank stretches, while VCR OSD Mono stays fixed-width and retro-tech.
-
-[gen-dafont-vcr-osd-mono-gf-lexend-exa]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Retro-tech is VCR OSD Mono, fixed-width code letters with a towering x-height and an unvarying weight from word to word. Lexend Exa, a sans, holds thickness still; that lo-fi-plus-clean snap is the punch.
-
-[gen-dafont-vcr-osd-mono-gf-lexend-mega]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: A towering x-height and fixed-width code letters mark VCR OSD Mono at once. Lexend Mega, a plain sans, sits approachable below, drawn as if with one nib, c ends left visibly apart.
-
-[gen-dafont-vcr-osd-mono-gf-lexend-tera]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Lo-fi is VCR OSD Mono, fixed-width code letters at a towering x-height. Lexend Tera, a sans-serif, starts to shout if the body is made large, while that heading shrinks into noise.
-
-[gen-dafont-vcr-osd-mono-gf-montserrat-alternates]
-Heading: VCR OSD Mono (monospace). Feel: lo-fi, retro-tech. Build: a towering x-height; fixed-width code-style letters; a calm, unvarying weight from word to word
-Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: A towering x-height in code letters marks VCR OSD Mono at once. VCR OSD Mono shouts in lo-fi code, while Montserrat Alternates, a plain sans, keeps round rims matching the stems.
-
-[gen-dafont-visitor-gf-glegoo]
-Heading: Visitor (display). Feel: nostalgic, digital. Build: gaping mouths on the e; short ascenders above big bowls; strokes pulled like solder through a nozzle
-Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
-Difference between them: heading has thin-free, thick-free strokes vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Gaping e mouths are Visitor's tell, solder-pulled strokes, short ascenders. And Glegoo then carries an editorial classic serif, big counters, so that digital heading can rest.
-
-[gen-dafont-visitor-gf-scope-one]
-Heading: Visitor (display). Feel: nostalgic, digital. Build: gaping mouths on the e; short ascenders above big bowls; strokes pulled like solder through a nozzle
-Body: Scope One (serif). Feel: traditional, refined. Build: counters that spill out into the surrounding space; stubby ascenders and descenders next to a big x-height
-Difference between them: heading has round bowls whose walls never swell or taper anywhere vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Nostalgic Visitor pulls solder-thick strokes, gaping e mouths. Scope One then opens counters into the surrounding space, so unvarying heading bowls over a stubby-ascender serif is the hook.
-
-[gen-dafont-visitor-lora]
-Heading: Visitor (display). Feel: nostalgic, digital. Build: gaping mouths on the e; short ascenders above big bowls; strokes pulled like solder through a nozzle
-Body: Lora (serif). Feel: literary, bookish. Build: modest hairline thinning at the curves; a c with a broad, welcoming opening
-Difference between them: a display heading with a serif body; heading has no thick and thin parts in any letter vs body a soft modulation like hand-drawn ink lines
+[gen-dafont-over-there-fs-recia]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Recia (serif). Feel: authoritative, sharp. Build: a light modulation visible mainly when you look closely; openings that stay generous at every weight
+Difference between them: a display heading with a serif body; heading has a bent-paperclip look with no swelling vs body a measured swell from hairline to stem
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
 Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Lora, a classic serif, looks bookish under digital Visitor. Visitor shouts in solder-pulled lines; Lora then holds a modest hairline thinning under that digital display below.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Recia, a classic serif, holds light modulation and openings that stay generous. Recia then sits under Over There, whose fixed-width nib letters keep plenty of white space between them.
 
-[gen-dafont-visitor-noto-serif]
-Heading: Visitor (display). Feel: nostalgic, digital. Build: gaping mouths on the e; short ascenders above big bowls; strokes pulled like solder through a nozzle
-Body: Noto Serif (serif). Feel: universal, literary. Build: a subtle thick and thin cadence across the page; a prominent x-height
-Difference between them: heading has a constant-width pen line vs body a soft cadence of fuller stems and slimmer links; a display heading with a serif body
+[gen-dafont-over-there-fs-sentient]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
+Difference between them: heading has a ring of an o with a constant wall vs body the restrained thick-thin play of a worn wooden stamp; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Visitor pulls solder-like strokes with gaping e mouths and short ascenders. Noto Serif, a serif with a prominent lowercase and a soft stem-to-link cadence, carries a literary column easily.
-
-[gen-dafont-vogue-fs-merriweather-sans]
-Heading: Vogue (display). Feel: minimal, modern. Build: strokes that swing from stout beam to fine thread; lowercase rising close to capitals
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a display heading with a sans-serif body; heading has very thin joins where the curves meet heavy stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Strokes that swing from stout beam to fine thread mark Vogue, lowercase rising close to capitals. Merriweather Sans, a sans-serif, sits clean and sturdy under that display.
-
-[gen-dafont-vogue-manrope]
-Heading: Vogue (display). Feel: minimal, modern. Build: strokes that swing from stout beam to fine thread; lowercase rising close to capitals
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body; heading has bold stress with hairline counterstrokes vs body strokes pulled like solder through a nozzle
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
+Call the body type 'text serif' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Stout beam to fine thread is Vogue's swing, with lowercase rising close to capitals. And Vogue shouts in that jump, while Manrope, a sans-serif, holds one pen width and a bright open gap.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A fixed-width nib draws Over There with wide gaps between glyphs. Over There holds a constant-wall o at display size, while Sentient carries a text serif with a pinched aperture and stamp-like thick-thin play.
 
-[gen-dafont-vogue-work-sans]
-Heading: Vogue (display). Feel: minimal, modern. Build: strokes that swing from stout beam to fine thread; lowercase rising close to capitals
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a display heading with a sans-serif body; heading has stencil-bold stems with filament-fine bridges vs body joins that stay as slim as a pipe cleaner
+[gen-dafont-over-there-gf-graduate]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Graduate (serif). Feel: dignified, bookish. Build: a generous amount of white between letters; minimal difference between capital height and lowercase height; no contrast between stems and joins
+Difference between them: moderate vs high lowercase height; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Graduate reads dignified, generous white between letters, almost no gap between cases. Graduate remains clear in a long setting, stems and joins in one weight under Over There.
+
+[gen-dafont-ozone-gf-domine]
+Heading: Ozone (display). Feel: geometric, technical. Build: stems and crossbars sharing one thickness; capital letters barely standing out from the lowercase; wide-set curve ends in every round form
+Body: Domine (serif). Feel: refined, dignified. Build: compact ascenders above tall lowercase; a breathing space inside every curved glyph; a slight pinch where curves meet straight stems
+Difference between them: heading has stencil-cut letters of one steady width vs body arches that thin slightly where they leave the stem; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Stencil-cut Ozone keeps stems and bars at one thickness. That one-width heading against Domine's slightly thinned arches is the hook, a technical display over a text serif.
+
+[gen-dafont-pixel-operator-fs-technor]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
+Difference between them: heading has low vs body no pressure-swelling like a brush lettering stroke; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Fixed-width code letters mark Pixel Operator right at once. Technor, a plain sans, then walks a longer stretch in a geometric neon-tube line, bowls with a wide channel in.
+
+[gen-dafont-pixel-operator-gf-cascadia-mono]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: heading has low vs body crossbars as thick as stems; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Cascadia Mono reads modern, curves matching the stems, a compact skyline, and letters like pins. Pixel Operator shouts in retro blocks, while Cascadia Mono holds a pin-wide sans.
+
+[gen-dafont-pixel-operator-gf-julius-sans-one]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body no pinched joints or flared ends
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Retro code blocks, terminals held open: Pixel Operator looks digital and retro on the line. Julius Sans One can sit a little smaller, open-ended curves under that blocky, retro heading.
+
+[gen-dafont-pixel-operator-gf-lexend-exa]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body a pipe-cleaner look to the strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Lexend Exa, clean, holds one thickness in every direction, wide-open curves, stubby towers. Lexend Exa sits under Pixel Operator, which earns its keep up large and brief.
+
+[gen-dafont-pixel-operator-gf-lexend-giga]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
+Difference between them: heading has low vs body a pipe-cleaner look to the strokes; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Pixel Operator, digital and retro, holds fixed-width letters, terminals that never close in, words as solid blocks. And Lexend Giga holds the running line, flat single-weight linework, generous tracking.
+
+[gen-dafont-pixel-operator-gf-lexend-mega]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body an o whose sides and top are equally thick
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Retro blocks, terminals open: Pixel Operator looks digital on the line. Pixel Operator feels chunky beside Lexend Mega, a one-nib sans with a wide-open c and nearly cap-high lowercase.
+
+[gen-dafont-pixel-operator-gf-lexend-tera]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: heading has low vs body strokes that resemble a bent paperclip; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Lexend Tera reads contemporary, a plotter-pen line, open-faced curves on the sheet. Lexend Tera can sit a little smaller under Pixel Operator's blocky, retro heading, letters like stepping stones.
+
+[gen-dafont-pixel-operator-gf-lexend-zetta]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body plain constant-width lines
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Vogue holds stencil-bold stems with filament-fine bridges, lowercase rising close to capitals. And Work Sans, a plain sans, keeps joins matching the strokes, a high mean line under that display.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Pixel Operator looks digital and retro, fixed-width blocks, terminals that never close in. Lexend Zetta then opens the column under those retro blocks, a ribbon-wide tracked line below.
 
-[gen-dafont-walkway-fs-bespoke-serif]
-Heading: Walkway (sans-serif). Feel: airy, clean. Build: a c shaped like a broad open hook; a compact string of letters with no slack
-Body: Bespoke Serif (serif). Feel: authoritative, dignified. Build: thin strokes about half the weight of thick ones
-Difference between them: heading has low vs body a faint nib-pressure variation across each round letter; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Airy Walkway, a hook-open c on a compact string. And Bespoke Serif, a text serif, then walks a longer stretch with thins about half the thicks, dignified throughout.
-
-[gen-dafont-walkway-fs-sentient]
-Heading: Walkway (sans-serif). Feel: airy, clean. Build: a c shaped like a broad open hook; a compact string of letters with no slack
-Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
-Difference between them: open heading letters vs closed body letters; heading has low vs body strokes whose weight shifts like gently tapered glass rods
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Sentient reads closed, a serif with pinched openings and thinner crossbars. Walkway does the open hook-c heading best, while Sentient does the tapered-glass reading in a closed serif.
-
-[gen-dafont-yeasty-flavors-fs-epilogue]
-Heading: Yeasty Flavors (display). Feel: handcrafted, nostalgic. Build: a compact skyline where capitals blend into lowercase; a gentle curl that nearly encloses the counter; slight swell on the bowls
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: closed heading letters vs open body letters; heading has a mild shift from heavy stems to lighter curves vs body strokes drawn at one weight
+[gen-dafont-pixel-operator-gf-montserrat-alternates]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body a steady, unshaded outline
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Montserrat Alternates reads contemporary, a paperclip-open c, round rims matching the stems on the line. Montserrat Alternates then opens the column under Pixel Operator's retro, digital blocks.
+
+[gen-dafont-pixel-operator-satoshi]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: heading has low vs body strokes like cut ribbon of constant width; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Retro Pixel Operator reads as solid blocks of fixed-width code, terminals never closing in, while Satoshi cuts every stroke at a single width. Clock-grid heading, conversation body: that is the sit.
+
+[gen-dafont-plakkaat-fs-bespoke-sans]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Bespoke Sans (sans-serif). Feel: sharp, refined. Build: generous space between curve ends and the stem
+Difference between them: a display heading with a sans-serif body; high vs moderate lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Compact skyline and nearly closed counters, then Epilogue with unclamped curves. And Epilogue, a sans, can sit a little smaller, while Yeasty Flavors keeps a nostalgic swell on the bowls.
+CURRENT TEXT: Plakkaat bends straw-thick lines into letters, terminals nearly kissing the stem. And Bespoke Sans then carries a sharp paragraph, generous at the curve ends, after that heavy shout.
+
+[gen-dafont-plakkaat-fs-erode]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has zero thick and thin contrast vs body medium stroke contrast; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bent-straw Plakkaat holds one width through every letter. Erode can sit a notch larger, its gentle weight ebb and broad apertures carrying the rest of the line.
+
+[gen-dafont-plakkaat-fs-gambetta]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
+Difference between them: a display heading with a serif body; heading has one fixed nib width vs body a middle ground between monoline and sharply contrasted strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Plakkaat bends like straw, with terminals that sweep around to nearly touch the stem. Gambetta, a text serif, still holds wide channels if that heading shrinks on the sheet.
+
+[gen-dafont-plakkaat-fs-technor]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Technor reads cool and geometric, neon-tube letters, little height jump, bowls held open. Technor holds an open sans-serif, while Plakkaat shouts in shut, heavy, bold display.
+
+[gen-dafont-plakkaat-gf-domine]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Domine (serif). Feel: refined, dignified. Build: compact ascenders above tall lowercase; a breathing space inside every curved glyph; a slight pinch where curves meet straight stems
+Difference between them: heading has a wire-bent look across the whole word vs body a faint nib-pressure variation across each round letter; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Domine reads refined, tall lowercase with compact ascenders and a slight pinch at the joins. And Plakkaat then shouts in bent-straw lines, so heavy display rides a text serif.

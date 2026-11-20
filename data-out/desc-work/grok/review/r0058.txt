@@ -1,201 +1,199 @@
-[gen-fs-excon-gf-lexend-tera]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
-Difference between them: the two share a similar build
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Lexend Tera stays a plotter-pen line, open-faced, letters like stepping stones. Excon crowds chalk-mark letters beside it, so Lexend Tera can run a full column without the crowding getting in the way.
-
-[gen-fs-excon-gf-lexend-zetta]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
+[gen-fs-azeret-mono-gf-lexend-zetta]
+Heading: Azeret Mono (monospace). Feel: technical, functional. Build: fixed-width code-style letters; s terminals that stay clear of the body; generous tracking that opens each word
 Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
-Difference between them: the two share a similar build
+Difference between them: heading has low vs body rounded strokes like cut lengths of cord; a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Chalk-crowded letters with easy-to-read terminals mark Excon at once. Lexend Zetta can drop a point, ribbon-constant strokes and widely tracked type still filling the sans-serif column.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Lexend Zetta reads approachable, strokes like cut ribbon of constant width, tall-bodied small letters. Lexend Zetta does the long read, while Azeret Mono shouts in fixed-width letters and open tracking.
 
-[gen-fs-excon-gf-montserrat-alternates]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
+[gen-fs-azeret-mono-gf-montserrat-alternates]
+Heading: Azeret Mono (monospace). Feel: technical, functional. Build: fixed-width code-style letters; s terminals that stay clear of the body; generous tracking that opens each word
 Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
-Difference between them: the two share a similar build
+Difference between them: heading has low vs body glyphs traced with one thickness; a monospace heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Towering lowercase crowded like chalk on a slate marks Excon. Montserrat Alternates then glides as matching-rim sans-serif through copy, paperclip c open, so a column never clogs.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Fixed-width code letters with generous tracking and s terminals left free mark Azeret Mono at a glance. Montserrat Alternates, a sans, matches rims to stems; that is the snap.
 
-[gen-fs-excon-gf-suwannaphum]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Suwannaphum (serif). Feel: dignified, editorial. Build: a c as open as a bent paperclip; x-height reaching high like a squared-off woodblock letter
-Difference between them: heading has bowls and stems drawn at the same weight vs body low; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Efficient chalk-crowded letters from Excon pack an approachable, towering lowercase. Suwannaphum, a text serif, handles dignified running copy with a high woodblock waist, while Excon owns packed, open-ended titles.
-
-[gen-fs-excon-manrope]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
+[gen-fs-azeret-mono-manrope]
+Heading: Azeret Mono (monospace). Feel: technical, functional. Build: fixed-width code-style letters; s terminals that stay clear of the body; generous tracking that opens each word
 Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: the two share a similar build
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body a rounded-nib look with no swelling at stroke ends
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Fixed-width code-style letters mark Azeret Mono as technical from the first word. Manrope then carries an approachable stretch of copy, rounded-nib and unswollen, with a bright gap at every curve.
+
+[gen-fs-bespoke-slab-fs-asap]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
+Difference between them: a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: High midline, bookish swagger: Bespoke Slab leads with dignified serifs. It earns its keep large and brief, while Asap, a plain sans, keeps running text readable with open-arc c shapes.
+
+[gen-fs-bespoke-slab-gf-cascadia-code]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Cascadia Code (sans-serif). Feel: modern, neutral. Build: distance between neighbors that is hard to ignore; a wire-like monoline skeleton; a smooth, unobstructed path around each bend
+Difference between them: heading has low vs body cut-out strokes like a fixed-width router bit; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Letters crowded like chalk marks on a full slate, with open terminals, mark Excon at once. Shared build between Excon and Manrope is the quiet click.
-
-[gen-fs-excon-montserrat]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: the two share a similar build
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Chalk-crowded open terminals mark Excon, lowercase towering on the full slate. And Montserrat can drop a point, wire-glide line and oversized counters still filling the column.
-
-[gen-fs-excon-mulish]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
-Difference between them: the two share a similar build
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Mulish looks modern, horseshoe-open apertures and short ascenders on a large lowercase. Mulish then matches Excon, whose crowded chalk-mark letters and open terminals share that same tall build.
+CURRENT TEXT: Bookish, Bespoke Slab keeps a high-set midline on every glyph. Cascadia Code remains clear in a long setting, neighbors held apart, a wire-like skeleton under that slab.
 
-[gen-fs-excon-satoshi]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: the two share a similar build
+[gen-fs-bespoke-slab-gf-cascadia-mono]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: heading has low vs body a stroke that stays one width; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Pins in a wide board: Cascadia Mono holds curves matching the stems. Cascadia Mono remains clear in a long setting under Bespoke Slab's high-set midline, a compact skyline.
+
+[gen-fs-bespoke-slab-gf-julius-sans-one]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: heading has low vs body letters that read like outlines drawn in one width; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Bespoke Slab sits bookish and dignified, a serif with a high-set midline over the whole body. Julius Sans One, a sans, leaves letters like outlines; that is the snap.
+
+[gen-fs-bespoke-slab-gf-lexend-exa]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: heading has low vs body sign-shop vinyl cut to a single line width; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Satoshi feels approachable, a soaring x-height, an e never squeezed shut. And that shared one-width, big-lowercase build with crowded Excon is what locks the pair here.
+CURRENT TEXT: Lexend Exa, clean, keeps one thickness in every direction, wide-open curves, stubby towers. And that vinyl-cut line sits next to Bespoke Slab's high-set midline on the shout.
 
-[gen-fs-excon-work-sans]
-Heading: Excon (sans-serif). Feel: efficient, approachable. Build: letters crowded like chalk marks on a full slate; easy-to-read open terminals; a towering lowercase body
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: the two share a similar build
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Work Sans stays contemporary, c tips apart, joins matching the strokes. Excon crowds chalk beside it, so Work Sans can run a column without the crowding getting in the way.
-
-[gen-fs-expose-bitter]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
-Difference between them: a display heading with a slab-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Minimal gap between x-height and caps marks Expose, a compressed cadence with very little pause in the title. Bitter, a slab-serif, grounds the column; that is the snap.
-
-[gen-fs-expose-fs-hind]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
-Difference between them: heading has low vs body a pipe-cleaner look to the strokes; a display heading with a sans-serif body
-Reading note: good for a handful of lines
+[gen-fs-bespoke-slab-gf-lexend-giga]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
+Difference between them: heading has low vs body a single unbroken line weight from terminals to junctions; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Striking is Expose, a compressed display whose lowercase nearly meets the caps and whose cadence barely pauses. Hind, a pipe-cleaner sans, then carries the run while that heading stays brief.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: A high-set midline marks Bespoke Slab, bookish, dignified, and quiet. And Lexend Giga, a sans, can sit a little smaller, flat single-weight linework with barely-there ascenders.
 
-[gen-fs-expose-fs-quicksand]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Quicksand (sans-serif). Feel: approachable, neutral. Build: tall lowercase bowls like blown glass bulbs; a rhythm of identical bar thickness across the line; terminals that finish well clear of the stem
-Difference between them: a display heading with a sans-serif body; heading has low vs body curves that don't thin at the shoulders
-Reading note: made for short stretches of reading
+[gen-fs-bespoke-slab-gf-lexend-mega]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: heading has low vs body zero thick and thin contrast; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: A high-set midline is Bespoke Slab's most bookish trait, a serif over the body. And Bespoke Slab holds the title, while Lexend Mega, a sans, carries a one-nib line with c ends left apart.
+
+[gen-fs-bespoke-slab-gf-lexend-peta]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: a serif heading with a sans-serif body; heading has low vs body lines that are not heavier on the downstrokes
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Compressed cadence with almost no pause marks Expose at once. Expose holds the refined shout while Quicksand, a glass-bowl plain sans of unthinned curves, carries copy that should not ramble.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Lexend Peta, approachable, keeps curves without thinning, c shapes like a wide mouth, a big x-height with tight ascender room. Lexend Peta against Bespoke Slab's high-set midline is the punch of the pair.
 
-[gen-fs-expose-gf-glegoo]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
-Difference between them: a display heading with a serif body
+[gen-fs-bespoke-slab-gf-lexend-tera]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: heading has low vs body strokes as plain as a stitched thread outline; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Lexend Tera, contemporary, draws a plotter-pen line, open-faced curves, letters as far apart as stepping stones. Lexend Tera remains clear in a long setting under Bespoke Slab.
+
+[gen-fs-bespoke-slab-gf-montserrat-alternates]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a serif heading with a sans-serif body; heading has low vs body each stroke carrying the same visual weight
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: High-set midline, then Montserrat Alternates with a paperclip-open c. Montserrat Alternates, a plain sans, can sit a little smaller under Bespoke Slab, chalkboard lowercase crowding the caps.
+
+[gen-fs-bespoke-slab-poppins]
+Heading: Bespoke Slab (serif). Feel: bookish, dignified. Build: a high-set midline
+Body: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body
+Difference between them: a serif heading with a sans-serif body; heading has low vs body joints where strokes meet without thinning or bulging
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Clean is the high-set midline of Bespoke Slab on a bookish serif heading, held high. Poppins then carries a tall, unflickering lowercase column without a snag.
+
+[gen-fs-bespoke-stencil-gf-bhutuka-expanded-one]
+Heading: Bespoke Stencil (display). Feel: commanding, industrial. Build: plain
+Body: BhuTuka Expanded One (serif). Feel: literary, authoritative. Build: thin joins that are no thinner than the stems; a reading pace that slows to a leisurely walk; curvy letters that feel unclamped
+Difference between them: heading has low vs body strokes with no pinching at the curves; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Glegoo offers a serif with big counters and wide, unclosed mouths in the small letters, refined and editorial. Under Expose, that serif holds a column without fuss.
-
-[gen-fs-expose-gf-noticia-text]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: A compressed cadence with very little pause marks Expose, caps nearly matching the x-height. And Noticia Text, a text serif, opens every curve, lowercase taking most of the letter height.
+CURRENT TEXT: Commanding is Bespoke Stencil, an industrial display of plain cuts. And BhuTuka Expanded One, a serif, slows the column, while Bespoke Stencil shouts the title in stencil.
 
-[gen-fs-expose-gf-piazzolla]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
-Difference between them: a display heading with a serif body
+[gen-fs-bespoke-stencil-gf-stint-ultra-expanded]
+Heading: Bespoke Stencil (display). Feel: commanding, industrial. Build: plain
+Body: Stint Ultra Expanded (serif). Feel: authoritative, traditional. Build: each character floating apart from the rest; a pipe-cleaner feel in every letterform; open counters leading outward
+Difference between them: a display heading with a serif body; heading has low vs body flat, contrast-free letterforms
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Compressed, almost cap-high letters pack Expose into a striking, refined line with very little pause. Piazzolla holds a column as a text serif, e like a pried clasp.
+CURRENT TEXT: Stint Ultra Expanded, traditional, floats each character apart, a pipe-cleaner feel, open counters leading outward. Stint Ultra Expanded does the long read, while Bespoke Stencil shouts in a plain industrial display.
 
-[gen-fs-expose-gf-scope-one]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Scope One (serif). Feel: traditional, refined. Build: counters that spill out into the surrounding space; stubby ascenders and descenders next to a big x-height
-Difference between them: a display heading with a serif body
+[gen-fs-bevellier-gf-domine]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Domine (serif). Feel: refined, dignified. Build: compact ascenders above tall lowercase; a breathing space inside every curved glyph; a slight pinch where curves meet straight stems
+Difference between them: a display heading with a serif body; heading has no calligraphic thinning vs body a quiet shift in line weight like brushed watercolor
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bevellier cuts a flat stencil of single-weight strokes, glyphs packed close. Bevellier shouts in that stencil, while Domine, a serif, keeps a quiet shift like brushed watercolor.
+
+[gen-fs-bevellier-gf-epunda-slab]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Epunda Slab (serif). Feel: classic, dignified. Build: a visibly gaping c at any size; tall rounded lowercase forms
+Difference between them: a display heading with a serif body; heading has no thick-thin shift, like a steel cable outline vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Stencil-cut strokes of one weight is Bevellier first, glyphs packed close, a high wide lowercase. Epunda Slab remains clear in a long setting, a gaping c, tall rounded lowercase.
+
+[gen-fs-bevellier-gf-esteban]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Esteban (serif). Feel: refined, classic. Build: thin parts only slightly slimmer than the stems; lowercase that looks oversized beside its own capitals; a wide-open e that never looks squeezed shut
+Difference between them: a display heading with a serif body; heading has zero modulation in the line vs body moderate contrast, neither stark nor flat
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Esteban, refined, keeps thins only slightly slimmer than stems, lowercase oversized beside its caps. And that moderate contrast against Bevellier's zero-modulation stencil line is the punch of the pair.
+
+[gen-fs-bevellier-gf-fauna-one]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Fauna One (serif). Feel: literary, dignified. Build: a tall middle band with shallow ascenders and descenders; a generous entry into the e's eye
+Difference between them: heading has every stroke the same gauge vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Almost no gap between x-height and caps marks Expose. Scope One keeps a traditional serif column going, counters spilling out beside stubby extenders and a big x-height.
-
-[gen-fs-expose-gf-slabo-13px]
-Heading: Expose (display). Feel: striking, refined. Build: minimal gap between x-height and caps; a compressed cadence with very little pause
-Body: Slabo 13px (serif). Feel: bookish, dignified. Build: large open counters in tall a, e and s; clear openings in rounded letters
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Minimal gap between x-height and caps, a compressed cadence with very little pause, marks Expose at once. Slabo 13px, a text serif, opens tall counters; that is the snap.
-
-[gen-fs-gambarino-gf-lexend-tera]
-Heading: Gambarino (serif). Feel: authoritative, dramatic. Build: heavy ink-flooded stems with hairline whiskers
-Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
-Difference between them: heading has a heavy slanted stroke with a thread-thin partner vs body no thick-and-thin contrast to slow the eye; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Heavy ink-flooded stems with hairline whiskers mark Gambarino at once on the title. Lexend Tera, a plain sans, then carries the column, while Gambarino shouts in dramatic thick-and-thread.
-
-[gen-fs-gambarino-gf-lexend-zetta]
-Heading: Gambarino (serif). Feel: authoritative, dramatic. Build: heavy ink-flooded stems with hairline whiskers
-Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
-Difference between them: a serif heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Lexend Zetta spreads widely tracked cut-ribbon strokes and high-bodied small letters, contemporary in feel. And Gambarino floods stems with ink and hairline whiskers, dramatic above that line.
-
-[gen-fs-gambarino-gf-montserrat-alternates]
-Heading: Gambarino (serif). Feel: authoritative, dramatic. Build: heavy ink-flooded stems with hairline whiskers
-Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
-Difference between them: a serif heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Ink-flooded stems, then Montserrat Alternates with a paperclip-open c. And Montserrat Alternates, a sans-serif, starts to shout if the body is made large, while Gambarino's hairlines vanish small.
+CURRENT TEXT: Stencil-cut strokes of one weight is Bevellier first, glyphs packed close. Fauna One remains clear in a long setting, shallow stalks and a generous entry into the e.

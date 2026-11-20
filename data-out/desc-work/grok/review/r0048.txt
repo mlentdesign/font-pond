@@ -1,199 +1,200 @@
-[gen-eater-gf-noto-serif-georgian]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Georgian (serif). Feel: literary, authoritative. Build: lowercase letters swollen like rope coiled tight; a subdued contrast across the alphabet
-Difference between them: a display heading with a serif body
+[gen-dafont-quark-fs-epilogue]
+Heading: Quark (sans-serif). Feel: geometric, technical. Build: a spacious opening on the c; a texture where the middle zone dominates the line; contrast-free strokes from stem to terminal
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: the two share a similar build
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Dark, aggressive Eater, with those wide gaps and short ascenders. And Noto Serif Georgian, a text serif, wants a smaller size, rope-coiled lowercase with subdued contrast throughout.
-
-[gen-eater-gf-noto-serif-gurmukhi]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Gurmukhi (serif). Feel: editorial, literary. Build: a generous x-height; a gradual weight change instead of an abrupt snap
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Hairline-free thins beside weighty stems mark Eater at once. Noto Serif Gurmukhi, a classic serif, then holds a literary line with a gradual weight change under that aggressive display.
-
-[gen-eater-gf-noto-serif-hebrew]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Hebrew (serif). Feel: authoritative, classic. Build: lowercase letters with a tall, sturdy body; subtle thick and thin modulation
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Eater stays dark and aggressive, hairline-free thins beside weighty stems and those wide letter gaps. Noto Serif Hebrew walks a longer stretch with subtle thick and thin.
-
-[gen-eater-gf-noto-serif-khojki]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Khojki (serif). Feel: refined, literary. Build: short ascenders above big bowls; low-key thick-thin variation
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Noto Serif Khojki looks literary, with short ascenders above big bowls under dark, aggressive Eater. Aggressive gaps over a low-key running line is still the hook.
+CURRENT TEXT: Epilogue carries curvy letters, a tall lowercase, and a thin wire of a skeleton that never thickens. Quark shares that level stroke, and that match is the whole point.
 
-[gen-eater-gf-noto-serif-malayalam]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Malayalam (serif). Feel: bookish, refined. Build: big open counters in every small letter; bowls that thin gracefully but not sharply
-Difference between them: a display heading with a serif body
+[gen-dafont-quark-fs-trench-slab]
+Heading: Quark (sans-serif). Feel: geometric, technical. Build: a spacious opening on the c; a texture where the middle zone dominates the line; contrast-free strokes from stem to terminal
+Body: Trench Slab (serif). Feel: dignified, refined. Build: minimal gap between x-height and caps
+Difference between them: a sans-serif heading with a serif body; heading has curves that don't thin at the shoulders vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Trench Slab, a text serif, keeps a tiny gap between lowercase and caps. Trench Slab sits under Quark, whose spacious c and contrast-free strokes leave a technical, geometric shout.
+
+[gen-dafont-radikal-fs-trench-slab]
+Heading: Radikal (sans-serif). Feel: professional, bold. Build: wire-bent s curves that never thin at the spine; a generous gap after each glyph; tall bodies in every lowercase letter
+Body: Trench Slab (serif). Feel: dignified, refined. Build: minimal gap between x-height and caps
+Difference between them: heading has a blueprint-lettering feel of constant line vs body low; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Harsh display, weighty stems, and short ascenders mark Eater at once. Noto Serif Malayalam, a serif with big open counters, carries a bookish stretch of copy without a sharp thin.
-
-[gen-eater-gf-noto-serif-sinhala]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Sinhala (serif). Feel: refined, bookish. Build: a tall band of letters with short stalks above; stroke weights that differ just enough to feel alive
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Eater stays dark and aggressive, wide gaps and short ascenders. And Noto Serif Sinhala, a text serif, holds a bookish line while the heading wants a few large words.
-
-[gen-eater-gf-noto-serif-yezidi]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Noto Serif Yezidi (serif). Feel: classic, editorial. Build: strokes whose weight shifts like gently tapered glass rods; words that read as solid blocks rather than skylines
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Noto Serif Yezidi looks editorial, gently tapered like glass rods, words as solid blocks under Eater. Aggressive gaps over a blocky running line is the hook.
-
-[gen-eater-gf-pt-serif-caption]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: PT Serif Caption (serif). Feel: literary, editorial. Build: slightly thinner connections where curves meet stems; a clearly tall x-height you notice at a glance
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Dark, aggressive Eater, hairline-free thins beside those weighty stems. And PT Serif Caption, a classic serif, walks a longer stretch with a prominent x-height and slightly thinner curve joins.
-
-[gen-eater-gf-sofia-sans-semi-condensed]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Sofia Sans Semi Condensed (sans-serif). Feel: clean, contemporary. Build: lowercase that nearly matches the capitals in height; the constant weight of a stencil-cut channel; a big visible entrance into each curved letter
-Difference between them: a display heading with a sans-serif body; heading has a mild shimmer of weight changes across the words vs body stems and arches of identical thickness
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Sofia Sans Semi Condensed stays clean, with lowercase nearly matching the capitals. Eater throws dark, aggressive titles with wide gaps and a mild weight shimmer, and a stretch of copy still moves without snagging.
-
-[gen-eater-gf-suez-one]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Suez One (serif). Feel: bookish, refined. Build: big open-looking e and a with tall bowls; a thin channel into each counter
-Difference between them: a display heading with a serif body; heading has weight changes that are present but never dramatic vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Aggressive Eater, with those wide gaps and short ascenders. Suez One, a text serif, then walks a longer stretch with open e and a bowls and a thin channel into each counter.
+CURRENT TEXT: Blueprint-flat Radikal leaves a generous gap after each glyph. Trench Slab then plants a serif whose lowercase nearly fills the caps, so constant-line heading over a packed serif is the hook.
 
-[gen-eater-lora]
-Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height
-Body: Lora (serif). Feel: literary, bookish. Build: modest hairline thinning at the curves; a c with a broad, welcoming opening
-Difference between them: a display heading with a serif body; high vs moderate lowercase height
+[gen-dafont-radikal-manrope]
+Heading: Radikal (sans-serif). Feel: professional, bold. Build: wire-bent s curves that never thin at the spine; a generous gap after each glyph; tall bodies in every lowercase letter
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: closed heading letters vs open body letters
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Eater sets hairline-free thins beside weighty stems, with wide gaps and a high lowercase in a dark display. Lora, a serif, walks a moderate literary column with a welcoming c.
-
-[gen-flavors-fs-bespoke-slab]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Bespoke Slab (serif). Feel: grounded, refined. Build: tall bodies in every lowercase letter
-Difference between them: heading has no hairlines to squint at in small sizes vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Whimsical is Flavors, diagonals matching stem heft, with an x-height like a stubby carpenter's pencil stroke. Bespoke Slab then grounds a column as a tall text serif.
-
-[gen-flavors-fs-gambetta]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
-Difference between them: high vs moderate lowercase height; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Gambetta looks bookish and graceful under those whimsical Flavors. Gambetta walks a longer stretch with wide channels and a noticeable, never dramatic, shift in stroke weight.
-
-[gen-flavors-gf-cambo]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Cambo (serif). Feel: refined, bookish. Build: a short step from lowercase top to capital top; a modest thick and thin rhythm across each word
-Difference between them: heading has no shift from heavy to light within a stroke vs body moderate stem-to-hairline ratio like a lettering pen held steady; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Diagonals matching the stems mark Flavors at once. Cambo, a classic serif, then walks a longer stretch with a modest thick-thin rhythm and a short step to the caps.
-
-[gen-flavors-gf-fanwood-text]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Fanwood Text (serif). Feel: literary, bookish. Build: a large-eyed lowercase; gentle swelling on curves; tiny gaps that vanish at a quick glance
-Difference between them: heading has each stroke holding one thickness like a drawn cable vs body curves a little heavier than joins; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Whimsical diagonals matching the stems stamp Flavors in a towering lowercase. Flavors does the one-thickness display best, while Fanwood Text does the large-eyed serif reading with a gentle swell on the curves.
-
-[gen-flavors-gf-geist]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Geist (sans-serif). Feel: professional, clean. Build: a quiet, level beat with no accents of weight; an opening as wide as a sprung paper clip; words that read as solid blocks rather than skylines
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Flavors matches diagonal heft to stems, a towering stubby lowercase. Whimsical display over Geist's level, unaccented sans is the hook, words as solid blocks under the command.
-
-[gen-flavors-gf-hedvig-letters-serif]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Hedvig Letters Serif (serif). Feel: authoritative, classic. Build: open-ended curves with room to breathe; lowercase letters with a tall, sturdy body; medium-key contrast in the letterforms
-Difference between them: a display heading with a serif body; heading has bowls and stems drawn at the same weight vs body weight that shifts like stretched rubber cord, only slightly
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Flavors holds bowls and stems at the same weight. Hedvig Letters Serif then sits as a classic serif whose rubber-cord shift in weight keeps the page from going stiff.
+CURRENT TEXT: Radikal bends wire-like s curves and leaves a generous gap. Closed Radikal sits over open Manrope, whose mouths stay bright and the cap-to-lowercase step stays small.
 
-[gen-flavors-gf-montagu-slab]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Montagu Slab (serif). Feel: traditional, refined. Build: a comfortable contrast between robust downstrokes and slender turns; a sizable x-height for screen reading; the e's open channel
-Difference between them: heading has lines that hold their thickness vs body a medium amount of weight change along each stroke; a display heading with a serif body
+[gen-dafont-radikal-work-sans]
+Heading: Radikal (sans-serif). Feel: professional, bold. Build: wire-bent s curves that never thin at the spine; a generous gap after each glyph; tall bodies in every lowercase letter
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: closed heading letters vs open body letters
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Diagonals carry the same heft as stems in Flavors. Montagu Slab then holds a text serif column, with an open e and a medium shift along each stroke.
-
-[gen-flavors-gf-noto-naskh-arabic]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Noto Naskh Arabic (serif). Feel: refined, classic. Build: a modest contrast like lightly engraved brass lettering; a very tall x-height
-Difference between them: a display heading with a serif body; heading has letters that read like outlines drawn in one width vs body the slight heft change of a stone-carved inscription
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Whimsical, commanding Flavors, with those diagonals matching the stems. Noto Naskh Arabic, a text serif, wants a smaller size, brass-engraved contrast and a prominent x-height for the run.
+CURRENT TEXT: Wire-bent s curves that never thin at the spine mark Radikal. Work Sans, a sans of high mean line, then carries a stretch of copy without snagging.
 
-[gen-flavors-gf-noto-nastaliq-urdu]
-Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
-Body: Noto Nastaliq Urdu (serif). Feel: editorial, dignified. Build: tight vertical rhythm with little ascender sticking up; a mild stress in the o and e
-Difference between them: a display heading with a serif body; heading has a drawn-with-a-ruler-and-compass feel to the line vs body bowls with slight thinning at the sides
+[gen-dafont-reckoner-fs-sentient]
+Heading: Reckoner (sans-serif). Feel: clean, modern. Build: a sensation of tracing a single thick thread; spacing as compressed as a clamped vise
+Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
+Difference between them: heading has a quiet, level beat with no accents of weight vs body arches that thin slightly where they leave the stem; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Sentient, a text serif, pinches its apertures shut under clean Reckoner. Sentient then thins the arches slightly while Reckoner keeps a vise-tight, one-thread heading line above.
+
+[gen-dafont-reckoner-lora]
+Heading: Reckoner (sans-serif). Feel: clean, modern. Build: a sensation of tracing a single thick thread; spacing as compressed as a clamped vise
+Body: Lora (serif). Feel: literary, bookish. Build: modest hairline thinning at the curves; a c with a broad, welcoming opening
+Difference between them: heading has counters framed by same-width strokes vs body joins that thin gently without turning spindly; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Clamped spacing and a single thick thread mark Reckoner at once. Lora, a classic serif of modest curve thinning, carries a literary column under that compressed heading.
+
+[gen-dafont-redux-fs-technor]
+Heading: Redux (display). Feel: contemporary, geometric. Build: wide letter spacing throughout; a big visible entrance into each curved letter; an enlarged lowercase body
+Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
+Difference between them: a display heading with a sans-serif body; heading has weight changes that are present but never dramatic vs body no variation between thick and thin
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Wide spacing, open curves, a big lowercase: Redux looks geometric and contemporary. Technor holds one neon-tube sans-serif width, while Redux keeps a quiet shift in weight on the line.
+
+[gen-dafont-redux-gf-piazzolla]
+Heading: Redux (display). Feel: contemporary, geometric. Build: wide letter spacing throughout; a big visible entrance into each curved letter; an enlarged lowercase body
+Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
+Difference between them: heading has curves with the slight thickening of a reed pen vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Geometric Redux spaces letters wide, mouths left open, lowercase enlarged. Piazzolla then sits as a refined serif, lowercase nearly matching the caps, so a slight reed-pen heading rides an authoritative line.
+
+[gen-dafont-redux-outfit]
+Heading: Redux (display). Feel: contemporary, geometric. Build: wide letter spacing throughout; a big visible entrance into each curved letter; an enlarged lowercase body
+Body: Outfit (sans-serif). Feel: clean, approachable. Build: curves that finish well before they close; no swelling or thinning, like cable bent into shapes
+Difference between them: high vs moderate lowercase height; heading has the soft, steady variation of a lightly tilted nib vs body a line of constant weight tracing each letter
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Geometric Redux spaces letters wide, mouths left open. Redux holds a taller lowercase; Outfit traces each letter at constant weight, a bent-cable plain sans under the display.
+
+[gen-dafont-redux-roboto-slab]
+Heading: Redux (display). Feel: contemporary, geometric. Build: wide letter spacing throughout; a big visible entrance into each curved letter; an enlarged lowercase body
+Body: Roboto Slab (slab-serif). Feel: precise, structured. Build: a texture where the middle zone dominates the line; a, c, e, and s with open throats
+Difference between them: heading has understated thick-thin contrast vs body low; a display heading with a slab-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'slab-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Contemporary Redux opens every curve on a widely spaced line. Redux holds a mild thick-thin; Roboto Slab then fills the middle of the line, a structured slab-serif under that display.
+
+[gen-dafont-redux-satoshi]
+Heading: Redux (display). Feel: contemporary, geometric. Build: wide letter spacing throughout; a big visible entrance into each curved letter; an enlarged lowercase body
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a display heading with a sans-serif body; heading has crossbars a little slimmer than the vertical stems vs body no pressure-swelling like a brush lettering stroke
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Wide tracking is Redux's tell, mouths left open on an enlarged lowercase. Satoshi then cuts every stroke at a single width, so spaced display over a one-weight sans is the hook.
+
+[gen-dafont-riesling-fs-sentient]
+Heading: Riesling (display). Feel: vintage, nostalgic. Build: heavy stems paired with delicate hairline serifs; counters that stay connected to the outside; tightly knit lettering
+Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
+Difference between them: a display heading with a serif body; heading has dense black stems and hairline thin details vs body weight that shifts like stretched rubber cord, only slightly
+Reading note: better for brief copy
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Vintage Riesling, heavy stems and hairline serifs, tightly knit. Sentient, a classic serif, then pinches shut; that nostalgic shout over a slightly shifting running line likes brief copy.
+
+[gen-dafont-rounded-elegance-fs-alpino]
+Heading: Rounded Elegance (sans-serif). Feel: warm, inviting. Build: characters set so close they almost overlap; wide entrances into the letter; a monoline construction
+Body: Alpino (sans-serif). Feel: cozy, casual. Build: short-looking ascenders because the body is so tall; spacing as stingy as a drafting pen's thinnest line; curve endings kept well apart
+Difference between them: heading has a drawn-in-neon-tube consistency in every stroke vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Alpino reads cozy, a tall body with stingy spacing and curve endings kept well apart throughout. Rounded Elegance then crowds in, a warm monoline almost overlapping.
+
+[gen-dafont-rounded-elegance-fs-hind]
+Heading: Rounded Elegance (sans-serif). Feel: warm, inviting. Build: characters set so close they almost overlap; wide entrances into the letter; a monoline construction
+Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
+Difference between them: the two share a similar build
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Whimsical Flavors, a carpenter-pencil x-height, diagonals matching the stems. Noto Nastaliq Urdu, a classic serif, then holds a dignified line with mild stress under that compass-drawn display.
+CURRENT TEXT: Hind reads with lowercase nearly matching the capitals, strokes like drawn string. Rounded Elegance crowds letters until they almost overlap; Hind then holds the paragraph with a string-steady sans-serif.
+
+[gen-dafont-rounded-elegance-fs-public-sans]
+Heading: Rounded Elegance (sans-serif). Feel: warm, inviting. Build: characters set so close they almost overlap; wide entrances into the letter; a monoline construction
+Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
+Difference between them: heading has no shift from heavy to light within a stroke vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Warm Rounded Elegance almost overlaps, mouths left wide open. Public Sans then holds a hefty lowercase with broad counters, so the crowded monoline sits over a trustworthy sans-serif ground.
+
+[gen-dafont-rounded-elegance-satoshi]
+Heading: Rounded Elegance (sans-serif). Feel: warm, inviting. Build: characters set so close they almost overlap; wide entrances into the letter; a monoline construction
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: the two share a similar build
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Rounded Elegance crowds monoline letters until they almost overlap, warm and inviting. And Satoshi, a sans of soaring x-height, carries a similar one-width column through copy.
+
+[gen-dafont-sansumi-fs-fira-sans]
+Heading: Sansumi (sans-serif). Feel: neutral, geometric. Build: flat, unmodulated stroke weight; a first capital that barely stands above its neighbors; wide tracking like marker ticks on a tape measure
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: the two share a similar build
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Marker ticks: Sansumi sits wide, a geometric sans. Fira Sans can sit a size down and still read, its open s and large lowercase carrying the matching sans-serif run.
+
+[gen-dafont-sansumi-fs-hind]
+Heading: Sansumi (sans-serif). Feel: neutral, geometric. Build: flat, unmodulated stroke weight; a first capital that barely stands above its neighbors; wide tracking like marker ticks on a tape measure
+Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
+Difference between them: the two share a similar build
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Tape-measure tracking is Sansumi's tell, a geometric sans with barely stepped caps. Hind then carries a string-steady paragraph, lowercase nearly matching the capitals, so the run never snags.
+
+[gen-dafont-sewer-sys-archivo]
+Heading: Sewer Sys (display). Feel: underground, industrial. Build: a single-weight outline feel; a big lowercase height compared with the capitals; c shapes like a horseshoe bent almost shut
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: heading has no modulation between stems and connecting strokes vs body low; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Sewer Sys looks industrial, a horseshoe c almost shut, a single-weight outline. Archivo then opens the column under that shut display, editorial curves turning outward on the line.

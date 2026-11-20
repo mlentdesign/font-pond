@@ -1,199 +1,199 @@
-[gen-dafont-chinese-rocks-fs-public-sans]
-Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a display heading with a sans-serif body; heading has strokes pulled like solder through a nozzle vs body low
+[gen-dafont-azonix-gf-armata]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Armata (sans-serif). Feel: neutral, contemporary. Build: spacious gaps between characters; spacious terminal gaps in rounded glyphs; lowercase bodies taking up most of the letter height
+Difference between them: heading has a stroke that stays one width vs body low; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Chinese Rocks, expressive, striking, cuts letters from wire, packed tight, with little height difference between cases. Public Sans, a hefty plain sans, can sit a little smaller under that heading.
-
-[gen-dafont-chinese-rocks-fs-supreme]
-Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: heading has letter parts that carry the same visual mass vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Wire-cut strokes packed tight, with little case difference, mark Chinese Rocks, expressive, at once. If Chinese Rocks sits small, that wire flattens, while Supreme still holds when grown large.
-
-[gen-dafont-chinese-rocks-general-sans]
-Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Striking is Chinese Rocks, an expressive display of wire-cut strokes packed tight. General Sans carries copy, while Chinese Rocks holds the shout of nearly equal cases.
-
-[gen-dafont-chinese-rocks-switzer]
-Heading: Chinese Rocks (display). Feel: expressive, striking. Build: letter strokes that look cut from wire; minimal white space between glyphs; little height difference between cases
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wire-cut strokes packed tight mark Chinese Rocks, expressive, at once. Switzer, a Swiss plain sans of tubular letters, carries copy while Chinese Rocks holds the packed shout.
-
-[gen-dafont-chrome-work-sans]
-Heading: Chrome (display). Feel: heavy, authoritative. Build: a measured, spaced-out beat through each word; a sudden collapse from heavy bowl to thread-thin curve; a skyward x-height line
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a display heading with a sans-serif body; heading has heavy strokes that nearly disappear where they turn vs body letter parts that carry the same visual mass
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Heavy is Chrome, an authoritative display of spaced-out words whose bowls collapse into thread-thin curves. And Work Sans, a contemporary sans-serif of high mean lines, is the unvarying-mass counterweight.
-
-[gen-dafont-college-fs-hind]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Hind (sans-serif). Feel: neutral, professional. Build: lowercase nearly matching the capitals; strokes with the steadiness of a drawn string; ends of the c that never turn inward
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Curves matching their stems and a tall lowercase mark College. Hind walks a longer sans-serif stretch of string-steady strokes, the lowercase nearly matching the caps without a snag.
-
-[gen-dafont-college-fs-paquito]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Paquito (serif). Feel: confident, approachable. Build: minimal gap between x-height and caps
-Difference between them: heading has stroke ends as wide as the middle vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: A short cap step and a confident serif read as Paquito. College punches unshaded display with full-width stroke ends, while Paquito holds a classic serif whose lowercase nearly matches the caps.
-
-[gen-dafont-college-fs-pilcrow-rounded]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Pilcrow Rounded (sans-serif). Feel: neutral, warm. Build: spaces between letters shrunk to a thin crack; big counters in a tall lowercase; curves that refuse to close
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Dynamic unshaded curves and a tall lowercase punch College. Pilcrow Rounded packs a warm plain sans with unclosed curves under that athletic display, crack-thin spacing against full-width strokes.
-
-[gen-dafont-college-fs-technor]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Dynamic is College, an authoritative display of unthinning curves and big counters in a tall lowercase. If College sits small, those counters flatten, while Technor still holds when grown large.
-
-[gen-dafont-college-fs-trench-slab]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Trench Slab (serif). Feel: dignified, refined. Build: minimal gap between x-height and caps
-Difference between them: heading has horizontals as thick as verticals vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Dynamic monoline titles, that's College over Trench Slab, a text serif of nearly cap-high lowercase. And the hook is those horizontals matching the verticals against a dignified running line.
-
-[gen-dafont-college-gf-cascadia-code]
-Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
-Body: Cascadia Code (sans-serif). Feel: modern, neutral. Build: distance between neighbors that is hard to ignore; a wire-like monoline skeleton; a smooth, unobstructed path around each bend
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Authoritative unshaded curves and a tall lowercase mark College. Cascadia Code, a wire-like sans-serif with hard-to-ignore gaps, is the open grid under that athletic display line.
-
-[gen-dafont-commodore-64-archivo]
-Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: heading has a light modulation visible mainly when you look closely vs body low; a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Shuttered lowercase, fixed-width code letters: that look is Commodore 64, nostalgic. Archivo then sits under that snug mono, outward curves holding the column without crowding copy.
-
-[gen-dafont-commodore-64-fs-chillax]
-Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
-Body: Chillax (sans-serif). Feel: casual, relaxed. Build: a line like spaghetti laid out in letters; pen-lifted curves that leave the loop unfinished
-Difference between them: closed heading letters vs open body letters; a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Chillax reads casual, spaghetti lines with loops left unfinished. Commodore 64 keeps shuttered monospace letters above, and shrinking Chillax a notch still leaves those open curves intact.
-
-[gen-dafont-commodore-64-fs-rowan]
-Heading: Commodore 64 (monospace). Feel: classic, nostalgic. Build: a snug, shuttered look in the lowercase; hairline-free thin strokes beside moderately weighty stems; fixed-width code-style letters
-Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
-Difference between them: closed heading letters vs open body letters; a monospace heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Shuttered lowercase and hairline-free thins now mark Commodore 64. Rowan walks a classic serif stretch with generous openings, while those closed code letters stay nostalgic and brief above.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Wide mouths that stay crisp when shrunk mark commanding Azonix at a glance. Armata, a contemporary plain sans with spacious gaps, then carries a long stretch of copy.
 
-[gen-dafont-cookies-fs-epilogue]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+[gen-dafont-azonix-gf-athiti]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Athiti (sans-serif). Feel: contemporary, approachable. Build: a gap you can see through in each s; a mean line set high; sign-shop vinyl cut to a single line width
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Words that take a moment to knit mark Azonix at once. Athiti, a sans-serif, then holds a vinyl-cut line; that slow-knit heading over an approachable running line is the hook.
+
+[gen-dafont-azonix-gf-atkinson-hyperlegible]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Atkinson Hyperlegible (sans-serif). Feel: neutral, approachable. Build: ascenders and capitals that feel clipped beside the lowercase; wide-set terminals on s
+Difference between them: a display heading with a sans-serif body; heading has strokes like drawn with a fixed pen vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Close-knit and commanding: Azonix stays crisp when the letters shrink on the sheet. And Azonix does the knit best, while Atkinson Hyperlegible does the clipped caps and wide s.
+
+[gen-dafont-azonix-gf-atkinson-hyperlegible-mono]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Atkinson Hyperlegible Mono (sans-serif). Feel: approachable, neutral. Build: ascenders and capitals that feel clipped beside the lowercase; spacing like stencil bridges stretched far open; open counters that breathe into the white space
+Difference between them: heading has no pressure swell where a curve turns the corner vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
 Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Cookies, sweet and inviting, keeps razor-slim apertures and a very large lowercase eye. Epilogue, an unclamped sans of stubby ascenders, then sits open under that closed heading.
-
-[gen-dafont-cookies-fs-merriweather-sans]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Razor-slim apertures and a very large lowercase eye mark Cookies, sweet, at once. Merriweather Sans, a sans of tall lowercase and a right-opening e, then carries a column under that closed heading.
+CURRENT TEXT: Azonix knits slowly, with wide mouths that stay crisp when shrunk. Atkinson Hyperlegible Mono, a plain sans with stencil-bridge spacing, then fills the sheet under that commanding heading.
 
-[gen-dafont-cookies-general-sans]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: heading has low vs body no hairlines anywhere in the alphabet; closed heading letters vs open body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Sweet is Cookies, an inviting display of razor-slim apertures and a very large lowercase eye. General Sans, a sans of steady pen pressure, is the open counterweight under that closed heading.
-
-[gen-dafont-cookies-manrope]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: heading has low vs body stroke weight that never varies; closed heading letters vs open body letters
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Inviting is Cookies, a sweet display of razor-slim apertures and a very large lowercase eye. And Manrope, a sans of bright curve gaps and one-width strokes, is the open counterweight under that closed heading.
-
-[gen-dafont-cookies-satoshi]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: closed heading letters vs open body letters; heading has low vs body unshaded, constant strokes
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Razor-slim apertures and a huge lowercase eye mark Cookies as sweet. Satoshi then carries a longer run with a soaring waist and an e that stays wide open.
-
-[gen-dafont-cookies-work-sans]
-Heading: Cookies (display). Feel: sweet, inviting. Build: apertures as slim as a razor cut in card; a very large lowercase eye
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: heading has low vs body letters outlined with one steady thickness; closed heading letters vs open body letters
+[gen-dafont-azonix-gf-biryani]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Biryani (sans-serif). Feel: approachable, clean. Build: a clear, large eye on every e; no thick-and-thin modulation at all; an unclogged feel in every small counter
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
 Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Work Sans sits contemporary, with open c tips and a mean line set high. And Cookies invites with a huge sweet eye, while Work Sans holds one thickness.
+CURRENT TEXT: Biryani, an approachable sans, holds a large eye on every e and no thick-and-thin. And Azonix does the commanding knit best, while Biryani does the unclogged small counters.
+
+[gen-dafont-azonix-gf-blinker]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Blinker (sans-serif). Feel: approachable, clean. Build: lines that hold their thickness; easily readable open apertures; lowercase filling most of the height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Blinker, an approachable sans-serif, holds its thickness, open apertures, and lowercase filling the height. And Azonix against that open body is the real snap of this pairing.
+
+[gen-dafont-azonix-gf-carrois-gothic]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Carrois Gothic (sans-serif). Feel: professional, modern. Build: a high-set x-height guide; a generous opening in c
+Difference between them: a display heading with a sans-serif body; heading has letters drawn with a single constant line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Azonix is commanding, with capitals only slightly above the lowercase and wide mouths that stay crisp. Carrois Gothic then carries a long stretch of copy underneath it.
+
+[gen-dafont-azonix-gf-carrois-gothic-sc]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Carrois Gothic SC (sans-serif). Feel: contemporary, approachable. Build: a clear opening at the end of every curve; minimal difference between capital height and lowercase height
+Difference between them: heading has thickness that stays put around curves vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Clear openings at every curve in Carrois Gothic SC, a sans, barely step from small letters to capitals. And Azonix knits commanding titles while Carrois Gothic SC stays open-ended through copy.
+
+[gen-dafont-azonix-gf-chivo]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Chivo (sans-serif). Feel: professional, approachable. Build: lowercase packed up toward the caps; visible daylight through every curved opening
+Difference between them: a display heading with a sans-serif body; heading has a plain unmodulated outline vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Azonix stays commanding, with capitals barely above the lowercase. Azonix does the commanding knit best, while Chivo, a sans-serif, does the packed-up lowercase and daylight in every curve.
+
+[gen-dafont-azonix-gf-chocolate-classical-sans]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Chocolate Classical Sans (sans-serif). Feel: modern, professional. Build: a sizable lowercase body; a broad-nibbed pen stroke that never curls shut
+Difference between them: a display heading with a sans-serif body; heading has no stress in the curves vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Azonix holds wide mouths that stay crisp when shrunk. And Azonix against Chocolate Classical Sans, a plain sans that never curls shut, is the snap of this pairing.
+
+[gen-dafont-azonix-gf-comme]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Comme (sans-serif). Feel: modern, contemporary. Build: a smooth read with no clogged curves; lowercase bodies taking up most of the letter height
+Difference between them: heading has flat, contrast-free letterforms vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Wide mouths that stay crisp when shrunk mark Azonix as commanding on the sheet. And Azonix does the commanding knit best, while Comme does the unclogged, near-full lowercase.
+
+[gen-dafont-azonix-gf-cossette-texte]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Cossette Texte (sans-serif). Feel: clean, neutral. Build: a wide-eyed look to each lowercase e; n arches as thick as the stems beside them; a prominent x-height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Clean is Cossette Texte, a sans with a wide-eyed e and a prominent x-height. And Azonix does the commanding knit best, while Cossette Texte does that wide-eyed lowercase.
+
+[gen-dafont-azonix-gf-duru-sans]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Duru Sans (sans-serif). Feel: modern, clean. Build: wide openings on small letters; bodies that dominate the line while ascenders hardly show
+Difference between them: heading has neon-tube letters glowing with one steady line thickness vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Azonix commands, those wide-mouthed letters still crisp when shrunk. Duru Sans, a sans-serif, wants a smaller size, with bodies dominating the line while ascenders barely show.
+
+[gen-dafont-azonix-gf-fresca]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Fresca (sans-serif). Feel: modern, clean. Build: no calligraphic thinning; apertures that keep counters connected to outside space; short ascenders above big bowls
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Wide mouths that stay crisp when shrunk mark commanding Azonix at a glance. Fresca, a modern sans-serif with unclogged apertures, then carries a long stretch of copy underneath.
+
+[gen-dafont-azonix-gf-funnel-sans]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Funnel Sans (sans-serif). Feel: professional, clean. Build: tiny gaps between ascender tops and the x-height line; stroke widths that stay put from stem to curve; a lowercase e opened like a pried clasp
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Funnel Sans, a professional sans, holds short stalks, steady widths, and an e like a pried clasp. And Azonix against that body is the snap of this pairing.
+
+[gen-dafont-azonix-gf-gafata]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Gafata (sans-serif). Feel: contemporary, professional. Build: a tall band of letters with short stalks above; a wide-eyed look to each lowercase e
+Difference between them: heading has a gentle monotone of line thickness vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Wide-mouthed letters that stay crisp when shrunk mark Azonix. And Gafata, a sans-serif, holds a stocky band of letters with short stalks under that commanding display.
+
+[gen-dafont-azonix-gf-geist]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Geist (sans-serif). Feel: professional, clean. Build: a quiet, level beat with no accents of weight; an opening as wide as a sprung paper clip; words that read as solid blocks rather than skylines
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Clean is Geist, a sans with a level beat, a sprung-clip opening, and words that read as blocks. Azonix then parks its commanding knit above that body on top.
+
+[gen-dafont-azonix-gf-georama]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Georama (sans-serif). Feel: approachable, neutral. Build: a wide-open c like a bracelet pulled apart; barely rising capitals
+Difference between them: a display heading with a sans-serif body; heading has letters drawn with a single constant line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Azonix is commanding, with wide mouths that stay crisp when the letters shrink on the sheet. Georama does the pulled-apart bracelet c best, while Azonix does that commanding knit.
+
+[gen-dafont-azonix-gf-gidole]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Gidole (sans-serif). Feel: neutral, clean. Build: terminals that stay apart like open scissor blades; a drawn-in-neon-tube consistency in every stroke; a high-set midline
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Gidole holds scissor-open terminals, a sans-serif with a neon-steady stroke throughout. Azonix earns the shout only when big and brief on every title line of copy.
+
+[gen-dafont-azonix-gf-glegoo]
+Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
+Difference between them: heading has every stroke drawn at one thickness vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Glegoo reads editorial, big counters and unclosed mouths on a tall lowercase. Azonix then stretches a one-thickness display, so the classic serif paragraph can settle after those pulled-apart caps.

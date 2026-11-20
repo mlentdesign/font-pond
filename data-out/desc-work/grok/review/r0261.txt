@@ -1,0 +1,199 @@
+[gen-noto-serif-manrope]
+Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: heading has a calm thick-thin difference vs body thickness that stays put around curves; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Manrope keeps bright mouths and a tiny cap step as a sans-serif. Noto Serif's modest thick-thin sits beside that one-width pen through the running lines on the page.
+
+[gen-noto-serif-montserrat]
+Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
+Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
+Difference between them: heading has hairlines only somewhat lighter than stems vs body no variation between thick and thin; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Wire-like and geometric, Montserrat, a sans, sits under Noto Serif, whose hairlines stay only somewhat lighter than the stems. They share a column, modest serif contrast against a sans with none.
+
+[gen-noto-serif-satoshi]
+Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: heading has a moderate thick-thin ratio vs body a consistently thick-only outline; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Noto Serif keeps tall rounded lowercase with a modest weight difference across every curve of copy. Satoshi, a sans-serif, stays thick-only through paragraphs after that literary modulation.
+
+[gen-noto-serif-switzer]
+Heading: Noto Serif (serif). Feel: literary, neutral. Build: tall rounded lowercase forms; a modest, readable difference in weight across every curve
+Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
+Difference between them: heading has the restrained thick-thin play of a worn wooden stamp vs body a single flat line weight running through every glyph; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Noto Serif stamps tall rounded lowercase with restrained thick-thin play. Switzer, a sans-serif, stays tubular so worn-stamp shout versus a single flat line is the pairing.
+
+[gen-orbitron-bitter]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
+Difference between them: a display heading with a slab-serif body; heading has bowls as heavy as stems vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'slab-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and a large eye on every e over Bitter. Bitter then holds the longer slab-serif run, while the heading stays sharp as spaced, precise display.
+
+[gen-orbitron-fs-bespoke-serif]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Bespoke Serif (serif). Feel: authoritative, dignified. Build: thin strokes about half the weight of thick ones
+Difference between them: a display heading with a serif body; heading has a steady, marker-like line weight vs body a quiet variation in line weight within each letter
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Letters spread far apart mark Orbitron over Bespoke Serif, a large eye on every e. Bespoke Serif likes a modest size so those half-weight thins stay easy through copy.
+
+[gen-orbitron-fs-gambetta]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
+Difference between them: a display heading with a serif body; high vs moderate lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Minimal Orbitron spreads letters far apart, with open apertures over Gambetta. Gambetta then holds the longer bookish run, while the heading stays sharp as spaced, precise display.
+
+[gen-orbitron-fs-neco]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut
+Difference between them: high vs moderate lowercase height; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Precise Orbitron keeps a large eye on every e, letters spread far apart over Neco. And the spark is spaced, open apertures against a measured swell that never pinches shut below.
+
+[gen-orbitron-fs-recia]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Recia (serif). Feel: authoritative, sharp. Build: a light modulation visible mainly when you look closely; openings that stay generous at every weight
+Difference between them: heading has a look of glass tubing bent into letters vs body diagonals slightly thinner than verticals, as if gently pressed; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Letters spread far apart, a large eye on every e: Orbitron reads as glass tubing, minimal and precise. Orbitron belongs up large, only briefly, over Recia.
+
+[gen-orbitron-fs-sentient]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
+Difference between them: open heading letters vs closed body letters; heading has a pipe-like body to every stroke vs body curves that thin out modestly where they turn
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Orbitron stays precise, with open apertures and letters spread far apart. Sentient, a serif, then pinches its apertures shut, so a longer run feels contemporary and a bit closed after that pipe-like heading.
+
+[gen-orbitron-gf-fauna-one]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Fauna One (serif). Feel: literary, dignified. Build: a tall middle band with shallow ascenders and descenders; a generous entry into the e's eye
+Difference between them: heading has stems and crossbars sharing one thickness vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Letters spread far apart, a large eye on every e: Orbitron reads as glass tubing, minimal and precise. Orbitron earns the shout up large, and only in short bursts over Fauna One.
+
+[gen-orbitron-gf-glegoo]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
+Difference between them: heading has an engraver's single-depth cut, no deeper in places vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and a large eye on every e. Glegoo then carries a classic serif column, while Orbitron holds an engraver's single-depth cut.
+
+[gen-orbitron-gf-hanuman]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Hanuman (serif). Feel: traditional, refined. Build: a high-waisted lowercase; wide-set terminals on s
+Difference between them: heading has curves that don't thin at the shoulders vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Precise, Orbitron spreads letters far apart, open apertures, a large eye on every e. Yet Hanuman takes the column, traditional, a high-waisted lowercase, wide-set terminals on s.
+
+[gen-orbitron-gf-julius-sans-one]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and a large eye on every e along the line. Julius Sans One, a plain sans, is the lock: open-ended curves and near-cap lowercase.
+
+[gen-orbitron-gf-kadwa]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Kadwa (serif). Feel: classic, editorial. Build: open-ended curves throughout; a larger-than-usual x-height
+Difference between them: heading has no modulation between stems and connecting strokes vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Classic and editorial, Kadwa leaves open-ended curves throughout, a larger-than-usual x-height on the word. No modulation between Orbitron's stems and joins against that is the pairing.
+
+[gen-orbitron-gf-lexend-exa]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Far-spaced letters and open apertures mark Orbitron along every shout. Lexend Exa, a sans-serif, reads under that spread with constant-width strokes and stubby stalks throughout today.
+
+[gen-orbitron-gf-lexend-giga]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Minimal spaced apertures, a large eye on every e: Orbitron. Orbitron does the short precise shout; Lexend Giga does the long plain sans line, flat and widely tracked.
+
+[gen-orbitron-gf-lexend-peta]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Orbitron spreads letters far apart, with open apertures and large-eyed e shapes. And Lexend Peta, a plain sans, meets that spread with wide-mouth c shapes and a high lowercase.
+
+[gen-orbitron-gf-montserrat-alternates]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Orbitron spreads letters far apart along the line, with open apertures and a large eye on every e. Montserrat Alternates, a sans of chalkboard-tall lowercase, carries a column without snagging.
+
+[gen-orbitron-gf-noticia-text]
+Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
+Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
+Difference between them: heading has a single-weight line like a plotter pen draws vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Minimal, Orbitron spreads letters far apart, a large eye on every e, precise. Orbitron plots a single-weight line; Noticia Text keeps a big entrance into each curve, bodies filling the height.

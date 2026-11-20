@@ -1,199 +1,199 @@
-[gen-gf-baumans-gf-inria-serif]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Inria Serif (serif). Feel: refined, dignified. Build: wide-mouthed round letters; diagonals slightly lighter than the verticals
-Difference between them: a display heading with a serif body; heading has a single track width like a neon sign tube vs body curves that thin out modestly where they turn
+[gen-fs-red-hat-display-gf-didact-gothic]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Didact Gothic (sans-serif). Feel: modern, contemporary. Build: a read that never snags on a closed-up bowl; each stroke carrying the same visual weight
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Baumans commands with a crescent-wide c and one-thickness strokes, like neon tubing bent into display letters up top. Inria Serif then walks a refined column without any snag.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Open daylight, unchanging stroke: Red Hat Display looks contemporary and bold. Didact Gothic, a sans, sits under it without snagging on a closed bowl, each stroke carrying matching visual weight.
 
-[gen-gf-baumans-gf-kameron]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Kameron (serif). Feel: editorial, bookish. Build: curved strokes that lighten mildly toward the ends; curves that refuse to close
-Difference between them: a display heading with a serif body; heading has a stroke width like drawn with a ballpoint pen vs body a middle-of-the-road stroke contrast
+[gen-fs-red-hat-display-gf-diphylleia]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Diphylleia (serif). Feel: classic, bookish. Build: apertures that stay open at tiny sizes; stems that outweigh hairlines just a little
+Difference between them: a display heading with a serif body; heading has curves and stems in lockstep vs body a slight pinch where curves meet straight stems
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: One-width strokes and a wrench-open c mark Baumans instantly. Kameron, a bookish serif with mildly lightening curves, would still read if the heading shrank, though the display wants scale.
+CURRENT TEXT: Diphylleia, classic, keeps apertures open at tiny sizes throughout. Diphylleia sits next to Red Hat Display's lockstep curves and stems, a slight pinch at the joins.
 
-[gen-gf-baumans-gf-lexend-tera]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+[gen-fs-red-hat-display-gf-dotgothic16]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: DotGothic16 (sans-serif). Feel: professional, approachable. Build: wide channels leading into each counter; a tube-like thickness that holds through every bend
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Red Hat Display looks contemporary and bold, a marker-width line with daylight in every curve. And DotGothic16, a sans-serif, is the standout: a tube-like thickness that holds through every bend under that display.
+
+[gen-fs-red-hat-display-gf-duru-sans]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Duru Sans (sans-serif). Feel: modern, clean. Build: wide openings on small letters; bodies that dominate the line while ascenders hardly show
+Difference between them: heading has a flat, unvarying line weight in every letter vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Wide openings and bodies that dominate the line are how Duru Sans, a plain sans, lands. And Red Hat Display shouts in a flat unvarying weight, while Duru Sans holds the body.
+
+[gen-fs-red-hat-display-gf-encode-sans-sc]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Encode Sans SC (sans-serif). Feel: professional, neutral. Build: shallow terminal curl, wide gap
+Difference between them: a display heading with a sans-serif body; heading has uninterrupted monoline strokes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Red Hat Display sits contemporary and bold, a marker line with daylight in every curve. Encode Sans SC, a sans, sits under it with shallow curls and a wide gap, unmodulated against that marker heading.
+
+[gen-fs-red-hat-display-gf-encode-sans-semi-condensed]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Encode Sans Semi Condensed (sans-serif). Feel: modern, approachable. Build: an open counter opening on the s
+Difference between them: heading has the plain line of a fixed-width stencil brush vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Encode Sans Semi Condensed opens the s with a clear counter, modern and approachable through a condensed line of type. Encode Sans Semi Condensed stays easy through running copy under Red Hat Display.
+
+[gen-fs-red-hat-display-gf-encode-sans-semi-expanded]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Encode Sans Semi Expanded (sans-serif). Feel: contemporary, neutral. Build: rounded letters left open
+Difference between them: a display heading with a sans-serif body; heading has curves and straights sharing a single width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Rounded letters left open make Encode Sans Semi Expanded read contemporary and unclamped. Red Hat Display throws a marker heading, and a stretch of copy still moves through those open rounds.
+
+[gen-fs-red-hat-display-gf-exo-2]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Exo 2 (sans-serif). Feel: clean, professional. Build: curves with plenty of daylight inside
+Difference between them: a display heading with a sans-serif body; heading has zero stroke contrast throughout vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Exo 2 leaves plenty of interior light in the curves, clean against a marker-wide shout. Exo 2 sits under Red Hat Display, whose constant line never thins.
+
+[gen-fs-red-hat-display-gf-fjord-one]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Fjord One (serif). Feel: refined, editorial. Build: wide-mouthed round letters; a gentle weight change where bowls curve around
+Difference between them: a display heading with a serif body; heading has a line that glides under the eye like wire vs body a calm modulation that never snags the eye
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Fjord One, refined, keeps wide-mouthed round letters, a gentle weight change where bowls curve around. Fjord One does the long read, while Red Hat Display shouts in a marker line of one width.
+
+[gen-fs-red-hat-display-gf-fresca]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Fresca (sans-serif). Feel: modern, clean. Build: no calligraphic thinning; apertures that keep counters connected to outside space; short ascenders above big bowls
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Contemporary marker-width daylight marks Red Hat Display over Fresca below. Fresca then walks a sans-serif column of big bowls, apertures connecting out, so the run never thins.
+
+[gen-fs-red-hat-display-gf-funnel-sans]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Funnel Sans (sans-serif). Feel: professional, clean. Build: tiny gaps between ascender tops and the x-height line; stroke widths that stay put from stem to curve; a lowercase e opened like a pried clasp
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Red Hat Display draws a marker-width line, daylight in every curve, bold on the sheet. And Funnel Sans, a sans-serif, carries a pried-clasp e while that heading holds the marker shout.
+
+[gen-fs-red-hat-display-gf-gafata]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Gafata (sans-serif). Feel: contemporary, professional. Build: a tall band of letters with short stalks above; a wide-eyed look to each lowercase e
+Difference between them: heading has a pipe-cleaner look to the strokes vs body low; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A tall letter band with short stalks is how Gafata, a sans-serif, lands. Gafata sits under Red Hat Display, whose marker-wide line shouts over that high band.
+
+[gen-fs-red-hat-display-gf-gantari]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Gantari (sans-serif). Feel: approachable, contemporary. Build: a wire-bent look across the whole word; wide c apertures
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A wire-bent look makes Gantari read approachable, with wide c apertures. Red Hat Display sits bold above, and a stretch of copy still moves along that wire-bent, open-c line.
+
+[gen-fs-red-hat-display-gf-gayathri]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Gayathri (sans-serif). Feel: approachable, neutral. Build: an open-ended look on every curved letter; the mild thick-thin variation of a letterpress slug
+Difference between them: a display heading with a sans-serif body; heading has strokes of constant width, like bent pipe vs body a restrained swell in curved strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Bold, Red Hat Display draws a marker-wide line with daylight in every curve. And Gayathri, a sans-serif, can sit a size down, its letterpress swell staying mild.
+
+[gen-fs-red-hat-display-gf-geist]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Geist (sans-serif). Feel: professional, clean. Build: a quiet, level beat with no accents of weight; an opening as wide as a sprung paper clip; words that read as solid blocks rather than skylines
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Constant-width marker strokes, visible daylight in the curves, mark Red Hat Display. Red Hat Display holds the marker shout, while Geist, a sans, carries a paper-clip opening and solid word-blocks through a column.
+
+[gen-fs-red-hat-display-gf-georama]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Georama (sans-serif). Feel: approachable, neutral. Build: a wide-open c like a bracelet pulled apart; barely rising capitals
+Difference between them: heading has a sign-painter's-stencil flatness of line weight vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: A bracelet-pulled c and barely rising capitals are how Georama, a plain sans, lands. Georama stays easy through running copy under that bold Red Hat Display.
+
+[gen-fs-red-hat-display-gf-gfs-didot]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: GFS Didot (serif). Feel: authoritative, literary. Build: a subtle thick and thin cadence across the page; gaps in the curves that stay generous
+Difference between them: a display heading with a serif body; heading has spaghetti-like, same-width strokes vs body stems only a shade heavier than their connecting arms
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Spaghetti-like same-width strokes mark Red Hat Display, bold and contemporary on the heading line. And GFS Didot, a serif with a subtle thick and thin cadence, carries a column whose curve gaps stay generous.
+
+[gen-fs-red-hat-display-gf-gidole]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Gidole (sans-serif). Feel: neutral, clean. Build: terminals that stay apart like open scissor blades; a drawn-in-neon-tube consistency in every stroke; a high-set midline
 Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Contemporary is Lexend Tera, a sans with a plotter-pen line and letters standing as far apart as stepping stones. And Baumans goes muddy if the heading is made small beside that column.
-
-[gen-gf-baumans-gf-new-tegomin]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: New Tegomin (serif). Feel: dignified, traditional. Build: a c that looks like a wide-open ring
-Difference between them: a display heading with a serif body; heading has a monoweight skeleton vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Monoweight skeleton, wrench-open c: Baumans looks commanding over New Tegomin, a text serif. And Baumans does those flat titles, while New Tegomin does the running line with a c like a wide-open ring.
-
-[gen-gf-baumans-gf-roboto-serif]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Roboto Serif (serif). Feel: classic, dignified. Build: big open eyes on every e and a; mild thick and thin variation; letters placed well away from each other
-Difference between them: a display heading with a serif body; heading has lines like bent rope or tubing vs body a mellow thick-thin difference
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Bent-rope strokes and a wrench-open c: that's Baumans display. Roboto Serif then carries the spark: mellow thick-thin, big open eyes, and letters placed well away from each other.
+CURRENT TEXT: Red Hat Display holds marker-width daylight in every curve on the heading line. Gidole can drop a point, scissor-blade terminals and neon-tube strokes still filling the column.
 
-[gen-gf-baumans-gf-sedan]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Sedan (serif). Feel: bookish, authoritative. Build: a mellow range of stroke weights; terminals held far from the stroke body
-Difference between them: heading has a stroke like toothpaste squeezed in one steady line vs body a gentle weight change where bowls curve around; a display heading with a serif body
+[gen-fs-red-hat-display-gf-golos-text]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Golos Text (sans-serif). Feel: contemporary, approachable. Build: an x-height that fills the line; letters built from one width of stroke; a widely parted s
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Toothpaste-steady strokes mark Baumans as wide open and quite commanding. Sedan, a bookish text serif with mellow weights and held-back terminals, then walks a long column without pinch.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Red Hat Display plants marker-width daylight over Golos Text and its line-filling x-height. And Golos Text feels like one-width copy beside that display shout, an s parted wide.
 
-[gen-gf-baumans-gf-trirong]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Trirong (serif). Feel: bookish, dignified. Build: softly varied stroke thickness; gently flared curve ends that stay apart
-Difference between them: heading has no stress in the curves vs body crossbars a little slimmer than the vertical stems; a display heading with a serif body
+[gen-fs-red-hat-display-gf-google-sans-flex]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Google Sans Flex (sans-serif). Feel: professional, modern. Build: stroke ends that look cut from the same ribbon; each curve ending in a clean, open gap
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Commanding from the first glyph, Baumans holds one thickness through every curve. And Trirong, a bookish serif of softly varied strokes and flared open ends, sits under that unstressed display.
-
-[gen-gf-baumans-gf-trocchi]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Trocchi (serif). Feel: dignified, classic. Build: a c that looks like a wide-open ring; bowls that thin gracefully but not sharply
-Difference between them: a display heading with a serif body; heading has a thickness like neon glass tubing vs body a calm ebb and flow of stroke thickness
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Neon-glass tubing bent into a wrench-open c: that's Baumans, commanding and drawn at one unvarying thickness up top. Trocchi then eases a dignified serif under that display line.
-
-[gen-gf-baumans-gf-uchen]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Uchen (serif). Feel: dignified, refined. Build: lowercase curves that welcome the eye inside; a comfortable midpoint between flat strokes and dramatic ones
-Difference between them: a display heading with a serif body; heading has a line that glides under the eye like wire vs body joins that slim noticeably yet remain comfortably sturdy
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: A crescent-wrench c and one-width strokes mark Baumans at a glance. Uchen, a dignified serif with welcoming curves and a middle path of weight, is the spark under that wire-smooth display.
-
-[gen-gf-baumans-gf-vollkorn-sc]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Vollkorn SC (serif). Feel: literary, dignified. Build: medium contrast in the strokes; terminals cut well short of the bowl; tracking as loose as slack rope
-Difference between them: a display heading with a serif body; heading has a calm, unvarying weight from word to word vs body a texture where light strokes recede only slightly
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: One unvarying weight from word to word marks Baumans at once. Vollkorn SC, a literary serif of medium contrast and slack tracking, would still hold if the heading were made small.
-
-[gen-gf-baumans-gf-yuji-boku]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Yuji Boku (serif). Feel: editorial, dignified. Build: each stroke holding one thickness like a drawn cable; a wide-open c like a bracelet pulled apart
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wrench-open c on a single-thickness line: Baumans looks commanding and distinctive. It does those flat titles, while Yuji Boku, a text serif, does the running line like drawn cable with a bracelet-open c.
-
-[gen-gf-baumans-gf-yuji-syuku]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Yuji Syuku (serif). Feel: authoritative, dignified. Build: open spacing between all glyph pairs; curved strokes that end before they turn inward; weight that shifts like stretched rubber cord, only slightly
-Difference between them: heading has a marker-nib line that ignores direction vs body a gradual narrowing from stem to terminal; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Distinctive from the first glance, Baumans ignores stroke direction entirely. Yuji Syuku does the dignified text-serif run with rubber-cord weight and open spacing, while the display does the command.
-
-[gen-gf-baumans-source-serif-4]
-Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
-Body: Source Serif 4 (serif). Feel: dignified, professional. Build: a slight tightening of the stroke at curve tops; a gaping c opening
-Difference between them: a display heading with a serif body; heading has lines that keep their width through every turn vs body stems just a touch thicker than the connecting strokes
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: A c like a crescent wrench opened wide marks Baumans, every stroke drawn at one thickness on the heading. Source Serif 4, a text serif, goes muddy if made small.
-
-[gen-gf-belleza-fs-literata]
-Heading: Belleza (sans-serif). Feel: approachable, clean. Build: moderate thick and thin strokes; a wide, inviting opening on round letters; letters knotted close like cord in a macramé row
-Body: Literata (serif). Feel: sophisticated, bookish. Build: sturdy thin lines paired with slightly heavier thick ones; curved letters with wide, unclosed mouths
-Difference between them: a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Macramé-close letters: Belleza leaves round letters invitingly open on the line. And Belleza does the close-knit heading best, while Literata, a text serif, does the wide unclosed mouths.
-
-[gen-gf-bellota-dm-sans]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: DM Sans (sans-serif). Feel: approachable, friendly. Build: wide-set terminals on s
-Difference between them: heading has letters drawn as if with a marker tip vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Bellota leads distinctive and commanding, a stylus-width line with hanging s ends. It does those marker-tip titles, while DM Sans, a sans, does the running line with wide-set terminals on s.
-
-[gen-gf-bellota-gf-alyamama]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: Alyamama (serif). Feel: traditional, refined. Build: curve endings kept well apart; a soft thick-thin difference
-Difference between them: a display heading with a serif body; heading has a rope-thin outline with no thick or thin parts vs body a quiet variation in line weight within each letter
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: An s whose ends hang far from the spine marks Bellota. Alyamama then holds the spark: a quiet variation in line weight under that rope-thin unshaded outline of the display.
-
-[gen-gf-bellota-gf-ancizar-serif]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: Ancizar Serif (serif). Feel: bookish, editorial. Build: a modest contrast like lightly engraved brass lettering; a visibly gaping c at any size
-Difference between them: a display heading with a serif body; heading has zero thick and thin contrast vs body a faint pull between heavy verticals and lighter horizontals
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Distinctive from the first line, Bellota traces every stroke at one stylus width. And Ancizar Serif, bookish and faintly engraved, sits under that zero-contrast display with a visibly gaping c.
-
-[gen-gf-bellota-gf-antic-slab]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: Antic Slab (serif). Feel: dignified, editorial. Build: round bowls whose walls never swell or taper anywhere; wide s curves, barely curled in
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Hanging s ends on a stylus-width line: Bellota looks commanding over Antic Slab, a classic serif. And the standout is that marker heading against round bowls whose walls never swell.
-
-[gen-gf-bellota-gf-aref-ruqaa-ink]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: Aref Ruqaa Ink (serif). Feel: classic, literary. Build: lightly modulated strokes with no harsh thin spots; open apertures throughout
-Difference between them: heading has no thick-and-thin modulation at all vs body a mild shift from heavy stems to lighter curves; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Stylus-width s-tails hanging off the spine: that's Bellota display. Aref Ruqaa Ink does the literary classic-serif run with mild stem-to-curve shift, while the display does unshaded command.
-
-[gen-gf-bellota-gf-biz-udmincho]
-Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
-Body: BIZ UDMincho (serif). Feel: bookish, traditional. Build: shallow terminal curl, wide gap
-Difference between them: heading has curves that stay as thick as a drawn thread vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: An s whose ends hang far from the spine marks Bellota as distinctive, stylus-width display. It does those thread-constant titles, while BIZ UDMincho, a serif, does the running line with a shallow curl and a wide gap.
+CURRENT TEXT: Contemporary titles from Red Hat Display sit bold and marker-cut, with daylight in every curve, over Google Sans Flex below. The two share cut-ribbon ends and a clean open gap.

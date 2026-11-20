@@ -1,199 +1,199 @@
-[gen-orbitron-gf-montserrat-alternates]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+[gen-gf-medievalsharp-fs-public-sans]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Orbitron spreads letters far apart along the line, with open apertures and a large eye on every e. Montserrat Alternates, a sans of chalkboard-tall lowercase, carries a column without snagging.
-
-[gen-orbitron-gf-pridi]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Pridi (serif). Feel: classic, refined. Build: generous space between curve ends and the stem; small letters standing proud and almost capital-sized
-Difference between them: heading has strokes as thick as a drawn wire throughout vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Spread-apart letters and a large eye on every e give Orbitron a precise, plotter-pen look. And that wire-thick heading against Pridi, a serif with proud almost capital-sized small letters, is the punch.
-
-[gen-orbitron-roboto-slab]
-Heading: Orbitron (display). Feel: minimal, precise. Build: easily readable open apertures; letters spread far apart along the line; a clear, large eye on every e
-Body: Roboto Slab (slab-serif). Feel: precise, structured. Build: a texture where the middle zone dominates the line; a, c, e, and s with open throats
-Difference between them: heading has an unmodulated line across every glyph vs body low; a display heading with a slab-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Unmodulated line across every glyph, letters spread far apart: Orbitron sits over Roboto Slab's middle zone. They share a page as spaced display over a structured slab-serif.
-
-[gen-outfit-fs-literata]
-Heading: Outfit (sans-serif). Feel: inviting, geometric. Build: chalk curves that stop well before closing; a marker-drawn plainness in every character
-Body: Literata (serif). Feel: sophisticated, bookish. Build: sturdy thin lines paired with slightly heavier thick ones; curved letters with wide, unclosed mouths
-Difference between them: a sans-serif heading with a serif body; heading has a t whose crossbar and stem share one width vs body gentle stroke weight variation
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Outfit draws marker-plain letters, chalk curves that stop well before closing, inviting. Literata, a serif of gentle weight variation, sits under that geometric sans without crowding the column.
+CURRENT TEXT: Public Sans, trustworthy, holds a hefty lowercase body with broad open counters on c and s. Public Sans takes the long run, while MedievalSharp shouts in a tall body with short stems.
 
-[gen-playfair-display-fs-amulya]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Amulya (sans-serif). Feel: contemporary, modern. Build: gaps in the curves that stay generous
-Difference between them: a serif heading with a sans-serif body; heading has crossbars as thin as a hair against bold stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Playfair Display sits literary and dignified, with open letter mouths and hairlines dwarfed by fat stems. Amulya, a sans, then holds generous curve gaps under that serif.
-
-[gen-playfair-display-fs-asap]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: a serif heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Playfair Display sits dignified, with open mouths and fat stems. Asap, a sans-serif, then lifts a near-cap lowercase of open arcs, so the serif and the sans share a column without crowding.
-
-[gen-playfair-display-fs-merriweather-sans]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: heading has a dramatic swing from heavy shoulder to thin arc vs body low; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Literary Playfair Display swings from heavy shoulder to thin arc over Merriweather Sans. Merriweather Sans then holds sturdy lowercase under those open letter mouths on the sheet.
-
-[gen-playfair-display-fs-plein]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Plein (sans-serif). Feel: reliable, clean. Build: a clear channel leading into each round letter
-Difference between them: a serif heading with a sans-serif body; heading has high-contrast strokes that look sharp and crisp vs body low
+[gen-gf-medievalsharp-fs-ranade]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Ranade (sans-serif). Feel: professional, organic. Build: weight that shifts like stretched rubber cord, only slightly; stroke ends set far apart; a spread-out line of widely spaced type
+Difference between them: heading has low vs body a subtle thick and thin cadence across the page; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Sharp and crisp: Playfair Display, with hairlines dwarfed by fat stems. Playfair Display then holds sliced contrast, while Plein, a plain sans, keeps a clear channel into each round letter.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: MedievalSharp, bold and commanding, keeps a tall body with short stems and wide-mouthed letters throughout. Ranade, an organic plain sans, sits under that heading in a column.
 
-[gen-playfair-display-fs-spline-sans]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Spline Sans (sans-serif). Feel: contemporary, approachable. Build: wide gaps between curve ends and stems; vertical and horizontal strokes of identical weight
-Difference between them: heading has hairline strokes that need squinting to follow vs body an unvarying line thickness; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Dignified Playfair Display dwarfs hairlines with fat strokes over Spline Sans. Spline Sans likes a modest size so that unvarying line stays easy through running copy.
-
-[gen-playfair-display-plus-jakarta-sans]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Plus Jakarta Sans (sans-serif). Feel: modern, precise. Build: a monoline construction; curve endings kept well apart
-Difference between them: a serif heading with a sans-serif body; heading has bold thick strokes meeting delicate thin ones vs body strokes that never swell or thin as you read
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Hairlines dwarfed by fat stems give Playfair Display its sliced, literary look. Plus Jakarta Sans, a sans, then holds a monoline line, and that thick-thin against one-width construction is the punch.
-
-[gen-playfair-display-switzer]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: heading has very dark thick parts beside very light fine ones vs body n arches as thick as the stems beside them; a serif heading with a sans-serif body
+[gen-gf-medievalsharp-general-sans]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
+Difference between them: heading has low vs body a rounded-rod, single-weight construction; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Fat strokes beside hairlines mark Playfair Display over Switzer. And running copy in that plain sans stays easy, tubular wire letters with c tips held apart.
+CURRENT TEXT: A tall body with short stems marks MedievalSharp as bold and commanding. MedievalSharp holds the shout, while General Sans, a plain sans of steady pen pressure, carries copy.
 
-[gen-playfair-display-work-sans]
-Heading: Playfair Display (serif). Feel: literary, dignified. Build: distinctly open letter mouths; hairline strokes dwarfed by fat ones
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: heading has bold vertical bars with delicate hairline feet vs body strokes that resemble a bent paperclip; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Bold stems on hairline feet mark Playfair Display over Work Sans. Playfair Display does that picket-fence shout best, while Work Sans holds paperclip strokes through copy.
-
-[gen-press-start-2p-gf-domine]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Domine (serif). Feel: refined, dignified. Build: compact ascenders above tall lowercase; a breathing space inside every curved glyph; a slight pinch where curves meet straight stems
+[gen-gf-medievalsharp-gf-glegoo]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
 Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Fun is Press Start 2P, cut-out letters pinned far apart, with big open bowls and a light modulation. And that retro heading against Domine, a text serif that pinches at the joins, is the punch.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bold wide-mouthed letters with a tall body mark MedievalSharp. Glegoo, a text serif, meets that commanding shout with big counters in a tall lowercase, and that shared open mouth settles the pair.
 
-[gen-press-start-2p-gf-hedvig-letters-serif]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Hedvig Letters Serif (serif). Feel: authoritative, classic. Build: open-ended curves with room to breathe; lowercase letters with a tall, sturdy body; medium-key contrast in the letterforms
+[gen-gf-medievalsharp-gf-graduate]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Graduate (serif). Feel: dignified, bookish. Build: a generous amount of white between letters; minimal difference between capital height and lowercase height; no contrast between stems and joins
+Difference between them: a display heading with a serif body; heading has low vs body horizontals that are not thinner than verticals
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wide-mouthed letters that stay crisp when shrunk, then Graduate on the title. Graduate, a serif, leaves generous white between letters, horizontals matching verticals, under MedievalSharp's short-stem heading.
+
+[gen-gf-medievalsharp-gf-kadwa]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Kadwa (serif). Feel: classic, editorial. Build: open-ended curves throughout; a larger-than-usual x-height
 Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Spacing like cut-out letters pinned far apart, with big open bowls, marks Press Start 2P at once. Press Start 2P shouts in retro, while Hedvig Letters Serif, a text serif, holds medium-key contrast.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wide-mouthed display that stays crisp when shrunk, then Kadwa. Kadwa, a text serif, likes a modest size, with open-ended curves and a larger-than-usual x-height under MedievalSharp.
 
-[gen-press-start-2p-gf-lisu-bosa]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Lisu Bosa (serif). Feel: classic, editorial. Build: counters that spill out into the surrounding space; tall lowercase that makes words look sturdy and large; the tempered contrast of a lightly flexed spring wire
+[gen-gf-medievalsharp-gf-noticia-text]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
 Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Cut-out letters pinned far apart, with big open bowls, give Press Start 2P a fun retro look. Press Start 2P shouts in retro, while Lisu Bosa, a classic serif, spills counters.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Short stems, wide mouths that stay crisp when shrunk, then Noticia Text. And that classic serif opens a visible entrance into each curve under MedievalSharp's commanding title.
 
-[gen-press-start-2p-gf-marcellus-sc]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Marcellus SC (serif). Feel: dignified, literary. Build: gentle stroke modulation throughout; terminals pulled well back; a lowercase with the stature of cast iron capitals
+[gen-gf-medievalsharp-gf-suwannaphum]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Suwannaphum (serif). Feel: dignified, editorial. Build: a c as open as a bent paperclip; x-height reaching high like a squared-off woodblock letter
 Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Spacing like cut-out letters pinned far apart marks Press Start 2P at once. Marcellus SC then carries a serif stretch, terminals pulled well back, through a longer literary run.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wide mouths that stay crisp when shrunk, then Suwannaphum up top. Suwannaphum, a serif, versus MedievalSharp is the click of a paperclip c against a short-stem title.
 
-[gen-press-start-2p-gf-port-lligat-slab]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Port Lligat Slab (serif). Feel: literary, traditional. Build: lowercase counters like wide glass portholes; hugging letter shapes; open-ended curves with room to breathe
-Difference between them: a display heading with a serif body; heading has stems and hairlines in a close ratio vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Spacing like cut-out letters pinned far apart marks Press Start 2P. Port Lligat Slab then holds the longer literary run, while the heading stays sharp as far-apart retro display.
-
-[gen-press-start-2p-gf-sulphur-point]
-Heading: Press Start 2P (display). Feel: fun, retro. Build: a light modulation visible mainly when you look closely; big open-looking lowercase bowls; spacing like cut-out letters pinned far apart
-Body: Sulphur Point (sans-serif). Feel: neutral, professional. Build: distinct open gaps in c, e, s, and a; a steady, marker-like line weight; bulky lowercase proportions
-Difference between them: a display heading with a sans-serif body; heading has a smooth, modest weight gradient vs body curves that never thin out at the turns
+[gen-gf-medievalsharp-manrope]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: a display heading with a sans-serif body; heading has low vs body stems and curves cut from one gauge of tubing
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Press Start 2P leads with fun, retro cut-out spacing, big open bowls, and a light weight shift you notice only up close. It does retro titles, while Sulphur Point, a sans, holds bulky running copy.
+CURRENT TEXT: Wide-mouthed letters on a high body with short stems: MedievalSharp, bold and commanding on the heading. Manrope holds the sans column, while MedievalSharp stays large and brief.
 
-[gen-raleway-fs-neco]
-Heading: Raleway (sans-serif). Feel: precise, approachable. Build: a breathing space inside every curved glyph; letters bent from a single length of wire
-Body: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut
-Difference between them: heading has no modulation in the stroke vs body a soft difference between fat and slim strokes; a sans-serif heading with a serif body
+[gen-gf-medievalsharp-montserrat]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
+Difference between them: a display heading with a sans-serif body; heading has low vs body a steady, unshaded outline
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Geometric, Montserrat glides under the eye like wire, oversized counters today. Montserrat sits under MedievalSharp, wide-mouthed letters above that unshaded outline on the shout now still.
+
+[gen-gf-medievalsharp-satoshi]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a display heading with a sans-serif body; heading has low vs body lines that look traced with one marker tip
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Satoshi, approachable, soars in x-height with every stroke cut to one width, a marker-traced line today. MedievalSharp plants wide-mouthed letters above that body still now still.
+
+[gen-gf-medievalsharp-switzer]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
+Difference between them: a display heading with a sans-serif body; heading has low vs body one stroke thickness everywhere
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Wide-mouthed letters that stay crisp when shrunk mark MedievalSharp at once as bold and commanding. MedievalSharp holds the shout, while Switzer, a Swiss sans, carries copy.
+
+[gen-gf-medievalsharp-work-sans]
+Heading: MedievalSharp (display). Feel: bold, commanding. Build: a tall body with short stems above and below; wide-mouthed letters that stay crisp when shrunk
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: heading has low vs body a single-weight line like a plotter pen draws; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Contemporary, Work Sans holds a mean line set high, joins matching the strokes. MedievalSharp plants a tall body with short stems above that plotter-pen line, wide-mouthed letters on the shout.
+
+[gen-gf-metamorphous-fs-gambetta]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
+Difference between them: a display heading with a serif body; high vs moderate lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Gambetta wears wide channels into each counter, a classic serif of modest stroke shift throughout. And Gambetta reads under Metamorphous with a bookish line throughout the page.
+
+[gen-gf-metamorphous-fs-rowan]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
+Difference between them: a display heading with a serif body; high vs moderate lowercase height
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Wire-bent letters, breathing space in every curve: Raleway sits precise up top. And Neco, a text serif, adds a measured swell, so the sans heading and the serif share a column.
+CURRENT TEXT: Large sidebearings all around give Metamorphous a commanding, distinctive heading stance on the page. And Rowan opens every curve generously, so a high midline against a moderate text serif is what stands out.
 
-[gen-rammetto-one-fs-epilogue]
-Heading: Rammetto One (display). Feel: playful, inviting. Build: tall lowercase with very little gap to the capitals; no calligraphic swelling anywhere along the letter outlines
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a display heading with a sans-serif body
+[gen-gf-metamorphous-gf-abyssinica-sil]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Abyssinica SIL (serif). Feel: literary, classic. Build: a quiet shift in line weight like brushed watercolor; a big, tall middle zone in every word
+Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Playful is Rammetto One, near-cap lowercase with no calligraphic swelling anywhere along the letter outlines at all. Rammetto One and Epilogue, a sans-serif, sit taut together.
+CURRENT TEXT: Commanding large sidebearings in Metamorphous sit over Abyssinica SIL, a serif of watercolor weight shift throughout. That literary serif under a distinctive display is the punch here.
+
+[gen-gf-metamorphous-gf-bree-serif]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Bree Serif (serif). Feel: literary, refined. Build: lowercase with outsized proportions
+Difference between them: a display heading with a serif body; heading has thicks and thins in moderation vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: High-set midlines and large sidebearings mark Metamorphous on the heading. Bree Serif then carries outsized lowercase, and a soft fat-to-slim heading against that literary serif is what stands out.
+
+[gen-gf-metamorphous-gf-cambo]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Cambo (serif). Feel: refined, bookish. Build: a short step from lowercase top to capital top; a modest thick and thin rhythm across each word
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Metamorphous keeps large sidebearings all around, with a high-set midline. Cambo, a text serif, takes the column with a short cap step and a modest thick-thin rhythm.
+
+[gen-gf-metamorphous-gf-fanwood-text]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Fanwood Text (serif). Feel: literary, bookish. Build: a large-eyed lowercase; gentle swelling on curves; tiny gaps that vanish at a quick glance
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Metamorphous keeps large sidebearings all around, a high-set midline, and a soft fat-to-slim difference. Fanwood Text versus that commanding display is the click of large-eyed literary curves.
+
+[gen-gf-metamorphous-gf-holtwood-one-sc]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Holtwood One SC (serif). Feel: authoritative, literary. Build: a wide-tracked look across the whole line; curves that close up with just a sliver left; a towering lowercase body
+Difference between them: a display heading with a serif body; heading has a moderate thick-thin ratio vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Metamorphous keeps large sidebearings and a high-set midline on the title. Holtwood One SC, a classic serif, sits wide-tracked beside that soft thick-thin, a hulking lowercase with a sliver of gap.

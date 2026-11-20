@@ -1,201 +1,199 @@
-[gen-fs-gambetta-fs-bespoke-sans]
-Heading: Gambetta (serif). Feel: dignified, authoritative. Build: open apertures that aid legibility; a tempered thick-thin variation that never reaches razor-fine hairlines
-Body: Bespoke Sans (sans-serif). Feel: sharp, refined. Build: generous space between curve ends and the stem
-Difference between them: a serif heading with a sans-serif body; heading has joins that taper modestly without vanishing vs body low
+[gen-fs-bevellier-gf-faustina]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Faustina (serif). Feel: classic, authoritative. Build: bowls that thin gracefully but not sharply; an open-jawed c like a pair of pliers; capitals that sit only slightly taller than the lowercase
+Difference between them: heading has a lack of stress in every curve vs body stems only a shade heavier than their connecting arms; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Gambetta keeps open apertures and a tempered thick-thin that never goes razor-fine. Bespoke Sans, a sans-serif, starts to shout if the body is made large, while Gambetta's joins vanish small.
-
-[gen-fs-hoover-bitter]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
-Difference between them: a serif heading with a slab-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Bitter looks grounded, a slab-serif of large lowercase eyes and an unsealed s. Bitter then carries the dependable run under Hoover, a bookish serif whose e opens like a funnel.
-
-[gen-fs-hoover-general-sans]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: heading has low vs body no swelling in the bowls of the letters; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Wide funnel throats in the e give Hoover a bookish, confident bite. And General Sans, a plain sans, runs copy without swelling bowls, while Hoover holds titles.
-
-[gen-fs-hoover-gf-cascadia-mono]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
-Difference between them: heading has low vs body no pinched joins or swelling bowls; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Bookish is Hoover, a serif with a funnel-wide e and caps barely above. Cascadia Mono, a plain sans, plants letters like pins, curves matching the stems, while Hoover holds the confident title.
-
-[gen-fs-hoover-gf-julius-sans-one]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
-Difference between them: heading has low vs body constant-width arms and legs; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: A funnel-wide e and caps barely above mark Hoover. Hoover holds the bookish title, while Julius Sans One, a sans, leaves letters open and spaced like pins.
-
-[gen-fs-hoover-gf-montserrat-alternates]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
-Difference between them: heading has low vs body a constant-width pen line; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Hoover keeps a funnel-wide e, caps barely standing above their neighbors. Montserrat Alternates, a plain sans, matches rims to stems, and that bookish-versus-chalkboard snap is the punch.
-
-[gen-fs-hoover-instrument-sans]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Instrument Sans (sans-serif). Feel: clean, modern. Build: the c's two ends pointing apart like open pincers; a minimal cap-to-lowercase step; stroke weight that never varies
-Difference between them: heading has low vs body a sign-painter's single-stroke brush look at constant width; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: A funnel-wide e and capitals that barely rise mark Hoover at once. Instrument Sans then sits under that bookish serif as a one-stroke, pincer-open sans-serif of nearly matching cases.
-
-[gen-fs-hoover-inter]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase
-Difference between them: a serif heading with a sans-serif body; heading has low vs body a round bowl whose outline never swells or thins
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Hoover keeps a bookish e with a funnel throat, capitals barely rising. And Hoover wants a few huge words, while Inter holds a tube-like sans line with counters that breathe.
-
-[gen-fs-hoover-manrope]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: heading has low vs body a lowercase n with arch and stem matching; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Hoover leads bookish and confident, with a funnel-wide throat in the e. What stands out is Manrope's matching arch and stem on n, a sans-serif line of unchanging weight under those serifs.
-
-[gen-fs-hoover-mulish]
-Heading: Hoover (serif). Feel: bookish, confident. Build: a wide throat in the e like a funnel; a first capital that barely stands above its neighbors
-Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
-Difference between them: heading has low vs body a look of glass tubing bent into letters; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Funnel-e serif against glass-tube copy: that look is Hoover next to Mulish. And the punch is a bookish heading over a modern plain sans that never thins a curve.
-
-[gen-fs-kalam-archivo]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: a handwritten heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Hand-drawn lines packed tight announce Kalam right from the first word. Archivo keeps a stretch of sans-serif copy moving, curves opening outward under a commanding x-height.
-
-[gen-fs-kalam-clash-grotesk]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Clash Grotesk (sans-serif). Feel: clean, approachable. Build: no thick-and-thin modulation at all
-Difference between them: a handwritten heading with a sans-serif body; heading has low vs body a wire-bent look across the whole word
-Reading note: comfortable in small doses
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
+Call the body type 'serif' if you name its class at all.
 Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Kalam bunches inviting, cozy handwritten lines into a tight bundle. Clash Grotesk holds a wire-bent sans through a stretch, easier in brief doses than a marathon.
-
-[gen-fs-kalam-fs-asap]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: a handwritten heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Tight bundled lines, then Asap with open-arc c forms and a lowercase nearly matching the caps. Kalam shouts in handwriting; Asap holds the readable sans-serif column.
+CURRENT TEXT: Bevellier packs stencil-cut strokes of one weight into close, high lowercase, with no stress in the curves. Faustina stays easy through a column, stems only a shade heavier.
 
-[gen-fs-kalam-fs-epilogue]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: moderate vs high lowercase height; a handwritten heading with a sans-serif body
+[gen-fs-bevellier-gf-glegoo]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
+Difference between them: a display heading with a serif body; heading has stems like dowels and arcs like bent dowels vs body low
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Cozy is Kalam, tightly bundled lines with a hand-drawn feel. Epilogue, a sans-serif, starts to shout if the body is made large, while that handwriting heading shrinks into a scribble.
-
-[gen-fs-kalam-fs-plein]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Plein (sans-serif). Feel: reliable, clean. Build: a clear channel leading into each round letter
-Difference between them: a handwritten heading with a sans-serif body
-Reading note: better for brief copy
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Hand-drawn and cozy, Kalam bundles each line of text tight. Plein, a plain sans, is more reliable for running copy, while Kalam does inviting titles and prefers a brief run of words.
+CURRENT TEXT: Glegoo, refined, keeps big counters in a tall lowercase, mouths left unclosed. Glegoo sits measured next to Bevellier's dowel-like stems and packed stencil cuts on the shout.
 
-[gen-fs-kalam-fs-supreme]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: moderate vs high lowercase height; a handwritten heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Tight bundled handwriting from Kalam, then Supreme with a thick strip of text through the middle. Supreme, a plain sans, holds letters open, not curled, under Kalam.
-
-[gen-fs-kalam-gf-kiwi-maru]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Kiwi Maru (serif). Feel: editorial, traditional. Build: terminals stopping far from the stem; generous letterspace in body copy; a ring of an o with a constant wall
-Difference between them: a handwritten heading with a serif body; heading has low vs body a marker-like constant line
+[gen-fs-bevellier-gf-halant]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Halant (serif). Feel: authoritative, traditional. Build: a faint but real thick-thin shift; terminals that point outward like a pair of tongs; x-height towering like a stubby carpenter's pencil stroke
+Difference between them: heading has a g drawn in one unchanging line weight vs body a calm variation in weight from stem to serif; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Tightly bundled hand-drawn lines mark Kalam at once. Kiwi Maru, a classic serif, then sits editorial below, a marker-like constant line with terminals stopping far from the stem.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Graceful is Bevellier, a flat stencil-cut of single-weight strokes. Halant, a classic serif, keeps a faint thick-thin shift, and that stencil-versus-ink snap is the real punch.
 
-[gen-fs-kalam-gf-orbit]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Orbit (sans-serif). Feel: professional, neutral. Build: curves that stop short instead of closing in; each character floating apart from the rest; a rope-like consistency in every stem, bowl, and tail
-Difference between them: a handwritten heading with a sans-serif body; heading has low vs body uppercase letters built from lines of one constant thickness
+[gen-fs-bevellier-gf-hanuman]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Hanuman (serif). Feel: traditional, refined. Build: a high-waisted lowercase; wide-set terminals on s
+Difference between them: heading has no visible difference between up and side strokes vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Sophisticated is Bevellier, a flat stencil-cut of single-weight strokes, glyphs packed close on every line. Hanuman, a text serif, sits high-waisted; that is the real snap.
+
+[gen-fs-bevellier-gf-hedvig-letters-serif]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Hedvig Letters Serif (serif). Feel: authoritative, classic. Build: open-ended curves with room to breathe; lowercase letters with a tall, sturdy body; medium-key contrast in the letterforms
+Difference between them: a display heading with a serif body; heading has a steady line with no pressure variation vs body a middle ground between monoline and sharply contrasted strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: A flat stencil-cut of single-weight strokes, glyphs packed close, marks Bevellier at once on the title. Hedvig Letters Serif, a classic serif, holds medium-key contrast; that is the snap.
+
+[gen-fs-bevellier-gf-kadwa]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Kadwa (serif). Feel: classic, editorial. Build: open-ended curves throughout; a larger-than-usual x-height
+Difference between them: a display heading with a serif body; heading has the steady line of a technical drafting pen vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Close sidebearings on every glyph mark Bevellier, a stencil of one weight. And Kadwa, a serif, keeps open-ended curves, and that drafting-pen versus classic snap is the punch.
+
+[gen-fs-bevellier-gf-marcellus-sc]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Marcellus SC (serif). Feel: dignified, literary. Build: gentle stroke modulation throughout; terminals pulled well back; a lowercase with the stature of cast iron capitals
+Difference between them: heading has a pencil-line consistency vs body a mellow range of stroke weights; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Marcellus SC, dignified, keeps a mellow range of stroke weights. Bevellier shouts in a pencil-line stencil; Marcellus SC does the long read, terminals pulled well back.
+
+[gen-fs-bevellier-gf-montagu-slab]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Montagu Slab (serif). Feel: traditional, refined. Build: a comfortable contrast between robust downstrokes and slender turns; a sizable x-height for screen reading; the e's open channel
+Difference between them: a display heading with a serif body; heading has a rhythm of identical bar thickness across the line vs body modest stress in the curves
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Montagu Slab, traditional, keeps a comfortable contrast and an open e. Slide Montagu Slab a notch so it rests under Bevellier's packed stencil cuts on the shout.
+
+[gen-fs-bevellier-gf-noto-serif-hentaigana]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Noto Serif Hentaigana (serif). Feel: refined, traditional. Build: open jaws on every curved stroke; subtle but visible stroke modulation; small letters that stand almost as tall as capitals
+Difference between them: heading has uninterrupted monoline strokes vs body a calm thick-thin difference; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Noto Serif Hentaigana, refined, keeps open jaws on every curve, small letters nearly cap-high. Bevellier shouts in uninterrupted monoline strokes; Noto Serif Hentaigana keeps a quiet thick-thin difference.
+
+[gen-fs-bevellier-gf-ovo]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Ovo (serif). Feel: classic, authoritative. Build: thins only slightly lighter than thicks; a tall middle band with shallow ascenders and descenders; spacious gaps at curve terminals
+Difference between them: heading has no brush-style pressure swell anywhere vs body horizontals that are lighter but never threadlike; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: A high, wide-looking lowercase with squat ascenders marks Bevellier at once. And Ovo, a serif, starts to shout if the body is made large, while that stencil heading shrinks into a gray bar.
+
+[gen-fs-bevellier-gf-piazzolla]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Piazzolla (serif). Feel: refined, authoritative. Build: lowercase nearly matching the capitals; a lowercase e opened like a pried clasp
+Difference between them: heading has a plain unmodulated outline vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: A flat unmodulated outline, glyphs packed close, marks Bevellier at once. Piazzolla, a serif, then holds the column, lowercase nearly matching the caps, while Bevellier shouts the stencil title.
+
+[gen-fs-bevellier-gf-pridi]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Pridi (serif). Feel: classic, refined. Build: generous space between curve ends and the stem; small letters standing proud and almost capital-sized
+Difference between them: heading has letters that read like outlines drawn in one width vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Proud small letters in Pridi stand almost capital-sized, with generous gaps where curves meet the stems. Under Bevellier, those serif letters keep a column moving without sharp thins.
+
+[gen-fs-bevellier-gf-scope-one]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Scope One (serif). Feel: traditional, refined. Build: counters that spill out into the surrounding space; stubby ascenders and descenders next to a big x-height
+Difference between them: a display heading with a serif body; heading has a pipe-cleaner look to the strokes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Stencil-cut one-weight strokes huddle close in Bevellier, squat, high, and graceful. And Scope One keeps a traditional serif column going, counters spilling out beside stubby extenders.
+
+[gen-fs-bevellier-gf-slabo-13px]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Slabo 13px (serif). Feel: bookish, dignified. Build: large open counters in tall a, e and s; clear openings in rounded letters
+Difference between them: a display heading with a serif body; heading has a skeleton outline given one fixed stroke thickness vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: A skeleton outline given one fixed stroke thickness marks Bevellier at once. Slabo 13px, a serif, then sits bookish below, large open counters in tall a and rounded letters.
+
+[gen-fs-bevellier-gf-suwannaphum]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Suwannaphum (serif). Feel: dignified, editorial. Build: a c as open as a bent paperclip; x-height reaching high like a squared-off woodblock letter
+Difference between them: heading has a marker-drawn plainness in every character vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Suwannaphum, dignified, leaves a c like an unfinished hoop, x-height reaching high. Suwannaphum sits measured next to Bevellier's marker-drawn plainness and packed sidebearings on the shout.
+
+[gen-fs-bevellier-inter]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Inter, contemporary, keeps counters like a hollow reed, a tube-like line, big counters in a tall lowercase. Slide Inter a notch so it rests under Bevellier.
+
+[gen-fs-bevellier-mulish]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Graceful is Bevellier, a flat stencil of single-weight strokes. Mulish, a plain sans, starts to shout if the body is made large, while that heading shrinks into a gray bar.
+
+[gen-fs-bonny-dm-sans]
+Heading: Bonny (serif). Feel: literary, refined. Build: a mid-range gap between the boldest and faintest strokes; letter curves that look like they are gaping; tight-set lines of text
+Body: DM Sans (sans-serif). Feel: approachable, friendly. Build: wide-set terminals on s
+Difference between them: a serif heading with a sans-serif body; heading has curved strokes that lighten mildly toward the ends vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Close handwritten bundles are the first trait of Kalam, inviting and cozy across the heading line. Orbit keeps a sans column moving, each character floating apart.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Gaping curves and a mild thick-thin shift mark Bonny at once. Bonny holds the literary shout, while DM Sans, a friendly sans of wide s terminals, carries the approachable column.
 
-[gen-fs-kalam-gf-science-gothic]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Science Gothic (sans-serif). Feel: approachable, professional. Build: stroke ends set far apart; the sensation of reading one letter at a time; no thick and thin parts in any letter
-Difference between them: heading has low vs body no brush-style pressure swell anywhere; a handwritten heading with a sans-serif body
+[gen-fs-bonny-gf-lexend-exa]
+Heading: Bonny (serif). Feel: literary, refined. Build: a mid-range gap between the boldest and faintest strokes; letter curves that look like they are gaping; tight-set lines of text
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: moderate vs high lowercase height; heading has rounded letters that thicken slightly at their sides vs body a signage-like plainness in every line weight
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Tightly bundled hand-drawn lines, a cozy inviting texture, mark Kalam at once on the title. Science Gothic, a plain sans, never swells; that is the snap.
+CURRENT TEXT: Gaping letter curves and tight-set lines mark Bonny, a literary serif of mid-range contrast on the title. Lexend Exa, a plain sans, stays sign-shop flat; that is the snap.
 
-[gen-fs-kalam-gf-stint-ultra-expanded]
-Heading: Kalam (handwritten). Feel: inviting, cozy. Build: lines of text that look tightly bundled; a hand-drawn feel
-Body: Stint Ultra Expanded (serif). Feel: authoritative, traditional. Build: each character floating apart from the rest; a pipe-cleaner feel in every letterform; open counters leading outward
-Difference between them: heading has low vs body a tube-like, constant-width stroke; a handwritten heading with a serif body
+[gen-fs-bonny-gf-lexend-giga]
+Heading: Bonny (serif). Feel: literary, refined. Build: a mid-range gap between the boldest and faintest strokes; letter curves that look like they are gaping; tight-set lines of text
+Body: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height
+Difference between them: moderate vs high lowercase height; heading has thins that never turn spindly vs body tails and terminals as thick as the main stems
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: A hand-drawn feel in tightly bundled lines marks Kalam at once. And Stint Ultra Expanded, a text serif, floats each character apart, and that cozy-versus-pipe-cleaner snap is the punch.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Gaping literary curves packed into tight lines announce Bonny at once. Lexend Giga walks a stretch of copy in flat, widely tracked sans, ascenders barely clearing the line.

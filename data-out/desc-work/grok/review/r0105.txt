@@ -1,199 +1,199 @@
-[gen-gf-dela-gothic-one-fs-fira-sans]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: heading has low vs body rounded-wire stroke quality; a display heading with a sans-serif body
+[gen-gf-baloo-thambi-2-satoshi]
+Heading: Baloo Thambi 2 (display). Feel: expressive, distinctive. Build: a deep midsection in the lowercase; distinct gaps in c, e and s
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: heading has low vs body a unit-width stroke throughout; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Wide channels, near-cap bodies: that look is Dela Gothic One, bold. Fira Sans, a sans, carries a toothpaste-steady line; that line against the channels is the punch.
-
-[gen-gf-dela-gothic-one-fs-merriweather-sans]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Empty channels, near-cap height: that look is Dela Gothic One. And Merriweather Sans, a plain sans, carries a sturdy tall-lowercase column with an e that opens to the right.
-
-[gen-gf-dela-gothic-one-fs-public-sans]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Trustworthy heft marks Public Sans against Dela Gothic One's wide empty channels. Public Sans, a plain sans, carries a hefty lowercase; that heft against the channels is the punch.
+CURRENT TEXT: Baloo Thambi 2 holds a deep midsection, expressive and distinctive. And Satoshi, a sans with a soaring x-height and strokes cut at one thickness, sits next to that heading.
 
-[gen-gf-dela-gothic-one-fs-ranade]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Ranade (sans-serif). Feel: professional, organic. Build: weight that shifts like stretched rubber cord, only slightly; stroke ends set far apart; a spread-out line of widely spaced type
-Difference between them: heading has low vs body medium-low contrast between stroke parts; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Wide empty channels and near-cap bodies: that look is Dela Gothic One, a commanding bold shout. If Dela Gothic One sits small, those channels flatten against Ranade.
-
-[gen-gf-dela-gothic-one-general-sans]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: a display heading with a sans-serif body; heading has low vs body crossbars matching the stems in thickness
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Commanding almost-cap-high bodies in Dela Gothic One leave wide channels of empty space. General Sans prefers a smaller size, a sans whose x-height fills the line with steady pressure.
-
-[gen-gf-dela-gothic-one-gf-epunda-slab]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Epunda Slab (serif). Feel: classic, dignified. Build: a visibly gaping c at any size; tall rounded lowercase forms
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Near-cap lowercase, wide empty channels: that is Dela Gothic One. Dela Gothic One shouts through those channels, while Epunda Slab, with a gaping c, holds the dignified ground.
-
-[gen-gf-dela-gothic-one-gf-fauna-one]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Fauna One (serif). Feel: literary, dignified. Build: a tall middle band with shallow ascenders and descenders; a generous entry into the e's eye
-Difference between them: a display heading with a serif body
+[gen-gf-balsamiq-sans-fs-recia]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Recia (serif). Feel: authoritative, sharp. Build: a light modulation visible mainly when you look closely; openings that stay generous at every weight
+Difference between them: heading has curves that don't thin at the shoulders vs body the soft thick-thin shift of a lightly pressed brush; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
 Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Fauna One, literary, keeps a generous entry into the e and shallow stems above the lowercase. Fauna One holds the ground, while Dela Gothic One shouts through wide empty channels.
+CURRENT TEXT: Recia shows a light modulation, a text serif with generous openings throughout. Recia sits sharp under Balsamiq Sans' stencil-cut channel titles through every line of copy.
 
-[gen-gf-dela-gothic-one-gf-slabo-13px]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Slabo 13px (serif). Feel: bookish, dignified. Build: large open counters in tall a, e and s; clear openings in rounded letters
+[gen-gf-balsamiq-sans-gf-antic-slab]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Antic Slab (serif). Feel: dignified, editorial. Build: round bowls whose walls never swell or taper anywhere; wide s curves, barely curled in
 Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: A stencil-cut channel of constant weight marks Balsamiq Sans as bold, unpinned display. It does those unpinchable titles, while Antic Slab, a text serif, does the running line in round bowls that never swell.
+
+[gen-gf-balsamiq-sans-gf-aref-ruqaa-ink]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Aref Ruqaa Ink (serif). Feel: classic, literary. Build: lightly modulated strokes with no harsh thin spots; open apertures throughout
+Difference between them: a display heading with a serif body; heading has bold-looking and light-looking strokes never mixing in a word vs body arches that thin slightly where they leave the stem
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Near-cap bodies and wide empty channels give Dela Gothic One its commanding, bold display look at once. Slabo 13px, a classic serif, sits under that bold heading on a column.
+CURRENT TEXT: Lightly modulated strokes with no harsh thins mark Aref Ruqaa Ink, a classic serif of open apertures throughout every line. Aref Ruqaa Ink sits literary under Balsamiq Sans through every line of copy.
 
-[gen-gf-dela-gothic-one-gf-suwannaphum]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Suwannaphum (serif). Feel: dignified, editorial. Build: a c as open as a bent paperclip; x-height reaching high like a squared-off woodblock letter
-Difference between them: a display heading with a serif body
+[gen-gf-balsamiq-sans-gf-belgrano]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Belgrano (serif). Feel: classic, traditional. Build: open-mouthed curves that stay clear
+Difference between them: heading has every stroke the same gauge vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wide empty channels and near-cap bodies mark Dela Gothic One at once. Suwannaphum, a serif of a paperclip-open c and woodblock height, carries a longer column with editorial quiet.
-
-[gen-gf-dela-gothic-one-manrope]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body; heading has low vs body stroke ends that look cut from the same ribbon
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Dela Gothic One nearly matches the capitals, wide channels of space. Manrope drops a point, a sans with a bright gap at every curved mouth and one-width strokes.
-
-[gen-gf-dela-gothic-one-montserrat]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: heading has low vs body a ruler-straight line weight; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Dela Gothic One leads with near-cap lowercase and wide channels of empty space. And Montserrat, a sans, glides like wire, while Dela Gothic One holds the shout.
-
-[gen-gf-dela-gothic-one-satoshi]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: a display heading with a sans-serif body; heading has low vs body curves that don't thin at the shoulders
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Near-cap bodies, empty channels: that look is Dela Gothic One. Dela Gothic One shouts in wide channels, while Satoshi, a plain sans, carries a soaring x-height and a wide-open e.
-
-[gen-gf-dela-gothic-one-switzer]
-Heading: Dela Gothic One (display). Feel: commanding, bold. Build: a body height that nearly matches the capitals; the eye gliding over wide channels of empty space
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: heading has low vs body the plain line of a fixed-width stencil brush; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Swiss is Switzer against Dela Gothic One's wide channels and near-cap bodies. And Switzer, a sans, carries a tubular column with a tall waist that never snags through copy.
-
-[gen-gf-delius-unicase-bitter]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
-Difference between them: a handwritten heading with a slab-serif body; heading has strokes with the steadiness of a drawn string vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Rope-ladder spacing and untapered joins mark Delius Unicase, relaxed, at once. Bitter, a slab-serif, carries a large-eyed column with a gap through each s that never snags.
-
-[gen-gf-delius-unicase-gf-anek-malayalam]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Anek Malayalam (sans-serif). Feel: clean, contemporary. Build: minimal gap between x-height and caps; lettershapes where the tips of the curve don't touch
-Difference between them: heading has no vertical emphasis, no horizontal thinning vs body low; a handwritten heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
+Call the body type 'text serif' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: No thinning at the turns marks Delius Unicase at once. Anek Malayalam, a sans of near-cap lowercase and unjoined curve tips, carries a longer column at a contemporary clip.
+CURRENT TEXT: Stencil-cut and unpinched, Balsamiq Sans looks bold on top. Belgrano, a text serif, then keeps open-mouthed curves that stay clear down a packed column of type.
 
-[gen-gf-delius-unicase-gf-anek-tamil]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Anek Tamil (sans-serif). Feel: modern, contemporary. Build: big round lowercase bowls; c and s shapes that look half unwrapped
-Difference between them: a handwritten heading with a sans-serif body; heading has a drawn-in-neon-tube consistency in every stroke vs body low
+[gen-gf-balsamiq-sans-gf-biorhyme-expanded]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: BioRhyme Expanded (serif). Feel: refined, bookish. Build: open gaps that break each word into single letters; an open e with a clear gap
+Difference between them: heading has letters built like bent tubing, same gauge throughout vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Big round lowercase bowls and half-unwrapped c and s mark Anek Tamil, modern. Anek Tamil holds the column, while Delius Unicase lands the neon-tube handwritten shout above.
-
-[gen-gf-delius-unicase-gf-anek-telugu]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Anek Telugu (sans-serif). Feel: clean, approachable. Build: a reading rhythm dominated by wide, tall bowls; rounds that stay unsealed like an unlatched hook
-Difference between them: a handwritten heading with a sans-serif body; heading has hairlines nowhere, swells nowhere vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Relaxed, Delius Unicase keeps rope-ladder spacing, a pronounced lowercase, and joins that never taper. Anek Telugu holds the ground with wide bowls and unlatched-hook rounds below.
+CURRENT TEXT: Bent-tubing letters of one gauge: Balsamiq Sans looks bold and expressive, a stencil-cut channel with no pinched curves. BioRhyme Expanded, a serif, is the standout: words broken into single letters.
 
-[gen-gf-delius-unicase-gf-arimo]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Arimo (sans-serif). Feel: neutral, professional. Build: a tall mean line; spacious terminal gaps in rounded glyphs
-Difference between them: heading has curves that never thin out at the turns vs body low; a handwritten heading with a sans-serif body
+[gen-gf-balsamiq-sans-gf-copse]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Copse (serif). Feel: literary, classic. Build: visible daylight through every curved opening
+Difference between them: heading has a rounded-rod, single-weight construction vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Unpinchable stencil letters from Balsamiq Sans look bold and expressive, a channel of constant weight around every bend. Copse, a serif, carries copy with daylight through every curve.
+
+[gen-gf-balsamiq-sans-gf-enriqueta]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Enriqueta (serif). Feel: literary, dignified. Build: chalk curves that stop well before closing
+Difference between them: heading has diagonals as thick as horizontals vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Diagonals matching the horizontals mark Balsamiq Sans as a stencil-cut, unpinchable heading of constant weight throughout the word. Enriqueta, a serif, then takes the dignified, literary running line.
+
+[gen-gf-balsamiq-sans-gf-fenix]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Fenix (serif). Feel: classic, editorial. Build: curved strokes that end before they turn inward
+Difference between them: heading has a pencil-line consistency vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Bold, unpinchable letters from Balsamiq Sans sit expressive, stencil-cut. Balsamiq Sans does those constant-weight titles, while Fenix, a classic serif, does the running line with curves that stop before turning inward.
+
+[gen-gf-balsamiq-sans-gf-gowun-batang]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Gowun Batang (serif). Feel: refined, literary. Build: terminals cut back to leave a big gap
+Difference between them: a display heading with a serif body; heading has glyphs traced with one thickness vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Constant stencil weight is the Balsamiq Sans signature here. Gowun Batang, a text serif, then leaves terminals cut back, so line after line still has air.
+
+[gen-gf-balsamiq-sans-gf-habibi]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Habibi (serif). Feel: traditional, editorial. Build: a clear channel leading into each round letter
+Difference between them: heading has no swelling or thinning, like cable bent into shapes vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Balsamiq Sans looks bold, cable-bent letters with no swell or thin. It does those unmodulated titles, while Habibi, a text serif, does the running line with a clear channel into each round.
+
+[gen-gf-balsamiq-sans-gf-lexend-peta]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Stencil-cut constant weight with no pinched curves marks Balsamiq Sans, bold and expressive on the heading. Lexend Peta, a sans, meets that moderate x-height as the punch.
+
+[gen-gf-balsamiq-sans-gf-lexend-tera]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Joins that never taper mark Delius Unicase, with rope-ladder spacing throughout. And Arimo, with spacious gaps in rounded glyphs, holds the measured ground under that handwriting.
+CURRENT TEXT: The constant weight of a stencil-cut channel marks Balsamiq Sans, with no pinched curves on the line. And Balsamiq Sans shouts in stencil channels, while Lexend Tera, a plain sans, stands letters as far apart as stepping stones.
 
-[gen-gf-delius-unicase-gf-epunda-slab]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Epunda Slab (serif). Feel: classic, dignified. Build: a visibly gaping c at any size; tall rounded lowercase forms
-Difference between them: heading has strokes that never swell or thin as you read vs body low; a handwritten heading with a serif body
+[gen-gf-balsamiq-sans-gf-montaga]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Montaga (serif). Feel: editorial, bookish. Build: pen-lifted curves that leave the loop unfinished; strokes like thread stitched along a path
+Difference between them: a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Rope-ladder spacing, no taper at the joins: that is Delius Unicase. If Delius Unicase shrinks, that handwriting fades; Epunda Slab, with a gaping c, still holds grown large.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Montaga, a text serif, looks editorial, with unfinished loops like thread along a path. Montaga then carries running copy, while Balsamiq Sans stays a stencil of one weight.
 
-[gen-gf-delius-unicase-gf-funnel-sans]
-Heading: Delius Unicase (handwritten). Feel: relaxed, inviting. Build: no tapering where strokes meet or end; a pronounced x-height; spacing like rungs on a rope ladder
-Body: Funnel Sans (sans-serif). Feel: professional, clean. Build: tiny gaps between ascender tops and the x-height line; stroke widths that stay put from stem to curve; a lowercase e opened like a pried clasp
-Difference between them: a handwritten heading with a sans-serif body
+[gen-gf-balsamiq-sans-gf-rhodium-libre]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Rhodium Libre (serif). Feel: editorial, traditional. Build: brush ends lifted away before the curve closes
+Difference between them: a display heading with a serif body; heading has wire-bent s curves that never thin at the spine vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Balsamiq Sans arrives bold and expressive, a stencil-cut channel that never pinches. And Balsamiq Sans does those wire-bent titles, while Rhodium Libre, a classic serif, holds brush ends lifted before each curve closes.
+
+[gen-gf-balsamiq-sans-gf-rokkitt]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Rokkitt (serif). Feel: bookish, traditional. Build: a c as open as a bent paperclip
+Difference between them: a display heading with a serif body; heading has strokes like drawn with a fixed pen vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Expressive stencil letters from Balsamiq Sans sit bold, a fixed-pen stroke with no pinched curves on the line. The standout is Rokkitt, a text serif whose c is a bent paperclip.
+
+[gen-gf-balsamiq-sans-gf-sanchez]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Sanchez (serif). Feel: bookish, dignified. Build: a c opened like a pair of calipers
+Difference between them: a display heading with a serif body; heading has strokes pulled like solder through a nozzle vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Solder-nozzle strokes, never pinched: Balsamiq Sans looks bold and expressive. It does those nozzle-pulled titles, while Sanchez, a classic serif, does the running line with a c opened like calipers.
+
+[gen-gf-balsamiq-sans-gf-yuji-boku]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Yuji Boku (serif). Feel: editorial, dignified. Build: each stroke holding one thickness like a drawn cable; a wide-open c like a bracelet pulled apart
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: No tight, pinched curves mark Balsamiq Sans as a stencil-cut heading of constant weight throughout each glyph. Yuji Boku, a text serif, carries copy like drawn cable, c pulled apart.
+
+[gen-gf-balsamiq-sans-instrument-sans]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Instrument Sans (sans-serif). Feel: clean, modern. Build: the c's two ends pointing apart like open pincers; a minimal cap-to-lowercase step; stroke weight that never varies
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Inviting, Delius Unicase keeps a pronounced lowercase, rope-ladder spacing, and joins that never taper. Funnel Sans holds the ground with a pried-clasp e and unchanging stroke widths.
+CURRENT TEXT: Stencil-cut channels of one weight, no pinched curves: Balsamiq Sans looks bold and expressive. Instrument Sans, a plain sans, brings the snap: pincer-open c against that stencil channel.
+
+[gen-gf-battambang-fs-fira-sans]
+Heading: Battambang (display). Feel: distinctive, expressive. Build: compressed ascender length; open jaws on every curved stroke
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: heading has low vs body strokes like twine pressed into a flat surface; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Fira Sans, clean, opens the s at both ends, no thick-thin shift, a larger-than-usual x-height. And Battambang shouts in open jaws; Fira Sans stays one weight underneath.

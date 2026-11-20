@@ -1,211 +1,199 @@
-[gen-fs-chubbo-gf-sarpanch]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Sarpanch (sans-serif). Feel: approachable, contemporary. Build: a clearly open mouth on the lowercase e; a compact gap between x-height and ascender line
-Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+[gen-flavors-gf-noto-serif-hebrew]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Hebrew (serif). Feel: authoritative, classic. Build: lowercase letters with a tall, sturdy body; subtle thick and thin modulation
+Difference between them: heading has a sense of one constant pen width throughout vs body stroke widths that shift just enough to be noticed; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Marker tip, unobstructed bends: Chubbo is casual, a display of smooth corners throughout. And Sarpanch, a sans of an open-mouthed e, carries the column while that heading shouts.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Whimsical Flavors, one pen width, diagonals matching the stems. Noto Serif Hebrew, a text serif, then holds a classic line with a subtle thick-thin shift under that unshaded display.
 
-[gen-fs-chubbo-gf-slabo-13px]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Slabo 13px (serif). Feel: bookish, dignified. Build: large open counters in tall a, e and s; clear openings in rounded letters
-Difference between them: a display heading with a serif body; moderate vs high lowercase height
+[gen-flavors-gf-noto-serif-khmer]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Khmer (serif). Feel: classic, authoritative. Build: tall lowercase with very little gap to the capitals; modest hairline thinning at the curves
+Difference between them: a display heading with a serif body; heading has round letters with walls as heavy as straight ones vs body the mild thick-thin variation of a letterpress slug
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Casual marker-tip letters from Chubbo invite a loose, rounded start. Slabo 13px, a classic serif, brings tall open counters, and the pair sits inviting up top and bookish below.
-
-[gen-fs-chubbo-gf-stack-sans-text]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Stack Sans Text (sans-serif). Feel: modern, neutral. Build: a marker-like constant line; curve endings kept well apart; big-bodied lowercase letters
-Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Marker-tip letters with an unobstructed path around each bend mark Chubbo over Stack Sans Text below. Constant-width copy against that marker heading is the lock here.
-
-[gen-fs-chubbo-gf-sulphur-point]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Sulphur Point (sans-serif). Feel: neutral, professional. Build: distinct open gaps in c, e, s, and a; a steady, marker-like line weight; bulky lowercase proportions
-Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
 Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Distinct open gaps and bulky small letters make Sulphur Point read steady. Sulphur Point, a sans-serif, walks running copy on a marker-like line under Chubbo's smooth bends.
-
-[gen-fs-chubbo-gf-tiktok-sans]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: TikTok Sans (sans-serif). Feel: modern, professional. Build: x-height that rises close to the full cap height; a spacious opening on the c
-Difference between them: moderate vs high lowercase height; heading has strokes that never swell or thin as you read vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: A smooth, unobstructed path around each bend, drawn as if with a marker tip, marks Chubbo. TikTok Sans, a sans-serif, feels modern beside those casual rounds, x-height nearly cap-high.
-
-[gen-fs-chubbo-gf-ubuntu-sans]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Ubuntu Sans (sans-serif). Feel: modern, contemporary. Build: lowercase eyes as big as washers on a line; tubular strokes like bent copper pipe; pen-lifted curves that leave the loop unfinished
-Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Ubuntu Sans comes through modern, washer-size eyes, copper-pipe strokes, loops unfinished. And Chubbo does marker-tip bends best, while Ubuntu Sans holds those unfinished loops through the column.
+CURRENT TEXT: Noto Serif Khmer looks classic, lowercase crowding the caps under Flavors. And a longer stretch stays authoritative, with modest hairline thinning at the curves throughout copy.
 
-[gen-fs-chubbo-gf-vend-sans]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Vend Sans (sans-serif). Feel: neutral, contemporary. Build: a ruler-drawn, constant-width line; curves with wide, unclosed terminals; an x-height that fills the line
-Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+[gen-flavors-gf-noto-serif-lao]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Lao (serif). Feel: bookish, authoritative. Build: a big lowercase height compared with the capitals; bowls with gentle weight shifts
+Difference between them: heading has rounded-wire stroke quality vs body curves a little heavier than joins; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Neutral is Vend Sans, a sans of ruler-drawn line and unclosed terminals. Chubbo holds a marker-tip shout, while that sans carries a column whose x-height fills the line without pinching.
+CURRENT TEXT: Noto Serif Lao looks bookish and authoritative under those whimsical Flavors. Flavors keeps a rounded-wire shout; Noto Serif Lao then holds an authoritative line with bowls that shift gently in weight.
 
-[gen-fs-chubbo-gf-yaldevi]
-Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
-Body: Yaldevi (sans-serif). Feel: neutral, clean. Build: an e whose eye opens clearly to the right; lowercase with outsized proportions
-Difference between them: heading has contrast-free strokes from stem to terminal vs body low; a display heading with a sans-serif body
+[gen-flavors-gf-noto-serif-makasar]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Makasar (serif). Feel: editorial, dignified. Build: a soft step from heavy to light strokes; x-height towering like a stubby carpenter's pencil stroke
+Difference between them: heading has an unmodulated line across every glyph vs body mild contrast, never stark; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Noto Serif Makasar looks editorial, a soft step from heavy to light under Flavors. Noto Serif Makasar walks a longer stretch with mild contrast, never stark, and a towering x-height.
+
+[gen-flavors-gf-noto-serif-oriya]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Oriya (serif). Feel: authoritative, dignified. Build: curves a little heavier than joins; minimal difference between capital height and lowercase height
+Difference between them: heading has vertical and horizontal strokes of identical weight vs body stems that outweigh hairlines just a little; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Whimsical matching diagonals punch Flavors into a towering lowercase. Noto Serif Oriya, a classic serif whose stems outweigh hairlines just a little, carries an authoritative column with almost no step to the caps.
+
+[gen-flavors-gf-noto-serif-ottoman-siyaq]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Ottoman Siyaq (serif). Feel: dignified, classic. Build: bowls that swell only slightly where they are widest; a sizable lowercase body
+Difference between them: a display heading with a serif body; heading has a sensation of tracing a single thick thread vs body a restrained thick-thin rhythm
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Flavors stays whimsical, diagonals matching the stems throughout. And Noto Serif Ottoman Siyaq, a text serif, walks a longer stretch with a restrained thick-thin and sizable lowercase.
+
+[gen-flavors-gf-noto-serif-sinhala]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Sinhala (serif). Feel: refined, bookish. Build: a tall band of letters with short stalks above; stroke weights that differ just enough to feel alive
+Difference between them: a display heading with a serif body; heading has plain constant-width lines vs body a slight tightening of the stroke at curve tops
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Noto Serif Sinhala looks bookish, a serif with a stocky band of letters and short stalks under Flavors. Constant-width diagonals meet a living, slightly tightened running line.
+
+[gen-flavors-gf-noto-serif-telugu]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Telugu (serif). Feel: traditional, refined. Build: a gentle thick to thin shift; tall lowercase letters that nearly reach the capitals
+Difference between them: a display heading with a serif body; heading has horizontals as thick as verticals vs body medium-low stress between stem and hairline
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Even-heft diagonals and stubby carpenter middles mark Flavors throughout. Noto Serif Telugu, a text serif, stays traditional through paragraphs with a gentle thick-thin and near-cap lowercase.
+
+[gen-flavors-gf-noto-serif-todhri]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Todhri (serif). Feel: classic, traditional. Build: curves whose thinnest points still carry real weight; a sizable x-height for screen reading
+Difference between them: a display heading with a serif body; heading has stroke edges that run parallel through every curve vs body a comfortable thick and thin variation for reading
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
 Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Yaldevi holds clean copy, an e opening rightward, outsized lowercase throughout. Chubbo does contrast-free marker bends best, while Yaldevi holds that rightward e through a column.
-
-[gen-fs-comico-fs-asap]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: heading has a constant-width outline you can follow with a finger vs body low; a display heading with a sans-serif body
-Reading note: comfortable in small doses
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Poured-lead lowercase, wide tracking, and constant pen pressure mark Comico as a whimsical display. Asap, a sans, then sits under Comico, easier in modest doses here.
-
-[gen-fs-comico-fs-be-vietnam-pro]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
-Difference between them: a display heading with a sans-serif body
-Reading note: good for a handful of lines
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Poured-lead lowercase, words spread wide, a couple of lines: Comico over Be Vietnam Pro. Be Vietnam Pro holds a steel-rod sans-serif line, and that spaced display plus open copy is the lock.
+CURRENT TEXT: Noto Serif Todhri looks classic, curves that never go hairline under Flavors. Noto Serif Todhri does the reading line while Flavors does the parallel-edge shout above.
 
-[gen-fs-comico-fs-epilogue]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: a display heading with a sans-serif body
-Reading note: good for a handful of lines
+[gen-flavors-gf-noto-serif-vithkuqi]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif Vithkuqi (serif). Feel: editorial, classic. Build: stems a touch heavier than the crossbars; big round lowercase bowls
+Difference between them: a display heading with a serif body; heading has curves that match the stems exactly vs body modest hairline thinning at the curves
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
+Call the body type 'text serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Whimsical Comico pours lead-like lowercase, tracking spread, a short burst only. Epilogue brings unclamped wire against that spaced display, and that is the quality that holds the sans-serif pair.
-
-[gen-fs-comico-fs-fira-sans]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a display heading with a sans-serif body
-Reading note: better for brief copy
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Commanding is Comico, poured-lead lowercase with wide tracking and constant pen pressure on every word. Comico shouts in spaced lead, while Fira Sans carries brief copy.
+CURRENT TEXT: Editorial Noto Serif Vithkuqi, a text serif, keeps stems a touch heavier than crossbars under Flavors. Matching-weight diagonals over a thinning running line is the hook.
 
-[gen-fs-comico-fs-merriweather-sans]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: heading has ink that looks poured at one width vs body low; a display heading with a sans-serif body
-Reading note: good for a handful of lines
+[gen-flavors-gf-odor-mean-chey]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Odor Mean Chey (serif). Feel: dignified, editorial. Build: a, e, and s with squeezed mouths; tall rounded lowercase forms
+Difference between them: heading has letters that look bent from a single wire vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Poured-lead lowercase, widely spaced and drawn at one width, is Comico, a commanding display that stays brief. Merriweather Sans is the clean, tall counterweight whose open e never shouts.
-
-[gen-fs-comico-fs-pilcrow-rounded]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Pilcrow Rounded (sans-serif). Feel: neutral, warm. Build: spaces between letters shrunk to a thin crack; big counters in a tall lowercase; curves that refuse to close
-Difference between them: a display heading with a sans-serif body
-Reading note: better for brief copy
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Pilcrow Rounded sits warm, letters packed tight and counters held open. Comico shouts in wide, poured-lead display while the sans-serif carries brief, unclosed copy down the column without curling shut.
-
-[gen-fs-comico-fs-public-sans]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: heading has a drawn-with-one-pen-tip look vs body low; a display heading with a sans-serif body
-Reading note: good for a handful of lines
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Wide letterspacing on poured-lead lowercase is Comico's most obvious trick. And Public Sans, a trustworthy sans-serif of hefty small letters, lets that display sit big and short without crowding.
-
-[gen-fs-comico-fs-supreme]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a display heading with a sans-serif body; heading has a texture like neatly bent pipe cleaner vs body low
-Reading note: comfortable in small doses
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Supreme sits crisp, a heavy mid-line of letters held open. Supreme then grounds Comico's whimsical, pipe-cleaner display, and a little of that commanding shout goes far.
+CURRENT TEXT: Dignified Odor Mean Chey keeps squeezed mouths under whimsical Flavors. Odor Mean Chey, a classic serif, then holds an editorial line beside that single-wire shout above.
 
-[gen-fs-comico-manrope]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body
-Reading note: made for short stretches of reading
+[gen-flavors-gf-pt-serif-caption]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: PT Serif Caption (serif). Feel: literary, editorial. Build: slightly thinner connections where curves meet stems; a clearly tall x-height you notice at a glance
+Difference between them: heading has stroke edges that run parallel through every curve vs body a gentle swelling and tapering along the curves; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Flavors stays whimsical, diagonals matching the stems throughout. PT Serif Caption, a text serif, then holds an editorial line; parallel-edge shout over a swelling running line is the hook.
+
+[gen-flavors-merriweather]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Merriweather (serif). Feel: cozy, refined. Build: a middle band so tall the line looks stocky; a soft thick-thin difference
+Difference between them: heading has a drawn-with-one-pen-tip look vs body a mid-range gap between the boldest and faintest strokes; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Stubby carpenter-pencil middles mark Flavors through every title throughout. Merriweather, a text serif, stays stocky and cozy through paragraphs with a soft thick-thin on every line.
+
+[gen-flavors-noto-serif]
+Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke
+Body: Noto Serif (serif). Feel: universal, literary. Build: a subtle thick and thin cadence across the page; a prominent x-height
+Difference between them: a display heading with a serif body; heading has the same line width in the curves and straights vs body a mild pen-like weight variation
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Noto Serif, literary, keeps a subtle thick and thin cadence across the page, a prominent x-height. Slide Noto Serif a notch so it rests under Flavors on the shout.
+
+[gen-fraunces-fs-amulya]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Amulya (sans-serif). Feel: contemporary, modern. Build: gaps in the curves that stay generous
+Difference between them: a serif heading with a sans-serif body; heading has a slight pinch where curves meet straight stems vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Manrope sits approachable, with open mouths, a small cap step, and one-width lines throughout. Comico stays the wide, poured-lead shout above copy that shouldn't run on.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Generous openings on every curve, with mild thickness shifts, mark Fraunces. Amulya, a sans of still-open curve gaps, carries copy while Fraunces holds the bookish shout.
 
-[gen-fs-comico-satoshi]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: a display heading with a sans-serif body
-Reading note: comfortable in small doses
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Satoshi keeps a soaring lowercase and a wide-open e. Comico, the wide poured-lead display, then keeps that one-width sans-serif from turning into a long column of copy.
-
-[gen-fs-comico-switzer]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: a display heading with a sans-serif body
-Reading note: better for brief copy
+[gen-fraunces-fs-epilogue]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: moderate vs high lowercase height; heading has thicks that stay fairly mild vs body a monoline construction
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Commanding poured-lead display is Comico, widely spaced and kept brief. Switzer, a tubular plain sans with open c tips, is the Swiss ground that keeps the shout from running on.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Dignified Fraunces opens every curve and keeps those thickness shifts fairly mild. Epilogue does unclamped wire plus stubby-ascender lowercase best, while Fraunces holds those bookish openings on the heading.
 
-[gen-fs-comico-work-sans]
-Heading: Comico (display). Feel: whimsical, commanding. Build: a lowercase mass like poured lead type; wide letterspacing that spreads words out; a constant pen pressure look
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a display heading with a sans-serif body
-Reading note: made for short stretches of reading
+[gen-fraunces-fs-plein]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Plein (sans-serif). Feel: reliable, clean. Build: a clear channel leading into each round letter
+Difference between them: a serif heading with a sans-serif body; heading has a moderate thickness shift you feel more than see vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: A mild thickness shift you feel more than see marks Fraunces on every curve. And Plein, a sans with a clear channel into each round, is the reliable ground under that bookish serif.
+
+[gen-fraunces-fs-supreme]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
+Difference between them: a serif heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Dignified is Fraunces, with generous curve openings and a mild thickness shift in every letter. If Fraunces sits small, Supreme, a plain sans, still holds grown large.
+
+[gen-fraunces-gf-cascadia-code]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Cascadia Code (sans-serif). Feel: modern, neutral. Build: distance between neighbors that is hard to ignore; a wire-like monoline skeleton; a smooth, unobstructed path around each bend
+Difference between them: a serif heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Dignified, bookish Fraunces, with generous openings on every curve. Cascadia Code, a sans-serif, still reads if the heading shrinks, a modern wire-like line with neighbors standing far apart.
+
+[gen-fraunces-gf-cascadia-mono]
+Heading: Fraunces (serif). Feel: dignified, bookish. Build: generous terminal openings on every curve; moderate variation in line thickness
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: moderate vs high lowercase height; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Contemporary is the Work Sans run, high-waisted with c tips left apart. Comico, a commanding poured-lead display, then wants copy that stays compact rather than rolling on and on.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Dignified openings on every Fraunces curve keep a moderate thick-thin throughout. And Cascadia Mono, a plain sans, stays pin-wide and compact through professional lines of copy.

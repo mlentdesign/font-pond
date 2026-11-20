@@ -1,199 +1,199 @@
-[gen-gf-noto-serif-georgian-montserrat]
-Heading: Noto Serif Georgian (serif). Feel: literary, dignified. Build: big counters in a tall lowercase; low-key thick-thin variation
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a serif heading with a sans-serif body; heading has a lightly pronounced swelling in each rounded letter vs body no swelling in the bowls of the letters
+[gen-gf-gabarito-gf-lexend-mega]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Light swell in the rounds: Noto Serif Georgian over Montserrat. Montserrat can drop a size, a geometric plain sans with oversized counters and a wire-glide line.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Terminals cut open so counters flow outward mark Gabarito at once, a one-nib display heading. If Gabarito sits small, Lexend Mega still holds when grown large.
 
-[gen-gf-noto-serif-grantha-fs-supreme]
-Heading: Noto Serif Grantha (serif). Feel: bookish, editorial. Build: thin parts only slightly slimmer than the stems; stubby ascenders and descenders next to a big x-height
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: heading has a line that feels steady yet faintly modulated vs body low; a serif heading with a sans-serif body
+[gen-gf-gabarito-gf-lexend-peta]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Lexend Peta (sans-serif). Feel: professional, approachable. Build: curves without any thinning; c shapes that look like a wide mouth; a big x-height with tight ascender room
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Terminals cut open so the counters flow outward: Gabarito. And Lexend Peta, approachable, carries unthinned curves and a wide-mouth c through running text without crowding still.
+
+[gen-gf-gabarito-gf-lexend-tera]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Cut-open terminals on a one-nib stripe mark Gabarito at once. Gabarito shouts with flowing counters, while Lexend Tera, a contemporary sans-serif, steps letters apart through copy.
+
+[gen-gf-gabarito-gf-lexend-zetta]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Lexend Zetta (sans-serif). Feel: approachable, contemporary. Build: strokes like cut ribbon of constant width; tall-bodied small letters; widely tracked type
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Expressive is Gabarito, a one-nib display with cut-open terminals. Gabarito holds the shout, while Lexend Zetta, a contemporary sans-serif of ribbon-width strokes, carries widely tracked copy.
+
+[gen-gf-gabarito-gf-mate]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Mate (serif). Feel: editorial, dignified. Build: round letters that look cupped, not clenched; a soft step from heavy to light strokes
+Difference between them: heading has no visible difference between up and side strokes vs body a gentle thick to thin shift; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Gabarito keeps one-nib strokes, terminals cut so counters flow out. Mate would carry a text serif column of cupped rounds without snagging down a stretch of text.
+
+[gen-gf-gabarito-gf-montserrat-alternates]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Montserrat Alternates (sans-serif). Feel: contemporary, professional. Build: a c as open as a bent paperclip; round letters whose rims match the stems; chalk-board lowercase that crowds up toward the capital line
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Distinctive is Gabarito, with terminals cut open on a one-nib stripe. Montserrat Alternates, a contemporary sans-serif of paperclip-open c shapes, sits under that heading in a column.
+
+[gen-gf-gabarito-gf-noto-serif-hk]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Noto Serif HK (serif). Feel: editorial, dignified. Build: a generous gap where each curve ends; crossbars a touch thinner than stems
+Difference between them: heading has no brush-style pressure swell anywhere vs body a middle-of-the-road contrast ratio; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Distinctive is Gabarito, one-nib letters with counters flowing outward. Noto Serif HK, classic serif copy, leaves a generous gap at each curve end under that unswelled display heading.
+
+[gen-gf-gabarito-gf-noto-serif-sc]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Noto Serif SC (serif). Feel: literary, refined. Build: rounded letters that thicken slightly at their sides; c openings you can see through
+Difference between them: heading has horizontals and verticals of identical thickness, like rod stock vs body medium stroke contrast; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Horizontals matching verticals like rod stock is Gabarito's distinctive trick. Noto Serif SC, text serif copy, thickens slightly at the sides of rounds under that one-width display heading.
+
+[gen-gf-gabarito-gf-noto-serif-tc]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Noto Serif TC (serif). Feel: refined, traditional. Build: stems only a shade heavier than their connecting arms; a sense of letters held open, not curled shut
+Difference between them: heading has a sensation of tracing a single thick thread vs body hairlines neither wispy nor heavy; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Distinctive one-nib strokes sit in Gabarito, terminals cut so counters flow, above Noto Serif TC. Noto Serif TC would carry that serif column without a snag.
+
+[gen-gf-gabarito-gf-quattrocento]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Quattrocento (serif). Feel: classic, traditional. Build: horizontal strokes slightly slimmer than vertical ones; visible daylight inside every curve
+Difference between them: heading has zero stroke contrast throughout vs body a line that feels steady yet faintly modulated; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Zero-contrast one-nib strokes, terminals cut open, mark Gabarito at once. Gabarito shouts the title, while Quattrocento holds a text serif column of faintly modulated, daylight-open curves below.
+
+[gen-gf-gabarito-gf-radley]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Radley (serif). Feel: authoritative, dignified. Build: counters that let the eye slip in and out; a comfortable contrast between robust downstrokes and slender turns
+Difference between them: heading has no swelling where curves meet stems vs body a middling spread between the heaviest and lightest parts; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Expressive one-nib strokes sit in Gabarito, terminals cut open throughout. No swelling at the joins against Radley's middling heavy-to-light spread is the real punch of display over serif.
+
+[gen-gf-gabarito-gf-roboto-serif]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Roboto Serif (serif). Feel: classic, dignified. Build: big open eyes on every e and a; mild thick and thin variation; letters placed well away from each other
+Difference between them: heading has no thick-and-thin modulation at all vs body a moderate thick-thin ratio; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Big open eyes on e and a mark Roboto Serif, a classic serif, widely tracked through paragraphs. Roboto Serif stays dignified while Gabarito shouts one-nib outward terminals through paragraphs.
+
+[gen-gf-gabarito-gf-sahitya]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Sahitya (serif). Feel: bookish, traditional. Build: thin strokes only slightly lighter than the thick ones; open, uncrowded mouths on the s and c
+Difference between them: a display heading with a serif body; heading has curves that don't thin at the shoulders vs body the restrained swell of a round brush barely pressed
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Mild thick-thin and uncrowded mouths mark Sahitya, a text serif, bookish through paragraphs of copy. And Gabarito's outward-cut terminals sit over those uncrowded mouths through paragraphs.
+
+[gen-gf-gabarito-gf-sedan]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Sedan (serif). Feel: bookish, authoritative. Build: a mellow range of stroke weights; terminals held far from the stroke body
+Difference between them: heading has no thin hairline anywhere against a thick stem vs body a small but steady difference in stroke thickness; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Sedan traces a mellow stroke range, a text serif, far-held through paragraphs of copy. Sedan blurs if Gabarito's one-nib titles shrink through paragraphs across the page.
+
+[gen-gf-gabarito-gf-sedan-sc]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Sedan SC (serif). Feel: literary, bookish. Build: broad open counters on c and s; thicks that stay fairly mild
+Difference between them: heading has a texture of plain, unshaded lines vs body a middle-of-the-road contrast ratio; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Plain unshaded one-nib strokes mark Gabarito, terminals cut so counters flow outward. And Gabarito shouts the title, while Sedan SC holds a text serif column of broad open counters.
+
+[gen-gf-gabarito-gf-shippori-mincho]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Shippori Mincho (serif). Feel: classic, literary. Build: modest contrast you notice on close look; generous openings in every curve
+Difference between them: a display heading with a serif body; heading has lines that keep their width through every turn vs body sturdy thin lines paired with slightly heavier thick ones
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
 Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Supreme reads crisp, a heavy middle strip of letters held open under Noto Serif Grantha headings. Noto Serif Grantha's stubby extenders meet that crisp plain sans.
+CURRENT TEXT: Modest contrast and generous curve openings mark Shippori Mincho, a text serif, through paragraphs across the page of copy. Shippori Mincho sits literary under Gabarito through paragraphs of copy.
 
-[gen-gf-noto-serif-grantha-manrope]
-Heading: Noto Serif Grantha (serif). Feel: bookish, editorial. Build: thin parts only slightly slimmer than the stems; stubby ascenders and descenders next to a big x-height
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a serif heading with a sans-serif body; heading has the mild variation of a dip pen used gently vs body a ruler-straight line weight
+[gen-gf-gabarito-gf-shippori-mincho-b1]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Shippori Mincho B1 (serif). Feel: refined, editorial. Build: a c like a crescent wrench opened wide; hairlines of reasonable sturdiness
+Difference between them: a display heading with a serif body; heading has no brush-style pressure swell anywhere vs body medium stroke contrast
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Thin parts only slightly slimmer than the stems mark Noto Serif Grantha. And Manrope holds a single-width pen line with bright gaps, so stubby extenders against that plain sans are the spark.
+CURRENT TEXT: Shippori Mincho B1 opens a wrench-wide c, a classic serif, editorial through paragraphs of copy. And Gabarito's outward-cut terminals versus that wrench-wide c is the locking contrast through paragraphs.
 
-[gen-gf-noto-serif-grantha-satoshi]
-Heading: Noto Serif Grantha (serif). Feel: bookish, editorial. Build: thin parts only slightly slimmer than the stems; stubby ascenders and descenders next to a big x-height
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: heading has a modest stem-to-hairline ratio vs body no calligraphic swelling anywhere along the letter outlines; a serif heading with a sans-serif body
+[gen-gf-gabarito-gf-spectral]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: Spectral (serif). Feel: bookish, classic. Build: stems a touch heavier than the crossbars; terminals that stop short of curling back in
+Difference between them: a display heading with a serif body; heading has a consistently thick-only outline vs body a gradual narrowing from stem to terminal
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Bookish is Noto Serif Grantha, stubby extenders beside a big x-height. Satoshi cuts every stroke level, so that modest stem-to-hairline against a wide-open plain sans is what stands out.
-
-[gen-gf-noto-serif-grantha-work-sans]
-Heading: Noto Serif Grantha (serif). Feel: bookish, editorial. Build: thin parts only slightly slimmer than the stems; stubby ascenders and descenders next to a big x-height
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: a serif heading with a sans-serif body; heading has slightly thinner connections where curves meet stems vs body a steady, unshaded outline
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Stubby extenders beside a big x-height mark Noto Serif Grantha over Work Sans on the sheet. Work Sans holds matching joins under those slightly thinner connections.
-
-[gen-gf-noto-serif-gujarati-manrope]
-Heading: Noto Serif Gujarati (serif). Feel: refined, authoritative. Build: a middling spread between the heaviest and lightest parts; oversized lowercase bodies
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a serif heading with a sans-serif body; heading has subtle but visible stroke modulation vs body horizontals and verticals of identical thickness, like rod stock
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Rod-stock body, modest serif swell: Noto Serif Gujarati with Manrope. Manrope's single-width pen line against that subtle modulation is what stands out in the plain sans.
-
-[gen-gf-noto-serif-gujarati-montserrat]
-Heading: Noto Serif Gujarati (serif). Feel: refined, authoritative. Build: a middling spread between the heaviest and lightest parts; oversized lowercase bodies
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a serif heading with a sans-serif body; heading has modest stress in the curves vs body stems and curves cut from one gauge of tubing
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Modest curve stress over one-gauge tubing: Noto Serif Gujarati with Montserrat. A handful of large heading words is where Noto Serif Gujarati shows off above that geometric sans-serif.
-
-[gen-gf-noto-serif-gujarati-satoshi]
-Heading: Noto Serif Gujarati (serif). Feel: refined, authoritative. Build: a middling spread between the heaviest and lightest parts; oversized lowercase bodies
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: heading has a faint swell in each curve, like pulled taffy vs body the same line width in the curves and straights; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Noto Serif Gujarati pulls a faint taffy swell through oversized lowercase. Satoshi cuts curves and straights alike, so that taffy swell against a level plain sans is the hook.
-
-[gen-gf-noto-serif-hebrew-fs-fira-sans]
-Heading: Noto Serif Hebrew (serif). Feel: literary, authoritative. Build: a calm, moderate stem-to-hairline ratio; lowercase that stands tall against the capitals
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a serif heading with a sans-serif body; heading has modest hairline thinning at the curves vs body neon-tube letters glowing with one steady line thickness
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Modest hairline thinning over neon-tube letters: Noto Serif Hebrew with Fira Sans. And Fira Sans holds wide s curves at one weight, so copy stays clean through many lines of sans-serif.
-
-[gen-gf-noto-serif-hebrew-general-sans]
-Heading: Noto Serif Hebrew (serif). Feel: literary, authoritative. Build: a calm, moderate stem-to-hairline ratio; lowercase that stands tall against the capitals
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: a serif heading with a sans-serif body; heading has strokes whose weight shifts like gently tapered glass rods vs body a ribbon of constant width forming each glyph
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Tapered-glass stems over a constant ribbon: Noto Serif Hebrew with General Sans. And Noto Serif Hebrew does that literary taper best, while General Sans holds a steady pen line through the sans.
-
-[gen-gf-noto-serif-hebrew-switzer]
-Heading: Noto Serif Hebrew (serif). Feel: literary, authoritative. Build: a calm, moderate stem-to-hairline ratio; lowercase that stands tall against the capitals
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: a serif heading with a sans-serif body; heading has a brush stroke with only slight pressure variation vs body a blunt round-tip marker feel from end to end
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Noto Serif Hebrew is literary, with tall lowercase and a moderate stem-to-hairline ratio. Switzer, a sans of tubular wire-like letters, is the punch of brush heading against blunt marker body.
-
-[gen-gf-noto-serif-hentaigana-satoshi]
-Heading: Noto Serif Hentaigana (serif). Feel: refined, literary. Build: c shapes that look like a wide mouth; x-height towering like a stubby carpenter's pencil stroke; thin strokes about half the weight of thick ones
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: a serif heading with a sans-serif body; heading has the moderate thinning of letters stamped in soft metal vs body no brush-style pressure swell anywhere
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
+Call the body type 'classic serif' if you name its class at all.
 Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Refined is Noto Serif Hentaigana, wide-mouth c shapes over a stubby-pencil lowercase. Satoshi cuts every stroke level, so that soft-metal thinning against a wide-open plain sans is the hook.
+CURRENT TEXT: Expressive one-nib outlines, thick-only: Gabarito looks distinctive on the sheet. Spectral, classic serif copy, narrows gradually from stem to terminal, and the hook is that thick-only display over uncurled endings.
 
-[gen-gf-noto-serif-kannada-fs-fira-sans]
-Heading: Noto Serif Kannada (serif). Feel: traditional, literary. Build: slightly lighter joins and terminals; an enlarged lowercase body
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a serif heading with a sans-serif body; heading has softly varied stroke thickness vs body stems and arcs in lockstep
+[gen-gf-gabarito-gf-stix-two-text]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: STIX Two Text (serif). Feel: editorial, traditional. Build: thins only slightly lighter than thicks; terminals pulled back from the curve's closing point
+Difference between them: heading has the steady line of a technical drafting pen vs body a middling thick-thin difference; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Noto Serif Kannada is literary, with an enlarged lowercase body throughout. Fira Sans, a sans of lockstep stems and wide-open s curves, is the punch of softly varied heading against one-depth body.
-
-[gen-gf-noto-serif-kannada-fs-public-sans]
-Heading: Noto Serif Kannada (serif). Feel: traditional, literary. Build: slightly lighter joins and terminals; an enlarged lowercase body
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: heading has a measured swell from hairline to stem vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Measured swell over hefty lowercase: Noto Serif Kannada with Public Sans. Public Sans likes a notch down, a trustworthy plain sans with broad counters on c.
-
-[gen-gf-noto-serif-kannada-switzer]
-Heading: Noto Serif Kannada (serif). Feel: traditional, literary. Build: slightly lighter joins and terminals; an enlarged lowercase body
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: heading has a moderate thick-thin ratio vs body no swelling in the bowls of the letters; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
+Call the body type 'classic serif' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Tubular Swiss letters meet lighter Kannada joins, Noto Serif Kannada with Switzer. And Switzer's wire forms against that moderate thick-thin ratio are what stands out in the sans-serif.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Drafting-pen display, counters cut open: Gabarito looks expressive and distinctive. STIX Two Text, classic serif copy, keeps thins only slightly lighter, and the hook is that technical-pen shout over pulled-back terminals.
 
-[gen-gf-noto-serif-kannada-work-sans]
-Heading: Noto Serif Kannada (serif). Feel: traditional, literary. Build: slightly lighter joins and terminals; an enlarged lowercase body
-Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
-Difference between them: heading has in-between stroke contrast vs body letters that look bent from a single wire; a serif heading with a sans-serif body
+[gen-gf-gabarito-ibm-plex-serif]
+Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward
+Body: IBM Plex Serif (serif). Feel: corporate, authoritative. Build: horizontal strokes slightly slimmer than vertical ones; an unclenched c
+Difference between them: a display heading with a serif body; heading has letters that look bent from a single wire vs body thick strokes only slightly heavier than thin ones
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Enlarged lowercase with lighter joins marks Noto Serif Kannada over Work Sans. Work Sans holds open c tips and matching joins, so copy stays contemporary through many lines of sans.
-
-[gen-gf-noto-serif-khmer-archivo]
-Heading: Noto Serif Khmer (serif). Feel: literary, traditional. Build: bowls with slight thinning at the sides; a thick, dark stripe of lowercase through every line
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: heading has a soft cadence of fuller stems and slimmer links vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Literary is Noto Serif Khmer, bowls thinning slightly at the sides over a dark lowercase stripe. Archivo's outward curves meet that literary serif on a plain sans line.
-
-[gen-gf-noto-serif-khmer-manrope]
-Heading: Noto Serif Khmer (serif). Feel: literary, traditional. Build: bowls with slight thinning at the sides; a thick, dark stripe of lowercase through every line
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a serif heading with a sans-serif body; heading has a soft thick-thin difference vs body round letters whose rims match the stems
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: A thick dark stripe of lowercase marks Noto Serif Khmer as literary and traditional. And Manrope, a sans of one-width rims, shouts less while that heading holds a soft thick-thin difference.
-
-[gen-gf-noto-serif-khmer-montserrat]
-Heading: Noto Serif Khmer (serif). Feel: literary, traditional. Build: bowls with slight thinning at the sides; a thick, dark stripe of lowercase through every line
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a serif heading with a sans-serif body; heading has gentle stroke weight variation vs body stroke thickness without variation
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Wire-glide geometry under a dark lowercase stripe, Noto Serif Khmer with Montserrat. Montserrat can drop a size, a geometric sans with oversized counters under that gentle weight variation.
-
-[gen-gf-noto-serif-khojki-fs-fira-sans]
-Heading: Noto Serif Khojki (serif). Feel: refined, bookish. Build: big open counters in every small letter; lightly modulated strokes with no harsh thin spots
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: heading has a hint of wedge-shaped pen pressure in each curve vs body a pen-like line of constant weight; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Big open counters in every small letter mark Noto Serif Khojki. Fira Sans holds wide s curves at one weight, a plain sans under that light wedge of pen pressure.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Corporate one-nib strokes sit in Gabarito, terminals cut so counters flow out. IBM Plex Serif would carry a text serif column of an unclenched c without snagging down a stretch of text.

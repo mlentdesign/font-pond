@@ -1,199 +1,199 @@
-[gen-gf-turret-road-gf-yuji-boku]
-Heading: Turret Road (display). Feel: bold, commanding. Build: round forms that read like open parentheses; a pen-like line of constant weight
-Body: Yuji Boku (serif). Feel: editorial, dignified. Build: each stroke holding one thickness like a drawn cable; a wide-open c like a bracelet pulled apart
-Difference between them: a display heading with a serif body
+[gen-gf-lemonada-montserrat]
+Heading: Lemonada (display). Feel: commanding, expressive. Build: tight vertical rhythm with little ascender sticking up; zero modulation in the line; spacing like wide-set teeth on a comb
+Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Commanding rounds in Turret Road sit on a pen-like line of constant weight, never shifting along a curve. Yuji Boku beside it feels like a cable next to bent wire.
+CURRENT TEXT: Comb-spaced letters and almost no ascenders: that look is Lemonada, commanding, expressive, and unmodulated throughout. Montserrat, a geometric sans of oversized counters, is the punch against that heading.
 
-[gen-gf-turret-road-nunito-sans]
-Heading: Turret Road (display). Feel: bold, commanding. Build: round forms that read like open parentheses; a pen-like line of constant weight
-Body: Nunito Sans (sans-serif). Feel: neutral, soft. Build: open-mouthed curves in the small letters
-Difference between them: heading has tubular strokes like bent copper pipe vs body low; a display heading with a sans-serif body
+[gen-gf-lemonada-satoshi]
+Heading: Lemonada (display). Feel: commanding, expressive. Build: tight vertical rhythm with little ascender sticking up; zero modulation in the line; spacing like wide-set teeth on a comb
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Tight vertical rhythm, spacing like wide-set teeth on a comb: Lemonada. Satoshi sits under that display with a soaring x-height, every stroke cut to one width on the shout.
+
+[gen-gf-lemonada-switzer]
+Heading: Lemonada (display). Feel: commanding, expressive. Build: tight vertical rhythm with little ascender sticking up; zero modulation in the line; spacing like wide-set teeth on a comb
+Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Switzer, approachable, keeps tubular wire-like letterforms and a tall waist line. And Lemonada, comb-spaced display against that Swiss body, is the snap of the two today.
+
+[gen-gf-lemonada-work-sans]
+Heading: Lemonada (display). Feel: commanding, expressive. Build: tight vertical rhythm with little ascender sticking up; zero modulation in the line; spacing like wide-set teeth on a comb
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
 Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Turret Road draws tubular strokes like bent copper pipe, bold rounds sitting like open parentheses. Nunito Sans then sits with soft open-mouthed curves, pipe against a sans-serif on the page.
-
-[gen-gf-turret-road-poppins]
-Heading: Turret Road (display). Feel: bold, commanding. Build: round forms that read like open parentheses; a pen-like line of constant weight
-Body: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body
-Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Bold Turret Road opens rounds like parentheses over Poppins on the heading. And rope-loose Poppins curves against that constant-weight display shout is what stands out on the sheet.
-
-[gen-gf-turret-road-rubik]
-Heading: Turret Road (display). Feel: bold, commanding. Build: round forms that read like open parentheses; a pen-like line of constant weight
-Body: Rubik (sans-serif). Feel: clean, soft. Build: lowercase letters that look big next to capitals; open round letters that read clearly at small sizes
-Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Parenthesis-round forms on a constant-weight pen line mark Turret Road at once. Turret Road holds the bold display, while Rubik, a plain sans, keeps big lowercase that stays clear at small sizes.
+CURRENT TEXT: Lemonada, commanding, spaces letters like wide-set teeth on a comb. Work Sans against that zero-modulation line, c tips left apart, is the snap of the two.
 
-[gen-gf-turret-road-source-serif-4]
-Heading: Turret Road (display). Feel: bold, commanding. Build: round forms that read like open parentheses; a pen-like line of constant weight
-Body: Source Serif 4 (serif). Feel: dignified, professional. Build: a slight tightening of the stroke at curve tops; a gaping c opening
-Difference between them: heading has no hairlines anywhere in the alphabet vs body modest stress in the curves; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Source Serif 4 reads dignified, a serif with modest curve stress and a gaping c. And that body carries a column under Turret Road's hairline-free parenthesis rounds without snagging.
-
-[gen-gf-ubuntu-condensed-fs-erode]
-Heading: Ubuntu Condensed (sans-serif). Feel: clean, contemporary. Build: horizontals and verticals of identical thickness, like rod stock; lowercase letters with a tall, sturdy body; letter pairs squeezed together
+[gen-gf-lexend-deca-fs-erode]
+Heading: Lexend Deca (sans-serif). Feel: contemporary, clean. Build: diagonals as heavy as the verticals; terminals cut well short of the bowl; a high-waisted lowercase
 Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: a sans-serif heading with a serif body; heading has no modulation between stems and connecting strokes vs body a lightly shaded texture running through each word
+Difference between them: a sans-serif heading with a serif body; heading has a blunt round-tip marker feel from end to end vs body moderate stem-to-hairline ratio like a lettering pen held steady
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-CURRENT TEXT: Erode opens the g and a under Ubuntu Condensed. Ubuntu Condensed does the rod-stock squeeze best, while Erode holds a lightly shaded texture through each word.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: Clean Lexend Deca matches diagonal heft to verticals, a high-waisted lowercase with terminals cut short of the bowl. Erode stays dignified through dense copy with a lettering-pen thick-thin.
 
-[gen-gf-ubuntu-condensed-fs-karma]
-Heading: Ubuntu Condensed (sans-serif). Feel: clean, contemporary. Build: horizontals and verticals of identical thickness, like rod stock; lowercase letters with a tall, sturdy body; letter pairs squeezed together
+[gen-gf-lexend-deca-fs-karma]
+Heading: Lexend Deca (sans-serif). Feel: contemporary, clean. Build: diagonals as heavy as the verticals; terminals cut well short of the bowl; a high-waisted lowercase
 Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: a sans-serif heading with a serif body; heading has no variation between thick and thin vs body a middle-of-the-road stroke contrast
+Difference between them: a sans-serif heading with a serif body; heading has every stroke ending at the same measured thickness vs body thins only slightly lighter than thicks
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Blunt marker-tip from end to end: that is Lexend Deca up top. And Lexend Deca does measured one-thickness headings; Karma, a classic serif, does thins only slightly lighter.
+
+[gen-gf-lexend-exa-fs-erode]
+Heading: Lexend Exa (sans-serif). Feel: modern, neutral. Build: a lowercase a with no thin hairline strokes; generous gaps between every glyph; lowercase bowls that fill the line like inflated shapes
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body; heading has a rounded-nib look with no swelling at stroke ends vs body thicks and thins in moderation
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Horizontals matching verticals like rod stock mark Ubuntu Condensed, with letters squeezed together. Karma, a serif, would carry a longer column of middle-road contrast under that unvarying heading.
-
-[gen-gf-ubuntu-mono-archivo]
-Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: a monospace heading with a sans-serif body; heading has a smooth drawn-wire feel across the whole sentence vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Precise Ubuntu Mono matches stems to hairlines because there are none, with open-ended curves and squat ascenders. The distinction is that drawn-wire mono against Archivo, a sans-serif.
+CURRENT TEXT: Inflated lowercase bowls and generous glyph gaps mark Lexend Exa, a rounded nib with no hairline thinning. Erode lets paragraphs keep moving with moderate thicks and thins.
 
-[gen-gf-ubuntu-mono-fs-supreme]
-Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a monospace heading with a sans-serif body; heading has a single-width stroke in every glyph vs body low
+[gen-gf-lexend-exa-fs-karma]
+Heading: Lexend Exa (sans-serif). Feel: modern, neutral. Build: a lowercase a with no thin hairline strokes; generous gaps between every glyph; lowercase bowls that fill the line like inflated shapes
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has a wire-bent look across the whole word vs body light modulation across the strokes; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: A single-width stroke in every glyph marks Ubuntu Mono, a structured mono of squat ascenders. Supreme, a sans, then holds letters open, while Ubuntu Mono holds the unvarying mono line.
+Call the body type 'text serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+CURRENT TEXT: A wire-bent look across the whole word marks Lexend Exa, bowls filling the line like inflated shapes. Karma, a text serif, makes wire-bent versus a light modulation the hook.
 
-[gen-gf-ubuntu-mono-manrope]
-Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Manrope reads with bright gaps at every curved mouth under Ubuntu Mono. Manrope then holds that one-width pen through a full column under the structured mono heading.
-
-[gen-gf-ubuntu-sans-mono-fs-merriweather-sans]
-Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
-Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
-Difference between them: heading has letters that look bent from a single wire vs body low; a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Merriweather Sans makes words look sturdy under Ubuntu Sans Mono on the heading. And Ubuntu Sans Mono does the single-wire shout best, while Merriweather Sans holds the open e.
-
-[gen-gf-ubuntu-sans-mono-fs-supreme]
-Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a monospace heading with a sans-serif body; heading has wire-bent s curves that never thin at the spine vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Crisp Ubuntu Sans Mono holds vinyl-cut line width over Supreme on the heading. Supreme then holds a heavy mid-strip of letters, held open, under that precise mono heading.
-
-[gen-gf-ubuntu-sans-mono-manrope]
-Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a monospace heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Steady pen pressure and a minimal cap step are the look of Ubuntu Sans Mono. And Ubuntu Sans Mono holds the mono grid, while Manrope, a sans, holds bright gaps at every curved mouth.
-
-[gen-gf-underdog-author]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Author (serif). Feel: refined, dignified. Build: slight swell on the bowls
-Difference between them: heading has no swelling in the bowls of the letters vs body a faint swell in each curve, like pulled taffy; a display heading with a serif body
+[gen-gf-lexend-fs-erode]
+Heading: Lexend (sans-serif). Feel: contemporary, neutral. Build: a larger-than-usual x-height; ink strokes that taper out before touching; a drawn-with-a-technical-pen steadiness
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has the plain line of a fixed-width stencil brush vs body moderate variation in line thickness; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: Author carries a refined swell on its bowls, a faint pull like taffy in each curve. And Underdog stays flat through those same bowls, swell-free display against a classic serif.
-
-[gen-gf-underdog-fs-paquito]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Paquito (serif). Feel: confident, approachable. Build: minimal gap between x-height and caps
-Difference between them: a display heading with a serif body; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Expressive horseshoe curves in Underdog never shift weight, while Paquito keeps lowercase almost as high as caps. The heading shouts in short bursts; the classic serif holds a longer run.
+CURRENT TEXT: Technical-pen steadiness and a large x-height mark Lexend, strokes stopping short before they touch. Erode keeps a whole article moving with a moderate thick-thin throughout copy.
 
-[gen-gf-underdog-fs-sentient]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Sentient (serif). Feel: sophisticated, contemporary. Build: a pinched, closed-in aperture style; crossbars a touch thinner than stems
-Difference between them: heading has no modulation in the stroke vs body gently modulated strokes with no sharp hairlines; a display heading with a serif body
+[gen-gf-lexend-fs-karma]
+Heading: Lexend (sans-serif). Feel: contemporary, neutral. Build: a larger-than-usual x-height; ink strokes that taper out before touching; a drawn-with-a-technical-pen steadiness
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has a ruler-drawn, constant-width line vs body shoulders of arches thinning slowly into slightly lighter joins; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Karma arrives classic under Lexend with quiet modulation that never snags the eye. And Lexend earns its keep large and short, while Karma, a text serif, carries the body line.
+
+[gen-gf-lexend-giga-fs-erode]
+Heading: Lexend Giga (sans-serif). Feel: neutral, modern. Build: wide-set characters with open gaps; a soaring x-height; the look of letters drawn by a fixed-width nib
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has letters sketched with a pencil that never presses harder vs body a mid-range gap between the boldest and faintest strokes; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: A horseshoe-wide c and no shift in weight along any curve give Underdog its commanding look. Sentient then pinches apertures shut through a longer, gently modulated serif stretch.
-
-[gen-gf-underdog-gf-aleo]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Aleo (serif). Feel: dignified, classic. Build: counters that let the eye slip in and out
-Difference between them: heading has the look of letters drawn by a fixed-width nib vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-CURRENT TEXT: A fixed-width nib draws Underdog, with a horseshoe c that never shifts weight along the curve. And Aleo holds the longer run, while the heading stays sharp in a short burst.
-
-[gen-gf-underdog-gf-almendra-sc]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Almendra SC (serif). Feel: authoritative, dignified. Build: mouths that stay open on c, e, and a
-Difference between them: a display heading with a serif body; heading has hairline-free, swell-free letterforms vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Underdog keeps hairline-free, swell-free letterforms and a horseshoe c that stays wide. Almendra SC then holds mouths open on c, e, and a, so the heading shouts and the text serif steadies the run.
+CURRENT TEXT: Erode, a serif, keeps a tall middle band, shallow stalks, and a broad aperture on the g. Erode then sits with a mid-range thick-thin against Lexend Giga's never-pressing pencil line.
 
-[gen-gf-underdog-gf-antic-slab]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Antic Slab (serif). Feel: dignified, editorial. Build: round bowls whose walls never swell or taper anywhere; wide s curves, barely curled in
-Difference between them: a display heading with a serif body
+[gen-gf-lexend-giga-fs-karma]
+Heading: Lexend Giga (sans-serif). Feel: neutral, modern. Build: wide-set characters with open gaps; a soaring x-height; the look of letters drawn by a fixed-width nib
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has curves as thick as the straight stems vs body a mild stress in the o and e; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+CURRENT TEXT: Wide-set letters and a soaring x-height mark Lexend Giga. Karma stays trustworthy through dense copy, with a mild stress in the rounds and terminals that stop short of each stem.
+
+[gen-gf-lexend-mega-fs-erode]
+Heading: Lexend Mega (sans-serif). Feel: approachable, clean. Build: characters apart like bolts along a long steel rail; a larger-than-usual x-height; a visible gap between the ends of every c
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body; heading has n arches as thick as the stems beside them vs body curves with a soft, understated change in thickness
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Erode arrives editorial under Lexend Mega with a broad aperture on the g and a. And Lexend Mega bolts along a rail, while Erode, a serif, carries a gentle ebb of weight.
+
+[gen-gf-lexend-mega-fs-karma]
+Heading: Lexend Mega (sans-serif). Feel: approachable, clean. Build: characters apart like bolts along a long steel rail; a larger-than-usual x-height; a visible gap between the ends of every c
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has a plain stripe of constant ink vs body a gentle swelling and tapering along the curves; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Bolts along a long steel rail: that is Lexend Mega up top. And Karma, a classic serif, sits with a gentle curve swell against that plain stripe of constant ink.
+
+[gen-gf-lexend-peta-fs-karma]
+Heading: Lexend Peta (sans-serif). Feel: clean, contemporary. Build: sparse, wide letter spacing; words that look dense and tall in the middle; open round letters that read clearly at small sizes
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has diagonals matching the stems vs body a mild thick-and-thin rhythm; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-CURRENT TEXT: Horseshoe curves with no weight shift: Underdog sits loud above Antic Slab's unswollen round bowls and wide s. The heading shouts; the classic serif holds a dignified editorial run.
+CURRENT TEXT: Sparse, wide tracking and a dense tall middle in every word: that is Lexend Peta up top. Lexend Peta does open headings; Karma, a classic serif, does a mild rhythm.
 
-[gen-gf-underdog-gf-arvo]
-Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
-Body: Arvo (serif). Feel: traditional, dignified. Build: curves that refuse to close
-Difference between them: a display heading with a serif body; heading has lines that keep their width through every turn vs body low
+[gen-gf-lexend-tera-fs-erode]
+Heading: Lexend Tera (sans-serif). Feel: modern, professional. Build: strokes like fine rope laid in letter shapes; a low contrast between capital height and body height; letters standing as far apart as stepping stones
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body; heading has no pressure swells where the eye slows down vs body a subtle gradient of weight along each curve
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence two begins with the body font's name.
-CURRENT TEXT: Lines that keep their width through every turn: that is Underdog's look. Arvo then refuses to close its curves, so let the heading sit larger than this text serif.
+CURRENT TEXT: Strokes like fine rope laid in letter shapes mark Lexend Tera, letters standing far apart. Erode, a serif, then sits with a subtle weight gradient against that unswelling heading.
+
+[gen-gf-lexend-tera-fs-karma]
+Heading: Lexend Tera (sans-serif). Feel: modern, professional. Build: strokes like fine rope laid in letter shapes; a low contrast between capital height and body height; letters standing as far apart as stepping stones
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body; heading has letter parts that carry the same visual mass vs body light modulation across the strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: A steady, classic read is Karma under Lexend Tera's rope strokes and wide gaps. Karma then holds paragraphs with only a light shift of weight throughout.
+
+[gen-gf-lexend-zetta-fs-erode]
+Heading: Lexend Zetta (sans-serif). Feel: modern, clean. Build: a ribbon of constant width forming each glyph; every letter surrounded by a generous cushion of space; a wide slot between the c's two ends
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body; heading has lines like a bent straw in letter form vs body crossbars a little slimmer than the vertical stems
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: Editorial, dignified Erode sits under Lexend Zetta's constant ribbon and wide-spaced letters. Erode still holds if the copy drops a size, with slimmer crossbars than stems.
+
+[gen-gf-lexend-zetta-fs-karma]
+Heading: Lexend Zetta (sans-serif). Feel: modern, clean. Build: a ribbon of constant width forming each glyph; every letter surrounded by a generous cushion of space; a wide slot between the c's two ends
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body; heading has diagonals as heavy as the verticals vs body a mild shimmer of weight changes across the words
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence two begins with the body font's name.
+CURRENT TEXT: A constant-width ribbon and a generous cushion of space mark Lexend Zetta. Karma keeps copy moving with a mild shimmer of weight that never snags the eye.
+
+[gen-gf-libertinus-mono-fs-merriweather-sans]
+Heading: Libertinus Mono (monospace). Feel: precise, structured. Build: tall little letters like pen-nib bowls pressed flat; gently modulated stroke weight; an s whose ends hang far from the spine
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: a monospace heading with a sans-serif body; heading has a middle-of-the-road stroke contrast vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+CURRENT TEXT: Precise Libertinus Mono holds tall little letters like pen-nib bowls pressed flat. And Merriweather Sans, a sans-serif, sits sturdy and open against that middling mono contrast.
