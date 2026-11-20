@@ -1,134 +1,134 @@
-[gen-fs-quilon-gf-suwannaphum]
-Heading: Quilon (display). Feel: editorial, commanding. Build: a calm ebb and flow of stroke thickness; large open counters in tall a, e and s
-Body: Suwannaphum (serif). Feel: dignified, editorial. Build: a c as open as a bent paperclip; x-height reaching high like a squared-off woodblock letter
-Difference between them: a display heading with a serif body; heading has quiet stroke modulation vs body low
+[gen-gf-anybody-archivo]
+Heading: Anybody (display). Feel: bold, distinctive. Build: gently flared curve ends that stay apart; lowercase packed up toward the caps
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-fs-red-hat-display-crimson-pro]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Crimson Pro (serif). Feel: refined, classic. Build: open c, e, and s shapes; close-packed letters in every line; a subtle thick and thin cadence across the page
-Difference between them: a display heading with a serif body; heading has strokes of constant width, like bent pipe vs body hairline-free thin strokes beside moderately weighty stems
+[gen-gf-baloo-bhai-2-fs-epilogue]
+Heading: Baloo Bhai 2 (display). Feel: bold, commanding. Build: wide-mouthed rounds in the lowercase; rounded letters that stretch high toward the top line
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: a display heading with a sans-serif body; heading has low vs body no pressure-swelling like a brush lettering stroke
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-baloo-bhai-2-work-sans]
+Heading: Baloo Bhai 2 (display). Feel: bold, commanding. Build: wide-mouthed rounds in the lowercase; rounded letters that stretch high toward the top line
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: a display heading with a sans-serif body; heading has low vs body joins as thick as strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-baloo-chettan-2-fs-public-sans]
+Heading: Baloo Chettan 2 (display). Feel: distinctive, expressive. Build: wide channels leading into each counter; text that looks magnified without changing the size
+Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-baloo-chettan-2-general-sans]
+Heading: Baloo Chettan 2 (display). Feel: distinctive, expressive. Build: wide channels leading into each counter; text that looks magnified without changing the size
+Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
+Difference between them: heading has low vs body a thin-free, swell-free stroke; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
 
-[gen-fs-red-hat-display-gf-caudex]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Caudex (serif). Feel: authoritative, dignified. Build: gaping mouths on the e; thin strokes only slightly lighter than the thick ones
-Difference between them: a display heading with a serif body; heading has a flat gray hum of constant line weight vs body a reading pace smoothed by mild thick-thin differences
+[gen-gf-baloo-chettan-2-montserrat]
+Heading: Baloo Chettan 2 (display). Feel: distinctive, expressive. Build: wide channels leading into each counter; text that looks magnified without changing the size
+Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
+Difference between them: a display heading with a sans-serif body; heading has low vs body the same line width in the curves and straights
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-fs-red-hat-display-gf-diphylleia]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Diphylleia (serif). Feel: classic, bookish. Build: apertures that stay open at tiny sizes; stems that outweigh hairlines just a little
-Difference between them: a display heading with a serif body; heading has curves and stems in lockstep vs body a slight pinch where curves meet straight stems
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-fs-red-hat-display-gf-fjord-one]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Fjord One (serif). Feel: refined, editorial. Build: wide-mouthed round letters; a gentle weight change where bowls curve around
-Difference between them: a display heading with a serif body; heading has a line that glides under the eye like wire vs body a calm modulation that never snags the eye
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence two begins with the body font's name.
 
-[gen-fs-red-hat-display-gf-labrada]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Labrada (serif). Feel: dignified, bookish. Build: wide openings on small letters
-Difference between them: a display heading with a serif body; heading has a steady pen pressure from first letter to last vs body low
+[gen-gf-baloo-chettan-2-satoshi]
+Heading: Baloo Chettan 2 (display). Feel: distinctive, expressive. Build: wide channels leading into each counter; text that looks magnified without changing the size
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a display heading with a sans-serif body; heading has low vs body stroke weight like a stylus held at fixed pressure
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-baloo-da-2-fs-epilogue]
+Heading: Baloo Da 2 (display). Feel: bold, commanding. Build: wide-set terminals on s; lowercase standing almost cap-tall
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: a display heading with a sans-serif body; heading has low vs body letters built from one width of stroke
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-baloo-da-2-fs-fira-sans]
+Heading: Baloo Da 2 (display). Feel: bold, commanding. Build: wide-set terminals on s; lowercase standing almost cap-tall
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: heading has low vs body a sensation of tracing a single thick thread; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-baloo-paaji-2-general-sans]
+Heading: Baloo Paaji 2 (display). Feel: commanding, bold. Build: a towering lowercase body; a sense of letters held open, not curled shut
+Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
+Difference between them: heading has low vs body strokes as plain as a stitched thread outline; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-baloo-paaji-2-montserrat]
+Heading: Baloo Paaji 2 (display). Feel: commanding, bold. Build: a towering lowercase body; a sense of letters held open, not curled shut
+Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
+Difference between them: a display heading with a sans-serif body; heading has low vs body no thin strokes vanishing in glare
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-baloo-paaji-2-switzer]
+Heading: Baloo Paaji 2 (display). Feel: commanding, bold. Build: a towering lowercase body; a sense of letters held open, not curled shut
+Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
+Difference between them: heading has low vs body stroke ends that look cut from the same ribbon; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-baloo-paaji-2-work-sans]
+Heading: Baloo Paaji 2 (display). Feel: commanding, bold. Build: a towering lowercase body; a sense of letters held open, not curled shut
+Body: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high
+Difference between them: a display heading with a sans-serif body; heading has low vs body r, n and m with arches matching their stems
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
 Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
 
-[gen-fs-red-hat-display-gf-maitree]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Maitree (serif). Feel: dignified, classic. Build: open-mouthed curves on c, e, and s; a measured swell from hairline to stem
-Difference between them: heading has a single-width stroke in every glyph vs body a mild stress in the o and e; a display heading with a serif body
+[gen-gf-baloo-tamma-2-fs-epilogue]
+Heading: Baloo Tamma 2 (display). Feel: commanding, distinctive. Build: big counters in a tall lowercase; a read that never snags on a closed-up bowl
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: heading has low vs body rounds and stems in one weight; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-fs-red-hat-display-gf-marcellus]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Marcellus (serif). Feel: refined, literary. Build: a subtle weight change like etched lines in glass; rounded letters with a clearly open side
-Difference between them: a display heading with a serif body; heading has pencil-like lines that never thicken or thin vs body contrast that stays moderate
+[gen-gf-baloo-tamma-2-fs-ranade]
+Heading: Baloo Tamma 2 (display). Feel: commanding, distinctive. Build: big counters in a tall lowercase; a read that never snags on a closed-up bowl
+Body: Ranade (sans-serif). Feel: professional, organic. Build: weight that shifts like stretched rubber cord, only slightly; stroke ends set far apart; a spread-out line of widely spaced type
+Difference between them: heading has low vs body a quiet contrast between strokes; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-
-[gen-fs-red-hat-display-gf-montaga]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Montaga (serif). Feel: editorial, bookish. Build: pen-lifted curves that leave the loop unfinished; strokes like thread stitched along a path
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-
-[gen-fs-red-hat-display-gf-noto-serif-hk]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Noto Serif HK (serif). Feel: editorial, dignified. Build: a generous gap where each curve ends; crossbars a touch thinner than stems
-Difference between them: a display heading with a serif body; heading has an o whose sides and top are equally thick vs body thin strokes only slightly lighter than the thick ones
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-
-[gen-fs-red-hat-display-gf-noto-serif-kr]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Noto Serif KR (serif). Feel: refined, classic. Build: wide s curves, barely curled in; a reading pace smoothed by mild thick-thin differences
-Difference between them: heading has a tube-like, constant-width stroke vs body a hint of wedge-shaped pen pressure in each curve; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-
-[gen-fs-red-hat-display-gf-sahitya]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Sahitya (serif). Feel: bookish, traditional. Build: thin strokes only slightly lighter than the thick ones; open, uncrowded mouths on the s and c
-Difference between them: a display heading with a serif body; heading has a steady, marker-like line weight vs body middle-ground stroke contrast
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-fs-red-hat-display-gf-sanchez]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Sanchez (serif). Feel: bookish, dignified. Build: a c opened like a pair of calipers
-Difference between them: heading has horizontals that are not thinner than verticals vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-fs-red-hat-display-gf-sedan]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Sedan (serif). Feel: bookish, authoritative. Build: a mellow range of stroke weights; terminals held far from the stroke body
-Difference between them: a display heading with a serif body; heading has flat, contrast-free letterforms vs body strokes that vary in weight, but not by much
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-fs-red-hat-display-gf-shippori-mincho]
-Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
-Body: Shippori Mincho (serif). Feel: classic, literary. Build: modest contrast you notice on close look; generous openings in every curve
-Difference between them: a display heading with a serif body; heading has a monoweight skeleton vs body modest stress in the curves
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
