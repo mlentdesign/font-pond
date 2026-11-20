@@ -1,149 +1,134 @@
-[gen-yeseva-one-satoshi]
-Heading: Yeseva One (serif). Feel: vintage, bookish. Build: fat round bowls with hairline joins to the stem
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: heading has sturdy stems with whisper-fine hairline arms vs body a single flat line weight running through every glyph; a serif heading with a sans-serif body
+[gen-dafont-alien-encounters-gf-noto-sans-old-hungarian]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Old Hungarian (sans-serif). Feel: approachable, contemporary. Build: large open counters in tall a, e and s; apertures that stay open at tiny sizes
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use a wide open e; soaring x height and; and a wide open
+Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
 
-[gen-zen-dots-inter]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase
-Difference between them: heading has low vs body strokes with no pinching at the curves; moderate vs high lowercase height
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use a plain sans then; through a longer run
-
-[gen-zen-dots-mulish]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
-Difference between them: moderate vs high lowercase height; heading has low vs body strokes that never swell or thin as you read
+[gen-dafont-alien-encounters-gf-noto-sans-old-north-arabian]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Old North Arabian (sans-serif). Feel: neutral, approachable. Build: a dense, tall lowercase band; terminals that point outward like a pair of tongs
+Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording: do not use a plain sans holds
-
-[gen-zen-dots-rubik]
-Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight
-Body: Rubik (sans-serif). Feel: clean, soft. Build: lowercase letters that look big next to capitals; open round letters that read clearly at small sizes
-Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use through a longer run
-
-[gen-zodiak-rubik]
-Heading: Zodiak (serif). Feel: authoritative, dignified. Build: dramatic swings between thick and thin
-Body: Rubik (sans-serif). Feel: clean, soft. Build: lowercase letters that look big next to capitals; open round letters that read clearly at small sizes
-Difference between them: heading has dramatic swelling strokes narrowing to near-invisible lines vs body low; a serif heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use through a longer run
 
-[gen-dafont-alien-encounters-gf-noto-sans-buhid]
+[gen-dafont-alien-encounters-gf-noto-sans-old-sogdian]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Buhid (sans-serif). Feel: professional, modern. Build: generous space between curve ends and the stem; a high-set x-height guide
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
-
-[gen-dafont-alien-encounters-gf-noto-sans-chorasmian]
-Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Chorasmian (sans-serif). Feel: contemporary, professional. Build: curves that stop short instead of closing in; a large x-height with short ascenders
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
-
-[gen-dafont-alien-encounters-gf-noto-sans-ethiopic]
-Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Ethiopic (sans-serif). Feel: modern, professional. Build: c terminals that hang far from the bowl; a tall, sturdy lowercase
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
-
-[gen-dafont-alien-encounters-gf-noto-sans-hanunoo]
-Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Hanunoo (sans-serif). Feel: neutral, contemporary. Build: lowercase filling most of the height; easy-to-read open terminals
+Body: Noto Sans Old Sogdian (sans-serif). Feel: clean, approachable. Build: a tall x-height that nearly reaches cap height; wide-mouthed letters that stay crisp when shrunk
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
 Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-dafont-alien-encounters-gf-noto-sans-hebrew]
+[gen-dafont-alien-encounters-gf-noto-sans-old-turkic]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Hebrew (sans-serif). Feel: professional, modern. Build: a dominant midsection that swallows the line's height; wide gaps between curve ends and stems
-Difference between them: a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
-
-[gen-dafont-alien-encounters-gf-noto-sans-hk]
-Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans HK (sans-serif). Feel: clean, professional. Build: large lowercase forms with tight ascender clearance; brush ends lifted away before the curve closes
+Body: Noto Sans Old Turkic (sans-serif). Feel: approachable, clean. Build: open-mouthed curves that stay clear; chunky, tall lowercase letters
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
+Open with how the body font reads. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
 
-[gen-dafont-alien-encounters-gf-noto-sans-kharoshthi]
+[gen-dafont-alien-encounters-gf-noto-sans-osage]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Kharoshthi (sans-serif). Feel: approachable, contemporary. Build: curves that never close back on themselves; a thick, dark stripe of lowercase through every line
+Body: Noto Sans Osage (sans-serif). Feel: approachable, professional. Build: lowercase bowls that fill the line like inflated shapes; sweeping curves that never close up
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-alien-encounters-gf-noto-sans-osmanya]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Osmanya (sans-serif). Feel: clean, professional. Build: s shapes with wide, easy turns; lowercase that looks oversized beside its own capitals
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-alien-encounters-gf-noto-sans-pau-cin-hau]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Pau Cin Hau (sans-serif). Feel: clean, modern. Build: open-ended curves with room to breathe; a short step from lowercase top to capital top
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-alien-encounters-gf-noto-sans-phagspa]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans PhagsPa (sans-serif). Feel: contemporary, approachable. Build: c openings you can see through; a gentle bump up from small letters to capitals
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-alien-encounters-gf-noto-sans-samaritan]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Samaritan (sans-serif). Feel: approachable, professional. Build: curves with plenty of daylight inside; a hefty lowercase body
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
 Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
 
-[gen-dafont-alien-encounters-gf-noto-sans-lao-looped]
+[gen-dafont-alien-encounters-gf-noto-sans-saurashtra]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Lao Looped (sans-serif). Feel: professional, modern. Build: words that read as solid blocks rather than skylines; bowls that are left unfinished on one side
+Body: Noto Sans Saurashtra (sans-serif). Feel: neutral, clean. Build: a capital that barely stands taller than its neighbors; counters that stay connected to the outside
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-alien-encounters-gf-noto-sans-sc]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans SC (sans-serif). Feel: neutral, modern. Build: chalk curves that stop well before closing; ascenders that barely clear the x-height
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-dafont-alien-encounters-gf-noto-sans-malayalam]
+[gen-dafont-alien-encounters-gf-noto-sans-soyombo]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Malayalam (sans-serif). Feel: professional, approachable. Build: a texture where the middle zone dominates the line; an s with generous openings between its bends
+Body: Noto Sans Soyombo (sans-serif). Feel: professional, contemporary. Build: a sizable x-height for screen reading; curved letters with wide, unclosed mouths
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
 
-[gen-dafont-alien-encounters-gf-noto-sans-mandaic]
+[gen-dafont-alien-encounters-gf-noto-sans-sundanese]
 Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
-Body: Noto Sans Mandaic (sans-serif). Feel: neutral, professional. Build: lowercase rising close to capitals; curvy letters that feel unclamped
+Body: Noto Sans Sundanese (sans-serif). Feel: clean, neutral. Build: e crossbars with open mouths; very little gap between x-height and cap height
 Difference between them: a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-alien-encounters-gf-noto-sans-syloti-nagri]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Syloti Nagri (sans-serif). Feel: clean, professional. Build: short ascenders, tall x-height; an a whose lower bowl opens to breathe
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-alien-encounters-gf-noto-sans-syriac-eastern]
+Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height
+Body: Noto Sans Syriac Eastern (sans-serif). Feel: approachable, contemporary. Build: tall lowercase against small caps; curve endings that never get near each other
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
 Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording: do not use gaps between letter pairs
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).

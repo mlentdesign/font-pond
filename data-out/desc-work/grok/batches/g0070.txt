@@ -1,150 +1,134 @@
-[gen-fs-teko-bitter]
-Heading: Teko (sans-serif). Feel: confident, bold. Build: strokes like a bent steel rod; tightly set letters with almost no gaps
-Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
-Difference between them: a sans-serif heading with a slab-serif body; heading has a single flat line weight running through every glyph vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'slab-serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-fs-zina-outfit]
-Heading: Zina (display). Feel: refined, striking. Build: a broad-nib pen's fat downstrokes and threadlike upstrokes; a gap like a hairline in cracked porcelain; spacing like wide-set teeth on a comb
-Body: Outfit (sans-serif). Feel: clean, approachable. Build: curves that finish well before they close; no swelling or thinning, like cable bent into shapes
-Difference between them: a display heading with a sans-serif body; heading has sharp jumps from blunt weight to razor-fine thread vs body every stroke drawn at one thickness
-Reading note: made for short stretches of reading
+[gen-gf-domine-fs-epilogue]
+Heading: Domine (serif). Feel: literary, authoritative. Build: tall lowercase bowls like blown glass bulbs; curves that thicken gently at the shoulders; open c, e, and s shapes
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: heading has the moderate thinning of letters stamped in soft metal vs body a pipe-cleaner look to the strokes; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-domine-manrope]
+Heading: Domine (serif). Feel: literary, authoritative. Build: tall lowercase bowls like blown glass bulbs; curves that thicken gently at the shoulders; open c, e, and s shapes
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: heading has ink traces with a soft, restrained thick-thin ratio vs body stroke edges that run parallel through every curve; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
 Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use a stretch of copy
 
-[gen-gf-abeezee-fs-erode]
-Heading: ABeeZee (sans-serif). Feel: contemporary, neutral. Build: terminals that stop short of curling back in; letters built like bent tubing, same gauge throughout; short-looking ascenders because the body is so tall
+[gen-gf-duru-sans-fs-erode]
+Heading: Duru Sans (sans-serif). Feel: modern, contemporary. Build: an unclenched c; lowercase letters swollen like rope coiled tight
 Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has stems that match the hairlines because there are none vs body thicks and thins in moderation; a sans-serif heading with a serif body
+Difference between them: heading has low vs body light but visible stroke variation; a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-gf-abyssinica-sil-fs-fira-sans]
-Heading: Abyssinica SIL (serif). Feel: refined, dignified. Build: short ascenders above big bowls; a low-to-medium contrast axis
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a serif heading with a sans-serif body; heading has moderately modulated strokes vs body strokes like thin plastic tubing bent in a loop
+[gen-gf-fanwood-text-manrope]
+Heading: Fanwood Text (serif). Feel: editorial, classic. Build: short-looking ascenders because the body is so tall; a modest, readable difference in weight across every curve; wide entrances into the letter
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: a serif heading with a sans-serif body; heading has thins only slightly lighter than thicks vs body no thick-thin swing
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-gf-abyssinica-sil-fs-public-sans]
-Heading: Abyssinica SIL (serif). Feel: refined, dignified. Build: short ascenders above big bowls; a low-to-medium contrast axis
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a serif heading with a sans-serif body; heading has a slight tug of heavier verticals against lighter horizontals vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-gf-abyssinica-sil-switzer]
-Heading: Abyssinica SIL (serif). Feel: refined, dignified. Build: short ascenders above big bowls; a low-to-medium contrast axis
+[gen-gf-fanwood-text-switzer]
+Heading: Fanwood Text (serif). Feel: editorial, classic. Build: short-looking ascenders because the body is so tall; a modest, readable difference in weight across every curve; wide entrances into the letter
 Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: heading has diagonals slightly lighter than the verticals vs body letters that read like outlines drawn in one width; a serif heading with a sans-serif body
+Difference between them: heading has gentle swelling on curves vs body thickness that stays put around curves; a serif heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-gf-aldrich-fs-erode]
-Heading: Aldrich (sans-serif). Feel: approachable, contemporary. Build: no hairline-to-stem shift; ascenders that barely clear the x-height; a lowercase s with open, flaring ends
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has every stroke drawn at one thickness vs body a calm thick-thin difference; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-gf-anek-bangla-fs-erode]
-Heading: Anek Bangla (sans-serif). Feel: modern, clean. Build: each lowercase a with its mouth left ajar; a clear, large eye on every e
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body stroke weights that differ just enough to feel alive; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use a text serif with
-
-[gen-gf-anek-odia-fs-karma]
-Heading: Anek Odia (sans-serif). Feel: contemporary, modern. Build: a very large lowercase eye; the sense of every bowl being left open
+[gen-gf-gafata-fs-karma]
+Heading: Gafata (sans-serif). Feel: neutral, professional. Build: a chunky, tall midzone; wide gaps in the e
 Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body lines drawn with a barely tilted calligraphy nib; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-gf-anek-tamil-fs-karma]
-Heading: Anek Tamil (sans-serif). Feel: modern, contemporary. Build: letters where the white space leaks in freely; a larger-than-usual x-height
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body a measured thick-thin ratio; a sans-serif heading with a serif body
+Difference between them: a sans-serif heading with a serif body; heading has low vs body a modest contrast like lightly engraved brass lettering
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use a classic serif with; open it differently
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-gf-anek-telugu-fs-karma]
-Heading: Anek Telugu (sans-serif). Feel: modern, clean. Build: shapes that never clog at low resolution; a big lowercase height compared with the capitals
+[gen-gf-gasoek-one-fs-karma]
+Heading: Gasoek One (sans-serif). Feel: approachable, clean. Build: tightly curled c and s shapes; spacing so loose that words seem to drift; a gentle bump up from small letters to capitals
 Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: a sans-serif heading with a serif body; heading has low vs body a reading pace smoothed by mild thick-thin differences
+Difference between them: a sans-serif heading with a serif body; heading has low vs body weight changes that are present but never dramatic
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use a text serif with; open it differently
-
-[gen-gf-anuphan-fs-erode]
-Heading: Anuphan (sans-serif). Feel: neutral, professional. Build: capital letters barely standing out from the lowercase; wide-mouthed round letters
-Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
-Difference between them: heading has low vs body the thinnest strokes still sturdy, the thickest still restrained; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
-Open with the body font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-gf-atkinson-hyperlegible-next-fs-karma]
-Heading: Atkinson Hyperlegible Next (sans-serif). Feel: professional, modern. Build: wide-set curve ends in every round form; x-height close to the cap height
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has low vs body quiet stroke modulation; a sans-serif heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
 Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
 Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-gf-biryani-fs-karma]
-Heading: Biryani (sans-serif). Feel: professional, contemporary. Build: an unclogged feel in every small counter; lowercase nearly matching the capitals; tubular, wire-like letterforms
-Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
-Difference between them: heading has no thick-thin shift, like a steel cable outline vs body gently modulated strokes with no sharp hairlines; a sans-serif heading with a serif body
+[gen-gf-genos-fs-erode]
+Heading: Genos (sans-serif). Feel: professional, neutral. Build: open apertures that aid legibility; a dense, close-knit rhythm; tiny gap between lowercase and caps
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'classic serif' if you name its class at all.
 Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-gf-bree-serif-fs-be-vietnam-pro]
-Heading: Bree Serif (serif). Feel: authoritative, bookish. Build: a dense band of tall lowercase across the line
-Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
-Difference between them: a serif heading with a sans-serif body; heading has low vs body a ring of an o with a constant wall
+[gen-gf-genos-fs-karma]
+Heading: Genos (sans-serif). Feel: professional, neutral. Build: open apertures that aid legibility; a dense, close-knit rhythm; tiny gap between lowercase and caps
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-geo-fs-karma]
+Heading: Geo (sans-serif). Feel: approachable, neutral. Build: no tapering where strokes meet or end; bunched-up letters with tiny gaps; a lofty x-height
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body; heading has a rope-thin outline with no thick or thin parts vs body a measured weight difference like thread against yarn
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-geom-fs-erode]
+Heading: Geom (sans-serif). Feel: approachable, neutral. Build: a towering lowercase body
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: heading has low vs body a moderate thick-thin ratio; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
+
+[gen-gf-geom-fs-karma]
+Heading: Geom (sans-serif). Feel: approachable, neutral. Build: a towering lowercase body
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has low vs body lightly modulated strokes with no harsh thin spots; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-glegoo-fs-be-vietnam-pro]
+Heading: Glegoo (serif). Feel: editorial, refined. Build: lowercase glyphs standing tall like cut acrylic stencil pieces; wide gaps between curve ends and stems
+Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
+Difference between them: a serif heading with a sans-serif body; heading has low vs body each stroke holding one thickness like a drawn cable
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-golos-text-fs-erode]
+Heading: Golos Text (sans-serif). Feel: clean, approachable. Build: bowls as heavy as stems; wide open c terminals; generous lowercase height
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a sans-serif heading with a serif body; heading has a plain, unshaded line that never swells vs body a modest weight shift within each stroke
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-golos-text-fs-karma]
+Heading: Golos Text (sans-serif). Feel: clean, approachable. Build: bowls as heavy as stems; wide open c terminals; generous lowercase height
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: heading has diagonals that carry the same heft as stems vs body the mild variation of a dip pen used gently; a sans-serif heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.

@@ -1,149 +1,134 @@
-[gen-silkscreen-gf-aleo]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Aleo (serif). Feel: dignified, classic. Build: counters that let the eye slip in and out
-Difference between them: a display heading with a serif body; heading has a consistently thick-only outline vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-silkscreen-gf-antic-slab]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Antic Slab (serif). Feel: dignified, editorial. Build: round bowls whose walls never swell or taper anywhere; wide s curves, barely curled in
-Difference between them: a display heading with a serif body
+[gen-tourney-gf-bree-serif]
+Heading: Tourney (display). Feel: bold, athletic. Build: every stroke cut to one width; words stretched by wide tracking; bulky, oversized small letters
+Body: Bree Serif (serif). Feel: literary, refined. Build: lowercase with outsized proportions
+Difference between them: heading has letters built like bent tubing, same gauge throughout vs body low; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use then sits under that
+Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
 
-[gen-silkscreen-gf-biorhyme]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: BioRhyme (serif). Feel: bookish, refined. Build: curves whose ends stop like brush strokes lifted early; widely spaced capitals
-Difference between them: heading has a ballpoint's plain, pressure-free line weight vs body low; a display heading with a serif body
+[gen-unbounded-bitter]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
+Difference between them: a display heading with a slab-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use a longer stretch of
-
-[gen-silkscreen-gf-biorhyme-expanded]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: BioRhyme Expanded (serif). Feel: refined, bookish. Build: open gaps that break each word into single letters; an open e with a clear gap
-Difference between them: heading has strokes like cut ribbon of constant width vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'serif' if you name its class at all.
+Call the body type 'slab-serif' if you name its class at all.
 Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-FIX THIS ONE: rewrite it in fresh wording: do not use and a longer stretch; a longer stretch of
 
-[gen-silkscreen-gf-biz-udmincho]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: BIZ UDMincho (serif). Feel: bookish, traditional. Build: shallow terminal curl, wide gap
-Difference between them: a display heading with a serif body; heading has rounded-wire stroke quality vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording: do not use then sits under that
-
-[gen-silkscreen-gf-enriqueta]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Enriqueta (serif). Feel: literary, dignified. Build: chalk curves that stop well before closing
-Difference between them: heading has a round bowl whose outline never swells or thins vs body low; a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the body font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-silkscreen-gf-fenix]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Fenix (serif). Feel: classic, editorial. Build: curved strokes that end before they turn inward
-Difference between them: a display heading with a serif body; heading has r, n and m with arches matching their stems vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'text serif' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-silkscreen-gf-gentium-plus]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Gentium Plus (serif). Feel: classic, refined. Build: the wide mouth of a pitcher in each c
-Difference between them: heading has every curve as thick as a straight stem vs body low; a display heading with a serif body
+[gen-unbounded-fs-neco]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut
+Difference between them: a display heading with a serif body; heading has low vs body a restrained swell in curved strokes
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-unbounded-gf-noto-naskh-arabic]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Naskh Arabic (serif). Feel: refined, classic. Build: a modest contrast like lightly engraved brass lettering; a very tall x-height
+Difference between them: a display heading with a serif body; heading has low vs body the soft thick-thin shift of a lightly pressed brush
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-silkscreen-gf-gowun-batang]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Gowun Batang (serif). Feel: refined, literary. Build: terminals cut back to leave a big gap
-Difference between them: a display heading with a serif body; heading has a constant-width trace like a laser-etched line vs body low
+[gen-unbounded-gf-noto-nastaliq-urdu]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Nastaliq Urdu (serif). Feel: editorial, dignified. Build: tight vertical rhythm with little ascender sticking up; a mild stress in the o and e
+Difference between them: a display heading with a serif body; heading has low vs body thicks that stay fairly mild
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
-Open with how the body font reads. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording: do not use can sit a notch; open it differently
-
-[gen-silkscreen-gf-inika]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Inika (serif). Feel: classic, traditional. Build: a gap you can see through in each s
-Difference between them: a display heading with a serif body; heading has glyphs that look cut from strips of equal width vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-silkscreen-gf-kay-pho-du]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Kay Pho Du (serif). Feel: traditional, classic. Build: counters that breathe like a hollow reed cut open; the single-width trail of a rolling-ball pen
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording: do not use walks a longer stretch; a longer stretch with
-
-[gen-silkscreen-gf-montaga]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Montaga (serif). Feel: editorial, bookish. Build: pen-lifted curves that leave the loop unfinished; strokes like thread stitched along a path
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
-Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
-
-[gen-silkscreen-gf-yuji-boku]
-Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
-Body: Yuji Boku (serif). Feel: editorial, dignified. Build: each stroke holding one thickness like a drawn cable; a wide-open c like a bracelet pulled apart
-Difference between them: a display heading with a serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'classic serif' if you name its class at all.
 Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
+Rhythm: Sentence two begins with the body font's name.
 
-[gen-special-elite-fs-rowan]
-Heading: Special Elite (display). Feel: alternative, distressed. Build: an x-height that fills the line; a wide mouth in the lowercase a
-Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
-Difference between them: a display heading with a serif body; heading has low vs body weight that shifts like stretched rubber cord, only slightly
+[gen-unbounded-gf-noto-rashi-hebrew]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Rashi Hebrew (serif). Feel: classic, bookish. Build: a modest contrast like lightly engraved brass lettering; short ascender stems on tall lowercase bodies
+Difference between them: heading has low vs body a calm, moderate stem-to-hairline ratio; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-unbounded-gf-noto-serif-balinese]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Balinese (serif). Feel: editorial, traditional. Build: a comfortable midpoint between flat strokes and dramatic ones; lowercase with great vertical presence
+Difference between them: heading has low vs body terminals and joins that ease only slightly in weight; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-unbounded-gf-noto-serif-bengali]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Bengali (serif). Feel: editorial, refined. Build: slightly thinner hairlines; a thick band of letters with trimmed-looking ascenders
+Difference between them: a display heading with a serif body; heading has low vs body a moderate thickness shift you feel more than see
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-unbounded-gf-noto-serif-khojki]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Khojki (serif). Feel: refined, literary. Build: short ascenders above big bowls; low-key thick-thin variation
+Difference between them: a display heading with a serif body; heading has low vs body a gradual weight change instead of an abrupt snap
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-unbounded-gf-noto-serif-lao]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Lao (serif). Feel: bookish, authoritative. Build: a big lowercase height compared with the capitals; bowls with gentle weight shifts
+Difference between them: heading has low vs body a gentle ebb and flow of stroke weight; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-unbounded-gf-noto-serif-malayalam]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Malayalam (serif). Feel: bookish, refined. Build: big open counters in every small letter; bowls that thin gracefully but not sharply
+Difference between them: a display heading with a serif body; heading has low vs body the moderate thinning of letters stamped in soft metal
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-unbounded-gf-noto-serif-sinhala]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Sinhala (serif). Feel: refined, bookish. Build: a tall band of letters with short stalks above; stroke weights that differ just enough to feel alive
+Difference between them: a display heading with a serif body; heading has low vs body modest contrast you notice on close look
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-unbounded-gf-noto-serif-tibetan]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Tibetan (serif). Feel: authoritative, literary. Build: a moderate thickness shift you feel more than see; x-height that rises close to the full cap height
+Difference between them: heading has low vs body a measured swell from hairline to stem; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-unbounded-gf-noto-serif-toto]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Toto (serif). Feel: dignified, literary. Build: a hulking lowercase like thick chalk pressed hard; subtle thick and thin modulation
+Difference between them: heading has low vs body a light touch of stroke modulation; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
 Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-FIX THIS ONE: rewrite it in fresh wording; open it differently
 
-[gen-syne-fs-neco]
-Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
-Body: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut
-Difference between them: a display heading with a serif body; heading has no thick-and-thin contrast to slow the eye vs body modest stress in the curves
+[gen-unbounded-gf-noto-serif-vithkuqi]
+Heading: Unbounded (display). Feel: friendly, contemporary. Build: a c with a broad, welcoming opening; lettering that spreads out; oversized lowercase bodies
+Body: Noto Serif Vithkuqi (serif). Feel: editorial, classic. Build: stems a touch heavier than the crossbars; big round lowercase bowls
+Difference between them: heading has low vs body hairlines of reasonable sturdiness; a display heading with a serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'text serif' if you name its class at all.
 Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-FIX THIS ONE: rewrite it in fresh wording; open it differently
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
