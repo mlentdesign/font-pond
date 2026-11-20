@@ -1,134 +1,134 @@
-[gen-gf-sirin-stencil-manrope]
-Heading: Sirin Stencil (display). Feel: commanding, bold. Build: lowercase counters as big as drilled glass beads; stroke thickness without variation
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body
+[gen-fs-red-hat-display-gf-mozilla-text]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Mozilla Text (sans-serif). Feel: neutral, professional. Build: bold-looking lowercase because the bodies are so tall; terminals that flare outward
+Difference between them: heading has letterforms that look like bent tubing vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-fs-red-hat-display-gf-nata-sans]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Nata Sans (sans-serif). Feel: contemporary, clean. Build: a large central band in the text line; curved letters with wide, unclosed mouths; a drawn-with-a-technical-pen steadiness
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-fs-red-hat-display-gf-nobile]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Nobile (sans-serif). Feel: professional, contemporary. Build: minimal gap between x-height and caps; open letter mouths like a chalk arc left unjoined
+Difference between them: heading has a rope-like consistency in every stem, bowl, and tail vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-fs-red-hat-display-gf-nokora]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Nokora (sans-serif). Feel: clean, approachable. Build: a wide-open s that never tightens; a thick, dark stripe of lowercase through every line
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-fs-red-hat-display-gf-noto-sans]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans (sans-serif). Feel: neutral, contemporary. Build: lowercase bodies taking up most of the letter height; a wide-open letter c
+Difference between them: heading has a lack of stress in every curve vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-fs-red-hat-display-gf-noto-sans-adlam-unjoined]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Adlam Unjoined (sans-serif). Feel: professional, modern. Build: generous space between curve ends and the stem; little height difference between cases
+Difference between them: heading has a bit like laser-cut sheet with one stroke width vs body low; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
 Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
 
-[gen-gf-sirin-stencil-montserrat]
-Heading: Sirin Stencil (display). Feel: commanding, bold. Build: lowercase counters as big as drilled glass beads; stroke thickness without variation
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: a display heading with a sans-serif body
+[gen-fs-red-hat-display-gf-noto-sans-armenian]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Armenian (sans-serif). Feel: professional, approachable. Build: lowercase c, s and z standing tall and full; a wide, inviting opening on round letters
+Difference between them: a display heading with a sans-serif body; heading has a flat, unswelling line along every curve vs body low
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
 Rhythm: Sentence one short (under 14 words), sentence two longer.
 
-[gen-gf-sirin-stencil-satoshi]
-Heading: Sirin Stencil (display). Feel: commanding, bold. Build: lowercase counters as big as drilled glass beads; stroke thickness without variation
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: a display heading with a sans-serif body
+[gen-fs-red-hat-display-gf-noto-sans-carian]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Carian (sans-serif). Feel: professional, clean. Build: terminals that stay apart like open scissor blades; tiny gaps between ascender tops and the x-height line
+Difference between them: heading has a sensation of tracing a single thick thread vs body low; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence two begins with the body font's name.
 
-[gen-gf-slackey-archivo]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
-Difference between them: a display heading with a sans-serif body; heading has a gentle swelling and tapering along the curves vs body low
+[gen-fs-red-hat-display-gf-noto-sans-cherokee]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Cherokee (sans-serif). Feel: approachable, professional. Build: a tall band of letters with short stalks above; an e with a wide gap at its terminal
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-
-[gen-gf-slackey-fs-asap]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
-Difference between them: heading has strokes that taper like a candle flame, only slightly vs body low; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
+Call the body type 'plain sans' if you name its class at all.
 Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Sentence two begins with the body font's name.
 
-[gen-gf-slackey-fs-be-vietnam-pro]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
-Difference between them: a display heading with a sans-serif body; heading has stems just a touch thicker than the connecting strokes vs body a stroke contrast of essentially zero
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-gf-slackey-fs-epilogue]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
-Difference between them: heading has a mellow thick-thin difference vs body ink that looks poured at one width; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
-Rhythm: Sentence two begins with the body font's name.
-
-[gen-gf-slackey-fs-fira-sans]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
-Difference between them: a display heading with a sans-serif body; heading has bowls with slight thinning at the sides vs body sign-shop vinyl cut to a single line width
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
-
-[gen-gf-slackey-fs-public-sans]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
-Difference between them: a display heading with a sans-serif body; heading has weight changes that are present but never dramatic vs body low
+[gen-fs-red-hat-display-gf-noto-sans-chorasmian]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Chorasmian (sans-serif). Feel: contemporary, professional. Build: curves that stop short instead of closing in; a large x-height with short ascenders
+Difference between them: moderate vs high lowercase height; heading has thickness that stays put around curves vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans-serif' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-gf-slackey-fs-supreme]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
-Difference between them: a display heading with a sans-serif body; heading has a sensible thick-thin difference vs body low
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Open with the body font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
 Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
 
-[gen-gf-slackey-general-sans]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: General Sans (sans-serif). Feel: clean, professional. Build: a steady pen pressure from first letter to last; an x-height that fills the line; a smooth, unobstructed path around each bend
-Difference between them: heading has medium contrast in the strokes vs body a pen line that holds one width throughout; a display heading with a sans-serif body
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'plain sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
-Rhythm: Sentence one short (under 14 words), sentence two longer.
-
-[gen-gf-slackey-manrope]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
-Difference between them: a display heading with a sans-serif body; heading has a modest dip in the thin strokes vs body zero stroke contrast throughout
-Mention of a kind of work: none. Name no project or use.
-Call the body type 'sans-serif' if you name its class at all.
-Open with a mood word (one of the traits). Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
-
-[gen-gf-slackey-montserrat]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Montserrat (sans-serif). Feel: geometric, approachable. Build: lots of white space leading into each curve; oversized e and a counters; a line that glides under the eye like wire
-Difference between them: heading has a modest, readable difference in weight across every curve vs body thin-looking letters with no thinner parts; a display heading with a sans-serif body
+[gen-fs-red-hat-display-gf-noto-sans-coptic]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Coptic (sans-serif). Feel: clean, contemporary. Build: a texture where the middle zone dominates the line; open, uncrowded mouths on the s and c
+Difference between them: a display heading with a sans-serif body; heading has a monoline stroke from start to finish vs body low
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the single most distinctive trait of the heading font. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-fs-red-hat-display-gf-noto-sans-duployan]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Duployan (sans-serif). Feel: contemporary, clean. Build: a wide mouth in the lowercase a; oversized e and a counters
+Difference between them: heading has one fixed nib width vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-fs-oswald-gf-noto-sans-sundanese]
+Heading: Oswald (display). Feel: confident, strong. Build: tightly knit rows of text
+Body: Noto Sans Sundanese (sans-serif). Feel: clean, neutral. Build: e crossbars with open mouths; very little gap between x-height and cap height
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
 Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
 
-[gen-gf-slackey-satoshi]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
-Difference between them: heading has middle-ground stroke contrast vs body a single flat line weight running through every glyph; a display heading with a sans-serif body
+[gen-fs-chubbo-gf-noto-sans-sunuwar]
+Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
+Body: Noto Sans Sunuwar (sans-serif). Feel: clean, approachable. Build: curves that leave daylight like a rope's open bight; short ascender stems on tall lowercase bodies
+Difference between them: heading has constant-width arms and legs vs body low; a display heading with a sans-serif body
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'plain sans' if you name its class at all.
-Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence two begins with the body font's name.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
 
-[gen-gf-slackey-switzer]
-Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights
-Body: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line
-Difference between them: heading has a soft contrast that never looks flat or stark vs body curves that never thin out at the turns; a display heading with a sans-serif body
+[gen-fs-red-hat-display-gf-noto-sans-georgian]
+Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve
+Body: Noto Sans Georgian (sans-serif). Feel: modern, clean. Build: open aperture curves throughout the alphabet; short ascender stems on tall lowercase bodies
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
 Mention of a kind of work: none. Name no project or use.
 Call the body type 'sans' if you name its class at all.
-Open with the heading font's name. Second sentence: the reading feel, how a longer passage would go.
-Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+Open with the heading font's name. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
