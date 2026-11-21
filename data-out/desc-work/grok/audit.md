@@ -1,20 +1,20 @@
-# Grok audit 2026-11-21 04:06
-accepted: 4931 | still to write: 636 | failing the meaning guard: 0 | with 2+ material words: 22
-avg words: 28.7 | most common sentence shape: 3 uses | most common opener: ('Red Hat Display', 23)
+# Grok audit 2026-11-21 04:38
+accepted: 5231 | still to write: 336 | failing the meaning guard: 0 | with 2+ material words: 24
+avg words: 28.8 | most common sentence shape: 3 uses | most common opener: ('Red Hat Display', 23)
 
 ## 15 random descriptions
-- Karma does tight cap-to-x gaps under Noto Sans Tamil's open-mouthed curves here still now. Karma then holds that tight gap, and that towering-versus-tight split is the quality.
-- Almendra SC keeps mouths open on c, e, and a through the dignified line of the page. Spaced spaghetti letters over those open mouths sit with Silkscreen.
-- Mulish holds apertures like the open end of a horseshoe magnet. Over the Rainbow has casual handwritten letters and thin steel rod bent into every letter.
-- Approachable, Noto Sans Gujarati packs high lowercase against small caps with hanging c ends here still. And Karma then packs a quiet bowl stress under those hanging c ends.
-- Prime hangs bulky lowercase like clothespins on a long line. Asap, a sans-serif, opens every c as an arc, so closed heading letters sit over an open body.
-- Space around every letter on a spaghetti-thin line defines Silkscreen across the lo-fi display type below. BioRhyme then carries a bookish column with early-lifted curve ends underneath that display.
-- Viaoda Libre has spacing as tight as a wound spring. Iosevka Charon holds fixed-width code-style letters and a plain stripe of constant ink and a gap you can see through in each s.
-- Slotted openings on packed letters mark Ultra against Switzer here still below. Switzer then keeps c mouths that stay apart on tubular strokes below here still too.
-- Noto Sans Buhid has short ascenders above big bowls and glass-clear gaps at the terminals. Karma sits below with a mild weight shift, easy through a longer column of reading.
-- Erode swings shallow stems with a modest weight swing under Hammersmith One here still now. Erode then does that shallow-stem reading under Hammersmith One's even-thickness enlarged lowercase.
-- Sweeping unclosed curves on large-looking lowercase mark Noto Sans Thai here still too. And Erode then keeps bowls of the g wide through running copy underneath.
-- Distinctive neon-tubing letters from Bellota sit commanding, every stroke one stylus width, s ends hanging far from the spine. The standout is Labrada, a text serif of wide openings on the small letters.
-- Space around every letter defines Silkscreen on the heading line. Arvo keeps curves that refuse to close, so a traditional floor sits under that lo-fi spaced heading shout.
-- Rowan draws generous curve openings with a modest thick-thin. Tilt Neon then shouts in a splayed c on a tube-wide line, so one-width display versus a swelling classic serif is the quality.
-- High-set midline on a dignified serif marks Bespoke Slab. And Lexend Mega does the open reading with a one-nib line, so a bookish slab shouts while the sans stays flat.
+- Archivo peels its curves outward under Noto Serif Tibetan here still too clearly now. And those peeled curves against stubby extenders are what you notice first on the pair.
+- Amita shouts rounded open handwritten letters on the heading below. And Switzer, a sans-serif, holds c ends apart on tubular strokes, so hand-drawn heading meets open Swiss spacing.
+- Clean, Gidole spreads a ring-open c on single-weight strokes with almost-capital lowercase. Erode then does shallow stems with a modest weight swing, while Gidole holds that ring-open shout.
+- Literata marks unclosed mouths on a light weight shift below here. Mingzat then does a c like a wide-open ring, while Literata shouts those unclosed mouths below.
+- Cactus Classical Serif reads a wide e with gentle weight shifts through copy below. Cactus Classical Serif then does that text-serif reading under Comic Relief, whose open-sided bowls never change width.
+- Trench Slab reads dignified, with barely a gap between lowercase and caps. And Tourney's plotter-pen line, wide tracking, bulky small letters, sits loud next to that classic serif.
+- Karma does almost-capital lowercase here still down below. And Karma then keeps that close-to-cap reading, while Port Lligat Sans does the broad-opening shout over cramped gaps.
+- Holding daylight in every marker-width curve, Red Hat Display stays one-weight. Trispace, a sans, sets letters wide with curves that open outward, so the heading shouts compact and the body reads sparse.
+- Bold, MedievalSharp lays a tall body with short stems and wide mouths above. Montserrat, a plain sans, glides into each curve with oversized counters, so the two share an open page.
+- Revalia opens the lower curve of g and walks a relaxed stride across the heading. Bree Serif then carries outsized lowercase through literary running copy under that spaced heading.
+- Single-weight plotter strokes with open-faced rounds and letters far apart are how Lexend Tera handles a line. Lexend Tera then stays flat under Erode's quietly modulated serif.
+- Nixie One leaves open curves on a constant stroke across the heading. And Arvo, a classic serif, holds curves that refuse to close under that retro-tech shout.
+- Short-looking ascenders mark PT Serif Caption here still along copy. And Public Sans then keeps hefty lowercase with open counters through running copy underneath here still along copy.
+- Erode swings shallow stems with a modest weight swing under Julius Sans One here still now. Erode then does that shallow-stem reading beside Julius Sans One's widely tracked letters.
+- A heavy lowercase torso with pinched openings marks how Blox handles the playful display shout above. Public Sans then runs hefty lowercase down a column of reading below.
