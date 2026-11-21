@@ -1,0 +1,53 @@
+[gen-syne-gf-noto-serif-georgian]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Noto Serif Georgian (serif). Feel: literary, authoritative. Build: lowercase letters swollen like rope coiled tight; a subdued contrast across the alphabet
+Difference between them: heading has no thick-thin pulse to carry the eye along vs body thicks and thins in moderation; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-syne-gf-noto-serif-grantha]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Noto Serif Grantha (serif). Feel: refined, classic. Build: a tempered contrast that neither jolts nor flattens; an oversized look to the small letters
+Difference between them: heading has letter strokes that look cut from wire vs body a small but steady difference in stroke thickness; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-syne-gf-noto-serif-gujarati]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Noto Serif Gujarati (serif). Feel: authoritative, bookish. Build: terminals and joins that ease only slightly in weight; oversized e and a counters
+Difference between them: heading has a pen-like line of constant weight vs body thicks and thins in moderation; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-syne-gf-noto-serif-gurmukhi]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Noto Serif Gurmukhi (serif). Feel: editorial, literary. Build: a generous x-height; a gradual weight change instead of an abrupt snap
+Difference between them: a display heading with a serif body; heading has a y whose tail matches its arm in thickness vs body heavier verticals like a gently tilted nib leaves
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-syne-lora]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Lora (serif). Feel: literary, bookish. Build: modest hairline thinning at the curves; a c with a broad, welcoming opening
+Difference between them: high vs moderate lowercase height; heading has a sign-painter's single-stroke brush look at constant width vs body gently modulated stroke weight
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-syne-roboto-slab]
+Heading: Syne (display). Feel: experimental, commanding. Build: a line without any tight, pinched curves; a plain stripe of constant ink; x-height that rises close to the full cap height
+Body: Roboto Slab (slab-serif). Feel: precise, structured. Build: a texture where the middle zone dominates the line; a, c, e, and s with open throats
+Difference between them: a display heading with a slab-serif body; heading has a smooth tube-like look to each line vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'slab-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

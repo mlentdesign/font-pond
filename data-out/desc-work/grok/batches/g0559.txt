@@ -1,0 +1,53 @@
+[gen-gf-ubuntu-condensed-fs-karma]
+Heading: Ubuntu Condensed (sans-serif). Feel: clean, contemporary. Build: horizontals and verticals of identical thickness, like rod stock; lowercase letters with a tall, sturdy body; letter pairs squeezed together
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body; heading has no variation between thick and thin vs body a middle-of-the-road stroke contrast
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-ubuntu-mono-archivo]
+Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a monospace heading with a sans-serif body; heading has a smooth drawn-wire feel across the whole sentence vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-ubuntu-mono-fs-supreme]
+Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
+Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
+Difference between them: a monospace heading with a sans-serif body; heading has a single-width stroke in every glyph vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-ubuntu-mono-manrope]
+Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-ubuntu-mono-satoshi]
+Heading: Ubuntu Mono (monospace). Feel: precise, structured. Build: stems that match the hairlines because there are none; open-ended curves with room to breathe; a high, wide-looking lowercase with squat ascenders
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-ubuntu-sans-fs-karma]
+Heading: Ubuntu Sans (sans-serif). Feel: professional, approachable. Build: an engraver's single-depth cut, no deeper in places; rounded letters left open; a lofty lowercase band
+Body: Karma (serif). Feel: trustworthy, classic. Build: terminals that finish well clear of the stem; very little gap between x-height and cap height; a calm modulation that never snags the eye
+Difference between them: a sans-serif heading with a serif body; heading has a line width that never swells or tapers vs body stems a touch heavier than the crossbars
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
