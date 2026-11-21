@@ -1,20 +1,20 @@
-# Grok audit 2026-11-20 22:58
-accepted: 2170 | still to write: 3397 | failing the meaning guard: 0 | with 2+ material words: 20
-avg words: 29.1 | most common sentence shape: 3 uses | most common opener: ('Red Hat Display', 9)
+# Grok audit 2026-11-20 23:26
+accepted: 2468 | still to write: 3099 | failing the meaning guard: 0 | with 2+ material words: 20
+avg words: 28.9 | most common sentence shape: 3 uses | most common opener: ('Red Hat Display', 9)
 
 ## 15 random descriptions
-- Precise Major Mono Display holds one width, body height nearly matching the caps. And Merriweather Sans stays sturdy through copy, with an e that opens clearly right.
-- Trench Slab, a serif, reads with lowercase nearly as tall as the caps, a dignified slab line. Hero sweeps a widely spaced, one-depth cut with slot-like openings.
-- Architects Daughter has s curves that open wide at both ends. Epilogue holds a tall-bodied lowercase with stubby ascender tips and a wire-like monoline skeleton and diagonals matching the stems.
-- Laser-etched rounds, barely letting light in, define Crust Clean on the commanding display. And Satoshi soars with unshaded strokes down the column, leaving the e wide open.
-- Playful wide tracking and a skyward lowercase: Early GameBoy. Mulish, a sans-serif, keeps horseshoe-open apertures on a one-weight line, so a longer column stays open under that high heading.
-- Erode reads editorial, a tall middle band with broad apertures and gentle weight ebb. And Junegull pinches its curve mouths shut, so closed retro display rides an open classic serif.
-- Archivo, a sans, reads with a commanding lowercase height and curves that open outward instead of curling in. Comfortaa holds a neon-tube c and wide spacing underneath.
-- Shantell Sans leaves a wide-open mouth on a one-nib line. Fenix, a text serif, ends curves before they turn inward, while that heading shouts in unshaded display.
-- Bree Serif shows lowercase with outsized proportions, a distinctive heading voice. Oxanium carries curves that end in clear daylight and uninterrupted monoline strokes, a display heading with a serif body.
-- Red Hat Display keeps every stroke at marker width, daylight sitting inside the curves. Encode Sans SC sits under it with a shallow curl and a wide gap, two one-width faces stacked.
-- An s whose ends hang far from the spine defines Bellota. BIZ UDMincho, a serif, keeps a shallow curl and a wide gap, so a flat heading sits over a bookish serif.
-- Classic, Blox pinches each curve shut on a thick lowercase torso above. And Switzer keeps c tips far apart on a tubular line, so the column stays open underneath.
-- Corben, distinctive, keeps a gently varied a and terminals cut back for a big gap. Bespoke Sans, a sans, carries a column with generous space between curve ends and the stem.
-- Marker-width curves that never thin at the turns define Red Hat Display. And Noto Sans Javanese, a sans, keeps counters connected to outside space, so the heading shouts and the body reads open.
-- Lexend Zetta stretches cut-ribbon strokes of one width on tall, widely tracked lowercase. And Gambarino shouts in heavy stems with hairline whiskers over that open sans.
+- Open hanging terminals mark how David Libre, a classic serif, reads on the dignified line below. Nixie One shouts in constant-stroke display, while David Libre does the reading.
+- Orbitron stays precise, with open apertures and letters spread far apart. Sentient, a serif, then pinches its apertures shut, so a longer run feels contemporary and a bit closed after that pipe-like heading.
+- Widely set letters with a big lowercase and open-parenthesis rounds define Goldman. Prompt, a sans-serif, keeps oversized small letters and open apertures, so two high, open faces share the page.
+- Coming Soon writes casual notes with neon-tube thickness and a constant o. Noto Sans Zanabazar Square, a sans, soars in height while the heading stays personal and close.
+- Unica One draws every stroke at one thickness, with daylight in every curve. That heading earns the big, short line over Stack Sans Headline, a plain sans with a deep middle band.
+- Crust Clean builds tall lowercase and nearly seals each round form on a constant-width laser-etched line above. General Sans then does the smooth, open reading underneath that crust.
+- Tape-measure tracking is Sansumi's tell, a geometric sans with barely stepped caps. Hind then carries a string-steady paragraph, lowercase nearly matching the capitals, so the run never snags.
+- Tall rounded lowercase, an e that stays open: Baloo Tammudu 2. Ranade, a sans-serif, then carries a slightly shaded, widely spaced line that handles running text underneath that shout.
+- Packed loud letters with almost no gap define Dirty Headline on the commanding display. And Fira Sans opens the s at both ends as the copy continues, with one weight and a large lowercase.
+- Wide openings on small letters are how Labrada, a serif, reads on the bookish line. Labrada can sit a size down under Sniglet's thick-only heading line.
+- Telma is an understated, graceful script of high mean lines and a wide-mouthed a. General Sans is the line-filling, steady-pen sans under a script shout that goes far in small amounts.
+- Red Hat Display, bold, holds a marker line of one width, daylight in each bend. Sahitya sits next to it, bookish, thins only slightly lighter, uncrowded mouths on s and c.
+- A steady stroke and tall lowercase on a smooth unshaded path is how General Sans reads through the line. Copy then runs easily under Finger Paint's tall, gappy display.
+- Stems a touch heavier than the crossbars mark how Noto Serif Vithkuqi reads on the editorial line below. Spread-out display over those big round bowls is the pairing with Unbounded.
+- Bold, Wallpoet turns each bend without a snag, lowercase high, paper showing between letters on the shout. Lisu Bosa stays measured, editorial, counters spilling out, spring-wire contrast underneath.
