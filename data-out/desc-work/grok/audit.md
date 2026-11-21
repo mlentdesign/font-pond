@@ -1,20 +1,20 @@
-# Grok audit 2026-11-21 05:19
+# Grok audit 2026-11-21 14:16
 accepted: 5567 | still to write: 0 | failing the meaning guard: 0 | with 2+ material words: 24
 avg words: 28.8 | most common sentence shape: 3 uses | most common opener: ('Red Hat Display', 23)
 
 ## 15 random descriptions
-- Technor reads cool and geometric, each bowl entered by a wide channel on one neon-tube line. Ethnocentric then spaces short-ascender letters with big bowls above that geometric sans.
-- Noto Serif spreads a slight weight shift across a prominent lowercase under that filled-line shout below here. Noto Serif then keeps copy moving under Special Elite's wide-mouthed a.
-- Tile-set letters with no thick-thin shift mark Audiowide here still now. Padyakke Expanded One then keeps unswelling wide-set bowls under that tiled shout here still too.
-- Mate SC frames a faint nib-pressure on round letters with early-lifted curve ends below. And Bruno Ace shouts a ruler-drawn one-weight beat, so constant-width heading versus faint pressure is the tell.
-- A smooth unobstructed marker-tip path around every bend marks Chubbo across the display now too clearly. Noto Sans Wancho then does hulking lowercase, while Chubbo does the marker path.
-- Balsamiq Sans draws a stencil-cut one-weight line with no pinched curves. And Rhodium Libre, a classic serif, lifts brush ends away before each curve closes, so the heading shouts and the serif reads open.
-- Dela Gothic One keeps the eye gliding over wide channels of empty space. Archivo leaves curves that open outward instead of curling in and a commanding lowercase height.
-- Lexend Exa, clean, keeps one thickness in every direction, wide-open curves, stubby towers. And that vinyl-cut line sits next to Bespoke Slab's high-set midline on the shout.
-- Open rounds whose rims match the stems define Montserrat Alternates under a bookish slab heading. Montserrat Alternates then wants a smaller size under Bespoke Slab's high-set midline.
-- Lexend Tera sits on a plotter-pen line with open-faced curves here. Lexend Tera then does the widely spaced, stepping-stone reading, while Bellota does the hanging-s, one-stylus shout.
-- Counters that stay connected to the outside mark Bruno Ace below. And Cinzel holds a modest stem-to-hairline gap with loosely tracked open c shapes through copy.
-- Inter does big counters in high lowercase here still down below. Inter then keeps those big counters, while Pixelify Sans does a bent-open c on constant-width strokes here.
-- Mulish keeps magnet apertures as a plain sans on every line. Unkempt's matching-weight t shouts above, and that display-versus-open pairing is the whole point of the page.
-- Ultra keeps letters packed with slot mouths and stems a touch heavier than hairlines here still. Ultra then shouts those closed mouths, while Satoshi does an e never pinched.
-- Authoritative, solid-block words with a wide opening mark Geist under Azonix on the column below here. Azonix then sits above those solid blocks on the column.
+- Retro, Styro draws e and c shapes with barely a gap. Noto Traditional Nushu draws bowls that fill the line and a sizable lowercase body and a broad-nibbed pen stroke that never curls shut.
+- Flat single-weight linework with generous tracking is how Lexend Giga, a sans-serif, reads. And Sniglet does the unaccented terminal shout, while Lexend Giga does the tracked reading.
+- Lexend Exa shows stubby ascenders and descenders next to a big lowercase height. Boska carries a clear voice on the line and a thickness that does not change with direction.
+- Hoover, a text serif, reads with a generous e-eye and short ascenders. Junegull can go a size down, one-weight with pinched curve mouths, closed against that open serif.
+- Capital-sized lowercase on a warm serif marks Paquito on the sturdy page. Lexend Peta then does the open reading, while Paquito fills each line like capitals.
+- Graceful, Architects Daughter shouts s curves that open wide at both ends. Asap, a plain sans, then holds open c arcs on almost-capital lowercase under that hand-drawn heading.
+- Cuprum has glyphs tucked together like cut sheets in a stack. Literata holds curved letters with wide, unclosed mouths and sturdy thin lines paired with slightly heavier thick ones.
+- Modern, Anek Malayalam stretches a wide-eyed e on chunky high lowercase. Karma then does terminals finishing off the stem on almost-matching letters, and that mix is what you notice.
+- Open-gapped curves on a level stroke mark Nixie One on the shout. Lexend Tera, a sans-serif, sits as plotter-line stepping-stone letters, so make that body large below.
+- A horseshoe-wide c defines Cherry Swash on the heading. Cutive, a text serif, tracks wide with a generous c, doing the literary reading under that unswelled shout.
+- Bold, Chelsea Market leaves a skyward lowercase height line. Supreme keeps a thick, heavy-looking strip of text through the middle and a lowercase g with an open lower curve.
+- Distinctive neon-tubing letters from Bellota sit commanding, every stroke one stylus width, s ends hanging far from the spine. The standout is Labrada, a text serif of wide openings on the small letters.
+- Syne Tactile stretches a broad-nib stroke that never curls shut. General Sans, a sans-serif, does the steady-stroke reading under a filled-line lowercase, while Syne Tactile does the nib shout.
+- TikTok Sans leaves a spacious opening on the c and tall lowercase. And Righteous fills every bowl, so stuffed display bowls versus an open sans is the quality.
+- Friendly, Zen Dots leaves room around every letter on the heading. Copse lets daylight through every curved opening, so spaced tech display over that serif is the pairing.
