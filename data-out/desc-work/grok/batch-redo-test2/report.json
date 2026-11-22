@@ -1,0 +1,41 @@
+{
+ "asked": 30,
+ "passed": 20,
+ "failed": 10,
+ "usage": {
+  "in": 16570,
+  "out": 3016,
+  "errors": 0
+ },
+ "fail_reasons": [
+  [
+   "sentence",
+   6
+  ],
+  [
+   "words",
+   2
+  ],
+  [
+   "phrase:a longer passage",
+   2
+  ],
+  [
+   "and-chain",
+   1
+  ],
+  [
+   "no-comma-soup",
+   1
+  ],
+  [
+   "phrase:the page a",
+   1
+  ],
+  [
+   "jargon",
+   1
+  ]
+ ],
+ "est_cost_usd": 0.03
+}

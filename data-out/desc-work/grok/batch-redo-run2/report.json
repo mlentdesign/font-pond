@@ -1,0 +1,53 @@
+{
+ "asked": 2737,
+ "passed": 1248,
+ "failed": 1489,
+ "usage": {
+  "in": 1518471,
+  "out": 286283,
+  "errors": 0
+ },
+ "fail_reasons": [
+  [
+   "sentence",
+   795
+  ],
+  [
+   "words",
+   764
+  ],
+  [
+   "and-chain",
+   156
+  ],
+  [
+   "missing-heading-name",
+   112
+  ],
+  [
+   "phrase:a longer passage",
+   96
+  ],
+  [
+   "phrase:in its strokes",
+   37
+  ],
+  [
+   "sentences-3",
+   36
+  ],
+  [
+   "phrase:the page a",
+   33
+  ],
+  [
+   "no-comma-soup",
+   30
+  ],
+  [
+   "missing",
+   17
+  ]
+ ],
+ "est_cost_usd": 2.95
+}

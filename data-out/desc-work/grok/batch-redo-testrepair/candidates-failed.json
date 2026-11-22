@@ -1,0 +1,82 @@
+{
+ "gen-almendra-display-gf-odor-mean-chey": {
+  "text": "Almendra Display has an ornate, storybook look, its letters never pinching shut. Odor Mean Chey, a text serif, goes the other way, with squeezed little mouths on its a, e and s, so the heading feels generous and the body feels tightly composed.",
+  "fails": [
+   "words-43",
+   "sentence-length-29",
+   "no-comma-soup"
+  ]
+ },
+ "gen-bebas-neue-gf-halant": {
+  "text": "Bebas Neue is a tight, commanding band of capitals, all one thickness. Halant, a text serif, shows a faint nib-pressure swell in its round letters and towering lowercase, so the body feels hand-formed where the heading feels stamped.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-boska-dm-sans": {
+  "text": "DM Sans has friendly, wide-set terminals on its s and keeps everything approachable. Boska above it is the dramatic one, with stems that look carved from stone against hairline cross strokes, and together they pair gravity with ease.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-boska-fs-chillax": {
+  "text": "Chillax reads loose and easygoing, like handwriting that never bothers to close its loops. Boska stands above it with heavy, chiseled stems and hairline serifs, so the dramatic heading and the soft body give each other something to push against.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-butcherman-fs-supreme": {
+  "text": "Raw and jagged, Butcherman keeps every letter at arm's length from its neighbors. Supreme runs beneath it as a crisp, open sans, its letters held wide instead of curled shut, so a long passage stays easy to follow.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-cinzel-decorative-fs-merriweather-sans": {
+  "text": "Merriweather Sans has a tall lowercase that makes its words look sturdy, and an e that opens clearly to the right. Cinzel Decorative adds a faint shimmer of weight across wide-set capitals, and the sturdy, open body makes that elegance feel grounded.",
+  "fails": [
+   "words-42"
+  ]
+ },
+ "gen-cinzel-decorative-general-sans": {
+  "text": "Stately capitals, widely spaced, lead the way in Cinzel Decorative. General Sans follows as an unfussy plain sans with a steady pen pressure and an x-height that fills the line, so a long passage glides along smoothly.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-cinzel-decorative-gf-lexend-exa": {
+  "text": "Stately capitals, loosely spaced, lead the way with a faint shimmer of thick and thin. Lexend Exa follows in wide, open curves with strokes of one steady width, so the heading carries the ceremony and the body carries the words.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-cinzel-decorative-gf-lexend-giga": {
+  "text": "Cinzel Decorative spaces its capitals wide and lets its weight flicker softly across each word. Lexend Giga then lays down flat, rod-like strokes with generous tracking, giving the page a quiet floor beneath all that ceremony.",
+  "fails": [
+   "phrase:the page a"
+  ]
+ },
+ "gen-cinzel-decorative-gf-montserrat-alternates": {
+  "text": "Regal capitals, then a crisp, open-faced text. Montserrat Alternates keeps its pen pressure constant, which makes it a firm, quiet counterweight to the shimmering weight shifts of Cinzel Decorative.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-cinzel-decorative-satoshi": {
+  "text": "Grand capitals, brisk lowercase beneath them. Satoshi cuts every stroke to one width with a soaring x-height, doing the plain work of reading, while Cinzel Decorative handles the pageantry of the headline.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-comfortaa-gf-cascadia-code": {
+  "text": "Round, neon-tube friendly. Comfortaa draws wide-open rings in every stroke, and Cascadia Code settles beneath it with wire-thin lines and generous gaps between neighbors, so text reads in a slow, steady stride.",
+  "fails": [
+   "sentence-length-3"
+  ]
+ },
+ "gen-comfortaa-gf-kadwa": {
+  "text": "Comfortaa draws round, uniform strokes with no hairlines at all. Kadwa answers with open-ended curves and a large x-height, so the heading feels friendly and the text feels edited and settled.",
+  "fails": [
+   "and-chain"
+  ]
+ }
+}
