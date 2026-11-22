@@ -1,11 +1,33 @@
-I'll start by reading the lane handoff and onboarding docs so I can follow the session limits exactly.
+I'll read the lane start file and Grok onboarding first so I follow the session limits exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I start at the right one.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-Out already has b001–b026. I’ll confirm the next unfinished batch and any failed files before writing.
+Out already has b001–b036; I’ll confirm that’s the end of the lane and start the next unfinished batch.
 
-Next up is b027. I’ll read that batch’s briefs and write the ten descriptions by hand.
+Next unfinished batch is b037. I’ll log the Tend task and read those five briefs.
 
-Writing b027 from the briefs, then I’ll run verify.
+I have the drafts counted; next I’ll save b037 and run verify.
 
-Logging the lane-10 work in Tend, then verifying b027.
+b037 passed. Reading b038–b041 next so I can write those four by hand.
+
+b038 passed. Drafting b039 from its briefs next.
+
+b039 passed. Writing b040 from the briefs, then verifying.
+
+That Tilt Neon sentence has too many commas — I’ll rewrite it and verify again.
+
+Adding one notes line on the And-chain gotcha, then I’ll stop.
+
+Finished **5 batches**, all verify ALL OK:
+
+- `out/b037.json`
+- `out/b038.json`
+- `out/b039.json`
+- `out/b040.json` (one comma-soup rewrite)
+- `out/b041.json` (one and-chain rewrite)
+
+No failed files. Next up is **b042**.
+
+Noted in `notes.txt`: a leading “And” counts toward the three-and limit, and five commas in one sentence trips comma-soup.
+
+Logged the notes.txt gotcha in Tend. Session still stands at **5 batches** (b037–b041), all verified.

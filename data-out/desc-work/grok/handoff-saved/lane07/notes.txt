@@ -1,2 +1,5 @@
 b004 gen-dafont-bushcraft-gf-maven-pro: Difference line says closed heading letters vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.
 START-HERE verify command uses cd; ran grok-kit.py via absolute path instead.
+b026 gen-dafont-bushcraft-gf-suwannaphum: Difference says closed heading vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.
+b026 gen-gf-arbutus-satoshi: Difference says closed heading vs open body, but heading Build is big counters and letters set far apart; trusted Build.
+b026 gen-dafont-minecraftia-gf-matangi: Difference says heavy strokes meeting wispy ones, but heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.

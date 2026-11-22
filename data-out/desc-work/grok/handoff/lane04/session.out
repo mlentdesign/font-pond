@@ -1,7 +1,15 @@
-I'll start by reading the lane start file and the Grok onboarding notes so I follow the session's exact workflow.
+I'll start by reading the onboarding note and the lane START-HERE file so I follow the session exactly.
 
-Next I’ll load the system prompt, see which batches are already done, and start the first unfinished one.
+Next I’ll read the system prompt, see which batches are already done, and start the first unfinished one.
 
-Batches 1–21 already have output. I’ll confirm the next open batch and start writing from there.
+b001–b031 are already done, so I’ll pick up at b032, log the Tend task, and read that batch’s briefs.
 
-I’ll inspect the verifier’s exact checks, then write batch 022 from the briefs.
+I’ll inspect the verifier’s extra guards, then write b032 by hand from each brief.
+
+Drafts for b032 are ready; I’ll save the JSON and run verify.
+
+b032 passed. Next I’ll read b033–b036 and write those batches.
+
+b033 is clean. Writing b034 next, watching Diff-vs-Build slips and the limited words.
+
+Three batches passed. Reading b035 and b036 next.

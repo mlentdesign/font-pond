@@ -1,77 +1,77 @@
 {
- "updated": "2026-11-22 01:32:25",
- "hours_running": 0.87,
+ "updated": "2026-11-22 02:04:59",
+ "hours_running": 1.42,
  "note": "",
  "lanes": {
   "lane01": {
-   "done": 18,
+   "done": 35,
    "of": 333,
    "set_aside": 0,
-   "sessions": 4,
+   "sessions": 7,
    "state": "running"
   },
   "lane02": {
-   "done": 17,
+   "done": 27,
    "of": 333,
    "set_aside": 0,
-   "sessions": 3,
+   "sessions": 5,
    "state": "waiting"
   },
   "lane03": {
-   "done": 22,
+   "done": 39,
    "of": 333,
    "set_aside": 0,
-   "sessions": 5,
+   "sessions": 8,
    "state": "running"
   },
   "lane04": {
-   "done": 21,
+   "done": 34,
    "of": 333,
    "set_aside": 0,
-   "sessions": 5,
+   "sessions": 7,
    "state": "running"
   },
   "lane05": {
-   "done": 21,
+   "done": 37,
    "of": 333,
    "set_aside": 0,
-   "sessions": 5,
+   "sessions": 8,
    "state": "running"
   },
   "lane06": {
-   "done": 26,
+   "done": 41,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 8,
+   "state": "waiting"
+  },
+  "lane07": {
+   "done": 33,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 7,
+   "state": "running"
+  },
+  "lane08": {
+   "done": 27,
    "of": 333,
    "set_aside": 0,
    "sessions": 6,
    "state": "running"
   },
-  "lane07": {
-   "done": 17,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 3,
-   "state": "waiting"
-  },
-  "lane08": {
-   "done": 17,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 3,
-   "state": "waiting"
-  },
   "lane09": {
-   "done": 21,
+   "done": 31,
    "of": 333,
    "set_aside": 0,
-   "sessions": 4,
+   "sessions": 7,
    "state": "running"
   },
   "lane10": {
-   "done": 26,
+   "done": 41,
    "of": 333,
    "set_aside": 0,
-   "sessions": 6,
-   "state": "running"
+   "sessions": 8,
+   "state": "waiting"
   }
  }
 }

@@ -1,7 +1,21 @@
-I'll read the start-here file and onboarding notes first so I follow the lane instructions exactly.
+I'll start by reading the lane handoff and the Grok onboarding doc so I follow the session instructions exactly.
 
-Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in the right place.
 
-Batches 1–22 are already in `out/`. I’ll start at b023 and read that batch plus a recent passing file for tone.
+The out folder already has a run of batches; I’ll find the first one that still needs writing.
 
-I’ll check how `verify` counts words and flags meaning so the first drafts are more likely to pass.
+Next batch is b038. I’ll read its briefs and ids, then write the ten descriptions by hand.
+
+I have the ten pairings; next I’ll write `b038.json` and run verify.
+
+Logging the Tend task, then verifying b038.
+
+Sentence one was short after the font name collapsed to one word. I’ll pad that sentence and re-verify.
+
+b038 passed. Next I’ll read b039 and write its ten descriptions with masked word counts in mind.
+
+Writing b039 next, counting masked sentence lengths so long font names don’t drop a sentence under the limit.
+
+b039 passed. Reading b040 next.
+
+b040 passed. Reading b041 next.

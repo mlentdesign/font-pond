@@ -3,3 +3,7 @@ b015 gen-dafont-bushcraft-gf-duru-sans: same closed-vs-open Difference vs Headin
 b019 gen-dafont-minecraftia-gf-noto-sans-myanmar: Difference says heading has heavy verticals and whispering hairlines; Heading Build has rhythm, big lowercase, open joins, no hairlines; trusted Build.
 b020 gen-dafont-woodgod-gf-fresca: Difference line is garbled ("heading has low vs body crossbars as thick as stems"); trusted Build (heading wide bowl entries and high lowercase; body open counters, short ascenders).
 b025 gen-dafont-bushcraft-gf-lexend-mega: Difference says closed heading vs open body, but Heading Build is one-weight, low caps, extra-wide spacing (no closed apertures); trusted Build, did not call the heading closed.
+b034 gen-dafont-bushcraft-gf-slabo-13px: same closed-vs-open Difference vs Heading Build slip as b013; trusted Build (one-weight, low caps, extra-wide spacing), did not call the heading closed.
+b037 gen-gf-ibm-plex-sans-devanagari-fs-literata: Difference says heading has low vs body a mild tapering; Heading Build is spacious gaps at curve terminals; trusted Build.
+b038 gen-gf-snowburst-one-gf-mochiy-pop-p-one: Difference says heading has low vs body a ruler-drawn constant-width line; Heading Build is stencil with wide bridges, body is the constant-width line; trusted Build.
+b039 gen-dafont-nulshock-gf-pathway-extreme: Difference says heading tails/terminals as thick as stems vs body low; Heading Build is stretched tracking, unshaded outline, caps only slightly above lowercase; trusted Build.
