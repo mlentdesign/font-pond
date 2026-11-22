@@ -154,6 +154,25 @@
     return { analytics_storage: g(analytics), ad_storage: g(ads), ad_user_data: g(ads), ad_personalization: g(ads) };
   }
 
+  // Owner devices: open any site once with ?me=<device> (e.g. ?me=air, ?me=phone) and a cookie on the
+  // whole domain marks that browser; ?me=off clears it. Headless test browsers mark themselves. The mark
+  // is sent to Google Analytics as the visitor_id dimension ("me-air"), so reports can leave the owner's own visits out.
+  function ownerMark() {
+    try {
+      const q = /[?&]me=([\w-]{1,24})/.exec(location.search);
+      if (q) {
+        const val = q[1] === "off" ? "; max-age=0" : q[1] + "; max-age=63072000";
+        const root = "." + location.hostname.split(".").slice(-2).join(".");
+        document.cookie = "mw_me=" + val + "; path=/; SameSite=Lax"; // this host (works on vercel.app and web.app too)
+        document.cookie = "mw_me=" + val + "; path=/; SameSite=Lax; domain=" + root; // every sibling subdomain
+      }
+      const c = /(?:^|; )mw_me=([\w-]+)/.exec(document.cookie);
+      if (c) return "me-" + c[1];
+      if (/HeadlessChrome|Playwright/.test(navigator.userAgent)) return "me-bot";
+    } catch {}
+    return "";
+  }
+
   function loadGA(id, analytics, ads) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || gtag;
@@ -163,6 +182,17 @@
     if (!analytics) return;
     gaLoaded = true;
     window.gtag("consent", "default", consentState(analytics, ads));
+    const mark = ownerMark();
+    if (mark) {
+      // visitor_id is the registered custom dimension. It only travels as a config parameter, and the
+      // umbrella property gets its own config call from the site's init script, so tag every config call.
+      const base = window.gtag;
+      window.gtag = function () {
+        const a = Array.prototype.slice.call(arguments);
+        if (a[0] === "config") a[2] = Object.assign({ visitor_id: mark }, a[2]);
+        return base.apply(this, a);
+      };
+    }
     // pageConfigures: the page queues its own js/config calls on dataLayer (so it can
     // attach extra properties); gtag.js replays them once it loads, so skip ours.
     if (!(state.cfg && state.cfg.pageConfigures)) {
