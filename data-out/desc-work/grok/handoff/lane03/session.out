@@ -1,17 +1,7 @@
-I'll read the onboarding notes and the lane start file first so I follow the session rules.
+I'll read the start-here file and onboarding notes first so I follow the lane instructions exactly.
 
-Next I’ll load the system prompt, see which batches are already done, and log this in Tend.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-Batches 1–7 are already out. I’ll log the Tend task, read notes, and start on b008.
+Batches 1–22 are already in `out/`. I’ll start at b023 and read that batch plus a recent passing file for tone.
 
-I’ll log the Tend task in the right format, then check how `verify` counts words before writing b008.
-
-Drafting b008 by hand now, then I’ll save it and run verify.
-
-b008 passed. Reading b009 next and logging the Tend task.
-
-Drafting b009 with varied openers and a tight word count.
-
-b009 passed. Reading b010 next.
-
-b010 passed. Reading b011.
+I’ll check how `verify` counts words and flags meaning so the first drafts are more likely to pass.

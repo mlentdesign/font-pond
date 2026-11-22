@@ -1,0 +1,1 @@
+Sentence length is counted after each font name is replaced with NAME, so a short sentence that contains a multi-word name (Noto Sans Syriac, etc.) can drop under 9 words even when a plain split looks fine.

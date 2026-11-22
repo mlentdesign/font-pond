@@ -1,76 +1,76 @@
 {
- "updated": "2026-11-22 00:59:51",
- "hours_running": 0.33,
+ "updated": "2026-11-22 01:32:25",
+ "hours_running": 0.87,
  "note": "",
  "lanes": {
   "lane01": {
-   "done": 8,
+   "done": 18,
    "of": 333,
    "set_aside": 0,
-   "sessions": 2,
+   "sessions": 4,
    "state": "running"
   },
   "lane02": {
-   "done": 11,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 2,
-   "state": "running"
-  },
-  "lane03": {
-   "done": 9,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 2,
-   "state": "running"
-  },
-  "lane04": {
-   "done": 6,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 1,
-   "state": "waiting"
-  },
-  "lane05": {
-   "done": 11,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 2,
-   "state": "running"
-  },
-  "lane06": {
-   "done": 11,
+   "done": 17,
    "of": 333,
    "set_aside": 0,
    "sessions": 3,
+   "state": "waiting"
+  },
+  "lane03": {
+   "done": 22,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 5,
+   "state": "running"
+  },
+  "lane04": {
+   "done": 21,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 5,
+   "state": "running"
+  },
+  "lane05": {
+   "done": 21,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 5,
+   "state": "running"
+  },
+  "lane06": {
+   "done": 26,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 6,
    "state": "running"
   },
   "lane07": {
-   "done": 7,
+   "done": 17,
    "of": 333,
    "set_aside": 0,
-   "sessions": 1,
+   "sessions": 3,
    "state": "waiting"
   },
   "lane08": {
-   "done": 10,
+   "done": 17,
    "of": 333,
    "set_aside": 0,
-   "sessions": 2,
-   "state": "running"
-  },
-  "lane09": {
-   "done": 6,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 1,
+   "sessions": 3,
    "state": "waiting"
   },
-  "lane10": {
-   "done": 9,
+  "lane09": {
+   "done": 21,
    "of": 333,
    "set_aside": 0,
-   "sessions": 2,
+   "sessions": 4,
+   "state": "running"
+  },
+  "lane10": {
+   "done": 26,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 6,
    "state": "running"
   }
  }

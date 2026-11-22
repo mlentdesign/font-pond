@@ -1,0 +1,3 @@
+Difference line vs build: gen-dafont-minecraftia-gf-noto-sans-newa (b007) and gen-dafont-minecraftia-gf-noto-sans-cherokee (b008) mention heading weight jumps/hairlines that are not in the Heading Build; trusted the Build lines.
+Checker note: hyphenated "thick-and-thin" counts as an "and" for the and-chain guard, so that wording plus two more "and"s fails.
+Difference vs build (trusted Build): gen-dafont-redux-gf-cossette-texte and gen-dafont-redux-gf-anek-devanagari (heading contrast not in Heading Build); gen-dafont-ethnocentric-work-sans (Diff puts neon-tube on the body; Body Build is the monoline joins).

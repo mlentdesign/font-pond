@@ -1,5 +1,7 @@
-I'll start by reading the lane handoff and onboarding notes so I follow the session limits from the first step.
+I'll start by reading the onboarding note and the lane START-HERE file so I follow the session limits exactly.
 
-Next I’ll read the system prompt, check which batches are already done, and start the first unfinished one.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-Eleven batches already sit in `out/`. I’ll confirm they passed verify, then start at the first unfinished one.
+Out already has b001–b026, so I’ll pick up at b027 and log the Tend task before writing.
+
+I’ll check how verify counts words, log the Tend task, and look at a passing batch so the next ten match the checker.

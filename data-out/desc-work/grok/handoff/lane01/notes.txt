@@ -1,1 +1,3 @@
 gen-gf-grandstander-gf-suez-one: Difference says closed body letters, but Body Build says big open-looking e and a; trusted the Build lines.
+gen-gf-goldman-gf-suez-one: Difference says open heading vs closed body, but Body Build says big open-looking e and a with a thin channel; trusted the Build lines.
+Sentence-length is counted after font names are masked to NAME, so a five-word name like Love Ya Like A Sister can make an otherwise legal sentence fail as too short; hyphenated "and" (thick-and-thin) also counts toward the three-and cap.

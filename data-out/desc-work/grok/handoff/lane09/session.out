@@ -1,27 +1,32 @@
-I'll start by reading the lane handoff and the Grok onboarding notes so I follow the right process.
+I'll start by reading the lane handoff and onboarding so I can follow the batch workflow exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I pick up at the right place.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-b001 is already in `out/`; I’ll confirm it passed verify, then start the next unfinished batch.
+Out already has b001–b016, so I’ll start at b017 and pull that batch’s briefs.
 
-The first verify used `cd`; I’ll wait for it, then run later commands with absolute paths only.
+I’ll check how the verifier counts words so these descriptions hit the limits on the first pass.
 
-b001 passed, so I’ll write b002 from its briefs and pull b003–b006 so the next batches are ready.
+Writing b017 from the briefs, then I’ll run verify before moving on.
 
-Writing b002 now, then I’ll run verify before moving on.
+b017 verified. Next I’ll log Tend properly and start b018.
 
-I’ll log the Tend task, then verify b002.
+Drafting b018 next, with varied openings and the brief’s rhythm lines.
 
-b003 passed. Next I’ll log this lane as a new Tend task and start b004.
+b018 passed. Reading b019–b021 next so I can write the remaining three.
 
-b004 passed. Writing b005 next, keeping reading-notes rephrased and structures varied.
+Writing b019 with closed-vs-open and spacing contrasts, then verifying.
 
-All five batches verified. I’ll mark the Tend task done and confirm the output files.
+b019 is in. Drafting b020 with mood-word openings and the required body-name second sentences.
 
-Finished **5 batches** this session: **b002–b006**. Each verified `ALL OK`. None failed.
+Last batch is b021: closed-vs-open pairs, exact names like Press Start 2P, and mixed rhythms.
 
-`out/b001.json` was already there and already passed, so it was skipped.
+Finished **5 batches**: `b017` through `b021`. Each verified **ALL OK**. None failed.
 
-Next up for a later session is **b007**. Nothing went into `notes.txt`; the briefs were usable as written. A few fonts repeat across batches (Bruno Ace SC, Capture Smallz, Goldman, Balsamiq Sans, ABeeZee), which is fine as long as each pairing gets its own wording.
+Picked up after existing `b001`–`b016`. Next session should start at `b022`.
 
-Hollow claim logged for the five verified lane09 batches.
+Noticed in the briefs:
+- The same heading font sometimes appears twice in one batch (Styro, Stencilia, Disorder), with different bodies.
+- A few body-class lines ask for “classic serif” while the ban list includes “classic serif body”; I named the class as “a classic serif” and kept “body text” separate.
+- Reading notes showed up on Mali/Synonym (a handful of lines) and Astloch/Paquito (not for long paragraphs).
+
+Hollow claim logged for the five verified batches.

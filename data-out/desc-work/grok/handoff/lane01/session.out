@@ -1,13 +1,9 @@
-I'll start by reading the handoff file and the onboarding doc so I know exactly how this session should run.
+I'll read the onboarding doc and the START-HERE file first so I follow the lane instructions exactly.
 
-I'll read the system prompt and see which batches are already done so I can pick up at the right place.
+Next I’ll load the system prompt, check what’s already done in this lane, and start the first unfinished batch.
 
-Batches 1–7 are already in `out/`. I’ll confirm they passed, then start on the next five.
+Out already has b001–b017, so I’ll start at b018. Reading that batch and a couple of passing files so I can match the style.
 
-Next up is batch 8. I’ll check how verify counts words, log the Tend task, then write the ten descriptions.
+I have the briefs and the checks. Drafting b018 by hand, then I’ll save and run verify.
 
-I’ll confirm the exact font names, log the Tend task, then write batch 8.
-
-Writing batch 8 now, then I’ll word-count and run verify.
-
-Batch 8 passed verify. Reading batch 9 next.
+Logging the Tend task, then running verify on b018.

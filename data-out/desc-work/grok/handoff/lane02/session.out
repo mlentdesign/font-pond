@@ -1,13 +1,33 @@
-I'll start by reading the onboarding doc and the START-HERE file so I follow this lane's process exactly.
+I'll start by reading the onboarding note and the lane start file so I follow the session rules exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I pick up at the right place.
+Next I’ll load the system prompt and see which lane02 batches are already done so I can pick up in order.
 
-b001–b007 are already in `out/`. I’ll confirm they’re verified, then start at the next unfinished batch.
+Out already has b001–b012, so I’ll check notes and start at the next unfinished batch.
 
-I’ll pull this batch’s ids and a passing example so the JSON shape and voice match.
+Next unfinished batch is b013. I’ll read it and write the ten descriptions by hand.
 
-I’ll write batch b008 by hand, then run verify before moving on.
+Writing b013 from the briefs, then I’ll run verify.
 
-b008 passed verify. I’ll log the work in Tend and start b009.
+b013 passed verify. I’ll log the Tend task and start b014.
 
-Irish Grover tripped the comma-soup check. I’ll rewrite that sentence and re-verify.
+b014 passed. Reading b015 next.
+
+Writing b015 from its briefs, keeping openings and wording distinct from the earlier batches.
+
+b015 passed. On to b016.
+
+Writing b016 next, with different openings and a rephrased reading note.
+
+b016 passed. Last one for this session is b017.
+
+Finished **5 batches**, all verify ALL OK:
+
+- `out/b013.json`
+- `out/b014.json`
+- `out/b015.json`
+- `out/b016.json`
+- `out/b017.json`
+
+No failures. Next session should start at **b018**. One line in `notes.txt`: verify works with an absolute path to `grok-kit.py`, so I did not `cd`.
+
+Hollow claim and Tend are logged. Five batches done; next is b018.

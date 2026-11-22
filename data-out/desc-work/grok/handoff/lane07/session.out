@@ -1,33 +1,27 @@
-I'll start by reading the onboarding notes and the lane's START-HERE file so I follow the session exactly.
+I'll start by reading the handoff file and Grok onboarding so I follow the lane instructions exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+Next I’ll read the system prompt, then see which batches are already done so I can pick up in order.
 
-b001 and b002 are already in `out/`; I’ll confirm they passed verify, then start on the next unfinished batch.
+Batches 1–12 are already in `out/`. I’ll confirm they verified, then start the next five from b013.
 
-Existing outputs are just b001 and b002. I’ll verify those, then start writing from b003.
+I’ll check how the verifier counts words, then write b013 by hand from the briefs.
 
-b001 and b002 passed. I’ll write b003 by hand, then run a word-count check before verify.
+Writing b013 from the briefs, then running verify.
 
-Drafting b003 now and saving it for verify.
+b013 verified. Reading b014 next and keeping openings and wording distinct from the last batch.
 
-b003 passed. Logging the Tend task and moving on to b004.
+b015 passed. Reading b016 and keeping this batch’s openings distinct from the last three.
 
-b004 passed. Reading b005 next.
+Finished **5 batches** this session, all verified ALL OK:
 
-b005 passed. Reading b006 next.
+- `out/b013.json`
+- `out/b014.json`
+- `out/b015.json`
+- `out/b016.json`
+- `out/b017.json`
 
-Luckiest Guy chained too many “and”s — I’ll cut it to two facts and re-verify.
+None failed. Next session should start at **b018** (b001–b017 are in `out/`).
 
-b006 passed. Reading the last batch, b007.
+Noticed: sentence length is counted after font names are masked to `NAME`, so a multi-word name like `Noto Sans Pau Cin Hau` only counts as one word in the per-sentence check. Total word count still uses the unmasked text.Checking Tend so this session’s five batches are marked done before I stop.
 
-Finished **5 batches** this session: **b003–b007**. All five verified ALL OK.
-
-Already on disk from earlier: b001, b002 (also ALL OK). Next session should start at **b008**.
-
-No failed batches. One wording fix on b006 (`Luckiest Guy` and-chain), then it passed.
-
-Noted in `notes.txt`: Bushcraft’s Difference line says closed vs open, but the heading Build is extra-wide spacing; I trusted Build.Logging Tend and a Hollow claim for the five batches before I stop.
-
-Tend and Hollow are logged.
-
-**5 batches this session:** b003–b007, all verify ALL OK. Next pickup is **b008**.
+Tend is updated. This chat finished **5 batches** (`out/b013.json`–`out/b017.json`), all verified ALL OK. Next session starts at **b018**.
