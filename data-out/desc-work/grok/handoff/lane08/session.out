@@ -1,11 +1,3 @@
-I'll start by reading the lane handoff and onboarding notes so I can follow the session limits exactly.
+I'll read the onboarding doc and the lane 08 start file first, then follow those instructions.
 
-Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
-
-Out already has b001–b037, so I’ll start at b038 and pull that batch’s briefs.
-
-I’ll check how `verify` judges a lane file so the first batch matches what it actually enforces.
-
-I have the briefs and checks; writing b038 by hand next, then running verify.
-
-b038 passed verify. I’ll log Tend correctly and start b039.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.

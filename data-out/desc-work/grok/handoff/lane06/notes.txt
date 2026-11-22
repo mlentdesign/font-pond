@@ -13,3 +13,11 @@ b044 gen-gf-wallpoet-instrument-sans: Difference says heading has low vs body a 
 b045 gen-dafont-bushcraft-gf-noto-sans-thai-looped: same closed-vs-open Difference vs Heading Build slip as b013; trusted Build (one-weight, low caps, extra-wide spacing), did not call the heading closed.
 b046 gen-dafont-minecraftia-gf-noto-sans-oriya: Difference says heading has curves whose thick bellies narrow to fine tips vs body low; Heading Build is one-beat rhythm, towering lowercase, wide gaps at curve ends; trusted Build.
 b046 gen-fs-oswald-gf-faustina: Difference says heading has low vs body a soft cadence of fuller stems; Heading Build is only tightly knit rows; trusted Build.
+b047 gen-dafont-minecraftia-gf-mozilla-text: Difference says heading has brush-pressed stems with whisker-fine connecting strokes; Heading Build is lingering rhythm, towering lowercase, wide gaps at curve ends; trusted Build.
+b047 gen-righteous-gf-noto-sans-bengali: Difference says heading has a soft featureless hum; Heading Build is bowls that fill the line and a thin steel rod; trusted Build.
+b047 gen-dafont-starborn-gf-huninn: Difference garbled ("heading has low vs body a bit like laser-cut sheet"); trusted Build (heading wide letter gaps and dark lowercase stripe; body open s ends and high lowercase).
+b048 gen-gf-aboreto-fs-fira-sans: Difference says heading has fat anchors and filament-fine links; Heading Build is open bowls, wide spacing, high x-height; trusted Build.
+b048 gen-dafont-redux-gf-hind-siliguri: Difference says heading has a calm gradient of weight along rounded strokes; Heading Build is wide spacing, open curve entrances, enlarged lowercase; trusted Build.
+b049 gen-dafont-bushcraft-gf-noto-sans-thai: same closed-vs-open Difference vs Heading Build slip as b013; trusted Build (one-weight, low caps, extra-wide spacing), did not call the heading closed.
+b050 gen-eater-gf-noto-sans-hanunoo: Difference says heading has the restrained swell of a round brush; Heading Build is thin strokes beside weighty stems, wide gaps, short ascenders; trusted Build.
+b051 gen-gf-balsamiq-sans-gf-montserrat-alternates: Difference says moderate vs high lowercase height; Heading Build is stencil-like one-weight and no pinched curves (no x-height note); trusted Build.

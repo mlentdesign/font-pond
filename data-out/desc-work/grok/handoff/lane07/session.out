@@ -1,17 +1,11 @@
-I'll start by reading the lane handoff and the Grok onboarding notes so I follow the session rules.
+I'll read the lane start file and onboarding notes first, then follow the batch workflow.
 
-Next I’ll read the system prompt and see which batches are already done so I can pick up at the first unfinished one.
+Next I’ll read the system prompt and see which batches are already done so I can pick up at the right place.
 
-Out already has b001–b042, so I’ll start at b043 and pull that batch plus a passing example for voice.
+Batches 1–62 are done, so I’ll start at b063 and pull that batch’s briefs next.
 
-I’ll check how verify counts words, then write b043 by hand from each brief.
+Checking a passing batch and the verifier so I match the expected format.
 
-Drafts for b043 are ready; I’ll save the JSON and run verify.
+Writing b063 from the briefs, then I’ll run verify.
 
-b043 passed. Next I’ll read b044 and write those ten by hand.
-
-b044 passed. Writing b045 next, with different openings and no repeated wording.
-
-b045 passed. Drafting b046 with fresh openings and the closed-vs-open Styro pair handled carefully.
-
-Fuzzy Bubbles tripped the comma cap — I’ll cut that sentence down and re-verify.
+The fail is jargon: “near-capital” matches the banned “near-cap” substring. I’ll rephrase that and log the Tend task.

@@ -1,35 +1,13 @@
-I'll read the lane handoff and the Grok onboarding notes first so I follow the right process.
+I'll start by reading the lane handoff and onboarding notes so I follow the exact batch workflow.
 
-Next I’ll load the system prompt and see which batches are already done so I pick up at the right place.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-Out goes through b041; I’ll confirm the next unfinished batch and start there.
+The out folder already has a run of batches; I’ll find the first missing one and start there.
 
-Next batch is b042. I’ll read those briefs and write the ten descriptions by hand.
+Last finished file is b061, so I’ll start at b062 and read that batch’s briefs.
 
-I’ll check what `verify` flags so the first batch is less likely to bounce.
+I’ll write b062 by hand from the briefs, then run verify before moving on.
 
-Drafts are ready; I’ll save b042 and run word counts plus verify.
+Writing b062 now, then I’ll verify it before starting the next batch.
 
-Verify passed, but Bellota’s second sentence is short of the 9-word floor — I’ll pad that, log Tend, and start b043.
-
-Bellota is patched. Next I’ll re-verify b042 and write b043 from its briefs.
-
-b042 and b043 both passed. Reading b044 next.
-
-The START-HERE `cd` conflicts with the never-cd rule — I’ll note that, then stop.
-
-Finished **5 batches** this session: **b042–b046**. All five passed `verify` (`ALL OK`). No failed files.
-
-| Batch | Status |
-|---|---|
-| b042 | ALL OK |
-| b043 | ALL OK |
-| b044 | ALL OK |
-| b045 | ALL OK |
-| b046 | ALL OK |
-
-Next session should start at **b047** (out/ already has b001–b046).
-
-Noted in `notes.txt`: START-HERE step 4 asks to `cd` into the kit folder; I ran verify with an absolute path to `grok-kit.py` instead.
-
-Tend and Hollow are logged. Session work stands: **5 batches, b042–b046, all verified ALL OK.** Next start is **b047**.
+One pair failed verify (comma soup and an article typo). I’ll fix that entry and log the Tend task.

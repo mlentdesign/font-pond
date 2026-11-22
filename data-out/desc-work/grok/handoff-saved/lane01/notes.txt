@@ -3,3 +3,4 @@ gen-gf-goldman-gf-suez-one: Difference says open heading vs closed body, but Bod
 Sentence-length is counted after font names are masked to NAME, so a five-word name like Love Ya Like A Sister can make an otherwise legal sentence fail as too short; hyphenated "and" (thick-and-thin) also counts toward the three-and cap.
 gen-dafont-bushcraft-gf-noto-sans-tagalog: Difference says closed heading letters vs open body, but Heading Build only gives constant weight, extra-wide spacing, and caps barely taller than lowercase; trusted the Build lines.
 gen-dafont-bushcraft-gf-ubuntu-sans: Difference says closed heading vs open body, but Heading Build only gives constant weight, extra-wide spacing, and caps barely taller; trusted the Build lines.
+gen-dafont-bushcraft-gf-noto-sans-marchen: Difference says closed heading vs open body, but Heading Build only gives constant weight, extra-wide spacing, and caps barely taller; trusted the Build lines.

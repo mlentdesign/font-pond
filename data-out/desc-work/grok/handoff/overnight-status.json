@@ -1,76 +1,76 @@
 {
- "updated": "2026-11-22 02:36:55",
- "hours_running": 1.95,
+ "updated": "2026-11-22 03:09:19",
+ "hours_running": 2.49,
  "note": "",
  "lanes": {
   "lane01": {
-   "done": 47,
+   "done": 62,
    "of": 333,
    "set_aside": 0,
-   "sessions": 9,
-   "state": "waiting"
-  },
-  "lane02": {
-   "done": 41,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 8,
+   "sessions": 13,
    "state": "running"
   },
-  "lane03": {
-   "done": 55,
+  "lane02": {
+   "done": 52,
    "of": 333,
    "set_aside": 0,
    "sessions": 11,
    "state": "running"
   },
-  "lane04": {
-   "done": 49,
+  "lane03": {
+   "done": 66,
    "of": 333,
    "set_aside": 0,
-   "sessions": 10,
+   "sessions": 13,
    "state": "running"
   },
+  "lane04": {
+   "done": 56,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 11,
+   "state": "waiting"
+  },
   "lane05": {
+   "done": 56,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 11,
+   "state": "waiting"
+  },
+  "lane06": {
    "done": 51,
    "of": 333,
    "set_aside": 0,
    "sessions": 10,
-   "state": "waiting"
-  },
-  "lane06": {
-   "done": 46,
-   "of": 333,
-   "set_aside": 0,
-   "sessions": 9,
-   "state": "waiting"
+   "state": "paused: no progress"
   },
   "lane07": {
-   "done": 45,
+   "done": 62,
    "of": 333,
    "set_aside": 0,
-   "sessions": 9,
+   "sessions": 13,
    "state": "running"
   },
   "lane08": {
-   "done": 37,
+   "done": 57,
    "of": 333,
    "set_aside": 0,
-   "sessions": 8,
+   "sessions": 12,
    "state": "running"
   },
   "lane09": {
-   "done": 46,
+   "done": 61,
    "of": 333,
    "set_aside": 0,
-   "sessions": 9,
-   "state": "waiting"
+   "sessions": 13,
+   "state": "running"
   },
   "lane10": {
-   "done": 55,
+   "done": 70,
    "of": 333,
    "set_aside": 0,
-   "sessions": 11,
+   "sessions": 14,
    "state": "running"
   }
  }

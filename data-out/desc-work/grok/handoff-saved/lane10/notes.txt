@@ -4,3 +4,8 @@ gen-dafont-bushcraft-gf-nata-sans: Difference said closed heading vs open body; 
 and-chain counts a leading "And" plus every other "and", so "And X, with A and B, staying C and D" fails; comma-soup fails at 5 commas, easy when both fonts get appositions in one sentence.
 gen-dafont-minecraftia-gf-noto-sans-mono: Difference said dramatic fat-to-tip shifts; Heading Build is one-character beat, towering lowercase, wide curve gaps. Trusted Build.
 gen-dafont-bushcraft-gf-noto-sans-mahajani: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
+gen-dafont-minecraftia-gf-noto-sans-old-hungarian: Difference said thin crossbars on thick stems; Heading Build is one-character beat, towering lowercase, wide curve gaps. Trusted Build.
+gen-dafont-bushcraft-gf-sen: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
+gen-dafont-bushcraft-gf-noto-sans-warang-citi: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
+gen-dafont-bushcraft-gf-savate: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
+comma-soup: verify failed a sentence with 4 commas (Luckiest Guy appositions) even though notes.txt said the cutoff is 5; treat 4 as the live limit.

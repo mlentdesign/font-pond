@@ -1,23 +1,9 @@
-I'll start by reading the onboarding doc and the lane handoff so I know exactly what this session should do.
+I'll start by reading the handoff file and onboarding notes so I follow the lane instructions exactly.
 
-Next I’ll load the system prompt, see which batches are already done, and log the Tend task so this lane can pick up in order.
+Next I’ll load the system prompt and see which batches are already done so I start at the right place.
 
-Lane 02 is at b038. I’ll log the Tend task and read that batch’s briefs next.
+Out already has b001–b052. I’ll confirm the next free batch and load its briefs.
 
-I’ll write b038 by hand from the briefs, then run verify.
+I’ll check how verify scores a description so these drafts hit the real rules, not just the word counts.
 
-b038 passed. Next I’ll read b039 and write those ten from their own briefs.
-
-b039 is good. Reading b040 next.
-
-b040 passed. Reading b041 next.
-
-b041 passed. One more: b042.
-
-All five batches verified. I’ll mark the Tend task done and log a Hollow claim.
-
-Finished **5 batches** this session: **b038–b042**. Each verified `ALL OK` on the first pass. No failures.
-
-Next session should start at **b043**. Nothing new for `notes.txt`.
-
-Tend already has this session’s work: `^e82e` is ticked done for b038–b042. Other open lane items are different jobs, so they stay open.
+Drafts for b053 are ready. I’ll save the JSON and run verify next.
