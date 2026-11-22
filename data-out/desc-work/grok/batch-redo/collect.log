@@ -1,0 +1,20 @@
+18:14 in_progress {'processing': 274, 'succeeded': 0, 'errored': 0, 'canceled': 0, 'expired': 0}
+18:16 in_progress {'processing': 274, 'succeeded': 0, 'errored': 0, 'canceled': 0, 'expired': 0}
+18:18 ended {'processing': 0, 'succeeded': 274, 'errored': 0, 'canceled': 0, 'expired': 0}
+{
+ "asked": 2737,
+ "passed": 0,
+ "failed": 2737,
+ "usage": {
+  "in": 1518745,
+  "out": 822000,
+  "errors": 0
+ },
+ "fail_reasons": [
+  [
+   "missing",
+   2737
+  ]
+ ],
+ "est_cost_usd": 5.63
+}
