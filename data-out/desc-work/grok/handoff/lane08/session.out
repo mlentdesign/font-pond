@@ -1,9 +1,11 @@
-I'll start by reading the handoff file and onboarding notes so I follow the lane instructions exactly.
+I'll start by reading the lane handoff and onboarding notes so I can follow the session limits exactly.
 
 Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
 
-Batches through b027 are done, so I’ll start at b028 and pull that brief plus a few existing descriptions for variety.
+Out already has b001–b037, so I’ll start at b038 and pull that batch’s briefs.
 
-I have the ten briefs for b028; next I’ll write the descriptions by hand and save the JSON.
+I’ll check how `verify` judges a lane file so the first batch matches what it actually enforces.
 
-Logging the Tend task, then running verify on this batch.
+I have the briefs and checks; writing b038 by hand next, then running verify.
+
+b038 passed verify. I’ll log Tend correctly and start b039.

@@ -1,3 +1,5 @@
 gen-gf-grandstander-gf-suez-one: Difference says closed body letters, but Body Build says big open-looking e and a; trusted the Build lines.
 gen-gf-goldman-gf-suez-one: Difference says open heading vs closed body, but Body Build says big open-looking e and a with a thin channel; trusted the Build lines.
 Sentence-length is counted after font names are masked to NAME, so a five-word name like Love Ya Like A Sister can make an otherwise legal sentence fail as too short; hyphenated "and" (thick-and-thin) also counts toward the three-and cap.
+gen-dafont-bushcraft-gf-noto-sans-tagalog: Difference says closed heading letters vs open body, but Heading Build only gives constant weight, extra-wide spacing, and caps barely taller than lowercase; trusted the Build lines.
+gen-dafont-bushcraft-gf-ubuntu-sans: Difference says closed heading vs open body, but Heading Build only gives constant weight, extra-wide spacing, and caps barely taller; trusted the Build lines.

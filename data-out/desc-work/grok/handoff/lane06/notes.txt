@@ -7,3 +7,9 @@ b034 gen-dafont-bushcraft-gf-slabo-13px: same closed-vs-open Difference vs Headi
 b037 gen-gf-ibm-plex-sans-devanagari-fs-literata: Difference says heading has low vs body a mild tapering; Heading Build is spacious gaps at curve terminals; trusted Build.
 b038 gen-gf-snowburst-one-gf-mochiy-pop-p-one: Difference says heading has low vs body a ruler-drawn constant-width line; Heading Build is stencil with wide bridges, body is the constant-width line; trusted Build.
 b039 gen-dafont-nulshock-gf-pathway-extreme: Difference says heading tails/terminals as thick as stems vs body low; Heading Build is stretched tracking, unshaded outline, caps only slightly above lowercase; trusted Build.
+b042 gen-gf-offside-gf-noto-sans-tifinagh: Difference says heading has crossbars fat as the stems vs body low; Heading Build is open unclosed curves, wide tracking, no weight accents; trusted Build.
+b043 gen-gf-snowburst-one-gf-lexend: Difference says heading has low vs body a single track width like a neon sign tube; Heading Build is stencil with wide bridges and big lowercase; trusted Build.
+b044 gen-gf-wallpoet-instrument-sans: Difference says heading has low vs body a steady pen pressure; Heading Build is smooth bends, high lowercase, gaps between letters; trusted Build.
+b045 gen-dafont-bushcraft-gf-noto-sans-thai-looped: same closed-vs-open Difference vs Heading Build slip as b013; trusted Build (one-weight, low caps, extra-wide spacing), did not call the heading closed.
+b046 gen-dafont-minecraftia-gf-noto-sans-oriya: Difference says heading has curves whose thick bellies narrow to fine tips vs body low; Heading Build is one-beat rhythm, towering lowercase, wide gaps at curve ends; trusted Build.
+b046 gen-fs-oswald-gf-faustina: Difference says heading has low vs body a soft cadence of fuller stems; Heading Build is only tightly knit rows; trusted Build.

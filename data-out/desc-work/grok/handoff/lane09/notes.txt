@@ -1,0 +1,1 @@
+START-HERE step 4 asks to cd into font-pond-desc-kit/scripts/descriptions; ran verify with an absolute path to grok-kit.py instead so the shell never cds.

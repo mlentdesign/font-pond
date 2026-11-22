@@ -1,15 +1,19 @@
-I'll start by reading the onboarding note and the lane START-HERE file so I follow the session exactly.
+I'll start by reading the lane handoff and the Grok onboarding notes so I follow the session rules from the first step.
 
-Next I’ll read the system prompt, see which batches are already done, and start the first unfinished one.
+Next I’ll read the system prompt and check which lane04 batches are already done so I can pick up in order.
 
-b001–b031 are already done, so I’ll pick up at b032, log the Tend task, and read that batch’s briefs.
+I'll list every finished and failed batch, then read notes so I start at the first unfinished one.
 
-I’ll inspect the verifier’s extra guards, then write b032 by hand from each brief.
+46 batches are already done, so I’ll start at b047 and read that batch’s briefs.
 
-Drafts for b032 are ready; I’ll save the JSON and run verify.
+I’ll check how verify counts words and the and-chain so these descriptions pass on the first try.
 
-b032 passed. Next I’ll read b033–b036 and write those batches.
+I’ll draft b047, count masked and unmasked words the same way verify does, then write the file.
 
-b033 is clean. Writing b034 next, watching Diff-vs-Build slips and the limited words.
+Geist’s first sentence has five commas, so I’m trimming that and writing the batch.
 
-Three batches passed. Reading b035 and b036 next.
+b047 passed. Next I’ll read b048 and write those ten pairings.
+
+b048 passed. I’ll read b049 next and write those ten.
+
+b049 passed. I’ll read b050 and write the next ten.

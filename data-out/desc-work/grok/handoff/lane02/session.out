@@ -1,29 +1,23 @@
-I'll read the onboarding note and the lane start file first so I follow the session limits correctly.
+I'll start by reading the onboarding doc and the lane handoff so I know exactly what this session should do.
 
-Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+Next I’ll load the system prompt, see which batches are already done, and log the Tend task so this lane can pick up in order.
 
-Batches 1–22 are already in `out/`. I’ll start at b023 and take the next five.
+Lane 02 is at b038. I’ll log the Tend task and read that batch’s briefs next.
 
-I’ll log the Tend task, then write b023 by hand from the briefs.
+I’ll write b038 by hand from the briefs, then run verify.
 
-Sentence two had too many commas — I’ll recast it and re-run verify.
+b038 passed. Next I’ll read b039 and write those ten from their own briefs.
 
-b023 passed. Reading b024 next.
+b039 is good. Reading b040 next.
 
-b024 passed. On to b025.
+b040 passed. Reading b041 next.
 
-b025 passed. Reading b026.
+b041 passed. One more: b042.
 
-b026 passed. Last batch is b027.
+All five batches verified. I’ll mark the Tend task done and log a Hollow claim.
 
-All five batches verified. I’ll mark the Tend task done and log the Hollow claim.
+Finished **5 batches** this session: **b038–b042**. Each verified `ALL OK` on the first pass. No failures.
 
-Finished **5 batches** this session: **b023–b027**. All five `verify` runs returned ALL OK. No failed files.
+Next session should start at **b043**. Nothing new for `notes.txt`.
 
-Next up is **b028**. I stopped at five as asked.
-
-Tend already has this session’s batches ticked. I’ll add a follow-up item for b028 so the stop hook can let the session end.
-
-Tend is up to date: this session’s five batches are ticked done, and the next slice is logged as b028–b032.
-
-Finished **5 batches** (b023–b027), all verified ALL OK. Next file is **b028**.
+Tend already has this session’s work: `^e82e` is ticked done for b038–b042. Other open lane items are different jobs, so they stay open.

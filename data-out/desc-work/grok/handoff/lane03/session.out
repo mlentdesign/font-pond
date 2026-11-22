@@ -1,21 +1,19 @@
-I'll start by reading the lane handoff and the Grok onboarding doc so I follow the session instructions exactly.
+I'll read the onboarding doc and the lane start file first so I follow the session limits exactly.
 
-Next I’ll read the system prompt and see which batches are already done so I can pick up in the right place.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-The out folder already has a run of batches; I’ll find the first one that still needs writing.
+I’ll find the first unfinished batch and check notes so I start in the right place.
 
-Next batch is b038. I’ll read its briefs and ids, then write the ten descriptions by hand.
+Last finished file is `b052`. I’ll start at `b053` and read that batch next.
 
-I have the ten pairings; next I’ll write `b038.json` and run verify.
+I’ll glance at a passing batch and the verifier so the first file matches what already works.
 
-Logging the Tend task, then verifying b038.
+I have the briefs and the checker’s rules; next I’ll write `b053` by hand and run verify.
 
-Sentence one was short after the font name collapsed to one word. I’ll pad that sentence and re-verify.
+`b053` passed verify. I’ll log the Tend task, then start `b054`.
 
-b038 passed. Next I’ll read b039 and write its ten descriptions with masked word counts in mind.
+`b054` passed. Reading `b055` next.
 
-Writing b039 next, counting masked sentence lengths so long font names don’t drop a sentence under the limit.
+`b055` passed. Writing `b056` next, trusting heading Build over a conflicting Difference line.
 
-b039 passed. Reading b040 next.
-
-b040 passed. Reading b041 next.
+`b056` passed. Reading `b057`, the last batch for this session.
