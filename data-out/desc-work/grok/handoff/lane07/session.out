@@ -1,13 +1,37 @@
-I'll read the lane handoff and Grok onboarding first so I follow the session limits and process exactly.
+I'll start by reading the handoff file and Grok onboarding so I follow the lane instructions exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
 
-Out is filled through b072. I’ll confirm there are no failed files, then start on b073.
+Out goes through b077; I’ll confirm the next unfinished batch and read its briefs.
 
-I’ll skim the verify checks and a recent passing batch so these ten don’t repeat the same traps.
+Next is b078. I’ll read that batch’s briefs and a passing example so the first write stays on the house style.
 
-Drafting b073 from the briefs, then I’ll verify it before moving on.
+I’ll glance at verify’s extra checks so these drafts don’t bounce on a hidden rule.
 
-b073 passed. Next I’ll write b074 from its briefs and keep the openings varied.
+I have the ten briefs; next I’ll write b078 by hand and run verify.
 
-b074 passed. Reading b075 next.
+b078 passed. I’ll log the lane in Tend and start the next batch.
+
+Existing Tend item is already in progress. Writing b079 next.
+
+b079 is clean. Reading b080 and b081 so I can write the next two in one pass.
+
+Drafting b080 with varied openings, then I’ll verify it before moving on.
+
+b080 passed. Writing b081 with different openers and sentence shapes.
+
+Four batches are in. Reading b082, the last one this session.
+
+Writing b082 with fresh openers, then I’ll run verify.
+
+Nordic/Piazzolla had too many commas. I’ll cut the appositives and re-verify.
+
+Finished **5 batches** this session: **b078–b082**. All five verified ALL OK. No failed files.
+
+Next up is **b083**. Out now has 82 passing json files and 0 `.failed.json`.
+
+One verify hitch: `gen-dafont-nordic-gf-piazzolla` in b082 tripped comma-soup (five commas in sentence one). Rewrote the appositives; second verify passed.
+
+Nothing in the briefs needed a notes.txt line this round.
+
+Logged Tend `^b036` (b078–b082 done) and Hollow claim `c-e47009`. Five batches finished, next is b083.

@@ -1,29 +1,25 @@
-I'll start by reading the lane handoff and the Grok onboarding notes so I follow the session path correctly.
+I'll start by reading the onboarding doc and the lane handoff so I follow the exact batch workflow.
 
-Next I’ll load the system prompt and see which lane05 batches are already done so I start at the right one.
+Next I’ll read the system prompt and see which batches are already done so I pick up at the right place.
 
-I’ll list every finished `out/` file so I can pick up at the first unfinished batch.
+Next session starts at b072. I’ll log the Tend task, then read the first batch and the verify checks.
 
-Next batch is b067. I’ll read that brief and write the ten descriptions by hand.
+I have b072’s briefs; next I’ll draft the ten descriptions, save the JSON, and run verify.
 
-I have the ten briefs; next I’ll draft b067 by hand and save it for verify.
+b072 passed verify. Reading b073 next and drafting those ten pairings.
 
-I’ll log the Tend entry, then run verify on b067.
+b073 passed. Reading b074 and drafting the next ten.
 
-b067 passed. I’ll log Tend, then start b068.
+Quattrocento tripped comma-soup; I’ll recast that sentence with fewer commas and verify again.
 
-b068 passed. Next I’ll read b069 and keep going.
+All five batches verified. I’ll add a notes line, then wrap the session.
 
-b069 passed. I’ll read b070 next.
+Finished **5 batches** this session: **b072–b076**. All five `verify` as ALL OK. None failed.
 
-b070 passed. I’ll read b071, the last batch for this session.
+Next session starts at **b077**.
 
-All five batches passed. I’ll add the notes line and log Tend, then stop.
-
-Finished **5 batches**: b067–b071. All five verified **ALL OK**. No failures.
-
-Next session starts at **b072**.
-
-Noticed: Megrim appears twice in b070 (worded differently); Kola’s heading Build is plain, so the Feel line carried it; long Noto / Love Ya Like A Sister names still need extra words after NAME-masking.
-
-Hollow claim logged (`c-c3ff94`). Five batches still stand: b067–b071, all verify ALL OK. Next session starts at b072.
+Notes:
+- Recurring fonts in this slice needed fresh wording: LXGW WenKai TC, Warnes, Electroharmonix, Luckiest Guy, Eight Bit Dragon, Sniglet, Roboto Slab, Bruno Ace / Bruno Ace SC.
+- b074 Quattrocento hit comma-soup (5 commas in sentence one) on the first verify; one rewrite, then ALL OK.
+- Name-once still wins when Open and Rhythm both want the body name.
+- Class labels: `classic serif` / `text serif` are fine; `classic serif body` is banned.

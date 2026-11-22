@@ -1,31 +1,33 @@
-I'll start by reading the lane handoff and onboarding notes so I follow the session limits exactly.
+I'll start by reading the lane handoff and the Grok onboarding doc so I follow the right process.
 
-Next I’ll read the system prompt and see which batches are already done so I can pick up at the first unfinished one.
+Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
 
-Next unfinished batch is b073. I’ll read that brief and start writing.
+The out folder listing was truncated; I’ll find the last completed batch and any failed files so I can start at the right place.
 
-I’ll glance at a recent passing batch so these new descriptions match the checker’s expectations.
+Next batch is b078. I’ll read those briefs and write the first set of ten.
 
-Writing b073 from the briefs, then I’ll run verify.
+I’ll glance at a recent passing batch so this set stays in the same register, then write b078.
 
-The Eight Bit Dragon sentence has too many commas — I’ll cut it down and re-verify.
+Writing b078 now, then I’ll run verify.
 
-b073 passed. Next up is b074.
+b078 passed. Reading b079 next.
 
-b074 passed. Reading b075 next.
+b078 is good. Drafting b079 with more varied openings, then verifying.
 
-b075 passed. On to b076.
+b079 passed. Reading b080.
 
-b076 passed. Last batch this session is b077.
+Finished **5 batches** this session: **b078–b082**. All five verified ALL OK. No failures.
 
-All five batches verified. I’ll add the Build-vs-Difference slips to notes, then stop.
+| Batch | Status |
+|---|---|
+| b078 | ALL OK (1 comma-soup fix, then passed) |
+| b079 | ALL OK first try |
+| b080 | ALL OK first try |
+| b081 | ALL OK first try |
+| b082 | ALL OK first try |
 
-Finished **5 batches** this session: **b073–b077**. All five passed `verify` (ALL OK). None failed.
+Next session should start at **b083**. Out folder now has b001–b082; no `.failed.json` files.
 
-Next session should start at **b078**.
+**Noticed:** the same incomplete Difference pattern (`vs body low`) is still in these briefs (already logged in `notes.txt`). A few fonts repeat across batches (Capture Smallz, Tourney, Starborn, Fuzzy Bubbles); worded each pairing from its own brief. Reading notes in b081/b082 were rephrased without the banned “small doses / handful of lines / long passage” closers.
 
-Noticed in the briefs: Minecraftia’s Difference line still disagrees with Heading Build (logged), Capture Smallz’s heading Build is only “big-bodied lowercase” while Difference talks about a rope-thin body, and many Difference lines still trail off as “vs body low.” Trusted Build in each case.
-
-Logged Tend `^7c13` (b073–b077 done) and Hollow claim `c-2310aa`.
-
-**5 batches finished** this session: **b073–b077**, all `verify` ALL OK. Next is **b078**.
+Hollow claim logged. Five batches (b078–b082) are done and verified.

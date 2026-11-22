@@ -10,3 +10,7 @@ gen-dafont-bushcraft-gf-noto-sans-warang-citi: Difference said closed heading vs
 gen-dafont-bushcraft-gf-savate: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
 comma-soup: verify failed a sentence with 4 commas (Luckiest Guy appositions) even though notes.txt said the cutoff is 5; treat 4 as the live limit.
 gen-dafont-bushcraft-gf-hedvig-letters-serif: Difference said closed heading vs open body; Heading Build is extra-wide spacing, no weight shift, caps barely taller. Trusted Build.
+gen-gf-arbutus-fs-supreme: Difference said closed heading vs open body; Heading Build is big counters, letters set far apart, mild stroke contrast. Trusted Build.
+gen-zen-dots-gf-amarna: Difference said heading has low vs body tubular copper pipe; Heading Build is lots of room around letters and generous openings. Trusted Build.
+gen-dafont-minecraftia-gf-noto-sans-limbu: Difference said extreme swelling from thick stems to needle-thin joins; Heading Build is one-character beat, towering lowercase, wide curve gaps. Trusted Build.
+gen-press-start-2p-gf-noto-sans-gurmukhi: Difference said a mellow thick-to-thin swing; Heading Build is light modulation, open bowls, letters pinned far apart. Trusted Build.

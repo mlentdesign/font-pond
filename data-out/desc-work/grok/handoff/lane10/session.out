@@ -1,9 +1,40 @@
-I'll start by reading the lane handoff and the Grok onboarding notes so I follow the session's actual steps.
+I'll start by reading the handoff file and the Grok onboarding notes so I follow the lane instructions exactly.
 
-Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+Next I’ll read the system prompt and see which batches are already done so I pick up at the right place.
 
-Out already has a long run of files; I’ll find the first unfinished batch and start there.
+The out folder listing stopped at b091 — I’ll get the rest so I know the next batch to write.
 
-Next batch is b087. I’ll log the Tend task and read those briefs.
+Next batch is b092. I’ll read that brief and start writing the first of the five.
 
-I’ll skim a recent passing batch and the verify extras so the new copy matches what already works.
+I’ll peek at a recent passing batch so I match the verified style before writing b092.
+
+Drafting b092 by hand from each brief, then I’ll save it and run verify.
+
+b092 passed verify. I’ll log the Tend task and start the next batch.
+
+b093 passed. On to b094.
+
+b094 passed. Reading b095 next.
+
+Drafting b095 next, and I’ll note the Zen Dots build-vs-difference slip in notes.txt.
+
+b095 passed. Last batch for this session is b096.
+
+All five batches passed. I’ll add the brief-slip notes, then stop.
+
+Finished **5 batches**, all verify **ALL OK**:
+
+- `out/b092.json`
+- `out/b093.json`
+- `out/b094.json`
+- `out/b095.json`
+- `out/b096.json`
+
+No failed files. Next session should start at **b097**.
+
+Noted in `notes.txt` (Difference vs Build; trusted Build):
+- `gen-zen-dots-gf-amarna`
+- `gen-dafont-minecraftia-gf-noto-sans-limbu`
+- `gen-press-start-2p-gf-noto-sans-gurmukhi`
+
+Logged the Hollow claim. Five batches (b092–b096) are done and verified.

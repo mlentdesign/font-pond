@@ -1,25 +1,19 @@
-I'll start by reading the lane handoff and onboarding docs so I follow the session limits exactly.
+I'll start by reading the lane handoff and onboarding notes so I follow the session limits and write the batches correctly.
 
-Next I’ll read the system prompt and see which batches are already done so I pick up in the right place.
+I'll read the system prompt, check which batches are already done, and pull the first unfinished briefs.
 
-Out is through b061, so I’ll start at b062 and read the next five briefs plus a passing example.
+Batches 1–66 are already in `out/`. Next I’ll inspect the verifier and start writing from b067.
 
-I’ll check how verify counts words and names so the drafts hit the length rules.
+Shell needs absolute paths (no `cd`). I’ll read the remaining batches and the verifier rules next.
 
-Drafting batch b062 by hand, then I’ll save it and run verify.
+I have the verifier rules and the next five briefs. Drafting b067 by hand, then I’ll save and run verify.
 
-b062 passed. I’ll log the task and start b063.
+b067 passed. I’ll log the Tend task and start writing b068.
 
-b063 passed. Next I’ll add a fresh Tend item and start b064.
+b068 passed. Drafting b069 next, watching reading-note rephrases and closed-versus-open pairs.
 
-Four batches passed. I’ll write b066 next, then stop.
+All five batches verified. I’ll add the Diff-vs-Build notes and mark the Tend task done.
 
-All five batches passed. I’ll add the Diff-vs-Build notes and mark the Tend item done.
+Finished **5 batches**: `b067`–`b071` (50 pairings). Each `verify` printed **ALL OK** on the first try. None failed.
 
-Finished **5 batches**: `b062`–`b066`. All five verified **ALL OK** on the first try. No failed files.
-
-Next up is `b067`.
-
-Noticed (also in `notes.txt`): several Difference lines still don’t match the Heading/Body Build. Trusted the Build, including Vast Shadow (no rope), Phudu (no cord), Nippo (no hairline-free a), College+Georama (no spaghetti), Minecraftia (rhythm/gaps, not wire-thin taper), Azonix (no bent wire), Gugi (no tubing), Oxanium (monoline, not fineliner-on-paper), and Paprika (scattered letters / drafting pen, not “as thick as”).
-
-Hollow claim logged for the five verified batches.
+Pickup for the next session: `b072`. Diff-vs-Build slips for these ids are one new line in `notes.txt` (trusted the Build lines).

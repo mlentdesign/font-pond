@@ -8,3 +8,4 @@ b053 gen-dafont-minecraftia-gf-noto-sans-samaritan: Difference says hairlines th
 b060 gen-dafont-minecraftia-gf-noto-sans-imperial-aramaic: Difference says bold downstrokes, hairline upstrokes vs body low; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
 b065: hyphenated "stem-and-bar" counts as an extra "and" for the and-chain guard; avoid "and" inside hyphenated compounds.
 b071 gen-dafont-minecraftia-lora: Difference says fat stems like cut ribbon beside hairlines like thread vs body midpoint; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b077 gen-dafont-bushcraft-gf-chocolate-classical-sans: Difference says closed heading vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.
