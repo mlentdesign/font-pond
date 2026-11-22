@@ -1,4 +1,5 @@
 START-HERE step 4 asks to cd into font-pond-desc-kit/scripts/descriptions; ran verify with an absolute path to grok-kit.py instead so the shell never cds.
 gen-dafont-bushcraft-gf-anek-odia: Difference says closed heading vs open body, but heading build is one-weight curves and extra-wide spacing with no closed-letter fact; used Heading/Body Build.
 gen-dafont-bushcraft-gf-noto-sans-hanunoo (b060): Difference says closed heading vs open body, but heading build is one-weight curves, low cap contrast, extra-wide spacing with no closed-letter fact; used Heading/Body Build.
+Sentence-length is counted after each font name is replaced with NAME, so a five-word name can drop a 11-word sentence to 7; the system prompt never says that.
 

@@ -1,7 +1,15 @@
-I'll read the onboarding note and the lane START-HERE file first so I follow the session limits correctly.
+I'll start by reading the onboarding notes and the lane start file so I follow the exact workflow.
 
-Next I’ll load the system prompt and see which batches are already done so I pick up at the right place.
+Next I’ll read the system prompt and see which batches are already done so I pick up in the right place.
 
-The out folder listing was truncated, so I’ll find the last completed batch and start from the next one.
+The out folder listing was cut off, so I’ll list remaining files and find the first unfinished batch.
 
-Batches 1–62 are done, so I’ll start at b063 and write five batches. Reading the first brief now.
+Shell was blocked, so I’ll locate remaining batches with a simpler file listing.
+
+Next batch is b078. I’ll read the first five unfinished briefs and write them by hand.
+
+I’ll check how `verify` counts words and look at a recent passing batch so these match the checker.
+
+I have the first batch’s briefs; next I’ll write the ten descriptions by hand and save `b078.json`.
+
+Batch b078 passed verify. I’ll log the Tend task, then write b079.
