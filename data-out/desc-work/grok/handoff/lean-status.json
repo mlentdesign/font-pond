@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-22 12:12:04",
- "left_before": 2512,
- "done_this_run": 65,
- "failed_this_run": 1,
- "input_tokens": 2111035,
- "output_tokens": 393623,
- "weekly_pct_at_start": 68.0,
- "weekly_pct_now": null,
- "stop_reason": null
+ "updated": "2026-11-22 12:38:26",
+ "left_before": 2413,
+ "done_this_run": 30,
+ "failed_this_run": 0,
+ "input_tokens": 866080,
+ "output_tokens": 66778,
+ "weekly_pct_at_start": 11.0,
+ "weekly_pct_now": 13.0,
+ "stop_reason": "finished the batches asked for"
 }
