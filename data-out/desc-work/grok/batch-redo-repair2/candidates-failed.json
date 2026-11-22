@@ -1,0 +1,1899 @@
+{
+ "gen-audiowide-gf-esteban": {
+  "text": "Sleek, tile-like, a little bit sci-fi. Audiowide sets its letters apart like squares with wide gaps, while Esteban, a refined text serif, runs through the lines with mild stress that keeps every stroke solid and a roomy e.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-boska-fs-chillax": {
+  "text": "Chillax reads loose and easygoing, like spaghetti curling into letters. Boska above it is the opposite, with chiseled stems, whisper-thin horizontals and a bookish, dramatic streak that gives the lighter sans-serif something to lean against.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-boska-gf-lexend-mega": {
+  "text": "Carved stone meets a friendly drawn line. Boska pairs hairline serifs with stout stems, and Lexend Mega follows with strokes from one fixed nib, keeping a tall body height that stays easy to follow down the page.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-boska-gf-orbit": {
+  "text": "Heavy stems, scratched-glass serifs, real drama. Boska brings the weight and the hairlines, while Orbit's curves stop short of closing and each character floats apart, with no thick or thin to fuss over.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-butcherman-fs-supreme": {
+  "text": "Raw, jagged and a bit menacing. Butcherman keeps its letters apart with tiny slotted openings, while Supreme sets a thick, crisp strip of text through the middle with letters held open, so every line stays easy to follow.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-comfortaa-gf-noticia-text": {
+  "text": "Bubbly rings, drawn like glowing tube. Noticia Text sits below in classic serif, with tall lowercase and curved entry strokes, so the two feel like a toy shop next door to a library.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-6"
+  ]
+ },
+ "gen-dafont-aaargh-gf-taviraj": {
+  "text": "Chunky, forceful lettering with no wasted curves. Aaargh builds each stem and bowl from one gauge of tubing, while Taviraj, a classic serif, brings editorial restraint and a gently varied stroke for the paragraphs.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-inter-tight": {
+  "text": "Spaced-out, tall-lowercase sci-fi lettering from Alien Encounters. Inter Tight then lays down a sans in wire-like strokes, with short ascenders and held-back curve tails, giving the page a trim, orderly backdrop.",
+  "fails": [
+   "sentence-length-6",
+   "phrase:the page a"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-kufam": {
+  "text": "Kufam runs every line at a single track width, like neon tube, with open curves in its e and low ascenders. Next to Alien Encounters, a longer passage would read smoothly and calmly, never tiring the eye.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-lexend": {
+  "text": "Spacey and slightly alien up top. Lexend takes over with oversized lowercase and curves that gape open, and those two traits give this pair its strongest quality: Alien Encounters feels futuristic while the body stays welcoming.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-mochiy-pop-one": {
+  "text": "Alien Encounters holds its letter pairs far apart, and the tall lowercase sits above that wide spacing like a signal in empty space. Mochiy Pop One answers underneath with huge lowercase letters hung along a line like laundry, all in one stroke width.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-gujarati": {
+  "text": "Wide-spaced and otherworldly, Alien Encounters leads the way. Noto Sans Gujarati supplies the strongest quality: sans-serif curves that stop short before turning inward, with generous counters in a, e and s that keep the text easy.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-meroitic": {
+  "text": "Noto Sans Meroitic fills its line with lowercase that stands almost as tall as capitals, and its sans-serif c opens wide enough to see through. Alien Encounters spreads its letters apart and lifts its x-height high, so the two feel like cousins of different temperament.",
+  "fails": [
+   "words-45"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-nushu": {
+  "text": "Noto Sans Nushu stacks a towering x-height over terminals pushed far from the stroke body, so its sans lines look tall and spaced. Set against Alien Encounters, a longer passage reads smoothly, plainly, and without strain.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-tai-le": {
+  "text": "Spaced-out, spacey, and otherworldly, Alien Encounters opens wide, and Noto Sans Tai Le takes up the line in sans-serif strokes that taper off before touching, with only a small step from capital to lowercase. Side by side, one feels like a transmission and the other like a quiet reply.",
+  "fails": [
+   "words-49",
+   "sentence-length-30",
+   "no-comma-soup"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-radio-canada": {
+  "text": "Otherworldly lettering floats up top, its letters spaced far apart and its lowercase unusually tall. Radio Canada is a plain sans that keeps one steady line and wide curve openings, so a modest heading size lets that tidy body carry the page.",
+  "fails": [
+   "missing-heading-name",
+   "words-42",
+   "sentence-length-26"
+  ]
+ },
+ "gen-dafont-capture-smallz-fs-erode": {
+  "text": "Chunky, scrappy lowercase up top. Erode backs it with a text serif whose stroke weight rises and falls gently, which is the quality that makes this pair feel so dignified.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-5"
+  ]
+ },
+ "gen-dafont-kg-happy-fs-literata": {
+  "text": "Bubbly, bouncy letters with a big lowercase. Literata, a text serif with open curves and a soft thick-and-thin rhythm, would make the heading feel oddly cramped if it were shrunk too small beside it.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-neuropol-crimson-pro": {
+  "text": "Futuristic and tightly drawn, Neuropol closes its curves almost shut like a single outline. Crimson Pro answers with open curves and a gentle thick-and-thin rhythm, and that gap in feeling is the pair's strongest quality.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-dafont-origami-gf-saira": {
+  "text": "Glassy tube lettering, hollow and perfectly constant. If Origami were shrunk down, that bold hollow look would fade, while Saira, a plain sans with see-through s shapes, would stay crisp even if sized up.",
+  "fails": [
+   "sentence-length-7",
+   "phrase:perfect"
+  ]
+ },
+ "gen-dm-serif-display-manrope": {
+  "text": "Heavy downstrokes, wispy upstrokes, plenty of swagger. Manrope, a sans-serif drawn at one width with bright open curves, would read smoothly through a long passage and give the eye an easy rest.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-flavors-gf-fanwood-text": {
+  "text": "Playful but bossy, with towering lowercase. Flavors is built for punch, with diagonals as heavy as its stems, while Fanwood Text does the quieter work, offering a serif with large-eyed letters and gently swelling curves.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-flavors-gf-hedvig-letters-serif": {
+  "text": "Flavors comes in whimsical and commanding. Its tall lowercase and uniform strokes sit above Hedvig Letters Serif, whose sturdy classic serif letters and open curves add an authoritative, steady counterweight.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-fs-chubbo-gf-noto-sans-myanmar": {
+  "text": "Marker-soft heading, dense body. Noto Sans Myanmar lays down a thick, dark strip of text, and its broad-mouthed c keeps a long stretch of reading from feeling heavy, while Chubbo stays loose above it.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-fs-chubbo-gf-noto-sans-nabataean": {
+  "text": "Chubbo's marker-drawn bends feel loose and friendly. Noto Sans Nabataean, a sans-serif with lowercase rising nearly to cap height and wide-open s shapes, would read smoothly across a long passage.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-fs-oswald-gf-noto-sans-old-permic": {
+  "text": "Compact, strong and sure of itself, Oswald sets a confident tone up top. Noto Sans Old Permic, a sans with rounded, open forms and tall lowercase, would read smoothly and approachably through a longer passage.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-fs-oswald-gf-noto-sans-palmyrene": {
+  "text": "Tight rows, confident stance. Oswald is the heading to reach for when you want punch, while Noto Sans Palmyrene, a plain sans with open-ended curves and compressed ascenders, handles the text with a clean, modern manner.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-fs-oswald-gf-noto-sans-thai": {
+  "text": "Approachable and rounded, Noto Sans Thai fills its small letters like inflated beads. Oswald presses tall, narrow rows above it, so a long stretch of text drops from tight, upright lines into a plain sans that feels loose, soft and easy to follow.",
+  "fails": [
+   "words-43",
+   "sentence-length-30"
+  ]
+ },
+ "gen-fs-oswald-gf-quattrocento-sans": {
+  "text": "Tall, tight and sure of itself. Oswald stacks its rows close, and if you shrank it, that crowded energy would fade. Quattrocento Sans gives its c a real gap so it never closes into an o, and grows comfortably larger.",
+  "fails": [
+   "sentences-3"
+  ]
+ },
+ "gen-fs-oswald-gf-roboto-flex": {
+  "text": "Narrow, forceful lines up top. Oswald is best at tall, packed headings that hold attention, while Roboto Flex is best at ordinary running text, where a wide slot in each c keeps every word easy to spot.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-fs-oswald-gf-sahitya": {
+  "text": "Dense, upright and decisive. Oswald does its best work in tight, tall headings that command attention, while Sahitya handles the reading, with thin strokes barely lighter than thick ones and mouths left open on every s and c.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-fs-oswald-gf-trispace": {
+  "text": "Tight rows, then breathing room. Oswald is built for packed, tall headings that carry weight, while Trispace does its best work in sparse, widely set text, its curves opening outward instead of curling back in.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-fs-oswald-gf-ysabeau-office": {
+  "text": "Confident from the first line. Oswald's tall, tightly knit rows stand above Ysabeau Office, whose curved letters stay open at the ends, so the plain sans text beneath feels lighter and easier to move through.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-fs-oswald-noto-serif": {
+  "text": "Oswald packs its tall, tightly knit rows into a strong headline. Noto Serif then steps in with a larger x-height and a gentle thick and thin rhythm, so the text beneath reads as literary and unhurried.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-fs-panchang-fs-spline-sans": {
+  "text": "Confident and wide-open, with strokes as steady as a drawn string. Spline Sans keeps that spirit going in text, leaving generous gaps between curve ends and stems, which makes it a pleasure for a handful of lines.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-25"
+  ]
+ },
+ "gen-fs-paquito-gf-lexend-peta": {
+  "text": "Sturdy, warm letters that fill the line like capitals. Lexend Peta is the sans counterpart, with curves of unvarying weight and wide-mouthed c shapes, doing the plain, steady work of carrying text beneath that heading.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-25"
+  ]
+ },
+ "gen-fs-red-hat-display-gf-noto-sans-adlam-unjoined": {
+  "text": "Noto Sans Adlam Unjoined leaves generous space between its curve ends and stems, and its lowercase sits close to capital height, so Red Hat Display's laser-cut strokes look sharper above it. Page after page, the sans-serif body should read smoothly.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-fs-red-hat-display-gf-noto-sans-khudawadi": {
+  "text": "Blueprint lines on top, open hooks below. Red Hat Display traces one constant stroke, and Noto Sans Khudawadi leaves its rounds unlatched. The strongest quality of this pair is how plainly it speaks.",
+  "fails": [
+   "sentences-3"
+  ]
+ },
+ "gen-fs-red-hat-display-gf-noto-sans-kr": {
+  "text": "Marker-traced lines up top, open curves below. Red Hat Display sets the tone, and Noto Sans KR carries a big x-height with stubby ascenders and descenders, which should keep a long page of sans text easy to follow.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-fs-red-hat-display-gf-noto-sans-lao": {
+  "text": "Noto Sans Lao lifts its x-height well above the usual and keeps c, e and a open, while Red Hat Display holds its strokes flat and unmodulated. Their strongest quality is that clear, uncluttered shape.",
+  "fails": [
+   "and-chain",
+   "article-typo"
+  ]
+ },
+ "gen-fs-zina-outfit": {
+  "text": "Fat downstrokes, hairline upstrokes, a sharp flick of pen. Zina swings between heavy and razor-fine in a single letter, while Outfit draws every curve with one uniform line, so a longer passage runs smooth and made for short stretches of reading.",
+  "fails": [
+   "words-41",
+   "sentence-length-32",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-alumni-sans-pinstripe-fs-erode": {
+  "text": "Hollow glass-tube letters, packed tightly together. Erode, a serif with a tall middle band and gently shifting stroke weight, sets the pair's strongest quality: a cool, outlined heading above a warm, editorial text.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-arbutus-gf-montserrat-alternates": {
+  "text": "Wide-set letters, big counters, a gentle watercolor shift in line weight. Montserrat Alternates, a sans, traces each letter in one constant line, with a c as open as a bent paperclip, so the two sit apart on the page.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-27"
+  ]
+ },
+ "gen-gf-architects-daughter-gf-kiwi-maru": {
+  "text": "Loose, pen-drawn letters with wide, easy s curves. Kiwi Maru, a text serif, sets generous letterspacing and round o rings beneath Architects Daughter, so the casual heading and traditional body each keep their own character on the page.",
+  "fails": [
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-armata-fs-erode": {
+  "text": "Wide-set letters with open-mouthed curves. Erode, a serif with a tall middle band and shallow ascenders, reads smoothly over a longer stretch, its slightly lighter diagonals keeping the text lively under such a tidy, spacious heading.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-atkinson-hyperlegible-mono-fs-karma": {
+  "text": "Generously spaced letters with a funnel-wide e. Karma, a serif with terminals clear of the stem and gentle modulation, gives the pair its strongest quality: a modern, readable heading over a trustworthy, classic body.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-autour-one-fs-erode": {
+  "text": "Expressive curves meet a dignified reader here: every round letter gets a clear channel in. Erode, the serif, rises tall in the middle band with shallow ascenders, and its stroke weight ebbs and flows gently down a long passage.",
+  "fails": [
+   "missing-heading-name",
+   "person:reader"
+  ]
+ },
+ "gen-gf-autour-one-gf-noto-naskh-arabic": {
+  "text": "Round, bold and wonderfully steady in line. Noto Naskh Arabic, a serif, carries a very tall x-height and lightly engraved contrast, and that quiet refinement is where this pair is strongest.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-autour-one-gf-noto-serif-hebrew": {
+  "text": "Round, bold, and drawn with no shading at all. Autour One is best at that constant-width, expressive outline, while Noto Serif Hebrew is best at tall, sturdy letters whose subtle thick and thin shifts are just noticeable.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-autour-one-gf-noto-serif-kannada": {
+  "text": "Literary and bold at once, this pair mixes a rounded, unswelling heading line with a serif that has big counters. Noto Serif Kannada stands tall beneath it, its moderate thick-thin swings giving the page a restful, traditional texture.",
+  "fails": [
+   "missing-heading-name",
+   "phrase:the page a"
+  ]
+ },
+ "gen-gf-autour-one-gf-noto-serif-np-hmong": {
+  "text": "Smooth outlines, bold and plain. Noto Serif NP Hmong follows with a faint charcoal-like shadow and lowercase rising near cap height, so a long passage reads with a literary, softly shaded texture.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-autour-one-gf-noto-serif-todhri": {
+  "text": "Autour One is round and bold, with a monoline skeleton that never wavers. Noto Serif Todhri adds a sizable x-height and a restful stroke that swings modestly, giving the page a traditional, screen-friendly texture.",
+  "fails": [
+   "phrase:the page a"
+  ]
+ },
+ "gen-gf-autour-one-gf-orienta": {
+  "text": "Rounded, pen-drawn letters with a bold, expressive edge. Orienta, the sans-serif, sits low and modern beneath, its breathing counters keeping the page quiet.",
+  "fails": [
+   "missing-heading-name",
+   "words-23"
+  ]
+ },
+ "gen-gf-baumans-gf-sedan": {
+  "text": "A wide-open crescent c and a one-thickness stroke. Sedan, a serif with mellow stroke weights and terminals held far from the stroke body, makes a long passage feel bookish and authoritative.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-bbh-hegarty-fs-literata": {
+  "text": "Pinched, spaced-out letters with a crisp, modern face. BBH Hegarty stands apart with its closed shapes and wide gaps, while Literata, a text serif, answers with open curves and a sturdy mix of thin and slightly heavier strokes.",
+  "fails": [
+   "sentence-length-29",
+   "and-chain"
+  ]
+ },
+ "gen-gf-belanosima-fs-literata": {
+  "text": "Smooth, uniform lines with a tidy modern look. Belanosima draws every stroke with one fixed nib width, and what stands out most is how that flat, even line sits against Literata, a text serif whose rounded letters thin slightly at the top.",
+  "fails": [
+   "words-42",
+   "sentence-length-34"
+  ]
+ },
+ "gen-gf-bellota-gf-aref-ruqaa-ink": {
+  "text": "Loose, swinging letters with ends that hang far from the spine. Bellota is happiest at large sizes where its single-width line can show off, while Aref Ruqaa Ink, a classic serif, handles the reading with gently shifting strokes and open curves.",
+  "fails": [
+   "words-41",
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-bellota-gf-cascadia-code": {
+  "text": "Bellota's s has ends that hang far out from the spine, and every stroke keeps one pen width. Cascadia Code, a sans-serif, does the opposite job: it stretches letters out wide and tall for steady, even lines, while the heading handles the flair.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-bellota-gf-fjord-one": {
+  "text": "An s with ends that hang far from its spine gives Bellota its personality, drawn with one constant pen width. Fjord One, a text serif, follows with wide round letters and hairlines that are neither wispy nor heavy, so reading stays easy and unhurried.",
+  "fails": [
+   "words-44"
+  ]
+ },
+ "gen-gf-bellota-gf-montserrat-alternates": {
+  "text": "Wide-hanging s curves and a single pen width. Bellota earns its keep when set big and short, and Montserrat Alternates, a sans, sits beneath it with an open c and round letters that rise tall toward the capital line.",
+  "fails": [
+   "sentence-length-30",
+   "and-chain"
+  ]
+ },
+ "gen-gf-bellota-gf-noto-serif-jp": {
+  "text": "Bellota's s ends swing far from its spine, drawn at the width of a single pen. Noto Serif JP, a classic serif, follows with an unclenched c and hairlines that stay fairly sturdy beside the stems, making the whole pair feel literary yet bold.",
+  "fails": [
+   "words-44",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-bellota-instrument-sans": {
+  "text": "Hanging s ends and one steady pen width. Bellota brings commanding personality in the heading, and Instrument Sans, a sans, keeps its weight constant, with a c whose ends point apart like open pincers.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-bellota-text-gf-alike-angular": {
+  "text": "Wide-open, ribbon-flat lettering up top. Alike Angular follows in a text serif whose strokes swell and thin just a little, so Bellota Text keeps its authority while the body keeps its old-fashioned warmth.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-bellota-text-gf-gfs-didot": {
+  "text": "Bellota Text has a commanding, open-mouthed look, every stroke the same weight, with no shading to soften it. GFS Didot picks up the story in a literary serif with generous curves, and you can set its size to taste without touching the heading.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-bellota-text-gf-stix-two-text": {
+  "text": "STIX Two Text reads like a traditional text serif, its thins just barely lighter than its thicks. Bellota Text gives headings flat, unmodulated strokes, so a longer passage of STIX Two Text feels gently curved and editorial beneath it.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-bellota-text-gf-uchen": {
+  "text": "Flat, open strokes with real presence. Uchen settles in below as a dignified classic serif, its curves welcoming, so a long passage under Bellota Text moves along smoothly and feels refined rather than stiff.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-bellota-text-mulish": {
+  "text": "Open shapes, steady strokes, plenty of presence. Mulish follows in a plain sans with a large lowercase and no thick-thin shift, which makes Bellota Text's commanding headings feel all the more distinctive beside it.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-noto-serif-jp": {
+  "text": "Ruler-straight lines, sign-painter flat. Noto Serif JP, a text serif with lightly modulated strokes, keeps a long passage steady and refined, a quiet counterweight to the stencil boldness of Bruno Ace.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-poly": {
+  "text": "Neon-tube lines, one character per beat. Poly steps in as a bookish text serif with lightly swelling bowls, so the glow of Bruno Ace feels grounded rather than gimmicky.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-radley": {
+  "text": "Stencil-flat strokes, drawn with a ruler. Radley, a classic serif with sturdy downstrokes and slender turns, lets the eye slip in and out of its letters over a longer stretch, steady against Bruno Ace's flatness.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-stix-two-text": {
+  "text": "STIX Two Text lets each letter thin only slightly where its curves close, giving a traditional editorial look. And Bruno Ace keeps its bowls as unvarying as a stencil cut, which leaves the longer stretch of body text to carry all the softness.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-tai-heritage-pro": {
+  "text": "Stark, drawn-out letters, one beat each. Tai Heritage Pro follows with a measured thick-thin rhythm and a clear channel into each round letter, so Bruno Ace can stay large while the text sits smaller.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-bruno-ace-gf-uchen": {
+  "text": "Stencil-cut strokes, all one weight. Uchen is the dignified serif beneath, its curves welcoming the eye in and its thickness shifting softly, never starkly, which gives this pair its strongest quality.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-bruno-ace-roboto-slab": {
+  "text": "Precise and structured, the pair splits its jobs neatly. Roboto Slab holds a tidy middle band of lowercase with open throats on a, c, e and s, while Bruno Ace draws expressive letters with no thin parts at all.",
+  "fails": [
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-bruno-ace-rubik": {
+  "text": "Rubik is a soft, rounded sans with lowercase that looks big beside its capitals. Over a longer passage its open round letters stay easy to follow, while Bruno Ace draws everything in one constant width.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-bruno-ace-sc-fs-neco": {
+  "text": null,
+  "fails": [
+   "missing"
+  ]
+ },
+ "gen-gf-bruno-ace-sc-gf-alyamama": {
+  "text": "Monoline, spaced out, utterly consistent. Alyamama, a refined serif, keeps its curve endings well apart with a gentle thick-thin difference, and that softness against Bruno Ace SC's flat strokes is the pair's strongest quality.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-bruno-ace-sc-gf-roboto-serif": {
+  "text": "Roboto Serif reads classic and dignified, with big open eyes on its e and a and mild variation in stroke thickness. Bruno Ace SC supplies the flat, spaced-out contrast, and that pairing of a rigid heading with a soft body is the strongest thing here.",
+  "fails": [
+   "words-45",
+   "and-chain"
+  ]
+ },
+ "gen-gf-caladea-fs-bespoke-sans": {
+  "text": "A bookish, dignified heading with only a modest gap between its thick and thin strokes gives Caladea a warm, grounded start. Bespoke Sans lines up beneath it, crisp and sharp, with plenty of open space where its curves meet the stem.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-calligraffitti-gf-lexend-exa": {
+  "text": "Friendly and loose, Calligraffitti looks traced with a marker, its tall middle zone leaning into the space around it. Lexend Exa brings crisp, wide sans letters with a stroke that never thickens or thins, and that steady shape is the pair's real strength.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-cambo-gf-lexend-giga": {
+  "text": "Brushy, chunky little letters give Cambo a traditional editorial feel, with only a restrained difference between its thick and thin parts. Lexend Giga follows as a plain sans, widely tracked and flat in weight, so a longer passage moves along in even, open steps.",
+  "fails": [
+   "words-44",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-cascadia-mono-fs-erode": {
+  "text": "Cascadia Mono is spare and tidy, with a constant stroke and curves that stay open right to their ends. Erode answers in a classic serif that is tall through the middle and gently swelling, which gives the two a tidy, grown-up partnership on the page.",
+  "fails": [
+   "words-45",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-cause-gf-padyakke-expanded-one": {
+  "text": "Loose, hand-lettered warmth up top. Padyakke Expanded One is a serif with wide-mouthed c shapes and round bowls drawn at one thickness, so give its text a generous size to let those spread-out letters breathe.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-cause-gf-syncopate": {
+  "text": "Casual handwriting meets technical precision. Cause earns its keep when it runs big and brief, while Syncopate, a sans-serif, holds its open c, e and s shapes with a steady pen.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-chelsea-market-manrope": {
+  "text": "Loud display letters, then quiet ones. Chelsea Market brings the bounce, and Manrope, a plain sans, follows with open curves and a minimal cap-to-lowercase step that make a full page easy to read.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-comic-neue-fs-bespoke-serif": {
+  "text": "Casual pen strokes, then formal ones. Comic Neue keeps its lines rope-thin and open, while Bespoke Serif, a text serif, offers hairlines about half the weight of its stems, reading best in modest doses.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-comic-relief-gf-im-fell-english-sc": {
+  "text": "Bold, thick-corded letters lead into old-print texture. Comic Relief's weight against IM Fell English SC, a text serif with open throats, makes the pair's strongest quality a lively contrast of eras.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-comic-relief-gf-petrona": {
+  "text": "Chunky marker letters, loud and unfinished on one side. Petrona, a text serif with a shallow curl and moderate contrast, would carry a long read without ever jolting or going dull.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-coming-soon-gf-cascadia-code": {
+  "text": "Scribbled and friendly, like notes dashed off in pen. Cascadia Code, a sans with wire-thin lines and generously spaced letters, gives the pair its strongest quality: loose handwriting set against crisp, measured order.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-coming-soon-gf-graduate": {
+  "text": "Loose handwriting beside a steady, bookish voice. Graduate, a classic serif with generous spacing and almost no thickening in its strokes, gives the casual heading something dignified to lean against.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7",
+   "phrase:in its strokes"
+  ]
+ },
+ "gen-gf-coming-soon-gf-hind-vadodara": {
+  "text": "Pen-and-paper charm defines the heading, with ring-shaped o's and lowercase nearly as tall as capitals. Hind Vadodara, a sans-serif with wide-open bowls, would carry a longer text smoothly.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-coming-soon-gf-noto-sans-brahmi": {
+  "text": "Handwritten and loose, with round o's. Coming Soon does casual warmth best, drawing every curve and straight at one width, while Noto Sans Brahmi, a plain sans with open curves, does steady reading best.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-coming-soon-gf-noto-sans-grantha": {
+  "text": "Relaxed handwriting, round o's, no brush-style swelling. Its strength is warmth, while Noto Sans Grantha, a plain sans with tall, flattened bowls, has a strength that is smooth, unsnagging reading.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7",
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-coming-soon-gf-noto-sans-hebrew": {
+  "text": "Hand-drawn, casual and round-lettered. Coming Soon is best at personable, uniform-width lines, while Noto Sans Hebrew, a sans-serif with a dominant midsection and wide gaps in its curves, is best at clear body text.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-coming-soon-gf-noto-sans-kannada": {
+  "text": "Loose, handwritten charm up top, with lowercase that nearly reaches the capitals. Noto Sans Kannada sits beneath in sans-serif, its s curves flung wide, so the heading's casual scrawl gets a steady partner.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-coming-soon-gf-noto-sans-tangsa": {
+  "text": "Jotted by hand, round and easygoing. Coming Soon's marker-like letters contrast nicely with Noto Sans Tangsa, a sans-serif whose wide, inviting round shapes make the pairing feel friendly from top to bottom.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-coming-soon-gf-oxygen": {
+  "text": "Casual pen strokes, a sketchbook feel. Oxygen, a sans-serif whose lowercase nearly matches its capitals, can sit a touch larger than you'd expect, since Coming Soon handles all the personality above it.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-coming-soon-gf-pathway-extreme": {
+  "text": "Hand-lettered and loose, like a quick sign. Coming Soon's friendly scrawl meets Pathway Extreme, a plain sans with stubby ascenders and a big x-height, which keeps the page tidy underneath all that personality.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-coming-soon-gf-puritan": {
+  "text": "Puritan is a plain sans with rounded, open forms and roomy counters, set under Coming Soon's casual, handwritten letters. Their friendliness feels shared.",
+  "fails": [
+   "words-23",
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-coming-soon-gf-saira": {
+  "text": "Easygoing handwriting, uniform in its strokes and personal in feel. Coming Soon leads, and Saira, a sans with see-through s curves and tall rounded letters, carries a longer page forward smoothly.",
+  "fails": [
+   "phrase:in its strokes"
+  ]
+ },
+ "gen-gf-coming-soon-gf-stack-sans-text": {
+  "text": "Loose, scribbled warmth up top. Coming Soon writes like a quick note, round o's drawn with a single steady wall, while Stack Sans Text underneath keeps a marker-like line and wide-bodied lowercase that feels tidy and modern beside it.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-coming-soon-mulish": {
+  "text": "Casual and scrawled, with a friendly wobble. Coming Soon does the personal, pen-on-paper part, writing letters that look quickly jotted down. Mulish takes the reading, with a tall lowercase and open curves like a horseshoe magnet, no thick and thin strokes at all.",
+  "fails": [
+   "words-43",
+   "sentences-3"
+  ]
+ },
+ "gen-gf-cousine-gf-lexend-giga": {
+  "text": "Typewriter precision with room to breathe. Cousine sets each glyph apart in its own pocket of space, while Lexend Giga stretches its flat, single-weight letters wide, so a longer block reads in a slow, unhurried rhythm.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-dela-gothic-one-gf-epunda-slab": {
+  "text": "Dela Gothic One hits like a poster. Its lowercase rises almost to cap height, and Epunda Slab, a classic serif with a wide-mouthed c and tall rounded letters, does the quieter work of carrying text.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-dela-gothic-one-satoshi": {
+  "text": "Dela Gothic One is heavy and loud, its lowercase reaching nearly to the capitals. Satoshi is the better reader, a plain sans with a soaring x-height and an e that never looks squeezed, so it suits running text.",
+  "fails": [
+   "person:reader"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-epunda-slab": {
+  "text": "Relaxed handwriting meets formality. Delius Unicase draws its strokes without any swelling or thinning, while Epunda Slab, a text serif with a wide-open c, would swallow it if the heading shrank too small.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-glegoo": {
+  "text": "Soft and handwritten, then dressed up. Delius Unicase is friendly, with a tall x-height and strokes that end bluntly, and Glegoo, a classic serif with big counters, steps in for the reading, with an editorial polish.",
+  "fails": [
+   "sentence-length-6",
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-graduate": {
+  "text": "Loose, friendly handwriting up top, then a bookish voice below. Graduate, the classic serif body, gives wide spacing and capitals barely taller than lowercase, so Delius Unicase's casual heading has a dignified partner.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-hind-siliguri": {
+  "text": "Hand-drawn warmth sits over a tidy, approachable base. Delius Unicase brings the personality with its rope-ladder spacing, while Hind Siliguri, a sans, keeps its lines steady and its capitals only slightly taller than the small letters.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-julius-sans-one": {
+  "text": "Scribbled warmth meets quiet restraint. Julius Sans One, a sans with wide gaps between letters and curves left open at the ends, lets a long stretch of text read lightly beside the Delius Unicase heading.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-balinese": {
+  "text": "Handwritten ease on top, tidy modern text below. Noto Sans Balinese, a plain sans with short ascenders and roomy curves, reads smoothly over a full page, while Delius Unicase keeps every heading stroke at one visual weight.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-brahmi": {
+  "text": "Hand-drawn charm over a quiet, contemporary base. Delius Unicase draws flat, single-weight lines like a marker, and Noto Sans Brahmi, a sans with a high mean line and open curve endings, steps back politely beneath it.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-buginese": {
+  "text": "Relaxed handwriting meets a tidy modern sans. Noto Sans Buginese keeps its ascenders short and leaves its curves open like unjoined chalk arcs, a quiet partner for the swell-free downstrokes of Delius Unicase.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-ethiopic": {
+  "text": "Loopy, friendly handwriting up top, drawn with strokes that never taper at the ends. Noto Sans Ethiopic follows in a plain sans, its tall sturdy lowercase and far-hanging c terminals keeping the text crisp and businesslike.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-old-italic": {
+  "text": "Noto Sans Old Italic is a plain sans with almost no gap between its lowercase and capital heights, its curve endings held well apart. Delius Unicase brings a plotter-pen handwriting feel over it, so the page moves from loose and personal to composed.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-samaritan": {
+  "text": "A single-weight handwritten heading, with every curve drawn at the same pressure, loosens the mood right away. Noto Sans Samaritan adds a sturdy, spacious body, and that heavy-lowercase warmth is what ties the two together.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-noto-sans-syriac": {
+  "text": "Relaxed handwriting, with joints that meet without thinning or bulging, gives the heading a friendly face. Noto Sans Syriac then carries a longer passage in tall, glassy-bowled sans letters that turn their s shapes wide and easy.",
+  "fails": [
+   "missing-heading-name",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-delius-unicase-gf-stack-sans-headline": {
+  "text": "Stack Sans Headline is a plain sans with wide gaps that keep tiny sizes crisp and a deep middle band between baseline and mean line. Delius Unicase sits above it in relaxed handwriting, and a longer passage reads smoothly beneath it.",
+  "fails": [
+   "words-41",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-domine-gf-cascadia-code": {
+  "text": "Sturdy, bookish serif letters lead, their tall bowls swelling gently at the shoulders. Cascadia Code, a sans with wire-thin strokes and generous gaps between letters, works fine at a modest size beneath it.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-duru-sans-fs-erode": {
+  "text": "Erode reads with a dignified, editorial hush. Over a long stretch its modest ascenders and gently swelling strokes keep the page restful, while Duru Sans stays modern and lightly varied above it.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-epunda-slab-fs-be-vietnam-pro": {
+  "text": "Dignified and traditional, Epunda Slab stands tall. Be Vietnam Pro sits against it with strokes like bent steel rod, uniform in width where the slab serif swells and narrows.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-faustina-switzer": {
+  "text": "Slightly slanted nib strokes give Faustina a classic, authoritative look. Faustina is best when it speaks up in a heading, while Switzer, a sans, does its best work as wiry, even lines of running text.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-fresca": {
+  "text": "Friendly rounded lettering, like a drafting pen in a relaxed hand. Fresca gives it a modern plain sans partner whose open curves and short ascenders keep every line easy to follow.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-graduate": {
+  "text": "Relaxed handwriting meets a dignified, bookish partner here. Graduate, a classic serif, spaces its letters generously and draws stems and joins alike, so a long passage reads with quiet steadiness.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-khula": {
+  "text": "Handwritten and personal, with a steady pen line throughout. Khula, a modern sans-serif, has open curves and a tall midsection, which would let it hold up even if the heading shrank.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-mochiy-pop-p-one": {
+  "text": "Relaxed and friendly, Fuzzy Bubbles draws its rounded letters like a hand with a drafting pen. Mochiy Pop P One brings a plain sans body with wide gaps between letters, so give it a generous size.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noticia-text": {
+  "text": "Fuzzy Bubbles writes in rounded, open letters, its small letters nearly as tall as the capitals. Noticia Text answers with a serif body whose curved letters have big visible entrances and large lowercase bodies, so a modest size still reads well.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-devanagari": {
+  "text": "Handwriting up top, tidy type below. Fuzzy Bubbles is best at looking personal, with rounded letters and a constant-width line, while Noto Sans Devanagari is best at staying compact, its capitals blending into the lowercase.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-duployan": {
+  "text": "A loose pen-drawn look, softly rounded. Noto Sans Duployan takes over below it, a sans with a wide mouth on the a and oversized openings, which gives Fuzzy Bubbles room to stay friendly without crowding the text.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-georgian": {
+  "text": "Marker-like and casual, with rounded, friendly curves. Noto Sans Georgian carries a longer read comfortably, its open curves and short ascenders on tall lowercase bodies keeping the lines moving smoothly under Fuzzy Bubbles' handwriting.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-multani": {
+  "text": "Pen-steady and playful, with rounded letters. Noto Sans Multani follows in a sans-serif with a lofty x-height and wide-gapped e, so Fuzzy Bubbles' handwriting feels personal while the body text stays easy to follow.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-syriac": {
+  "text": "Rounded and handwritten, like a friendly note. Fuzzy Bubbles draws every stroke at unit width, and Noto Sans Syriac answers with tall, bulb-like lowercase bowls and easy s turns, so a moderate body size keeps those curves open.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-syriac-eastern": {
+  "text": "Loose, friendly, hand-drawn. Fuzzy Bubbles looks sketched with a drafting pen, while Noto Sans Syriac Eastern stands taller and more orderly, its curves ending well clear of each other.",
+  "fails": [
+   "sentence-length-3"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-noto-sans-syriac-western": {
+  "text": "Soft, rounded handwriting sits over Noto Sans Syriac Western, a sans-serif with tall, dense lowercase and stroke ends held apart. Fuzzy Bubbles brings the warmth.",
+  "fails": [
+   "words-25",
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-sen": {
+  "text": "Casual handwriting, upright text. Fuzzy Bubbles looks drafted with a pen, while Sen, a sans-serif, traces tall lowercase in one constant line, giving a relaxed, personal feel its structure.",
+  "fails": [
+   "sentence-length-4",
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-sono": {
+  "text": "Loose, friendly hand-lettering with a drafting pen's steady line. Sono answers in sans-serif, its generous letter spacing and tall lowercase keeping every word spacious and easy to follow.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-stack-sans-text": {
+  "text": "Soft, rounded handwriting with real personality up top. Stack Sans Text underneath is a sans-serif drawn like a marker, so paragraphs of its big-bodied lowercase read smoothly without drawing attention.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-fuzzy-bubbles-gf-yaldevi": {
+  "text": "Casual, rounded lettering that looks jotted down by hand. Yaldevi is the sans-serif partner, its oversized lowercase and clearly opened e giving the handwriting a clean, steady companion.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-gabarito-fs-recia": {
+  "text": "One-nib display letters, drawn open and confident. Gabarito grabs attention with its pencil-like uniform line, while Recia, a classic serif, saves its subtle swell for readers who lean in close.",
+  "fails": [
+   "sentence-length-7",
+   "person:reader"
+  ]
+ },
+ "gen-gf-gabarito-gf-chiron-sung-hk": {
+  "text": "Bold, open display letters from a single nib. The strongest quality here is the contrast in line: Gabarito keeps one unwavering width, while Chiron Sung HK, a text serif, shifts its weight as softly as brushed watercolor.",
+  "fails": [
+   "sentence-length-27"
+  ]
+ },
+ "gen-gf-gabarito-gf-cinzel": {
+  "text": "Expressive one-nib lettering up top, drawn with no thick-thin flicker. Cinzel, a text serif, feels formal and loosely spaced beside it, its lighter horizontals adding a classical quiet.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-geist-mono-gf-lexend-mega": {
+  "text": "Lexend Mega sets wide, modern small letters that nearly reach the height of its capitals, with a visible gap in every c. And Geist Mono, drawn as widely spaced monospace, makes a tidy heading; a slightly larger body size keeps the contrast comfortable.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-geist-mono-manrope": {
+  "text": "Spacious and structured, Geist Mono spreads out letters whose round shapes stay generously open, with a chunky middle zone. Manrope follows with bright, open curves and barely any step between capitals and lowercase; a body a touch larger than the heading's size keeps it comfortable.",
+  "fails": [
+   "words-45",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-geom-fs-erode": {
+  "text": "Erode brings a dignified text serif with a tall middle band and short ascenders, its stroke weight easing gently in and out. Geom, a friendly sans-serif with towering lowercase, keeps the heading lean; if the heading shrinks or the body grows, that difference blurs.",
+  "fails": [
+   "words-44"
+  ]
+ },
+ "gen-gf-geom-fs-karma": {
+  "text": "Karma is a classic serif whose letters finish with clear terminals and whose lowercase sits very close to the capital height. Geom, a sans-serif with towering lowercase, stands apart in the heading, while a long run of Karma reads smoothly, with no thin spots catching the eye.",
+  "fails": [
+   "words-47",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-goldman-gf-domine": {
+  "text": "Wide, confident lettering in the heading, with curves that look like open parentheses. Goldman is built to announce, while Domine, a classic serif with compact ascenders and roomy curves, is built to be read quietly line after line.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-goldman-gf-noto-serif-old-uyghur": {
+  "text": "Commanding Goldman stretches its letters wide, its round forms curving like open parentheses. Noto Serif Old Uyghur, a classic serif with tall, bulb-like bowls and soft contrast, takes over beneath it; a body size a notch above the heading's small text keeps it easy.",
+  "fails": [
+   "words-44",
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-goldman-gf-noto-serif-ottoman-siyaq": {
+  "text": "Wide-set and bold, Goldman curves its letters like open parentheses. Noto Serif Ottoman Siyaq, a text serif with a sizable lowercase and stems only slightly heavier than its hairlines, would read smoothly and quietly over a long page.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-ahom": {
+  "text": "Loud, loose and cheerful: Grandstander draws every line at a single width. Noto Serif Ahom takes over beneath it as a text serif with tall lowercase and gently tapering joins, which gives the page a dignified second voice.",
+  "fails": [
+   "phrase:the page a",
+   "phrase:gives the page"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-balinese": {
+  "text": "Chunky, playful capitals with tall, friendly lowercase. Noto Serif Balinese sits underneath with stroke widths that shift just enough to notice, so the heading's flat boldness has a steadier, more traditional neighbour.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-ethiopic": {
+  "text": "Bold, bouncy and wide awake from the first letter. Noto Serif Ethiopic follows as a text serif whose words sit like solid blocks, with only a gentle swell in the strokes.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-grantha": {
+  "text": "Big, bold, open-handed letters with short ascenders. Noto Serif Grantha sits underneath, a serif with oversized small letters and a gradual weight change, so the flat-edged heading has a refined partner.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-gurmukhi": {
+  "text": "Round, punchy and plainspoken, with every stroke the same gauge. Noto Serif Gurmukhi has a generous x-height and a subtle pen-like swell in its bowls, which is the pair's strongest quality.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-serif-khojki": {
+  "text": "Fat, friendly strokes with a cut-paper feel. Noto Serif Khojki has short ascenders over big bowls and horizontals a notch lighter than the uprights, a quietly literary contrast to that flat heading.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-grandstander-noto-serif": {
+  "text": "Stout, outgoing letters with no thick or thin anywhere in them. Noto Serif handles the quieter work, a classic serif with a tall x-height and a faint tightening where curves peak.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-grenze-fs-asap": {
+  "text": "Sharp, bookish capitals with a hint of stencil cutting. Asap works plainly below it, its open arcs and tall lowercase lending themselves to a body size dialled up a touch.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-grenze-fs-public-sans": {
+  "text": "Literary and compact, with ascenders that barely clear the x-height. Public Sans adds a sturdy lowercase and wide-open counters, so the heading's refinement meets a more trustworthy sans-serif.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-gugi-gf-noto-serif-gujarati": {
+  "text": "Quirky, tall and cut open at the terminals. Noto Serif Gujarati brings a bookish authority beneath it, a serif with oversized counters whose thin strokes sit just under the thick ones.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-hachi-maru-pop-fs-epilogue": {
+  "text": "Loose, friendly handwriting that spreads its letters out and leaves the e wide open to the right. Epilogue answers with curvy, wire-thin strokes and tall lowercase, which makes the rounder heading look even more playful.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-halant-gf-lexend-zetta": {
+  "text": "Soft pen pressure, fuller stems linked by slimmer strokes. Lexend Zetta runs in ribbon-like lines of constant width, widely tracked, so the sans-serif text feels stretched out next to the heading's gentler rhythm.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-happy-monkey-gf-julius-sans-one": {
+  "text": "Blunt, uniform strokes with a cheeky grin in every e. Julius Sans One counters with a sans-serif of nearly matching capital and lowercase heights and generous spacing, so the two sit at opposite ends of loud and light.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-26",
+   "and-chain"
+  ]
+ },
+ "gen-gf-happy-monkey-gf-noto-serif-tc": {
+  "text": "Bold lettering drawn at a single constant line width, with wide gaps in the e. Noto Serif TC then carries a long passage in a classic serif, its stems only a shade heavier than the arms joining them.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-happy-monkey-gf-radley": {
+  "text": "Heavy, ruler-straight lettering with wide-open e shapes. Radley takes over as a classic serif for long reading, its counters letting the eye slip through while sturdy downstrokes contrast gently with slender turns.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-headland-one-fs-public-sans": {
+  "text": "Public Sans reads sturdy and trustworthy, with a hefty lowercase and broad open counters on c and s. Headland One handles the refined heading, its gentle contrast never going stark, while the body simply does the steady work.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-gf-hedvig-letters-serif-gf-lexend-mega": {
+  "text": "Lexend Mega reads like one nib drew every letter, with lowercase nearly as tall as the capitals and clear gaps at each c. Hedvig Letters Serif above it adds a lightly shaded, dip-pen texture, so the serif heading feels handwritten against the steel-rod sans-serif body.",
+  "fails": [
+   "words-45"
+  ]
+ },
+ "gen-gf-hedvig-letters-serif-manrope": {
+  "text": "Literary and soft-edged, with a dip-pen hint of shading throughout. Manrope, a sans-serif, keeps its pen line at one width and leaves a bright gap at every curve, so the Hedvig Letters Serif headings stay lively over a smooth, steady body.",
+  "fails": [
+   "words-41",
+   "sentence-length-29"
+  ]
+ },
+ "gen-gf-hind-guntur-fs-erode": {
+  "text": "Hind Guntur is bulky and uniform, like vinyl cut to a single line width, with mouths that stay open on c, e and a. Erode, a serif with a tall middle band and gently shifting stroke weight, adds a dignified, editorial voice beneath it.",
+  "fails": [
+   "words-44"
+  ]
+ },
+ "gen-gf-hind-mysuru-fs-erode": {
+  "text": "Chunky and uniform, Hind Mysuru draws every stroke at the same width and leaves clear gaps in c, e and s. Erode, a text serif with tall middle letters and the soft thick-thin play of a worn wooden stamp, gives the pair its warmth.",
+  "fails": [
+   "words-44",
+   "and-chain"
+  ]
+ },
+ "gen-gf-iceberg-satoshi": {
+  "text": "Iceberg draws its letters as if with a marker tip, and its large lowercase eyes give it real presence. Satoshi, a sans with a soaring x-height and wide-open e, supplies the pair's strongest quality: bold character beside a body that stays easy to read.",
+  "fails": [
+   "words-44",
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-imbue-archivo": {
+  "text": "Tightly packed, literary letterforms. Imbue's heavy stems and slender links give each heading a soft rhythm, while Archivo's tall sans lowercase keeps a page readable even if the heading were made small.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-imbue-satoshi": {
+  "text": "Literary and approachable, Imbue's packed letters meet a sans-serif body with a soaring lowercase and one uniform stroke width. That gap in texture is the strongest thing here.",
+  "fails": [
+   "missing-body-name"
+  ]
+ },
+ "gen-gf-judson-general-sans": {
+  "text": "Big-bodied, bookish letters with hairlines that fade. Judson's heavy-and-hairline headings sit over General Sans, a plain sans whose tall lowercase and steady strokes would carry a long passage smoothly.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-kadwa-fs-merriweather-sans": {
+  "text": "Old-fashioned warmth, quietly stated. Kadwa's traditional serif capitals and open-bowled a sit above Merriweather Sans, a sturdy sans-serif with tall lowercase, so the heading feels classic and the text feels clear.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-kavivanar-fs-asap": {
+  "text": "Hand-drawn friendliness up top. Kavivanar's single-width pen strokes feel loose and personal, while Asap, a sans with open c shapes, simply makes the text easy to read.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-kavivanar-work-sans": {
+  "text": "Loose, hand-lettered charm. Kavivanar writes in a single pen width that feels personal; Work Sans, a modern sans with a high mean line, brings crisp, orderly text.",
+  "fails": [
+   "sentence-length-3"
+  ]
+ },
+ "gen-gf-klee-one-gf-bhutuka-expanded-one": {
+  "text": "Klee One looks like a friendly hand with a pen, its stroke ends stopping short. BhuTuka Expanded One follows with a broad, curvy serif that slows the eye to a stroll, so the casual heading leads into text that feels bookish.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-league-gothic-fs-erode": {
+  "text": "Erode reads like a dignified serif, with tall lowercase and a gentle swell in its strokes. League Gothic stands above it with tightly closed, towering letters, which makes the open body feel even more generous.",
+  "fails": [
+   "phrase:in its strokes"
+  ]
+ },
+ "gen-gf-libertinus-mono-gf-lexend-peta": {
+  "text": "Narrow, typewriter-tidy letters set the tone here. Lexend Peta, a sans with a big lowercase, would dominate if the monospace heading shrank too small, so give Libertinus Mono real size.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-lisu-bosa-fs-supreme": {
+  "text": "Literary on top, crisp below. Lisu Bosa brings soft thick-thin strokes and wide round letters, while Supreme, a sans with a hefty, open-shaped lowercase, keeps the text strip dense and legible.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-love-ya-like-a-sister-gf-noto-serif-oriya": {
+  "text": "Noto Serif Oriya brings a dignified, slightly weighted curve to the page, with a modest gap between thick and thin. Love Ya Like A Sister contrasts it by drawing every stroke at the same bold weight, giving the pairing its punch.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-love-ya-like-a-sister-gf-suez-one": {
+  "text": "Loud, loose and cheerful on top. Love Ya Like A Sister keeps its letters open and free of pinched joints, while Suez One, a serif with tall-bowled a and e and thin channels into each counter, brings the bookish side.",
+  "fails": [
+   "sentence-length-6",
+   "and-chain"
+  ]
+ },
+ "gen-gf-lumanosimo-fs-epilogue": {
+  "text": "Pen-on-paper looseness meets a tidy, curvy partner. Lumanosimo draws its wiry strokes with a drawn-out, easy feel, and Epilogue, a sans-serif with tall-bodied lowercase and stubby ascenders, grounds the whole page.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-lumanosimo-manrope": {
+  "text": "Loose pen strokes, easy to love. Lumanosimo wanders across the page like quick handwriting, while Manrope, a plain sans with bright open curves and a minimal capital-to-lowercase step, keeps everything tidy beneath it.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-lxgw-wenkai-tc-gf-kiwi-maru": {
+  "text": "Soft brush-pen charm with a graceful lean. LXGW WenKai TC feels casually penned, and Kiwi Maru, a serif with generous letterspacing and round o shapes, supplies the traditional editorial counterpart.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-lxgw-wenkai-tc-gf-syncopate": {
+  "text": "Handwritten warmth meets technical precision. LXGW WenKai TC draws open-handed curves with a pen of steady pressure, and Syncopate, a sans with wide-spaced letters like rungs on a ladder, reads best at a modest size.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-mada-fs-erode": {
+  "text": "Erode sets its type with a tall middle band and short ascenders, and its stroke weight ebbs and flows like a pen. Erode's real strength is that dignified, hand-drawn warmth, which Mada's low-contrast sans lines and wide-open counters leave plenty of room to breathe.",
+  "fails": [
+   "words-44",
+   "and-chain"
+  ]
+ },
+ "gen-gf-major-mono-display-gf-julius-sans-one": {
+  "text": "Rigid, ruled-off, almost technical. Major Mono Display holds every stroke at one thickness while Julius Sans One scatters wide gaps between its letters, and that spacious looseness is the pair's strongest quality.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-major-mono-display-gf-lexend-mega": {
+  "text": "Lexend Mega spreads its letters wide and open. Its pen-nib simplicity sits comfortably under Major Mono Display's rigid monospace, since both bodies run tall and nearly match their capitals.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-manjari-fs-literata": {
+  "text": "Wiry lines meet bookish warmth. Literata draws its text serif letters with a slightly tilted calligraphic nib and wide, unclosed curves, which gives Manjari's straight monoline strokes a rich counterpart and makes that contrast the pair's strongest quality.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-manuale-archivo": {
+  "text": "Pencil-soft meets plainspoken. Manuale's gentle thick-thin shift and tall lowercase carry a literary tone, while Archivo's outward-opening curves and large x-height keep the plain sans text clear and strong.",
+  "fails": [
+   "sentence-length-3",
+   "and-chain"
+  ]
+ },
+ "gen-gf-marcellus-sc-satoshi": {
+  "text": "Stately and spacious, Marcellus SC leaves wide gaps at its curve ends and tilts gently between thick and thin strokes. Satoshi sits underneath with a soaring x-height and a wide e that never pinches shut, every sans stroke cut to one width.",
+  "fails": [
+   "words-42",
+   "and-chain"
+  ]
+ },
+ "gen-gf-margarine-gf-graduate": {
+  "text": "Margarine arrives loud and round, its big lowercase drawn smooth as plotter ink. Graduate answers with a bookish serif that spaces its letters generously and keeps capitals and lowercase nearly level, giving the pair a dignified, bookish backbone.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-markazi-text-gf-lexend-exa": {
+  "text": "Lexend Exa is a roomy sans whose stubby ascenders and descenders sit beside a big x-height, with curves that stay wide and distinct. Lexend Exa carries a page over many lines without tiring, while Markazi Text adds a faint classic lean in its headings.",
+  "fails": [
+   "words-44"
+  ]
+ },
+ "gen-gf-markazi-text-gf-lexend-giga": {
+  "text": "Markazi Text feels bookish and tightly packed. Lexend Giga follows in flat, single-weight sans-serif strokes with generous tracking, so a long block of text stays wide, orderly, and easy to scan down the page.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-markazi-text-gf-montserrat-alternates": {
+  "text": "Tall and bookish, with sturdy hairlines. Montserrat Alternates takes over the text, its round sans letters drawn at one steady width with a wide-mouthed c, giving the headings a firm, classic partner.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-medievalsharp-fs-public-sans": {
+  "text": "Public Sans reads sturdy and trustworthy, its hefty lowercase opening wide on every c and s. MedievalSharp is the one to lean on for commanding headings, with its tall body and crisp wide mouths, while Public Sans does the plain, dependable sans work.",
+  "fails": [
+   "words-43",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-medievalsharp-gf-glegoo": {
+  "text": "Refined yet bold. MedievalSharp brings a commanding tall body, and Glegoo answers with a text serif of tall lowercase and wide, unclosed curves, so the two make one confident, editorial voice.",
+  "fails": [
+   "sentence-length-3"
+  ]
+ },
+ "gen-gf-medievalsharp-gf-graduate": {
+  "text": "Sharp, tall, and a little theatrical up top. Graduate settles underneath as a serif with generous letter spacing and even strokes, so MedievalSharp can sound the alarm while the text quietly keeps pace.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-metamorphous-gf-noto-serif-toto": {
+  "text": "Noto Serif Toto has a hulking lowercase that looks like thick chalk pressed hard, with only a faint thick and thin shift.\n\nMetamorphous sits above it, soft and commanding.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-mitr-fs-karma": {
+  "text": "Compact and tidy, with ascenders that barely rise past the x-height.\n\nKarma follows with a serif that has gentle stress in its o and e, so text moves along without snagging the eye.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-mynerve-fs-epilogue": {
+  "text": "Loose, hand-drawn letters with gaps left in every c.\n\nEpilogue sits below as a wiry, monoline sans-serif with tall lowercase and stubby ascenders, steady enough that a full page of it never tires you.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-mynerve-gf-science-gothic": {
+  "text": "Mynerve looks hand-drawn, relaxed, and a little loopy.\n\nScience Gothic gives it firm ground with a plain sans of uniform strokes and widely spaced stroke ends, so the playful headline never loses the thread.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-nanum-gothic-coding-fs-bespoke-serif": {
+  "text": "Nanum Gothic Coding writes like a relaxed pen sketch, its wide-mouthed curves drawn from a single piece of tubing, while Bespoke Serif adds a dignified classic serif voice.\n\nBespoke Serif's fine strokes, about half the weight of its thick ones, suit text in small doses.",
+  "fails": [
+   "words-45",
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-naskh-arabic-montserrat": {
+  "text": "Old-world poise meets a wiry, gliding line. Noto Naskh Arabic carries the traditional serif look, while Montserrat follows with generous open curves and a sans-serif body whose strokes never vary in thickness.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-noto-rashi-hebrew-fs-fira-sans": {
+  "text": "Fira Sans brings a sans-serif body with a large x-height and wide, open curves on its s. Over a longer passage, Noto Rashi Hebrew's bookish heading gives way to text that feels steady and easy.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-noto-sans-arabic-fs-erode": {
+  "text": "Erode reads as a serif with a tall middle band, shallow ascenders and a gentle ebb and flow of weight. Noto Sans Arabic sits above it, wide and open.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-noto-sans-cham-fs-erode": {
+  "text": "Flared terminals and tall lowercase give this pair a confident look. Erode, a serif with a broad g and a, lets its stroke weight ebb softly, so a long page feels settled.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-sans-coptic-fs-erode": {
+  "text": "Friendly, modern lettering with a flared c ending and surprisingly short ascenders. Erode, a classic serif with a tall middle band and a gentle swing from thick to thin, gives the page a dignified editorial voice under that easy heading.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-28",
+   "phrase:the page a",
+   "phrase:gives the page"
+  ]
+ },
+ "gen-gf-noto-sans-fs-erode": {
+  "text": "Wide, round curves and a lofty x-height give the headings a friendly look. Erode, a classic serif, then adds editorial dignity, its strokes swelling and thinning gently beneath that smooth sans.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-sans-georgian-fs-erode": {
+  "text": "Dense, sturdy letters with a generously open c. Erode, a serif with a tall middle band and gently shifting stroke weight, brings editorial dignity beneath that heavier heading.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-sans-glagolitic-fs-karma": {
+  "text": "Open, level lettering where capitals barely rise above the lowercase. Karma, a classic serif, keeps its terminals well clear of the stem, and its mild thick-to-thin shift gives a long passage a trustworthy, unhurried feel.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-sans-khmer-fs-karma": {
+  "text": "Karma reads as a classic serif, trustworthy and settled, with little gap between lowercase and capital height. Noto Sans Khmer carries the headings modernly, and Karma then makes a long stretch of text feel calm, its terminals sitting well clear of the stems.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-gf-noto-sans-lao-fs-erode": {
+  "text": "Round, inflated bowls fill each line. Noto Sans Lao keeps the headings plain and open, whereas Erode, a serif with a tall middle band and gently thinning curves, brings editorial dignity to the text.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-noto-sans-modi-fs-karma": {
+  "text": "Nearly matching capitals and lowercase give these headings a friendly, modern look. Karma, a text serif, follows with softly thinning curves, so the page feels trustworthy and classic rather than stiff.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-sans-mro-fs-erode": {
+  "text": "Stubby ascenders, a big x-height and wide open shapes. Erode, a classic serif with a tall middle band and gently shifting stroke weight, brings dignity, and giving the heading a bit more size helps its stocky letters stand out.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-30"
+  ]
+ },
+ "gen-gf-noto-sans-multani-fs-karma": {
+  "text": "Contemporary and modern up top, Noto Sans Multani keeps open mouths on its s and c and barely any drop between lowercase and capitals. Karma follows with a trustworthy text serif whose terminals finish well clear of the stem, so every line passes smoothly under the eye.",
+  "fails": [
+   "words-47",
+   "and-chain"
+  ]
+ },
+ "gen-gf-noto-sans-nushu-fs-karma": {
+  "text": "Karma sets the tone with calm modulation and terminals that finish well clear of the stem. Noto Sans Nushu leaves generous gaps in its rounded letters and holds a tall waist line, while Karma, the serif, offers a steady, gentle difference between thick and thin.",
+  "fails": [
+   "words-45",
+   "sentence-length-27"
+  ]
+ },
+ "gen-gf-noto-sans-old-italic-fs-karma": {
+  "text": "Professional and neutral, Noto Sans Old Italic keeps its ascenders short and its curves open and clear. Karma, the serif, does the finer work, swelling from hairline to stem in measured steps so each paragraph moves along smoothly.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-gf-noto-sans-old-sogdian-fs-karma": {
+  "text": "Noto Sans Old Sogdian sits low and compact, with capitals blending into lowercase and curves left open like broad-nib strokes. Karma, a classic serif, flows over a page with only slight shifts in weight, which keeps the eye moving without a snag.",
+  "fails": [
+   "words-42"
+  ]
+ },
+ "gen-gf-noto-sans-pahawh-hmong-fs-erode": {
+  "text": "Erode reads as a dignified serif, with a tall middle band and shallow ascenders, and an editorial voice that moves easily across a page. Noto Sans Pahawh Hmong stays clean and neutral above it.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-noto-sans-pau-cin-hau-fs-karma": {
+  "text": "Short ascenders that barely rise above the lowercase make Noto Sans Pau Cin Hau compact and instantly recognizable. And Karma, a trustworthy serif, brings the finer work: tame contrast that never goes razor thin, with terminals finishing clear of the stem.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-noto-sans-syloti-nagri-fs-erode": {
+  "text": "Tall, sturdy lowercase gives Noto Sans Syloti Nagri a bold look, with round letters that seem cupped rather than clenched. Erode follows with a classic serif body whose bowls thin gracefully, never sharply.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "gen-gf-noto-sans-thai-fs-erode": {
+  "text": "Big, sweeping curves lead the way here. Erode follows as a text serif with a tall middle band, so a long stretch of it reads smoothly while Noto Sans Thai handles the headings.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-noto-sans-wancho-fs-erode": {
+  "text": "Big lowercase that fills the line, with curves left gently open. Erode, a text serif, has an editorial, dignified feel that pairs well against Noto Sans Wancho, so try the heading larger.",
+  "fails": [
+   "phrase:pairs well"
+  ]
+ },
+ "gen-gf-noto-sans-warang-citi-fs-erode": {
+  "text": "Soft curves, wide-open rounds. Noto Sans Warang Citi has plain, even strokes, while Erode, a text serif, lets its stroke weight swell and fade in a gentle rhythm that gives the heading some dignified company.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-noto-serif-ahom-manrope": {
+  "text": "Noto Serif Ahom lifts tall, arching letters whose strokes thin slowly into lighter joins, like a brush on wet paper. Manrope keeps one steady line width and leaves every curve wide open, so the sans stays out of the heading's way.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-noto-serif-bengali-fs-fira-sans": {
+  "text": "Fira Sans looks bent from a single wire, with a tall x-height. Noto Serif Bengali brings the soft shifts of a pencil line to the heading, and below it the s curves open wide at both ends, so paragraphs move along without any fuss.",
+  "fails": [
+   "words-44",
+   "sentence-length-30"
+  ]
+ },
+ "gen-gf-noto-serif-devanagari-archivo": {
+  "text": "Tall and formal, with a firm editorial voice. Noto Serif Devanagari handles the heading with gentle swells in its stroke weight, while Archivo keeps its curves open and its tall x-height easy to take in.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-serif-display-fs-asap": {
+  "text": "Sharp, high-contrast letterforms with razor hairlines lead the way. Noto Serif Display is built for drama at large sizes, while Asap, a sans with a tall body nearly matching its capitals, simply stays easy to follow.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-serif-dives-akuru-fs-public-sans": {
+  "text": "Authoritative and a little textured, Noto Serif Dives Akuru lets its middle zone dominate each line with a faint ripple of thick and thin. Public Sans, a sans-serif with a hefty lowercase and broad open c and s, gives that texture a sturdy, straightforward partner.",
+  "fails": [
+   "words-45"
+  ]
+ },
+ "gen-gf-noto-serif-dives-akuru-manrope": {
+  "text": "Manrope holds one pen width from start to finish, with bright open mouths on its curves. Noto Serif Dives Akuru above it adds a restrained, brush-like swell in its serif letters, so a sans and a serif meet without any clash.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-noto-serif-dogra-general-sans": {
+  "text": "Softly pulled curves, bookish and refined. Noto Serif Dogra leans on its gentle swell between heavy stems and lighter crossbars, while General Sans, a plain sans, runs smooth and pen-steady beneath it.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-noto-serif-dogra-switzer": {
+  "text": "Bookish curves with a gentle swell. Switzer, a sans-serif drawn like bent wire, sits below Noto Serif Dogra, which earns its place when set big and brief.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-noto-serif-ethiopic-general-sans": {
+  "text": "Tall, traditional serif letters up top, with only a mild swing from thick to thin. General Sans, a sans-serif drawn in one steady pressure, simply moves smoothly along each line.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-serif-ethiopic-switzer": {
+  "text": "Noto Serif Ethiopic stands tall and traditional, with modest thick-thin shifts. Switzer, a sans-serif with tubular, wire-like strokes, sits below it, giving a sturdy serif heading a clean, light companion.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-noto-serif-georgian-montserrat": {
+  "text": "Literary curves meet geometric ones. Montserrat is a plain sans, so set it a touch larger than usual, because its roomy a and e openings read generously, while Noto Serif Georgian handles the heading.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-noto-serif-gujarati-montserrat": {
+  "text": "Refined serif, geometric sans. Noto Serif Gujarati, with its oversized lowercase and moderate curve stress, earns its keep in big, brief headings, while Montserrat stays smooth and tubing-like beneath.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-gf-noto-serif-gurmukhi-general-sans": {
+  "text": "Traditional and bookish, Noto Serif Gurmukhi keeps its strokes lightly flexed. General Sans follows in a plain sans, one steady line with bends that curve through unobstructed, so the page feels settled and easy to move through.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-serif-hebrew-general-sans": {
+  "text": "Literary and a touch stern, Noto Serif Hebrew carries strokes that taper gently from stem to hairline. And General Sans does the opposite job well, drawing each glyph as one ribbon of constant width in a sans that fills its line.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-noto-serif-kannada-fs-epilogue": {
+  "text": "Warm, bookish letters with softly tempered strokes lead the way. Epilogue, a sans-serif of curvy, wire-thin monoline forms with tall bodies and stubby ascenders, loosens the page so the serif above never feels stiff.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-gf-noto-serif-kannada-work-sans": {
+  "text": "A bookish hand with softly trimmed joins leads, one that never gets spiky. Work Sans, a sans bent from a single wire with a high mean line, carries a longer passage along smoothly, with no snags for the eye.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-25",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-noto-serif-khojki-fs-fira-sans": {
+  "text": "Big open counters fill every small letter in Noto Serif Khojki. Fira Sans, a plain sans with a larger-than-usual x-height and no thick-thin contrast, runs beneath it like a steady pen line, so the page feels sturdy.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-serif-khojki-montserrat": {
+  "text": "Refined and bookish, with gentle strokes and no harsh thin spots. Noto Serif Khojki is best at warmth and texture, while Montserrat, a sans with oversized e and a counters, is best at gliding smoothly under the eye.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-noto-serif-lao-switzer": {
+  "text": "Classic Lao letters with only slight swelling in their bowls. Switzer, a sans-serif of tubular, cord-like curves as heavy as its stems, gives the pair its strongest quality: a clear split between soft pen and firm wire.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-27"
+  ]
+ },
+ "gen-gf-noto-serif-makasar-switzer": {
+  "text": "Plump, rope-coiled lowercase with a literary pull. Noto Serif Makasar thickens its rounds at the sides and shows gentle contrast, while Switzer's sans-serif letters run like bent steel rod, with c tips that never creep together.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-noto-serif-malayalam-switzer": {
+  "text": "Switzer reads as tubular wire, tall in the waist and free of any swelling. Noto Serif Malayalam adds a dignified, moderate thick-to-thin rhythm in its heading, while Switzer keeps hairline-free, steady lines in the sans body.",
+  "fails": [
+   "jargon"
+  ]
+ },
+ "gen-gf-noto-serif-oriya-general-sans": {
+  "text": "Noto Serif Oriya is bookish and tall-bodied. Its heading has a tempered contrast that sits between sharp and flat, whereas General Sans fills the line with a large x-height and curves that keep their thickness all the way round each turn.",
+  "fails": [
+   "words-41",
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-noto-serif-todhri-montserrat": {
+  "text": "Worn-stamp refinement meets wire-smooth geometry. Noto Serif Todhri brings restrained thick-thin play and near-capital small letters, while Montserrat glides along with wide, generous counters and no shading at all.",
+  "fails": [
+   "sentence-length-5",
+   "jargon"
+  ]
+ },
+ "gen-gf-noto-serif-vithkuqi-fs-epilogue": {
+  "text": "Dense, tall, a little bookish. Noto Serif Vithkuqi shows mild thick-thin variation with heavier verticals, and Epilogue's wire-like sans-serif strokes sit beneath it, loose, curvy and drawn at one weight throughout.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-noto-serif-vithkuqi-fs-fira-sans": {
+  "text": "Noto Serif Vithkuqi crowds its words tall through the middle, with stems heavier than its curves. And Fira Sans answers with a generous x-height and cord-like strokes of no thick-thin shift, so the heading carries the dignity and the sans carries the clarity.",
+  "fails": [
+   "words-43",
+   "sentence-length-26",
+   "and-chain"
+  ]
+ },
+ "gen-gf-noto-serif-vithkuqi-general-sans": {
+  "text": "Tall, dense, quietly dignified. Noto Serif Vithkuqi keeps its thicks and thins in moderation, so the heading feels bookish beside General Sans, whose plain sans strokes hold a single thickness and feel smooth, modern and approachable.",
+  "fails": [
+   "sentence-length-4",
+   "and-chain"
+  ]
+ },
+ "gen-gf-noto-serif-yezidi-manrope": {
+  "text": "Capitals barely rise above the lowercase here. Noto Serif Yezidi lightly thins its arches as they leave the stem, and Manrope's plain sans keeps wire-constant strokes and bright openings, so the two read as a bookish voice and a friendly one.",
+  "fails": [
+   "words-41",
+   "sentence-length-7",
+   "and-chain"
+  ]
+ },
+ "gen-gf-ovo-satoshi": {
+  "text": "Dignified and literary, with a pinch of warmth. Ovo's rounded o and sturdy hairlines sit over Satoshi, a sans-serif whose single-width strokes and soaring lowercase would glide steadily down a page without ever tiring the eye.",
+  "fails": [
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-oxygen-fs-erode": {
+  "text": "Level-headed and contemporary, Oxygen sets its midline high and gives every curve a visible entrance. Erode, the serif below, has a tall middle band and a gentle ebb of stroke weight, its best quality.",
+  "fails": [
+   "jargon"
+  ]
+ },
+ "gen-gf-pt-serif-caption-fs-fira-sans": {
+  "text": "Letterpress warmth meets engraved precision. Fira Sans, the sans-serif here, runs at one depth with a big lowercase, and PT Serif Caption nudges it with a mild thick-thin variation.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-pt-serif-caption-work-sans": {
+  "text": "Bookish ink, then pencil. PT Serif Caption has a soft, hand-inked swell to its strokes, while Work Sans draws every letter at one pressure, with a high mean line. Bump the Work Sans size up a notch.",
+  "fails": [
+   "sentences-3"
+  ]
+ },
+ "gen-gf-roboto-fs-erode": {
+  "text": "Crisp sans up top, gentle serif below. Roboto stays sharp even at low resolution, while Erode's stems run a touch thicker than their joins, and its broad g and a ease along a paragraph.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-rozha-one-fs-asap": {
+  "text": "Fat black stems, hairline joins. Rozha One feels refined and showy, with little height difference between its cases, while Asap's open arcs and tall body keep the sans-serif text quick to read.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-gf-schibsted-grotesk-fs-erode": {
+  "text": "Erode, a classic serif, reads with a tall middle section and wide-open g and a shapes, its strokes swelling and thinning gently. Schibsted Grotesk keeps every line level and plain, which lets that softness stand out.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-gf-sedan-fs-bespoke-sans": {
+  "text": "Soft brush-pressed curves lead the way in Sedan, its round letters looking cupped rather than clenched. Bespoke Sans follows in a sharp, refined sans, leaving generous gaps between curve ends and stems, so a long passage should feel open and unhurried.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-shantell-sans-gf-zcool-xiaowei": {
+  "text": "Shantell Sans looks hand-cut, wide-mouthed and ropey. ZCOOL XiaoWei sits beside it in a modern sans with a mild, pencil-line taper, so the loose, chunky headline gets a tidier partner underneath it.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-gf-shantell-sans-poppins": {
+  "text": "Every letter here comes from one fixed nib width, with mouths as wide as a tin can's lid. Poppins, a plain sans, follows with tall, sturdy lowercase and loose curves, so a longer passage reads smoothly with no thick-thin flicker.",
+  "fails": [
+   "missing-heading-name",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-gf-sintony-fs-karma": {
+  "text": "Karma is a classic serif with a calm stroke and terminals that finish clear of the stem. Its tall lowercase sits close to the capitals, so a long stretch of text reads steadily, while Sintony's open c supplies the modern edge.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-gf-six-caps-fs-karma": {
+  "text": "Six Caps stands tall and narrow, its letters nearly touching. Karma, a classic serif, brings the quietness: its arches thin gently where they leave the stem, giving this pair its strongest quality, a tall, tight headline over a patient, trustworthy text.",
+  "fails": [
+   "words-41",
+   "sentence-length-31",
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-slabo-13px-fs-merriweather-sans": {
+  "text": "Sturdy slab serifs meet a tall, solid sans. Merriweather Sans keeps its e wide open and its lowercase large, so a long passage reads clearly, while Slabo 13px gives each heading a traditional, authoritative footing.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-snowburst-one-satoshi": {
+  "text": "Stencil bridges, wide gaps and tall lowercase give Snowburst One a loud, cut-paper look. Its outline is plain and unshaded, while Satoshi takes over for reading: a sans-serif with a soaring x-height, open e, and every stroke the same width.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-sofia-sans-extra-condensed-gf-halant": {
+  "text": "Contemporary and tightly packed, Sofia Sans Extra Condensed stacks tall, close-set letters that look sharp and unfussy. Halant, a classic serif, has a faint thick-and-thin shift and a towering lowercase, so a long page feels steady and settled.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-gf-special-gothic-condensed-one-fs-recia": {
+  "text": "Crisp, narrow letters sit shoulder to shoulder. Recia, a classic serif, adds light stroke modulation you notice only up close, and Special Gothic Condensed One gives that an authoritative edge.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-gf-strait-fs-erode": {
+  "text": "Tall, level letters with little gap to the capitals. Erode, a text serif, follows with a broad middle band and a gentle ebb of stroke weight, so Strait's neutral headings lead into body text that reads smoothly.",
+  "fails": [
+   "sentence-length-28",
+   "jargon"
+  ]
+ },
+ "gen-gf-tulpen-one-fs-bespoke-sans": {
+  "text": "Wire-thin letters jammed shoulder to shoulder. Tulpen One sets that dense, ruler-straight line against Bespoke Sans, a sans with generous space between curve ends and stems, and the sharpest part is how bold and refined sit side by side.",
+  "fails": [
+   "sentence-length-6",
+   "and-chain"
+  ]
+ },
+ "gen-gf-turret-road-rubik": {
+  "text": "Turret Road is drawn with a pen-like line, its curves opening like parentheses. Rubik gives the lower half of the page a big lowercase and soft round letters that stay legible small, while the heading keeps the commanding tone.",
+  "fails": [
+   "sentence-length-26",
+   "phrase:the page a"
+  ]
+ },
+ "gen-gf-ubuntu-fs-erode": {
+  "text": "Dignified Erode sets a tall middle band, with broad openings on its g and a and a gentle ebb of stroke weight. Ubuntu works best up top, with oversized lowercase beside small capitals.",
+  "fails": [
+   "jargon"
+  ]
+ },
+ "gen-gf-unkempt-gf-lexend-tera": {
+  "text": "Unkempt has a rough, commanding hand, with a t whose crossbar and stem match in weight, while Lexend Tera spaces its smooth sans-serif letters far apart. Make the heading small and its edge fades; make the body large and it sprawls.",
+  "fails": [
+   "words-41",
+   "sentence-length-25"
+  ]
+ },
+ "gen-gf-unkempt-gf-yuji-boku": {
+  "text": "Scrappy wire letters up top, then a quieter hand below. Yuji Boku, a text serif, draws each stroke like a drawn cable and opens its c wide like a pulled-apart bracelet, which gives the rough heading a dignified partner.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-28"
+  ]
+ },
+ "gen-gf-vend-sans-fs-karma": {
+  "text": "Approachable and professional, Vend Sans draws plain, stretched letters with curves that end before turning inward, much like a laser cutting one width. And Karma, a classic serif, wears the slight heft change of carved stone, so a long read stays smooth.",
+  "fails": [
+   "words-42"
+  ]
+ },
+ "gen-gf-voces-fs-karma": {
+  "text": "Friendly sans-serif lettering with a gentle stroke variation. Karma, a serif, finishes its terminals well clear of the stem and keeps lowercase close to capital height, so the soft heading lands on text that reads smoothly and without snags.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-31"
+  ]
+ },
+ "gen-gf-walter-turncoat-rubik": {
+  "text": "Relaxed and graceful, Walter Turncoat writes in tubular strokes like bent copper pipe, with shallow ascenders and a tall middle band. Rubik, the sans-serif body, has big-looking lowercase and open round letters that stay clear even small, so the handwriting earns its place in large, short lines.",
+  "fails": [
+   "words-47",
+   "sentence-length-26"
+  ]
+ },
+ "gen-gf-winky-sans-fs-erode": {
+  "text": "Approachable and a bit playful, Winky Sans puffs out its e and a counters in a plain sans-serif way. Erode, a text serif, has a tall middle band and gently swelling strokes, and it carries long paragraphs with an easy, bookish rhythm.",
+  "fails": [
+   "words-42"
+  ]
+ },
+ "gen-gf-winky-sans-fs-karma": {
+  "text": "Karma, a text serif, ends its strokes in terminals that finish clear of the stem and narrows gradually from stem to terminal. Winky Sans lends its oversized e and a counters on top, so the page feels open and friendly above a trustworthy body.",
+  "fails": [
+   "words-44"
+  ]
+ },
+ "gen-gf-wire-one-fs-gambetta": {
+  "text": "Thin wire, packed tight. Wire One draws every letter as a single-weight line with gaps in its curves, while Gambetta, the text serif, lets its strokes swell and thin so words feel bookish and gracious.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-instrument-serif-manrope": {
+  "text": "Fat bowls, hairline joins, all drama. Instrument Serif sets that theatre against Manrope, a sans with one pen width throughout, and the two feel like opposite ends of a pencil.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "gen-merriweather-work-sans": {
+  "text": "Sturdy and sharply drawn. Merriweather has hairlines neither wispy nor heavy, while Work Sans, a plain sans, keeps its o rings at constant thickness, so the two feel like old oak beside brushed steel.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-nosifer-fs-merriweather-sans": {
+  "text": "Nosifer's pinched, sealed-looking letters are unmistakable, spaced wide and heavy like crayon marks. Merriweather Sans answers with a sturdy, tall lowercase and an e that opens clearly to the right, so shrinking the heading would still leave it dominant.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-nosifer-fs-supreme": {
+  "text": "Heavy, dark, tightly pinched letters. Nosifer looks sealed shut, while Supreme keeps every letter held open and crisp, so the body text moves along smoothly in a thick, sturdy strip.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-nosifer-general-sans": {
+  "text": "Dark and dripping with menace, Nosifer spaces its fat, crayon-thick lowercase wide apart, each mouth pinched shut like a sealed envelope flap. General Sans is smooth and unbothered beneath it.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-noto-serif-general-sans": {
+  "text": "Quiet, bookish charm, thanks to Noto Serif's tall rounded lowercase and its mild, friendly shift in stroke weight. General Sans follows with a constant-width line and an x-height that fills each row, which gives the pair its strongest quality: a clean hand-off between old and new.",
+  "fails": [
+   "words-46",
+   "sentence-length-27"
+  ]
+ },
+ "gen-orbitron-fs-bespoke-serif": {
+  "text": "Orbitron stretches its letters far apart, with big open apertures and a wide, clear eye in every e. Bespoke Serif sits below in a dignified serif, its thin strokes about half the weight of its thick ones, so give it a comfortable size.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-orbitron-gf-julius-sans-one": {
+  "text": "Orbitron spreads its wire-straight, open-mouthed letters across the line like a futuristic readout, while Julius Sans One holds back with a delicate sans, wide gaps and barely any height difference between capitals and lowercase. Their strongest quality is that shared spaciousness.",
+  "fails": [
+   "words-41",
+   "sentence-length-32"
+  ]
+ },
+ "gen-orbitron-gf-lexend-giga": {
+  "text": "Spaced out and precise. Orbitron is best at wide, open letterforms with a big-eyed e, while Lexend Giga is best at flat, single-weight sans lines whose generous tracking lets every word breathe.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-silkscreen-gf-labrada": {
+  "text": "Pixel-grid nostalgia, every letter floating in its own pocket of space. Labrada answers in dignified serif, its small letters opening wide, so the page feels like an old arcade cabinet parked in a library.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-silkscreen-poppins": {
+  "text": "Blocky retro type with air around every letter, like a game screen from decades ago. Poppins follows in sturdy sans, its round curves loose and its lowercase tall, so a long passage reads smoothly.",
+  "fails": [
+   "missing-heading-name"
+  ]
+ },
+ "gen-silkscreen-roboto-slab": {
+  "text": "Roboto Slab sets structured, precise slab-serif letters whose open a, c, e and s let the middle of each line carry most of the weight. Silkscreen's pixel heading never changes thickness, so a longer passage feels steady and mechanical underneath it.",
+  "fails": [
+   "words-41",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-silkscreen-rubik": {
+  "text": "Rubik reads soft and friendly, its lowercase looking big beside the capitals and its round letters staying clear at small sizes. And Silkscreen's lo-fi pixels above keep a longer passage feeling playful, never stiff.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-space-mono-fs-recia": {
+  "text": "Recia is an authoritative text serif whose faint stroke variation shows mostly up close, with generous openings at every weight. And Space Mono's fixed-width heading letters keep a longer passage feeling technical, like annotations beside the paragraph.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-special-elite-gf-noto-sans-hk": {
+  "text": "Worn typewriter grit, then clean lines beneath it. Special Elite's big lowercase and roughened edges sit against Noto Sans HK, a plain sans with large letters and tidy brush-like ends, and the two feel like scrapbook and printout.",
+  "fails": [
+   "sentence-length-27",
+   "and-chain"
+  ]
+ },
+ "gen-vast-shadow-poppins": {
+  "text": "Poppins reads smooth and unfussy, with sturdy tall lowercase and curves that never knot up at the ends. Over a longer stretch of text it stays comfortable, while Vast Shadow's tall, pencil-line caps stand off to the side as the showpiece.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-yeseva-one-lora": {
+  "text": "Yeseva One opens with plump bowls and hairline joins, a vintage, bookish face. Lora, a text serif, tones that drama down to gentle thinning at the curves, with a broad c that keeps a long passage easy to follow.",
+  "fails": [
+   "sentence-length-26"
+  ]
+ },
+ "gen-zen-dots-fs-sentient": {
+  "text": "Friendly and techy, Zen Dots spaces every letter out with generous openings. Sentient, a serif with pinched, closed-in apertures and slightly thinner crossbars, tightens things up for a longer passage, so the reading feels compact and polished.",
+  "fails": [
+   "sentence-length-25",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-zen-dots-roboto-slab": {
+  "text": "Roomy, rounded and a little futuristic, Zen Dots takes the heading seat with generous openings at every weight. Roboto Slab, a slab-serif with a tall lowercase and open throats on a, c, e and s, anchors the page with precise, structured lines beneath it.",
+  "fails": [
+   "words-44",
+   "sentence-length-25",
+   "no-comma-soup"
+  ]
+ }
+}
