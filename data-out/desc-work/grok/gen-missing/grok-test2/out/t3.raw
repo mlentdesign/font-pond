@@ -1,0 +1,15 @@
+I'll write the ten descriptions by hand from the briefs, then verify until the kit reports ALL OK. First I'm reading the onboarding notes and the verify setup so the JSON matches what the checker expects.
+
+I'll look at passing examples and the t3 briefs so the wording and checks stay consistent.
+
+There's an earlier grok-test with the same IDs — I'll read those drafts and the verify results so this batch doesn't repeat their failures.
+
+I have the ten drafts and the name/length rules straight. Next I’ll save the JSON and run a local word count before verify.
+
+Counts look in range. Running verify next with the kit script (absolute path, no `cd`).
+
+Verified 10 descriptions: **ALL OK, save and move on.**
+
+Saved to `/Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/gen-missing/grok-test2/out/t3.json`. No other files touched.
+
+Logged as done in Tend (`^bdc9`). The t3 descriptions are already saved and verified ALL OK.

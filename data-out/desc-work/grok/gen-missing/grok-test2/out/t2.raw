@@ -1,0 +1,17 @@
+I'll write the ten pairing descriptions by hand from the briefs, then verify until the kit says ALL OK. Checking onboarding and the verify script first so the JSON matches what it expects.
+
+I'll inspect the verify checks and any passing examples so the ten descriptions match the kit exactly.
+
+I'll read the check/guard rules and a few passing descriptions so I can write against the real constraints.
+
+I’ll look at accepted descriptions and the guide’s extra constraints so the wording stays varied and concrete.
+
+There's a prior t2 batch with the same ids — I’ll read those texts and any verify notes so this rewrite doesn’t repeat the same failures.
+
+I’ll confirm the exact font-name spellings in the pair data, then draft and word-count each description.
+
+Drafts are counted and varied; next I’ll save `t2.json` and run verify.
+
+Saved the ten descriptions to `grok-test2/out/t2.json`. Verify: **ALL OK, save and move on.**
+
+Logged in Tend as done. The ten descriptions are in `grok-test2/out/t2.json`; verify already returned **ALL OK**.

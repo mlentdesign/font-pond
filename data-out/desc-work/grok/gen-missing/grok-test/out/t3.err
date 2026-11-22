@@ -1,5 +1,0 @@
-error: the argument '--single [<PROMPT>]' cannot be used with '--prompt-file <PATH>'
-
-Usage: grok --single [<PROMPT>] --system-prompt-file <PATH> --tools <TOOLS> --output-format <OUTPUT_FORMAT> [PROMPT]...
-
-For more information, try '--help'.
