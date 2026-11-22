@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-22 04:13:37",
- "hours_running": 3.56,
- "note": "",
+ "updated": "2026-11-22 04:14:21",
+ "hours_running": 3.57,
+ "note": "time or session cap reached",
  "lanes": {
   "lane01": {
    "done": 97,
@@ -53,18 +53,18 @@
    "state": "waiting"
   },
   "lane08": {
-   "done": 91,
+   "done": 92,
    "of": 333,
    "set_aside": 0,
    "sessions": 18,
-   "state": "running"
+   "state": "waiting"
   },
   "lane09": {
-   "done": 85,
+   "done": 86,
    "of": 333,
    "set_aside": 0,
    "sessions": 17,
-   "state": "running"
+   "state": "waiting"
   },
   "lane10": {
    "done": 96,
