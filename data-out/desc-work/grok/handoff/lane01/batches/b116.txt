@@ -1,0 +1,89 @@
+[gen-tourney-gf-noto-sans-nabataean]
+Heading: Tourney (display). Feel: bold, athletic. Build: every stroke cut to one width; words stretched by wide tracking; bulky, oversized small letters
+Body: Noto Sans Nabataean (sans-serif). Feel: professional, contemporary. Build: lowercase standing almost cap-tall; wide-open s curves
+Difference between them: a display heading with a sans-serif body; heading has letters like they were drawn with a round-tipped pen vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-lxgw-wenkai-mono-tc-fs-literata]
+Heading: LXGW WenKai Mono TC (monospace). Feel: technical, precise. Build: fixed-width code-style letters; a t with crossbar and stem of matching weight; curves whose ends stop like brush strokes lifted early
+Body: Literata (serif). Feel: sophisticated, bookish. Build: sturdy thin lines paired with slightly heavier thick ones; curved letters with wide, unclosed mouths
+Difference between them: heading has neon-tube letters glowing with one steady line thickness vs body a brush stroke with only slight pressure variation; a monospace heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-mystery-quest-gf-huninn]
+Heading: Mystery Quest (display). Feel: bookish, nostalgic. Build: open jaws on every curved stroke; compact ascenders above tall lowercase
+Body: Huninn (sans-serif). Feel: modern, professional. Build: s terminals that stay clear of the body; lowercase bodies that rise close to cap height; crossbars fat as the stems they connect
+Difference between them: heading has low vs body strokes that never swell or thin as you read; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-disorder-gf-open-sans]
+Heading: Disorder (display). Feel: chaotic, raw. Build: no swelling where curves meet stems; a high x-height that makes lowercase look big; glyphs set well apart
+Body: Open Sans (sans-serif). Feel: contemporary, modern. Build: a smooth read with no clogged curves; bulky lowercase proportions
+Difference between them: heading has curves that stay as thick as a drawn thread vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-blockletter-gf-noto-traditional-nushu]
+Heading: Blockletter (display). Feel: precise, modern. Build: a tall midsection like a squat brush-pen belly; letters sketched with a pencil that never presses harder
+Body: Noto Traditional Nushu (sans-serif). Feel: approachable, neutral. Build: a broad-nibbed pen stroke that never curls shut; bowls that fill the line
+Difference between them: heading has zero stroke contrast throughout vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-nordic-gf-heebo]
+Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout
+Body: Heebo (sans-serif). Feel: neutral, professional. Build: a tall central band of text; curves that stop short instead of closing in
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-autour-one-gf-kedebideri]
+Heading: Autour One (display). Feel: expressive, bold. Build: a clear channel leading into each round letter; no hairline-to-stem shift; a minimal cap-to-lowercase step
+Body: Kedebideri (sans-serif). Feel: neutral, approachable. Build: a skyward x-height line; rounded letters that stay open and inviting
+Difference between them: a display heading with a sans-serif body; heading has a bit like laser-cut sheet with one stroke width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-impact-label-gf-noto-sans-tai-tham]
+Heading: Impact Label (display). Feel: commanding, heavy. Build: each letter alone like a bead on a rod; a high-set x-height guide; the c's two ends pointing apart like open pincers
+Body: Noto Sans Tai Tham (sans-serif). Feel: neutral, contemporary. Build: chalk-board lowercase that crowds up toward the capital line; the inside of the c clearly visible from outside
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-woodgod-gf-savate]
+Heading: Woodgod (display). Feel: commanding, vintage. Build: a wide channel into every bowl; tall lowercase letters that nearly reach the capitals
+Body: Savate (sans-serif). Feel: contemporary, clean. Build: hairlines of reasonable sturdiness; open jaws on every curved stroke; tall rounded o that nearly matches capital o
+Difference between them: a display heading with a sans-serif body; heading has low vs body crossbars a bit finer than the main stems
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-luckiest-guy-gf-noto-sans-soyombo]
+Heading: Luckiest Guy (display). Feel: cheerful, loud. Build: a mean line set high; ink that looks poured at one width; an e whose eye opens clearly to the right
+Body: Noto Sans Soyombo (sans-serif). Feel: professional, contemporary. Build: a sizable x-height for screen reading; curved letters with wide, unclosed mouths
+Difference between them: a display heading with a sans-serif body; heading has a marker-like constant line vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

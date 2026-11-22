@@ -1,0 +1,89 @@
+[gen-dafont-arkhip-gf-labrada]
+Heading: Arkhip (display). Feel: modern, geometric. Build: letters floating well apart; a c as open as a bent paperclip; no thick-and-thin modulation at all
+Body: Labrada (serif). Feel: dignified, bookish. Build: wide openings on small letters
+Difference between them: heading has curves that stay as thick as a drawn thread vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-plakkaat-gf-schibsted-grotesk]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Schibsted Grotesk (sans-serif). Feel: approachable, professional. Build: big open-looking e and a with tall bowls; terminals that never close in
+Difference between them: closed heading letters vs open body letters; heading has strokes like fine rope laid in letter shapes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-wallpoet-gf-hind-guntur]
+Heading: Wallpoet (display). Feel: bold, commanding. Build: a smooth, unobstructed path around each bend; lowercase that rises high; a line where the paper shows through between letters
+Body: Hind Guntur (sans-serif). Feel: modern, neutral. Build: wide gaps between curve ends and stems; no thick-thin shift, like a steel cable outline; tall lowercase forms like stamped metal type
+Difference between them: a display heading with a sans-serif body; heading has low vs body a single-weight line like a plotter pen draws
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-bellota-text-gf-roboto-serif]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: Roboto Serif (serif). Feel: classic, dignified. Build: big open eyes on every e and a; mild thick and thin variation; letters placed well away from each other
+Difference between them: heading has strokes like twine pressed into a flat surface vs body gentle swelling on curves; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-fs-styro-gf-noto-sans-sunuwar]
+Heading: Styro (display). Feel: retro, commanding. Build: a sizable lowercase body; letters pressed close enough to feel crowded; e and c shapes with barely a gap
+Body: Noto Sans Sunuwar (sans-serif). Feel: clean, approachable. Build: curves that leave daylight like a rope's open bight; short ascender stems on tall lowercase bodies
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-crafty-girls-fs-public-sans]
+Heading: Crafty Girls (handwritten). Feel: personal, relaxed. Build: casual pen-and-paper letters; a line where the bowls feel unclosed and inviting; strokes with no pinching at the curves
+Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
+Difference between them: heading has a signage-like plainness in every line weight vs body low; a handwritten heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-oxanium-gf-fragment-mono]
+Heading: Oxanium (display). Feel: commanding, distinctive. Build: a high x-height that makes lowercase look big; curves that end in clear daylight; uninterrupted monoline strokes
+Body: Fragment Mono (monospace). Feel: structured, precise. Build: a tall waist line; no thick-and-thin contrast to slow the eye; letters laid out like nails on a ruler
+Difference between them: a display heading with a monospace body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'monospace' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with a link word such as 'And' or 'While', or with 'that' plus a plain description of the body font (for example 'That serif').
+
+[gen-gf-baumans-gf-trispace]
+Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
+Body: Trispace (sans-serif). Feel: neutral, approachable. Build: sparse, widely set letters; curves that open outward instead of curling in
+Difference between them: a display heading with a sans-serif body; heading has diagonals that carry the same heft as stems vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-electroharmonix-gf-noto-sans-old-sogdian]
+Heading: Electroharmonix (display). Feel: striking, commanding. Build: open gaps that break each word into single letters; open-handed curves in every round character; a sizable x-height for screen reading
+Body: Noto Sans Old Sogdian (sans-serif). Feel: clean, approachable. Build: a tall x-height that nearly reaches cap height; wide-mouthed letters that stay crisp when shrunk
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-revalia-gf-prompt]
+Heading: Revalia (display). Feel: bold, expressive. Build: a lowercase g with an open lower curve; a tall band of letters with short stalks above; a relaxed stride across widely separated letters
+Body: Prompt (sans-serif). Feel: neutral, approachable. Build: an oversized look to the small letters; easily readable open apertures
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.

@@ -1,0 +1,90 @@
+[gen-gf-mali-fs-bespoke-serif]
+Heading: Mali (handwritten). Feel: inviting, casual. Build: casual pen-and-paper letters; c tips that never creep toward touching
+Body: Bespoke Serif (serif). Feel: authoritative, dignified. Build: thin strokes about half the weight of thick ones
+Difference between them: a handwritten heading with a serif body; heading has low vs body a faint pull between heavy verticals and lighter horizontals
+Reading note: better for brief copy
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-quantum-fs-bespoke-sans]
+Heading: Quantum (display). Feel: tech, clean. Build: loose letterfit with lots of breathing space; mouths that stay open on c, e, and a; compressed ascender length
+Body: Bespoke Sans (sans-serif). Feel: sharp, refined. Build: generous space between curve ends and the stem
+Difference between them: high vs moderate lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-minecraftia-gf-geist]
+Heading: Minecraftia (display). Feel: familiar, fun. Build: a lingering rhythm, one character per beat; a towering lowercase body; wide gaps between curve ends and stems
+Body: Geist (sans-serif). Feel: professional, clean. Build: a quiet, level beat with no accents of weight; an opening as wide as a sprung paper clip; words that read as solid blocks rather than skylines
+Difference between them: heading has fat downstrokes and wispy upstrokes vs body thin-looking letters with no thinner parts; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-unica-one-gf-noto-sans-modi]
+Heading: Unica One (display). Feel: commanding, distinctive. Build: a very large lowercase eye; visible daylight inside every curve; every stroke drawn at one thickness
+Body: Noto Sans Modi (sans-serif). Feel: clean, modern. Build: visible daylight inside every curve; a low contrast between capital height and body height
+Difference between them: a display heading with a sans-serif body; heading has a monoline stroke from start to finish vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-over-there-gf-syncopate]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Syncopate (sans-serif). Feel: professional, neutral. Build: open c, e, and s shapes; a drawn-with-a-technical-pen steadiness; spacing like rungs on a rope ladder
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-underdog-gf-momo-trust-sans]
+Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
+Body: Momo Trust Sans (sans-serif). Feel: clean, approachable. Build: bowls as heavy as stems; curved letters with wide, unclosed mouths
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-fs-chubbo-bitter]
+Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip
+Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
+Difference between them: a display heading with a slab-serif body; heading has no thick-thin flicker catching the eye vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'slab-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-nordic-gf-hind-guntur]
+Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout
+Body: Hind Guntur (sans-serif). Feel: modern, neutral. Build: wide gaps between curve ends and stems; no thick-thin shift, like a steel cable outline; tall lowercase forms like stamped metal type
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-baumans-gf-marcellus]
+Heading: Baumans (display). Feel: commanding, distinctive. Build: a c like a crescent wrench opened wide; every stroke drawn at one thickness
+Body: Marcellus (serif). Feel: refined, literary. Build: a subtle weight change like etched lines in glass; rounded letters with a clearly open side
+Difference between them: a display heading with a serif body; heading has a signage-like plainness in every line weight vs body hairline-free thin strokes beside moderately weighty stems
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-plakkaat-gf-parkinsans]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Parkinsans (sans-serif). Feel: contemporary, modern. Build: one stroke thickness everywhere; wide-mouthed letters that stay crisp when shrunk; lowercase rising close to capitals
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).

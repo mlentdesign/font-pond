@@ -1,0 +1,89 @@
+[gen-dafont-conthrax-gf-noto-sans-meroitic]
+Heading: Conthrax (display). Feel: geometric, clean. Build: a wide mouth in the lowercase a; bodies so tall the capitals seem barely taller; reading that feels like following a single thread
+Body: Noto Sans Meroitic (sans-serif). Feel: approachable, neutral. Build: c openings you can see through; lowercase forms that fill the line like capitals
+Difference between them: heading has no variation between thick and thin vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-college-gf-noto-sans-old-persian]
+Heading: College (display). Feel: dynamic, authoritative. Build: every curve as thick as a straight stem; big counters in a tall lowercase
+Body: Noto Sans Old Persian (sans-serif). Feel: contemporary, clean. Build: open counters that breathe into the white space; a lofty, tall lowercase body
+Difference between them: heading has the weight of a drawn wire vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-balsamiq-sans-gf-gentium-plus]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Gentium Plus (serif). Feel: classic, refined. Build: the wide mouth of a pitcher in each c
+Difference between them: a display heading with a serif body; heading has bowls drawn at stem thickness vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-unica-one-gf-noto-sans-mro]
+Heading: Unica One (display). Feel: commanding, distinctive. Build: a very large lowercase eye; visible daylight inside every curve; every stroke drawn at one thickness
+Body: Noto Sans Mro (sans-serif). Feel: modern, professional. Build: words that look dense and tall in the middle; large entrances into the letter's inner space
+Difference between them: a display heading with a sans-serif body; heading has no shading from thick to thin in the strokes vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-goldman-fs-rowan]
+Heading: Goldman (display). Feel: bold, commanding. Build: widely set letters with generous clearance; a big lowercase height compared with the capitals; round forms that read like open parentheses
+Body: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones
+Difference between them: a display heading with a serif body; high vs moderate lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-nordic-gf-preahvihear]
+Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout
+Body: Preahvihear (sans-serif). Feel: contemporary, modern. Build: an open letter mouth like a pried oyster shell; a lofty x-height
+Difference between them: closed heading letters vs open body letters; heading has a constant-width outline you can follow with a finger vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-bruno-ace-gf-habibi]
+Heading: Bruno Ace (display). Feel: distinctive, expressive. Build: counters that stay connected to the outside; a lingering rhythm, one character per beat; a ruler-drawn, constant-width line
+Body: Habibi (serif). Feel: traditional, editorial. Build: a clear channel leading into each round letter
+Difference between them: a display heading with a serif body; heading has a drawn-with-a-compass-pencil consistency vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-outrun-future-gf-nokora]
+Heading: Outrun Future (display). Feel: authoritative, synthwave. Build: letters that keep a wide distance; a constant-width outline you can follow with a finger; a large x-height with short ascenders
+Body: Nokora (sans-serif). Feel: clean, approachable. Build: a wide-open s that never tightens; a thick, dark stripe of lowercase through every line
+Difference between them: heading has a marker-like constant line vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with a link word such as 'And' or 'While', or with 'that' plus a plain description of the body font (for example 'That serif').
+
+[gen-gf-oxanium-gf-allerta]
+Heading: Oxanium (display). Feel: commanding, distinctive. Build: a high x-height that makes lowercase look big; curves that end in clear daylight; uninterrupted monoline strokes
+Body: Allerta (sans-serif). Feel: neutral, professional. Build: wide, loose tracking; a prominent x-height
+Difference between them: a display heading with a sans-serif body; heading has strokes like drawn with a fixed pen vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-irish-grover-gf-kadwa]
+Heading: Irish Grover (display). Feel: fun, organic. Build: tall lowercase that makes words look sturdy and large; a, c, e, and s with open throats; softly varied stroke thickness
+Body: Kadwa (serif). Feel: classic, editorial. Build: open-ended curves throughout; a larger-than-usual x-height
+Difference between them: heading has gentle stroke weight variation vs body low; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with a link word such as 'And' or 'While', or with 'that' plus a plain description of the body font (for example 'That serif').

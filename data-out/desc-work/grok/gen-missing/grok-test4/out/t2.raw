@@ -1,0 +1,13 @@
+I'll read the onboarding notes and check the output path, then write the ten descriptions by hand against the guide.
+
+I'll inspect the kit's verify rules and any prior t2 attempts so the new copy hits the same checks.
+
+I have the ten pairings and the checks; next I’ll write `t2.json` by hand and run verify.
+
+Logging the Tend task, then running verify and a word-count check on the ten descriptions.
+
+Saved 10 descriptions to `t2.json`. Verify: **ALL OK, save and move on**.
+
+One comma-soup fail on Bloody (five commas in sentence one) — rewritten with a single comma. Notes on the brief clash are in `notes-t2.txt`.
+
+Hollow claim logged. The t2 batch is done and verified.

@@ -1,0 +1,11 @@
+I'll read the onboarding notes and the verifier, then write the ten descriptions by hand and run verify until it reports ALL OK.
+
+I'll inspect the verifier, prior failures, and the batch file so the descriptions hit every check.
+
+Writing the JSON from the briefs, then counting words and running verify.
+
+Saved the ten descriptions to `t1.json`. Verify reported **ALL OK, save and move on**.
+
+A note on brief/guide tension is in `notes-t1.txt`.
+
+Hollow claim logged. Verify still stands at ALL OK.

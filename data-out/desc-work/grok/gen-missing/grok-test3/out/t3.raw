@@ -1,0 +1,17 @@
+I'll read the onboarding notes first, then write the ten pairing descriptions by hand from the briefs.
+
+I'll inspect prior batches, the verify script, and the briefs so the ten descriptions match the checker.
+
+I'll check how verify scores a description and look at earlier passing samples so I can match that bar.
+
+I’ve got the constraints and the ten briefs; next I’ll write each description by hand, save the JSON, and run verify.
+
+I’ll log the Tend entry, count words, and run verify.
+
+Verify reported **ALL OK** on all 10.
+
+Saved to `/Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/gen-missing/grok-test3/out/t3.json`.
+
+One guide clash is in `notes-t3.txt`: that Samaritan brief wants the body name at the open *and* at the start of sentence two, which names-once forbids; two briefs also want a `Noto Sans…` opener in the same batch.
+
+Hollow claim logged. The ten descriptions are in `t3.json` and verify still stands at ALL OK.

@@ -1,0 +1,11 @@
+I'll read the onboarding notes and the output folder first, then write the ten descriptions by hand to the JSON path you gave.
+
+I'll look at passing examples and the verifier so the ten descriptions match the checks.
+
+I have the drafts counted and varied; next I’ll save the JSON and run the verifier.
+
+Saved `t1.json` and verified: **ALL OK, save and move on**.
+
+One contradiction is noted in `notes-t1.txt`: Open “trait of the body, then name it” vs Rhythm “sentence two begins with the body font’s name” (Eater, Irish Grover), plus “name the quality that stands out” vs the banned “pair’s strongest” phrases.
+
+Tend and Hollow are logged. The ten descriptions in `t1.json` already verified **ALL OK**.
