@@ -1,0 +1,42 @@
+11-22 00:34:00 supervisor start: 10 lanes available, up to 10 at once, 9.0h cap, 160 session cap
+11-22 00:34:00 lane01: session 1 started
+11-22 00:34:00 lane02: session 1 started
+11-22 00:34:00 lane03: session 1 started
+11-22 00:34:00 lane04: session 1 started
+11-22 00:34:00 lane05: session 1 started
+11-22 00:34:00 lane06: session 1 started
+11-22 00:34:00 lane07: session 1 started
+11-22 00:34:00 lane08: session 1 started
+11-22 00:34:00 lane09: session 1 started
+11-22 00:34:00 lane10: session 1 started
+11-22 00:39:40 supervisor end: STOP file found
+11-22 00:40:41 supervisor start: 10 lanes available, up to 10 at once, 9.0h cap, 160 session cap
+11-22 00:40:41 lane01: session 1 started
+11-22 00:40:41 lane02: session 1 started
+11-22 00:40:41 lane03: session 1 started
+11-22 00:40:41 lane04: session 1 started
+11-22 00:40:41 lane05: session 1 started
+11-22 00:40:41 lane06: session 1 started
+11-22 00:40:41 lane07: session 1 started
+11-22 00:40:41 lane08: session 1 started
+11-22 00:40:41 lane09: session 1 started
+11-22 00:40:41 lane10: session 1 started
+11-22 00:49:57 lane06: +1 batches (6/333)
+11-22 00:50:05 lane06: session 2 started
+11-22 00:50:29 lane02: +1 batches (7/333)
+11-22 00:50:29 lane04: session added nothing (strike 1/3)
+11-22 00:50:39 lane02: session 2 started
+11-22 00:51:08 lane05: +1 batches (6/333)
+11-22 00:51:08 lane09: session added nothing (strike 1/3)
+11-22 00:51:12 lane10: +1 batches (6/333)
+11-22 00:51:12 lane05: session 2 started
+11-22 00:51:12 lane10: session 2 started
+11-22 00:51:56 lane07: session added nothing (strike 1/3)
+11-22 00:51:58 lane08: +1 batches (7/333)
+11-22 00:51:58 lane08: session 2 started
+11-22 00:53:01 lane01: +1 batches (7/333)
+11-22 00:53:03 lane03: +1 batches (7/333)
+11-22 00:53:03 lane01: session 2 started
+11-22 00:53:03 lane03: session 2 started
+11-22 00:59:51 lane06: +1 batches (11/333)
+11-22 00:59:51 lane06: session 3 started

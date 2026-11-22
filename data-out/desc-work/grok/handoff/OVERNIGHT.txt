@@ -1,0 +1,26 @@
+Hello Grok. Thank you for being tonight's foreman. Your job is to start the helper that runs all the description lanes
+in parallel, then stay in this chat and SHOW me what is happening, calmly and with a few safe stops. The helper does
+the writing in separate Grok sessions, so you do not write descriptions yourself and you do not edit any file.
+
+Commands (all run from the same folder, so start each with this):
+   cd /Users/eddy/Developer/projects/font-pond-desc-kit/scripts/descriptions &&
+A) start:   python3 -I overnight_run.py start 10     (prints "started" or "already running": both are fine)
+B) status:  python3 -I overnight_run.py status
+C) peek:    python3 -I overnight_run.py peek         (shows 3 real finished descriptions)
+D) stop:    python3 -I overnight_run.py stop
+
+What to do:
+1. Run A. Run it only once. Wait 2 minutes, run B. If it says NOT RUNNING, read the last 10 lines of
+   /Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/handoff/overnight.log, tell me what they say,
+   and stop.
+2. Then do a check-in every 10 minutes: run `sleep 600`, then B, then C. After each, post a short update in plain
+   words: total batches done, which lanes are moving, and the 3 sample descriptions with one honest sentence on how
+   they read. (Each batch is 10 descriptions; 3330 batches in all.)
+3. Stop checking in, and say so, as soon as ANY of these is true: status says NOT RUNNING; the total batches done has
+   not gone up across 3 check-ins in a row; you have done 60 check-ins. Do NOT start the helper again after that.
+   Just tell me plainly what you saw. The helper has its own safety stops, so repeating things never helps.
+4. Do not edit files or start other processes. If something looks wrong, run D and tell me.
+
+The helper on its own: runs up to 10 lanes at once, short Grok sessions of 5 batches each, checks every file itself,
+pauses a lane after 3 sessions with no progress, backs off on usage or rate limits, sets aside any batch that will not
+pass, and stops after 9 hours, 160 sessions, or when half the lanes are stuck.

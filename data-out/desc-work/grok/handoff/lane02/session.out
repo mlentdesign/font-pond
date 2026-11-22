@@ -1,0 +1,13 @@
+I'll start by reading the onboarding doc and the START-HERE file so I follow this lane's process exactly.
+
+Next I’ll load the system prompt and see which batches are already done so I pick up at the right place.
+
+b001–b007 are already in `out/`. I’ll confirm they’re verified, then start at the next unfinished batch.
+
+I’ll pull this batch’s ids and a passing example so the JSON shape and voice match.
+
+I’ll write batch b008 by hand, then run verify before moving on.
+
+b008 passed verify. I’ll log the work in Tend and start b009.
+
+Irish Grover tripped the comma-soup check. I’ll rewrite that sentence and re-verify.

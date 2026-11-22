@@ -1,0 +1,35 @@
+I'll read the lane start file and onboarding notes first, then follow the session limit of at most 5 batches.
+
+Next I’ll read the system prompt and see which batches are already done so I can pick up in order.
+
+b001–b006 are already done, so I’ll start at b007 and pull that batch’s briefs plus a passing sample for voice.
+
+I’ll log the Tend task properly, then write b007 one pairing at a time against the briefs.
+
+Drafting b007 from each brief, then I’ll save and run verify.
+
+b007 passed verify. Next I’ll read b008 and write that batch.
+
+b008 passed. Reading b009 next.
+
+b009’s Baloo Da 2 pair used brief jargon — I’ll rewrite that one in everyday words.
+
+b009 is ALL OK. Reading b010 next.
+
+The Coming Soon pair had too many commas — I’ll rewrite that description and verify again.
+
+b010 passed. Reading the last batch, b011.
+
+All five batches verified. I’ll log the session in notes.txt, close the Tend task, and file a Hollow claim.
+
+Finished **5 batches** this session: **b007–b011**. Each one verified **ALL OK**. None failed.
+
+Next session should start at **b012** (`out/` already has b001–b011).
+
+What showed up in verify:
+- **Comma-soup** (4+ commas in one sentence) hit Coming Soon / Noto Sans Ugaritic in b010 and Funnel Display in b011 — both fixed on the second pass.
+- **Brief jargon** (`near-cap`, `s terminals`) hit Baloo Da 2 / Manrope in b009 — rewritten in plain words.
+
+No instruction clash worth a stall. No batch needed a `.failed.json`.
+
+Tend is updated: the five batches are done, and the session note is logged. Next pickup is **b012**.

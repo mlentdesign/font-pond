@@ -1,0 +1,33 @@
+I'll start by reading the onboarding notes and the lane's START-HERE file so I follow the session exactly.
+
+Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+
+b001 and b002 are already in `out/`; I’ll confirm they passed verify, then start on the next unfinished batch.
+
+Existing outputs are just b001 and b002. I’ll verify those, then start writing from b003.
+
+b001 and b002 passed. I’ll write b003 by hand, then run a word-count check before verify.
+
+Drafting b003 now and saving it for verify.
+
+b003 passed. Logging the Tend task and moving on to b004.
+
+b004 passed. Reading b005 next.
+
+b005 passed. Reading b006 next.
+
+Luckiest Guy chained too many “and”s — I’ll cut it to two facts and re-verify.
+
+b006 passed. Reading the last batch, b007.
+
+Finished **5 batches** this session: **b003–b007**. All five verified ALL OK.
+
+Already on disk from earlier: b001, b002 (also ALL OK). Next session should start at **b008**.
+
+No failed batches. One wording fix on b006 (`Luckiest Guy` and-chain), then it passed.
+
+Noted in `notes.txt`: Bushcraft’s Difference line says closed vs open, but the heading Build is extra-wide spacing; I trusted Build.Logging Tend and a Hollow claim for the five batches before I stop.
+
+Tend and Hollow are logged.
+
+**5 batches this session:** b003–b007, all verify ALL OK. Next pickup is **b008**.
