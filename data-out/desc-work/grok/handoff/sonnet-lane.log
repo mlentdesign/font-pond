@@ -1,0 +1,8 @@
+11-22 20:46:19 start: 100 batches, meter {'session': 10, 'weekly_all': 45}
+11-22 20:46:19 end: STOP-LEAN file
+11-22 20:46:19 end: 0 saved, 0 set aside; meter {'session': 10, 'weekly_all': 45}
+11-22 20:46:34 start: 100 batches, meter {'session': 10, 'weekly_all': 45}
+11-22 20:50:18 10 saved, 0 set aside; meter {'session': 12, 'weekly_all': 45}
+11-22 20:54:28 20 saved, 0 set aside; meter {'session': 13, 'weekly_all': 45}
+11-22 20:58:47 30 saved, 0 set aside; meter {'session': 13, 'weekly_all': 45}
+11-22 21:02:42 40 saved, 0 set aside; meter {'session': 16, 'weekly_all': 45}
