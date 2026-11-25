@@ -43,6 +43,13 @@ After it finishes
 2. Copy `blank-fill/` from the Mini to the Air.
 3. Leave set-aside pairs for the edit pass. Ask her before any merge.
 
+### Result of the run, 2026-11-25 (01:00 to 01:29 on the Mini)
+- All 656 blank pairs now have a Sonnet description in `data-out/desc-work/blank-fill/texts.json` (copied to the Air; nothing merged into the site file). 656 written, 0 set aside.
+- Passes: 40-pair proof, then the full list (647 first pass, 9 set aside), then the 9 retried (8 fixed), then the last one (1 fixed). 89 calls in total, about 28 minutes, five-hour meter 20 to 55%, weekly 3 to 7%.
+- Thinking turned off after the proof (about 40% fewer output tokens, same pass rate): start with `--thinking-off`. The plan text above says "about 30 minutes, a few points" which the run beat on time but not on meter.
+- 262 accepted texts lean on a phrase used often across the run (listed in `blank-fill/report.json` under `overused_wording`); they pass the rules and are for the edit pass.
+- Next: ask her to merge these 656 into the site file; edit pass (759 flawed overnight texts + site-file flaws); decision on the 21,257 overnight descriptions.
+
 ## Where it stands
 - Done before this fill: 25,880 (in `src/data/pair-descriptions.json`).
 - Lane batches saved: Grok overnight 815, Grok lean 102, Codex (Terra) 136, Sonnet subscription up to 100 (run of 2026-11-22, log `handoff/sonnet-lane.log`).

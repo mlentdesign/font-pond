@@ -1,0 +1,56 @@
+{
+ "gen-dafont-klill-fs-asap": {
+  "text": "Professional through and through, Klill draws the heading in tubular, wire-like letters with big lowercase bodies. Asap follows in the body text, a plain sans whose open-arc c and near-capital-height lowercase stay easy to follow down a page.",
+  "fails": [
+   "jargon"
+  ]
+ },
+ "gen-dafont-porky-s-poppins": {
+  "text": "Porky's clamps its s nearly shut, giving the heading a chunky, retro look with a big lowercase. But it belongs in big, short lines, while Poppins, a plain sans, gives the body text open, sturdy letters.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "gen-gf-gabarito-gf-kanchenjunga": {
+  "text": "Gabarito looks drawn with a single broad nib, its cut-open letter endings letting the inner spaces flow outward to the edge. Kanchenjunga, the plain sans body, feels like a drafting pen line beside it.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-grandstander-gf-allerta": {
+  "text": "Grandstander makes the heading from plain, constant-width lines with short ascenders and a tall x-height, so every letter looks held open. Allerta, a plain sans body, spaces its letters loosely and would feel lost if the heading were shrunk.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-grandstander-gf-noto-sans-hanunoo": {
+  "text": "Noto Sans Hanunoo sets the body with lowercase letters that fill most of the line height. Over many paragraphs, Noto Sans Hanunoo keeps the open letter endings easy to follow beside the chunky Grandstander heading.",
+  "fails": [
+   "each font name must appear exactly once"
+  ]
+ },
+ "gen-gf-gugi-poppins": {
+  "text": "Poppins carries the body text with sturdy, tall lowercase letters and smooth curves of uniform thickness. Poppins stays easy to follow across a long passage, while Gugi, the heading, supplies cut-open, bold character.",
+  "fails": [
+   "each font name must appear exactly once"
+  ]
+ },
+ "gen-gf-hind-guntur-fs-karma": {
+  "text": "Hind Guntur, the heading, draws bulky small letters with no thick-thin contrast, so the mouths of its c, e and a stay open. Karma, a classic serif body, adds gentle stroke variation and keeps the two working together smoothly.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "gen-gf-krona-one-fs-erode": {
+  "text": "Relaxed and approachable, Krona One sets the heading as a wide band of letters with trimmed ascenders. Erode, the classic serif body, instead offers a tall middle band and gently shifting stroke weight for steady reading.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "gen-gf-libertinus-math-fs-bespoke-sans": {
+  "text": "Libertinus Math, the heading, has the mild swelling of a worn felt marker, with round letters that gap open. Bespoke Sans, a plain sans body, is sharper, leaving generous space between curve ends and stems.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ }
+}
