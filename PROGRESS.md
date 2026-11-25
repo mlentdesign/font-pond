@@ -100,3 +100,9 @@ After it finishes
 - Overnight text: A 37, B 50, C 13. Lane/pool text: A 4, B 51, C 45. Preferred: overnight 72, lane 20, tie 8.
 - Model-free check agrees: lane/pool leans on repeated wording in 6,786 of 9,853 pairs vs 1,119 for overnight.
 - Rule proposed (not applied): both pass, use overnight; only lane/pool passes (2,010), use that. Keep the other as backup. Merge waits for the real-flaws edit run (`out-real/`) and her yes.
+
+## Merge of the clear cases into the site file, 2026-11-25 (her ask: do it in tandem with the edit run)
+- Script `data-out/desc-work/edit-pass/merge_clear.py` (dry run by default, `--write` to apply). Backup first: `data-out/desc-work/backup-site-pair-descriptions-before-merge-2026-11-25-1434.json`.
+- Added 30,605 entries to `src/data/pair-descriptions.json` (25,880 to 56,485), only for pairs with no site text and a text that passes today's rules. Preference overnight, then lane, pool, blank-fill. From: overnight 27,595, lane 2,226, pool 128, blank-fill 656. Ids in `edit-pass/merged-clear-ids.json`. No existing entry changed.
+- The other 3,515 pairs (overnight-only, failing a rule) are not in the site file yet; the edit pass covers them. Not built or deployed.
+- The edit run on the Mini (`out-real/`) does not write the site file; its results merge later, replacing the flawed site texts.
