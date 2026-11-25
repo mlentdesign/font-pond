@@ -106,3 +106,33 @@ After it finishes
 - Added 30,605 entries to `src/data/pair-descriptions.json` (25,880 to 56,485), only for pairs with no site text and a text that passes today's rules. Preference overnight, then lane, pool, blank-fill. From: overnight 27,595, lane 2,226, pool 128, blank-fill 656. Ids in `edit-pass/merged-clear-ids.json`. No existing entry changed.
 - The other 3,515 pairs (overnight-only, failing a rule) are not in the site file yet; the edit pass covers them. Not built or deployed.
 - The edit run on the Mini (`out-real/`) does not write the site file; its results merge later, replacing the flawed site texts.
+
+## Edit pass, all three tiers running, 2026-11-25 15:03 Mini time (her call: every pair gets a passing description, publish all together, no partial publish)
+- Running on the Mini in parallel, separate output folders: `out-real/` (2,711), `out-near/` (1,626), `out-name/` (5,980). Start any tier: `ssh mini 'launchctl submit -l com.meddy.fontpond-edit-<tier> -- /bin/bash $HOME/.cache/font-pond-blank-fill/job-tier.sh <tier>'`. Stop one: touch `out-<tier>/STOP`. Each is resumable and sleeps through a usage limit.
+- Site file already holds 56,485 passing texts (merge of 2026-11-25); NOT built or deployed. Deploy only when every pair passes and she says yes.
+- At 15:05 real was at 525 of 2,711 (about 3 meter points per 100 pairs); about 9,800 pairs left across the tiers, about 290 session points, so about 3 to 4 five-hour windows.
+
+## Scope check, 2026-11-25 15:12 (her challenge: are the minor ones really below the bar?)
+- Stopped the near and name tiers (STOP files in `out-near/`, `out-name/`; resumable). Real tier keeps running (`out-real/`).
+- The near tier (1,626, all already live in the site file) is 1-2 words over the 40-word limit or a sentence 1-2 words over 24: limits set by the Fable plan, not by her. Sampled four; they read fine.
+- The name-twice tier (5,980: 3,224 in the site file, 2,756 overnight-only not yet merged) breaks the "each name exactly once" rule from the plan. Sampled four; mild, one clumsy.
+- Pending her yes: leave both tiers as they are, and merge the 2,756 overnight-only name-twice texts into the site file so no pair is blank.
+
+## PLAN as decided 2026-11-25 (her call; pick up any step today or later)
+1. **Real flaws (2,711) first.** Run on the Mini (`out-real/`). Recheck every edited text with `blank_fill.fails`; read about 30 at random for tone. Anything set aside or failing: study why, TIGHTEN THE INSTRUCTIONS (the retry note in `edit_fill.py` `make_note`, plus the shared prompt extras), then run the set-aside list again so fixes get more consistent. Repeat until none fail.
+2. **Then the repeated-name tier (5,980).** Do not bulk-edit. First investigate which actually read badly (a name said twice in a natural way, like "Coustard ... Coustard grounds", is fine; "X does best at ... while Y does best at ..." is clumsy), sort them, and bring her the split. She decides after that check.
+3. **Near-length tier (1,626): leave as is.** Over only by 1-2 words on the plan's own limits (40 words, 24 per sentence); sampled four and they read fine. All already live in the site file.
+4. **Merge and publish together, only after her yes.** Needs a merge step that (a) adds edited texts for ids missing from the site file, (b) replaces flawed site entries with edited ones, (c) merges the 2,756 overnight-only repeated-name texts so no pair is blank. Backup first, verify counts, confirm 60,000 pairs have text. `merge_clear.py` only does the add-missing part today.
+
+### Cost to edit the two parked tiers later (estimate, Sonnet on the subscription, no thinking)
+- Rate seen on the real tier: about 3 five-hour-meter points and about 0.2 weekly points per 100 pairs, about 8-10 minutes per 100 pairs.
+- Near-length 1,626: about 50 session points (about half a window), about 3 weekly points, about 2.5 hours.
+- Repeated-name 5,980: about 180 session points (about 2 windows), about 12 weekly points, about 9 hours.
+- Batch API: about $60 for all 10,317 (earlier estimate); she is not using it today.
+
+### Findings so far
+- 3,515 overnight-only texts break a rule, but they are edits, not blanks: they already have text and are not yet in the site file.
+- Duplicate pairs came from two writers (the Grok/Codex lane and the overnight Sonnet run) never checking each other's lists; the cross-source check now lives in `blank_fill.py`/`edit_fill.py`.
+- Blind grade of 100 duplicates: overnight 72, lane 20, tie 8. Overnight text is preferred; both stay on file.
+- Near and repeated-name rules came from the Fable plan, not from her. The 3,370 "real work" figure left these two groups out; including them gives 10,317.
+- Stopped: `out-name/` (STOP, report written; its first 100 edited texts sit in `out-name/texts.json`, unused), `out-near/` (STOP set after its first wave; about 100 edited texts sit in `out-near/texts.json`, unused).
