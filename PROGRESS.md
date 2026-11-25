@@ -3,6 +3,46 @@
 Goal: every one of the 60,000 pairs has a description. Kit: `/Users/eddy/Developer/projects/font-pond-desc-kit/scripts/descriptions`.
 Work folder: `data-out/desc-work/grok/handoff/` (10 lanes, 3,330 batches of 10). Progress page: http://localhost:5194/
 
+## Correction, 2026-11-25 (read before any run)
+The counts below ignore `data-out/desc-work/overnight/collected-new.json`: 33,120 Sonnet descriptions from the Nov 18-19 overnight run, never merged into the site file. The lane list (`gen-missing/missing-ids.json`, 34,120 ids) was dumped from the site file, so 33,120 of its ids were already written there.
+- Of the 21,913 pairs with nothing in site file, lanes or pool, that file covers 21,257. Only 656 have no text anywhere.
+- Those 21,257 against today's checks (S.status + each name once): 17,741 pass, 2,757 only use a font name twice, 759 have a wording flaw (and-chain 379, jargon 269).
+- Site file against the same checks: 1,388 wording flaws, 567 three or more words over length; the rest of the 6,802 failures are 1-2 words over or a name used twice.
+- So real work left is about 3,370 descriptions (656 + 759 + 1,955), not 21,900. No recorded decision to drop the overnight file was found; she has not yet said whether to use it. Nothing merged.
+
+## Blank-pair fill with Sonnet on the Mini (plan of 2026-11-25, her go: "run Sonnet overnight" on pairs with no text from any writer)
+Scope: only the 656 pairs with no description in the site file, lane outputs, Sonnet pool or overnight collected-new. Edits to flawed ones come after. The duplicate lane work is parked for later.
+
+Where things live
+- Runner (source of truth, Air): `font-pond-desc-kit/scripts/descriptions/blank_fill.py`.
+- Mini run copy (rebuilt from the Air with rsync, `/Users/eddy/` rewritten to `/Users/mel/`): `/Users/mel/.cache/font-pond-blank-fill/` with `start.sh`, `job.sh`, `kit/`.
+- Output, Mini only (one writer): `/Users/mel/Developer/projects/font-pond/data-out/desc-work/blank-fill/` holding `ids.json` (the 656), `texts.json` (accepted), `set-aside.json` (failed 3 tries, with reasons), `run.log`, `usage.jsonl` (tokens per call), `status.json`, `report.json`, `DONE`.
+
+How to run (no approvals, no chat needed)
+- Start: `ssh mini 'bash ~/.cache/font-pond-blank-fill/start.sh'` (add `--limit 20` for a proof). It uses `launchctl submit` so the job runs in the Mini's login session; over plain ssh Claude says "Not logged in". The job removes its own launchd entry when it ends.
+- Stop: `ssh mini 'touch ~/Developer/projects/font-pond/data-out/desc-work/blank-fill/STOP'`.
+- Status: `ssh mini 'tail -3 ~/Developer/projects/font-pond/data-out/desc-work/blank-fill/run.log'`. Finished when `DONE` exists.
+- Resumable: accepted texts are saved after every wave of 100; a restart skips them.
+
+Accuracy guardrails
+- Same prompt as the 80-batch Sonnet lane run that set nothing aside: `prompt.build` + EXTRA + ARITH + POLISH, Sonnet, low effort, 10 pairs per call.
+- A text is kept only if it passes check + guard + filler and names each font exactly once. Up to 3 tries; each retry names the broken rule.
+- Anything still failing goes to `set-aside.json` with the last draft and reasons. Nothing failing is ever saved as accepted.
+- Before every wave the list is re-filtered against every place a description can live, so no pair is written twice.
+- End of run: every accepted text is re-checked, and texts leaning on an over-used phrase are listed in `report.json` for the edit pass.
+- Never writes the site file. Merging and publishing wait for her.
+
+Token guardrails
+- `claude -p` with no tools, no settings, no memory, no session saved (about 4,500 input tokens per call of 10: 2,000 fixed prompt + 10 briefs).
+- Retries send only the failing pairs, never the whole batch.
+- Stops by itself: list empty, STOP file, five-hour meter at 85%, weekly at 90%, call budget (3 per batch + 20), 7-hour deadline, or two waves in a row returning nothing. A usage-limit reply makes it sleep until the reset instead of retrying.
+- Expected size: about 66 calls plus retries, about 30 minutes, a few points of one five-hour window.
+
+After it finishes
+1. Read `report.json` and 30 random texts from `texts.json` for tone.
+2. Copy `blank-fill/` from the Mini to the Air.
+3. Leave set-aside pairs for the edit pass. Ask her before any merge.
+
 ## Where it stands
 - Done before this fill: 25,880 (in `src/data/pair-descriptions.json`).
 - Lane batches saved: Grok overnight 815, Grok lean 102, Codex (Terra) 136, Sonnet subscription up to 100 (run of 2026-11-22, log `handoff/sonnet-lane.log`).
