@@ -79,3 +79,12 @@ After it finishes
 5. Cleanup, cheap: retry the 4 broken ids, the 1 lean-partial batch and the 30 pool ids on whichever engine is running.
 6. Before merging: read 50 samples per writer (Grok overnight, Grok lean, Codex, Sonnet) side by side for voice; the checks only test rules, not tone. Then back up the site file, merge lanes + pool into `src/data/pair-descriptions.json`, build, and ask her about publishing.
 7. Fallback if Grok's rate turns out worse: Sonnet on the subscription with `python3 -I sonnet_lane.py <batches>` (stop file `handoff/STOP-SONNET`), about 100 batches per evening.
+
+## Duplicate-work review and edit-pass sizing, 2026-11-25 (read-only; nothing merged or written to the site file)
+- Script: `scratchpad/dups.py` (copy kept in `data-out/desc-work/edit-pass/`). Worklists: `data-out/desc-work/edit-pass/worklist-real.json`, `worklist-near.json`, `worklist-name.json`, `duplicates-passing-sources.json`.
+- All 60,000 pairs now have at least one text. 48,137 have one source, 11,863 have two (no two are identical). Site file overlaps nothing.
+- The duplicates: lanes + overnight 11,086, overnight + pool 777. Lane work (Grok, Codex, Sonnet) re-wrote 11,086 pairs the Nov 18-19 overnight run already had.
+- Of the 11,863: both pass 9,853; only the lane/pool text passes 2,010 (the overnight one is the flawed one); none fail both. So duplicates need no edit, only a pick.
+- Pairs with no passing text, 10,317: site 6,802, overnight-only 3,515. Lane-only and pool-only texts all pass.
+- By tier: real wording flaws 2,711 (site 1,952, overnight 759: and-chain 1,405, sentence too long/short 675, comma soup 320, jargon 269); 1-2 words over length 1,626; a font name used twice only 5,980.
+- Sizing from the blank-fill run (656 in about 28 min, five-hour meter about 26 points, weekly about 4): real tier about 2 hours, 1 to 1.5 windows; everything about 7 hours, 4 windows, weekly about 60 points.
