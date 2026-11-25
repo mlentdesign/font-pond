@@ -88,3 +88,15 @@ After it finishes
 - Pairs with no passing text, 10,317: site 6,802, overnight-only 3,515. Lane-only and pool-only texts all pass.
 - By tier: real wording flaws 2,711 (site 1,952, overnight 759: and-chain 1,405, sentence too long/short 675, comma soup 320, jargon 269); 1-2 words over length 1,626; a font name used twice only 5,980.
 - Sizing from the blank-fill run (656 in about 28 min, five-hour meter about 26 points, weekly about 4): real tier about 2 hours, 1 to 1.5 windows; everything about 7 hours, 4 windows, weekly about 60 points.
+
+## Edit pass, real-flaws tier, started 2026-11-25 (her go: "tackle the real flaws first")
+- Runner: `font-pond-desc-kit/scripts/descriptions/edit_fill.py` (same rules and stops as blank_fill; sends the old draft and the rules it broke). Mini copy: `/Users/mel/.cache/font-pond-blank-fill/` with `start-edit.sh`, `job-edit.sh`.
+- Worklist: `data-out/desc-work/edit-pass/worklist-real.json` (2,711). Output, Mini only: `data-out/desc-work/edit-pass/out-real/` (`texts.json`, `set-aside.json`, `run.log`, `report.json`, `DONE`).
+- Start: `ssh mini 'bash ~/.cache/font-pond-blank-fill/start-edit.sh --thinking-off'`. Stop: `ssh mini 'touch ~/Developer/projects/font-pond/data-out/desc-work/edit-pass/out-real/STOP'`. Resumable.
+- Proof of 30: 29 passed, 1 set aside, 3.7 minutes, 5 calls. Full run launched 14:08 Mini time (Pacific). Nothing merged into the site file; merge waits for her.
+
+## Duplicate pick: blind grade, 2026-11-25 (her ask: grade about 100 pairs, wait for the edit run before any merge)
+- 100 random pairs from the 9,853 where both texts pass; order of the two texts randomized per pair; Sonnet graded each A/B/C and picked one. Key: `data-out/desc-work/edit-pass/grade-key-DO-NOT-READ-BEFORE-GRADING.json`.
+- Overnight text: A 37, B 50, C 13. Lane/pool text: A 4, B 51, C 45. Preferred: overnight 72, lane 20, tie 8.
+- Model-free check agrees: lane/pool leans on repeated wording in 6,786 of 9,853 pairs vs 1,119 for overnight.
+- Rule proposed (not applied): both pass, use overnight; only lane/pool passes (2,010), use that. Keep the other as backup. Merge waits for the real-flaws edit run (`out-real/`) and her yes.
