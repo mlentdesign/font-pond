@@ -12,7 +12,7 @@ sys.argv = ["x"]; sys.path[:0] = [K]
 import blank_fill as BF
 R, W, FP, jl = BF.R, BF.W, BF.FP, BF.jl
 ED = W + "edit-pass/"; SITE = FP + "src/data/pair-descriptions.json"
-REWRITES = ["real-tier-final-texts.json", "out-nameall/texts.json", "out-near/texts.json"]   # later files only fill ids not yet set
+REWRITES = ["out-musts/texts.json", "real-tier-final-texts.json", "out-nameall/texts.json", "out-near/texts.json"]   # later files only fill ids not yet set
 prof, _ = R.load("sonnet"); prof["_names"] = {}
 site = jl(SITE, {}); over = jl(W + "overnight/collected-new.json", {})
 wn = jl(ED + "worklist-name.json", {}); wnear = jl(ED + "worklist-near.json", {})
