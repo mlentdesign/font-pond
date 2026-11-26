@@ -229,3 +229,10 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Tests on 400 clean texts + 400 errors planted by Sonnet in natural wording (`check2/pilot3-planted.json`): test 3 caught 392 of 400 with 6 false flags; test 4 (final prompt, serif rule added) caught 399 of 400 with 7 false flags, all lowercase-height misreads. A false flag only causes a harmless rewrite.
 - Running: `launchctl submit -l com.meddy.fontpond-factrun -- /bin/bash /Users/mel/.cache/font-pond-blank-fill/job-fact.sh run` → `check2/out.jsonl`, `check2/run.DONE`. Waits 15 minutes and retries when usage is out.
 - Next when `run.DONE` exists: worklist-facts.json from every line with a non-empty `why` (`fails` = those sentences), then the rewrite, merge and rule check as listed above.
+
+### Fact check PAUSED at her request, 2026-11-26 ~3:15 PM ET
+
+- She said: "let's pause this for now." Job stopped on the Mini; no `com.meddy.fontpond-*` label left. Nothing repaired, nothing built or published.
+- Saved so far: `edit-pass/check2/out.jsonl` on the Mini (9,240 of 60,000 read with the final prompt, about 4 in 100 flagged). The run is resumable and skips what is already read.
+- To resume (only when she says so): `ssh mini 'launchctl submit -l com.meddy.fontpond-factrun -- /bin/bash /Users/mel/.cache/font-pond-blank-fill/job-fact.sh run'`. Needs about 3.8 more five-hour usage windows.
+- Still open for her: resume the fact check or not; plan 2 (rewrite 5,660 repeated-name and 1,522 over-length); her yes before any build or publish.
