@@ -1,0 +1,6405 @@
+{
+ "finished": "2026-11-25 18:18:48",
+ "tier": "real",
+ "stopped_because": "list finished",
+ "on_list": 2711,
+ "edited": 2686,
+ "set_aside": 25,
+ "not_reached": 0,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-fs-bonny-gf-cairo": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-dotgothic16": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-marmelad": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-noto-sans-shavian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-proza-libre": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-sour-gummy": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-bonny-gf-ysabeau-office": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-agdasima": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-encode-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-gfs-neohellenic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-jost": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-livvic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-m-plus-1": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-mandali": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-manjari": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-molengo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-noto-sans-linear-b": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-noto-sans-manichaean": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-paytone-one": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-pt-sans-narrow": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-trispace": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-ysabeau-infant": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-excon-gf-jaldi": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-chubbo-gf-stick": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-fs-kola-dm-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-new-title-gf-amiko": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-kalam-gf-hubballi": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-striper-gf-noto-znamenny-musical-notation": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-arsenal": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-arsenal-sc": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-carlito": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-jaldi": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-khula": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-telma-gf-kufam": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-adamina-gf-noto-sans-old-north-arabian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-angkor-gf-arsenal": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-averia-sans-libre-fs-amulya": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-rosaline-gf-jura": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-fs-rosaline-gf-kosugi-maru": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-bpmf-iansui-gf-cagliostro": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-festive-gf-rosario": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-fuggles-gf-cagliostro": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-gideon-roman-gf-ysabeau-sc": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-goldman-gf-noto-sans-osmanya": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-gorditas-gf-quantico": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-gugi-gf-noto-sans-soyombo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-ingrid-darling-gf-kameron": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-jersey-20-charted-fs-hind": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-langar-gf-intel-one-mono": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-libertinus-keyboard-gf-roboto-mono": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-londrina-solid-gf-ruluko": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-lumanosimo-gf-kodchasan": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-luxurious-script-gf-barlow": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-ma-shan-zheng-fs-bespoke-serif": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-maname-gf-duru-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-margarine-gf-fresca": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-mclaren-gf-poltawski-nowy": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-micro-5-charted-inter": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-mouse-memoirs-fs-literata": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-gf-kirang-haerang-gf-della-respira": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-la-belle-aurore-gf-yusei-magic": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-merienda-gf-gilda-display": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-mrs-sheppards-gf-chiron-hei-hk": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-nanum-gothic-coding-clash-grotesk": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-neuton-gf-lexend-exa": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-niconne-gf-niramit": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-nova-slim-gf-antic": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-oooh-baby-fs-spline-sans": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-paytone-one-gf-halant": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-pixelify-sans-gf-noto-sans-nabataean": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playpen-sans-deva-gf-ojuju": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playpen-sans-thai-gf-stint-ultra-expanded": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-au-nsw-gf-pt-mono": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-co-gf-roboto-flex": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-oranienbaum-newsreader": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-au-qld-gf-noto-sans-kayah-li": {
+   "phrases": [
+    "say for a",
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-co-gf-kotta-one": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-dk-uloopet-gf-noto-sans-meetei-mayek": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-dk-uloopet-guides-gf-el-messiri": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-fr-moderne-gf-tajawal": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-hr-gf-anonymous-pro": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-id-guides-gf-snippet": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-is-guides-gf-elms-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-ng-modern-gf-hanken-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-nl-gf-noto-sans-newa": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-no-gf-noto-sans-old-turkic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-vn-guides-manrope": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-pochaevsk-gf-noto-sans-sinhala": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-poller-one-gf-kodchasan": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-pompiere-gf-noto-sans-rejang": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-ponomar-gf-oxygen-mono": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-poor-story-gf-pt-mono": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-qahiri-gf-aref-ruqaa": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-gf-qwitcher-grypen-fs-roundo": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-rampart-one-gf-ysabeau-infant": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-redacted-gf-saira-semi-condensed": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-gf-redacted-script-gf-rhodium-libre": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-revalia-gf-georama": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-ribeye-gf-zalando-sans-semiexpanded": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-ribeye-marrow-gf-gowun-dodum": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-romanesco-gf-bona-nova": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-romanesco-gf-brygada-1918": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-rozha-one-gf-noto-sans-tai-le": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-tz-guides-gf-tomorrow": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-playwrite-us-modern-guides-gf-kite-one": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-saira-semi-condensed-gf-halant": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-sancreek-gf-epunda-slab": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-sarina-gf-mina": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-sedgwick-ave-display-gf-kodchasan": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-shalimar-ibm-plex-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-six-caps-gf-marcellus-sc": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-snowburst-one-gf-mada": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-tagesschrift-gf-open-sans": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "curated-gf-the-girl-next-door-gf-major-mono-display": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-gf-the-nautigal-gf-almarai": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "curated-gf-tillana-fs-technor": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-twinkle-star-gf-pathway-extreme": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-updock-gf-mina": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-yesteryear-gf-biz-udpgothic": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-gf-zen-antique-gf-anek-latin": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-zen-old-mincho-gf-sarpanch": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-zhi-mang-xing-gf-savate": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-henny-penny-gf-fustat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-sevillana-gf-monda": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-sofadi-one-gf-bai-jamjuree": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-sonsie-one-gf-caudex": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-sunshiney-gf-istok-web": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-tangerine-plus-jakarta-sans": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-tilt-neon-gf-noticia-text": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "curated-gf-tiro-kannada-gf-noto-sans-zanabazar-square": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-uncial-antiqua-gf-ar-one-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-gf-underdog-gf-enriqueta": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-gf-unica-one-instrument-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-gf-vibes-gf-hanuman": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-instrument-serif-gf-fragment-mono": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "curated-jetbrains-mono-gf-aldrich": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-jetbrains-mono-gf-noto-sans-buginese": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-jetbrains-mono-gf-noto-sans-mayan-numerals": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-jetbrains-mono-gf-noto-sans-soyombo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-jetbrains-mono-gf-preahvihear": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-nosifer-gf-georama": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "curated-rock-salt-gf-sofia-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-shadows-into-light-fs-asap": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-antic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-el-messiri": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-kodchasan": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-koho": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-sarabun": {
+   "phrases": [
+    "say on a",
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-space-mono-gf-ysabeau-sc": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-anek-devanagari": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-atkinson-hyperlegible": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-cossette-titre": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "curated-young-serif-newsreader": {
+   "phrases": [
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-almendra-display-fs-ranade": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-amatic-sc-fs-hind": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "curated-syne-gf-arbutus": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-almendra-display-gf-port-lligat-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-noto-sans-imperial-aramaic": {
+   "phrases": [
+    "the heading a",
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-noto-sans-meroitic": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-viga": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-amatic-sc-fs-merriweather-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-amatic-sc-gf-noto-sans-grantha": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-amatic-sc-gf-noto-sans-lisu": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-archivo-black-fs-alpino": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-archivo-black-fs-fira-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-audiowide-gf-noto-sans-old-permic": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-audiowide-gf-roboto-condensed": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-audiowide-plus-jakarta-sans": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-fs-familjen-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-fs-karma": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-gf-catamaran": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-gf-mingzat": {
+   "phrases": [
+    "letters with a",
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-gf-red-hat-text": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-gf-tomorrow": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-comfortaa-ibm-plex-serif": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-aaargh-author": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-amadeus-fs-familjen-grotesk": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-another-danger-fs-literata": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-arkhip-cabin": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-arkhip-fs-public-sans": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-azonix-gf-noto-sans-vithkuqi": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-azonix-gf-oxygen": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-bloody-gf-lexend-deca": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-bloody-gf-noto-sans-mandaic": {
+   "phrases": [
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-bloody-gf-radio-canada": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-bloody-montserrat": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-bushcraft-gf-quando": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-it-fs-familjen-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-it-gf-noto-sans-adlam": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-it-gf-noto-sans-oriya": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-it-gf-prompt": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-it-gf-stack-sans-headline": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-smallz-fs-bespoke-sans": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-smallz-gf-anek-tamil": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-smallz-gf-noto-sans-armenian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-smallz-gf-sono": {
+   "phrases": [
+    "sans serif body",
+    "big and short",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-capture-smallz-space-grotesk": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-bungee-inline-gf-bhutuka-expanded-one": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-college-gf-ovo": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-conthrax-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-conthrax-gf-noto-sans-tangsa": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-conthrax-gf-pridi": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-conthrax-manrope": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-cookies-fs-karma": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-cowboys-fs-alpino": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-cowboys-fs-quicksand": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-cowboys-poppins": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-cowboys-source-serif-4": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-crust-clean-poppins": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-disorder-gf-noto-sans-elbasan": {
+   "phrases": [
+    "big and short",
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-disorder-gf-noto-sans-syriac": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-dogica-fs-synonym": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-dogica-gf-liter": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-dogica-gf-noto-sans-chakma": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-dogica-gf-noto-sans-chorasmian": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-dogica-sora": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-early-gameboy-fs-chillax": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-early-gameboy-gf-liter": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-edo-sz-gf-open-sans": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-edo-sz-satoshi": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-eight-bit-dragon-gf-noto-sans-bamum": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-eight-bit-dragon-gf-noto-sans-mandaic": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-dafont-electroharmonix-gf-alexandria": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-dafont-electroharmonix-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-electroharmonix-gf-noto-sans-syriac": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-electroharmonix-gf-open-sans": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-electroharmonix-rubik": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-dafont-ethnocentric-gf-atkinson-hyperlegible-next": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-ethnocentric-gf-noto-sans-armenian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-existence-fs-epilogue": {
+   "phrases": [
+    "letters with a",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-fenwick-fs-alpino": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-fenwick-fs-asap": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-fenwick-fs-public-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-franchise-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-deutsch-gothic-fs-ranade": {
+   "phrases": [
+    "big and short",
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-early-gameboy-gf-noto-sans-lydian": {
+   "phrases": [
+    "big and short",
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-edo-sz-gf-cossette-texte": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-edo-sz-gf-martel-sans": {
+   "phrases": [
+    "big and short",
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-ethnocentric-fs-ranade": {
+   "phrases": [
+    "while the body text",
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-franchise-roboto-slab": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-cossette-texte": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-gafata": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-julius-sans-one": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-noto-sans-adlam": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-noto-sans-deseret": {
+   "phrases": [
+    "a plain sans",
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-gf-noto-sans-sharada": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-galaxy-mulish": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-good-times-gf-lexend-zetta": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-groovy-gf-marcellus-sc": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-groovy-gf-noto-kufi-arabic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-groovy-gf-noto-sans-buginese": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-groovy-gf-noto-sans-lisu": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-groovy-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-guttural-fs-supreme": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-impact-label-fs-alpino": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-impact-label-gf-noto-sans-cham": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "letters with a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-impact-label-instrument-sans": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-jelly-crazies-gf-georama": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-jelly-crazies-gf-noto-sans-syloti-nagri": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-fs-epilogue": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-gf-anek-malayalam": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-gf-roboto": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-gf-savate": {
+   "phrases": [
+    "sans serif body",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-mulish": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-joystix-space-grotesk": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-bitter": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-gf-abeezee": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-gf-noto-sans-khmer": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-gf-noto-sans-phagspa": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-gf-prompt": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-mulish": {
+   "phrases": [
+    "big and short",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-roboto-slab": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-kg-happy-fs-asap": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-klaudia-archivo": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-klaudia-montserrat": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-klill-fs-literata": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-lemon-milk-fs-fira-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-mexcellent-montserrat": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-fs-quicksand": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-gf-alexandria": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-gf-comme": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-gf-noto-sans-lepcha": {
+   "phrases": [
+    "sans serif body",
+    "big and short",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-instrument-sans": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-sora": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-impact-label-gf-maven-pro": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-junegull-fs-alpino": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-minecraftia-fs-roundo": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-noto-sans-lydian": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-savate": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "letters with a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-instrument-sans": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-mulish": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-fs-pilcrow-rounded": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-gf-kedebideri": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-gf-noto-sans-mandaic": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropol-fs-alpino": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropolitical-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropolitical-montserrat": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropolitical-sora": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nordic-gf-noto-sans-cham": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-nordic-gf-open-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-graduate": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-noto-sans-armenian": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-noto-sans-gothic": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-pt-sans-caption": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-instrument-sans": {
+   "phrases": [
+    "big and short",
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-lora": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-space-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-oldtimer-gf-bhutuka-expanded-one": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-origami-fs-quicksand": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-origami-gf-noto-sans-elymaic": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-origami-gf-noto-sans-tai-tham": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-origami-gf-open-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-origami-gf-sofia-sans": {
+   "phrases": [
+    "letters with a",
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-outrun-future-gf-anek-odia": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-outrun-future-gf-lexend-peta": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-outrun-future-gf-noto-sans-hebrew": {
+   "phrases": [
+    "big and short",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-outrun-future-gf-noto-sans-lepcha": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-over-there-fs-epilogue": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-over-there-lora": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-ozone-fs-gambetta": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-plakkaat-fs-rowan": {
+   "phrases": [
+    "a text serif",
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-plakkaat-gf-hanuman": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-carrois-gothic": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-lexend-peta": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-noto-sans-chakma": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-nasalization-gf-noto-sans-mandaic": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-gf-noto-sans-nushu": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-gf-ovo": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropol-fs-erode": {
+   "phrases": [
+    "big and short",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropol-fs-roundo": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropol-gf-lexend-peta": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-fs-quicksand": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-noto-sans-syriac-eastern": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-nulshock-gf-open-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-plakkaat-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-plakkaat-gf-savate": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-pricedown-fs-ranade": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-prime-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-quantum-fs-nunito": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-quantum-gf-aldrich": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-quantum-gf-pathway-extreme": {
+   "phrases": [
+    "big and short",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-quantum-montserrat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-quantum-sora": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-quark-fs-fira-sans": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-quark-fs-literata": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-reckoner-fs-roundo": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-fs-karma": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-gf-orienta": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-gf-slabo-13px": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-sansumi-fs-alpino": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-dafont-sf-wonder-comic-gf-lexend-exa": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-sophia-fs-public-sans": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-starborn-fs-epilogue": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-starborn-fs-hoover": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-starborn-gf-graduate": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-starborn-gf-noto-sans-tai-tham": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-starborn-sora": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencil-fs-rowan": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-fs-be-vietnam-pro": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-gf-noto-sans-old-permic": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-gf-schibsted-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-instrument-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-mulish": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-stentiga-gf-fauna-one": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-stentiga-gf-noto-sans-lisu": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-stentiga-gf-noto-sans-syriac": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-stentiga-gf-stack-sans-notch": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-stilu-montserrat": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-true-north-archivo": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-vcr-osd-mono-fs-quicksand": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-vcr-osd-mono-poppins": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-verve-fs-alpino": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-visitor-gf-anek-bangla": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-visitor-gf-anek-tamil": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-dafont-prime-switzer": {
+   "phrases": [
+    "sets the heading in",
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-gf-noto-sans-siddham": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-gf-pt-sans-caption": {
+   "phrases": [
+    "big and short",
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-redux-sora": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-riesling-fs-gambetta": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-stencilia-gf-noto-sans-marchen": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-stentiga-fs-roundo": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-verve-montserrat": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-dafont-visitor-work-sans": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-dafont-vogue-fs-paquito": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-fs-be-vietnam-pro": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-fs-hoover": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-dafont-woodgod-gf-duru-sans": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-gf-funnel-sans": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-gf-karla": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-gf-noto-sans-anatolian-hieroglyphs": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-dafont-woodgod-gf-noto-sans-mandaic": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-dafont-woodgod-gf-stack-sans-headline": {
+   "phrases": [
+    "the body text in",
+    "sets the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-manrope": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-woodgod-sora": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-yeasty-flavors-fs-fira-sans": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-dafont-yeasty-flavors-montserrat": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-dafont-zag-fs-hind": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-dafont-znikomit-fs-bespoke-sans": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dm-serif-display-fs-synonym": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-dm-serif-display-gf-cascadia-mono": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-dm-serif-text-fs-synonym": {
+   "phrases": [
+    "a plain sans",
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-eater-fs-asap": {
+   "phrases": [
+    "a plain sans",
+    "nearly as tall as",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-anuphan": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-athiti": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-bree-serif": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-cossette-titre": {
+   "phrases": [
+    "the heading a",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-epunda-sans": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-lexend-peta": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-noto-sans-anatolian-hieroglyphs": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-noto-sans-coptic": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-noto-sans-khmer": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-noto-sans-lisu": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-noto-sans-sunuwar": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-oxygen": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-eater-gf-sarpanch": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-flavors-fs-hind": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-flavors-fs-paquito": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-flavors-gf-noto-sans-ugaritic": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-flavors-gf-parkinsans": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fraunces-archivo": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fredoka-fs-alpino": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fredoka-fs-bespoke-serif": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-fredoka-general-sans": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fredoka-gf-graduate": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-fredoka-gf-lisu-bosa": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-alpino-gf-graduate": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-bespoke-stencil-fs-public-sans": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-fs-bespoke-stencil-montserrat": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-bevellier-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-fs-bevellier-poppins": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-bonny-bitter": {
+   "phrases": [
+    "big and short",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-fs-bonny-fs-epilogue": {
+   "phrases": [
+    "a plain sans",
+    "sets the heading in",
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-bonny-fs-familjen-grotesk": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-bonny-fs-supreme": {
+   "phrases": [
+    "sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-bonny-montserrat": {
+   "phrases": [
+    "a plain sans",
+    "big and short",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-open-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-eater-gf-radio-canada": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-flavors-gf-noto-sans-thaana": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-bevellier-gf-noto-sans-tai-tham": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-bonny-gf-orbit": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-fs-bonny-switzer": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-boxing-fs-bespoke-sans": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-fs-britney-fs-bespoke-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-britney-fs-roundo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-britney-fs-synonym": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-chubbo-fs-bespoke-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-chubbo-fs-karma": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-fs-chubbo-gf-almendra": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-chubbo-gf-epunda-slab": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-chubbo-gf-open-sans": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-fs-chubbo-gf-pridi": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-erode-gf-cascadia-mono": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-excon-gf-piazzolla": {
+   "phrases": [
+    "the serif body text",
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-expose-fs-epilogue": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-fs-expose-gf-noto-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-expose-gf-noto-sans-old-persian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-familjen-grotesk-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-gambarino-poppins": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-kalam-fs-fira-sans": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-kalam-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-karma-fs-public-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-fs-karma-instrument-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-kohinoor-zerone-archivo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-kohinoor-zerone-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-kola-fs-merriweather-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-merriweather-sans-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-cabin": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-fs-chillax": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-fs-pally": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-fs-paquito": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-fs-roundo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-gf-hepta-slab": {
+   "phrases": [
+    "its tall lowercase"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-new-title-roboto-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-nippo-fs-alpino": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-nippo-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-fs-alpino": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-fs-be-vietnam-pro": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-fs-chillax": {
+   "phrases": [
+    "the heading a",
+    "the body text has",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-gf-bpmf-zihi-kai-std": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-gf-cascadia-code": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-gf-epunda-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-gf-ibm-plex-sans-hebrew": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-mingzat": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-mona-sans": {
+   "phrases": [
+    "big and short",
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-savate": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-telex": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-outfit": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-fs-panchang-outfit": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-paquito-instrument-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-pilcrow-rounded-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-quilon-archivo": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-gambarino-work-sans": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-nippo-fs-pilcrow-rounded": {
+   "phrases": [
+    "nearly as tall as",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-fs-rowan": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-fauna-one": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-oswald-gf-host-grotesk": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-fs-panchang-sora": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-fs-oswald-gf-figtree": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-ranade-fs-erode": {
+   "phrases": [
+    "the sans serif",
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-recia-fs-bespoke-sans": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-clash-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-fs-alpino": {
+   "phrases": [
+    "its tall lowercase"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-red-hat-display-fs-epilogue": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-gf-carme": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-gf-gotu": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-fs-teko-fs-rowan": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-fs-trench-slab-gf-julius-sans-one": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-zina-fs-roundo": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-zina-sora": {
+   "phrases": [
+    "for brief copy"
+   ],
+   "words": []
+  },
+  "gen-gf-aboreto-fs-epilogue": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-alumni-sans-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-anek-gurmukhi-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-autour-one-gf-asimovian": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-autour-one-gf-atkinson-hyperlegible-next": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-autour-one-gf-noto-sans-avestan": {
+   "phrases": [
+    "its tall lowercase"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-autour-one-gf-noto-sans-mandaic": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-baloo-da-2-gf-graduate": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-baloo-paaji-2-roboto-slab": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-balsamiq-sans-gf-catamaran": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-balsamiq-sans-gf-mingzat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-balsamiq-sans-mulish": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-barriecito-fs-epilogue": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-barriecito-work-sans": {
+   "phrases": [
+    "the body text in",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-baumans-fs-asap": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-baumans-fs-epilogue": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-baumans-gf-actor": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-fs-quilon-fs-paquito": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-quilon-gf-noto-sans-lisu": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-quilon-gf-noto-sans-nandinagari": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-gf-noto-sans-lisu": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-gf-rhodium-libre": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-fs-red-hat-display-montserrat": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-segment-montserrat": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-sharpie-fs-epilogue": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-sharpie-fs-gambetta": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-sharpie-fs-public-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-fs-alpino": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-styro-fs-bespoke-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-fs-epilogue": {
+   "phrases": [
+    "letters with a",
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-styro-gf-graduate": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-gf-noto-sans-avestan": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-gf-noto-sans-elymaic": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-gf-noto-sans-gunjala-gondi": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-gf-noto-sans-mandaic": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-fs-styro-gf-noto-sans-syriac": {
+   "phrases": [
+    "a plain sans",
+    "while the body text",
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-styro-gf-noto-sans-thai": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-fs-supreme-fs-karma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-tanker-fs-quicksand": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-battambang-fs-epilogue": {
+   "phrases": [
+    "a plain sans",
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-fs-quilon-gf-savate": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-baumans-gf-graduate": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-baumans-gf-radley": {
+   "phrases": [
+    "a text serif",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-fs-nunito": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-gf-cardo": {
+   "phrases": [
+    "the body text in",
+    "while the body text",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-gf-exo-2": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-gf-pridi": {
+   "phrases": [
+    "the heading a",
+    "nearly as tall as",
+    "gives the heading a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-bellota-poppins": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-bellota-text-gf-mingzat": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-text-gf-spectral": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-text-gf-titillium-web": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-bellota-text-space-grotesk": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-fs-rowan": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-gf-actor": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-gf-carme": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-gf-ojuju": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-sc-fs-quicksand": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-bubbler-one-fs-literata": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-calligraffitti-fs-asap": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-calligraffitti-fs-epilogue": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-calligraffitti-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-calligraffitti-gf-lexend-zetta": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-cambo-gf-julius-sans-one": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-candal-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-changa-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-cherry-swash-gf-catamaran": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-cherry-swash-gf-kantumruy-pro": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-cherry-swash-gf-slabo-13px": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-cherry-swash-gf-suwannaphum": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-cherry-swash-gf-tasa-explorer": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-comic-relief-fs-roundo": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-gf-comic-relief-gf-catamaran": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-comic-relief-gf-telex": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-comic-relief-gf-trykker": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-gf-coming-soon-montserrat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-courier-prime-fs-be-vietnam-pro": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-cousine-montserrat": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-dekko-fs-erode": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-delius-unicase-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-delius-unicase-gf-noto-sans-zanabazar-square": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-dynapuff-instrument-sans": {
+   "phrases": [
+    "nearly as tall as",
+    "the body text draws"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-edu-vic-wa-nt-hand-fs-literata": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-esteban-fs-epilogue": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-gf-esteban-switzer": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-fanwood-text-fs-fira-sans": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-finger-paint-rubik": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-fira-mono-montserrat": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-bruno-ace-gf-anta": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-gf-cause-fs-amulya": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-chilanka-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-dongle-fs-literata": {
+   "phrases": [
+    "with strokes that"
+   ],
+   "words": []
+  },
+  "gen-gf-funnel-display-gf-noto-sans-hebrew": {
+   "phrases": [
+    "a plain sans",
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-gf-noto-sans-tai-viet": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-gf-noto-sans-zanabazar-square": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-gf-ubuntu": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-instrument-sans": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-fuzzy-bubbles-gf-noto-sans-mende-kikakui": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-fuzzy-bubbles-gf-noto-sans-osmanya": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-fuzzy-bubbles-gf-prompt": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-fuzzy-bubbles-montserrat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-gabarito-fs-epilogue": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gabarito-gf-mingzat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-gabarito-gf-rosario": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-gf-gabarito-outfit": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-geist-mono-fs-ranade": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-geist-mono-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gideon-roman-fs-rowan": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "gen-gf-goldman-fs-pilcrow-rounded": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-gf-goldman-gf-fauna-one": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-goldman-gf-noto-sans-buginese": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-goldman-gf-noto-sans-elbasan": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-goldman-gf-puritan": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-goldman-gf-strait": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-google-sans-fs-literata": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-grandstander-fs-epilogue": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-fs-merriweather-sans": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-fs-plein": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-alexandria": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-bhutuka-expanded-one": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-grandstander-gf-fresca": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-grandstander-gf-halant": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-lexend-mega": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-noto-sans-ethiopic": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-noto-sans-gujarati": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-grandstander-gf-noto-sans-old-hungarian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-noto-sans-syriac-eastern": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-grandstander-gf-noto-sans-takri": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-grandstander-gf-viga": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-gf-gugi-fs-spline-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-gugi-gf-bree-serif": {
+   "phrases": [
+    "the heading a",
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-gugi-gf-cascadia-code": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gugi-gf-lexend-zetta": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gugi-gf-major-mono-display": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gugi-gf-momo-trust-display": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-gugi-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-gugi-gf-schibsted-grotesk": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-hachi-maru-pop-gf-orbit": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-halant-work-sans": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-handlee-fs-epilogue": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-inclusive-sans-fs-literata": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-jim-nightshade-fs-epilogue": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-judson-fs-ranade": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-kanit-fs-literata": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-kavivanar-fs-amulya": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-kavivanar-gf-syncopate": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-klee-one-fs-asap": {
+   "phrases": [
+    "nearly as tall as",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-alumni-sans-sc": {
+   "phrases": [
+    "tall lowercase letters"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-athiti": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-changa": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-noto-sans-arabic": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-noto-sans-jp": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-love-ya-like-a-sister-gf-parkinsans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-funnel-display-gf-play": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-manuale-switzer": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-marcellus-sc-gf-lexend-zetta": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-metamorphous-fs-bespoke-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-metamorphous-fs-fira-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-gf-metamorphous-gf-noto-sans-armenian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-metamorphous-gf-open-sans": {
+   "phrases": [
+    "sets the heading in",
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-metamorphous-gf-preahvihear": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-nanum-gothic-coding-sora": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-noto-sans-syriac-eastern-fs-karma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-noto-sans-syriac-western-fs-karma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-noto-serif-hentaigana-montserrat": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-noto-serif-makasar-fs-public-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-noto-serif-toto-montserrat": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-offside-fs-trench-slab": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-offside-gf-anek-tamil": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-gf-cascadia-code": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-gf-heebo": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-offside-gf-matemasie": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-gf-noto-sans": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-gf-noto-sans-armenian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-offside-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-oldenburg-fs-roundo": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-over-the-rainbow-satoshi": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-oxanium-fs-epilogue": {
+   "phrases": [
+    "big and short",
+    "the body text reads"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-oxanium-gf-julius-sans-one": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-oxanium-gf-noto-sans-armenian": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-gf-oxanium-gf-noto-sans-chakma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-oxanium-gf-noto-sans-palmyrene": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-oxanium-gf-sintony": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-oxanium-mulish": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-paprika-fs-quicksand": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-paprika-gf-fauna-one": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-paprika-gf-lisu-bosa": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-paprika-gf-noto-sans-buginese": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-paprika-gf-noto-sans-tai-viet": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-gf-phudu-fs-supreme": {
+   "phrases": [
+    "so the two"
+   ],
+   "words": []
+  },
+  "gen-gf-phudu-gf-aleo": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-pixelify-sans-gf-akatab": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-pixelify-sans-gf-niramit": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-pixelify-sans-gf-reddit-sans": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-gf-pixelify-sans-gf-shanti": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-play-fs-karma": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-playpen-sans-hebrew-fs-spline-sans": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-prosto-one-fs-ranade": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-red-rose-mulish": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-revalia-gf-glegoo": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-kufam": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-noto-sans-adlam": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-noto-sans-inscriptional-parthian": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-radio-canada": {
+   "phrases": [
+    "the heading a",
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-recursive": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-strait": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the heading a",
+    "the sans serif body",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-gf-tiny5": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-revalia-mulish": {
+   "phrases": [
+    "with strokes that",
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-revalia-poppins": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-risque-fs-rowan": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-fs-epilogue": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-gf-catamaran": {
+   "phrases": [
+    "letters with a",
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-pixelify-sans-fs-epilogue": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-roboto-mono-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body",
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-gf-telex": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-share-tech-mono-fs-bespoke-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-sniglet-fs-epilogue": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-sniglet-gf-assistant": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-sniglet-gf-red-hat-text": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-sniglet-montserrat": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-gf-snowburst-one-fs-be-vietnam-pro": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-fs-epilogue": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-fs-ranade": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-bhutuka-expanded-one": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-cossette-titre": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-noto-sans-armenian": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-noto-sans-newa": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-noto-sans-thaana": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-snowburst-one-gf-open-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-sofia-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-gf-snowburst-one-gf-spline-sans-mono": {
+   "phrases": [
+    "tall lowercase letters"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-snowburst-one-gf-victor-mono": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-sono-fs-karma": {
+   "phrases": [
+    "the sans serif",
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-tektur-gf-sulphur-point": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-fs-be-vietnam-pro": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-gf-noto-sans-inscriptional-parthian": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-gf-noto-sans-tamil-supplement": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-tilt-neon-gf-tiny5": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-turret-road-gf-gayathri": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-gf-underdog-archivo": {
+   "phrases": [
+    "tall lowercase letters",
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-underdog-fs-familjen-grotesk": {
+   "phrases": [
+    "tall lowercase letters"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-underdog-gf-catamaran": {
+   "phrases": [
+    "a plain sans",
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-gf-unica-one-fs-ranade": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-unica-one-gf-hedvig-letters-sans": {
+   "phrases": [
+    "sets the body text",
+    "nearly as tall as",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-unica-one-gf-radio-canada": {
+   "phrases": [
+    "a plain sans",
+    "the body text a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-unica-one-sora": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-unkempt-fs-public-sans": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-gf-unkempt-gf-amarna": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-gf-unkempt-gf-lunasima": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-unkempt-gf-sarala": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-unkempt-gf-telex": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-waiting-for-the-sunrise-fs-fira-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-gf-wallpoet-fs-roundo": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-wallpoet-gf-noto-sans-buginese": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-wallpoet-gf-noto-sans-mandaic": {
+   "phrases": [
+    "its tall lowercase"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-wallpoet-gf-noto-sans-tamil-supplement": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-wallpoet-gf-noto-sans-zanabazar-square": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-walter-turncoat-fs-asap": {
+   "phrases": [
+    "a plain sans",
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-walter-turncoat-fs-karma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-walter-turncoat-montserrat": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-gf-walter-turncoat-switzer": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-warnes-fs-ranade": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-warnes-gf-krona-one": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-warnes-gf-noto-sans-duployan": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-warnes-gf-yantramanav": {
+   "phrases": [
+    "sans serif body",
+    "its tall lowercase",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-yuji-hentaigana-akari-sora": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gloria-hallelujah-sora": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-indie-flower-fs-bespoke-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-gf-sniglet-gf-lxgw-marker-gothic": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-stack-sans-notch-fs-erode": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-tilt-neon-gf-cossette-titre": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-gf-geom": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-tilt-neon-gf-michroma": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-tilt-neon-gf-puritan": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-turret-road-fs-rowan": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-gf-turret-road-gf-istok-web": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-turret-road-gf-kulim-park": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-turret-road-gf-piazzolla": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-underdog-fs-epilogue": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-unica-one-fs-trench-slab": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-unica-one-gf-noto-serif-hentaigana": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-wallpoet-gf-noto-sans-armenian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-warnes-gf-noto-sans-adlam": {
+   "phrases": [
+    "sets the heading in",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-indie-flower-fs-rowan": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-instrument-serif-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-irish-grover-gf-anek-tamil": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-cascadia-code": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-geist": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-noto-sans-batak": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-irish-grover-gf-viga": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-plus-jakarta-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-jetbrains-mono-fs-karma": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-jetbrains-mono-montserrat": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-jetbrains-mono-mulish": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-kaushan-script-fs-bespoke-sans": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-luckiest-guy-gf-kiwi-maru": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-luckiest-guy-gf-noto-sans-deseret": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-luckiest-guy-gf-noto-sans-lisu": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-luckiest-guy-gf-noto-sans-mandaic": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-luckiest-guy-gf-play": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-luckiest-guy-outfit": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-megrim-gf-anek-malayalam": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-farro": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-graduate": {
+   "phrases": [
+    "sets the heading in"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-lexend-peta": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "letters with a",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-noto-sans-armenian": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-noto-sans-deseret": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-noto-sans-lepcha": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-megrim-gf-noto-sans-sundanese": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-roboto-condensed": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-sintony": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-viga": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-metal-mania-fs-fira-sans": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-modak-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-modak-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-mystery-quest-fs-alpino": {
+   "phrases": [
+    "its tall lowercase"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-mystery-quest-fs-epilogue": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-mystery-quest-gf-graduate": {
+   "phrases": [
+    "so the two"
+   ],
+   "words": []
+  },
+  "gen-mystery-quest-gf-noto-sans-tirhuta": {
+   "phrases": [
+    "the body text a"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-mystery-quest-switzer": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-newsreader-fs-bespoke-sans": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "gen-nixie-one-gf-bpmf-huninn": {
+   "phrases": [
+    "gives the body text",
+    "the body text a"
+   ],
+   "words": []
+  },
+  "gen-orbitron-fs-hind": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-orbitron-gf-epunda-slab": {
+   "phrases": [
+    "letters with a",
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-orbitron-gf-noto-serif-hentaigana": {
+   "phrases": [
+    "while the body text",
+    "the body text keeps",
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-playfair-display-fs-fira-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-playfair-display-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-press-start-2p-fs-spline-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-press-start-2p-gf-hedvig-letters-sans": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-press-start-2p-gf-mozilla-headline": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-press-start-2p-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-press-start-2p-gf-noto-sans-telugu": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-press-start-2p-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-rammetto-one-fs-be-vietnam-pro": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-rammetto-one-instrument-sans": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-righteous-fs-trench-slab": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-righteous-gf-asimovian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-righteous-gf-sono": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-righteous-gf-viga": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-righteous-poppins": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-righteous-switzer": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-rye-fs-karma": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-shadows-into-light-fs-fira-sans": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-shadows-into-light-mulish": {
+   "phrases": [
+    "so the two",
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-silkscreen-fs-epilogue": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-hind-vadodara": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-noto-sans-hebrew": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-irish-grover-gf-noto-sans-tirhuta": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-mystery-quest-gf-menbere": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-mystery-quest-gf-savate": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-nixie-one-gf-suse": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-nosifer-fs-karma": {
+   "phrases": [
+    "the body text in",
+    "sets the body text",
+    "sets the body text in"
+   ],
+   "words": []
+  },
+  "gen-rammetto-one-montserrat": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-righteous-fs-epilogue": {
+   "phrases": [
+    "so the two",
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-shrikhand-fs-rowan": {
+   "phrases": [
+    "the body text in",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "gen-silkscreen-gf-mingzat": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-silkscreen-gf-noticia-text": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-special-elite-fs-nunito": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-syne-fs-bespoke-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-syne-gf-graduate": {
+   "phrases": [
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-titan-one-fs-asap": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-titan-one-fs-epilogue": {
+   "phrases": [
+    "a plain sans",
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-titan-one-fs-fira-sans": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-titan-one-montserrat": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-tourney-gf-miriam-libre": {
+   "phrases": [
+    "sans serif body",
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "gen-tourney-gf-mochiy-pop-one": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  },
+  "gen-tourney-gf-noto-sans-brahmi": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-tourney-gf-noto-sans-old-north-arabian": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-tourney-gf-open-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-tourney-gf-radio-canada": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-ultra-archivo": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-unbounded-fs-bespoke-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-vast-shadow-bitter": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-vast-shadow-fs-be-vietnam-pro": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-vast-shadow-gf-alexandria": {
+   "phrases": [
+    "with strokes that"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-vast-shadow-gf-courier-prime": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-vast-shadow-instrument-sans": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-vast-shadow-montserrat": {
+   "phrases": [
+    "big and short"
+   ],
+   "words": []
+  },
+  "gen-work-sans-fs-erode": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-yeseva-one-fs-asap": {
+   "phrases": [
+    "the heading a",
+    "nearly as tall as"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-yeseva-one-fs-chillax": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-yeseva-one-montserrat": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-yeseva-one-sora": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-young-serif-fs-literata": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-zen-dots-fs-asap": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "nearly as tall as",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-zen-dots-fs-be-vietnam-pro": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-zen-dots-fs-karma": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-zen-dots-gf-catamaran": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-zen-dots-gf-david-libre": {
+   "phrases": [
+    "the serif body text"
+   ],
+   "words": []
+  },
+  "gen-zen-dots-gf-telex": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-zodiak-fs-nunito": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "gen-zodiak-fs-public-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-zodiak-fs-synonym": {
+   "phrases": [
+    "the body text in"
+   ],
+   "words": []
+  },
+  "gen-zodiak-inter": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-zodiak-mulish": {
+   "phrases": [
+    "a plain sans",
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-zodiak-roboto-slab": {
+   "phrases": [
+    "the body text with"
+   ],
+   "words": []
+  },
+  "honey-script-clash-grotesk": {
+   "phrases": [
+    "say on a"
+   ],
+   "words": []
+  },
+  "lora-nunito-sans": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": []
+  },
+  "playfair-inter": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "quilon-switzer": {
+   "phrases": [
+    "the heading a",
+    "gives the heading a"
+   ],
+   "words": []
+  },
+  "sentient-satoshi": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "zodiak-general-sans": {
+   "phrases": [
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-silkscreen-gf-catamaran": {
+   "phrases": [
+    "sets the heading in",
+    "the body text draws"
+   ],
+   "words": []
+  },
+  "gen-unbounded-gf-epunda-slab": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-vast-shadow-gf-noto-sans-mandaic": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-vast-shadow-gf-puritan": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-zodiak-manrope": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "gen-vast-shadow-gf-noto-sans-khudawadi": {
+   "phrases": [
+    "sets the body text",
+    "the body text with"
+   ],
+   "words": [
+    "tall"
+   ]
+  }
+ },
+ "overused_count": 920,
+ "calls": 327,
+ "tokens": {
+  "in": 658,
+  "cache_read": 879042,
+  "cache_write": 1569325,
+  "out": 1943755
+ },
+ "minutes": 250.9,
+ "meter_start": {
+  "session": 22,
+  "weekly_all": 12
+ },
+ "meter_end": {
+  "session": 79,
+  "weekly_all": 24
+ },
+ "fail_reasons": [
+  [
+   "phrase:plain sans body",
+   15
+  ],
+  [
+   "no-comma-soup",
+   5
+  ],
+  [
+   "person:brand",
+   4
+  ],
+  [
+   "phrase:classic serif body",
+   2
+  ],
+  [
+   "sentence-length-6",
+   1
+  ],
+  [
+   "phrase:works best in",
+   1
+  ],
+  [
+   "phrase:best in brief",
+   1
+  ],
+  [
+   "and-chain",
+   1
+  ],
+  [
+   "sentence-length-7",
+   1
+  ]
+ ]
+}

@@ -136,3 +136,24 @@ After it finishes
 - Blind grade of 100 duplicates: overnight 72, lane 20, tie 8. Overnight text is preferred; both stay on file.
 - Near and repeated-name rules came from the Fable plan, not from her. The 3,370 "real work" figure left these two groups out; including them gives 10,317.
 - Stopped: `out-name/` (STOP, report written; its first 100 edited texts sit in `out-name/texts.json`, unused), `out-near/` (STOP set after its first wave; about 100 edited texts sit in `out-near/texts.json`, unused).
+
+## Real-flaws tier DONE, 2026-11-25 (PST 18:19 Mini time)
+- Run 1 (`out-real/`): 2,686 edited, 25 set aside, 327 calls, 251 minutes, meter 79% session / 24% weekly. Copy on the Air: `edit-pass/out-real-copy/`.
+- Why the 25 failed: 15 reused the banned phrase "plain sans body" (the old retry note quoted the draft with the phrase still in it and never said what to write instead), 4 named a person or business ("brand"), 5 had comma soup, a few others. The `person:` rule had no plain-English reason in the note.
+- Tightened `edit_fill.py` `make_note` (kit on the Air and the Mini): scrubs banned phrases out of the quoted draft, gives a plain reason for person words, says what to write instead, and asks Sonnet to recount commas and words. Run 2 (`out-real2/`, list `worklist-real2.json`, retry from the failing drafts): 25 of 25 passed on the first try, 4 calls, 1.2 minutes. Copy: `edit-pass/out-real2-copy/`.
+- Recheck on the Air with `blank_fill.fails`: all 2,711 pass, 0 missing, 0 unchanged from the old text. Read 30 at random for tone: they read fine; a few new images ("bent steel rod", "technical-pen line") are Sonnet's and not checked against the font facts.
+- Open watch item: set-wide overused wording count is 920 of 2,686 (run 1) and 4 of 25 (run 2); opener repetition ("Noto Sans ..." 119, "The body ..." 66). Not a failure of the rules, but a sameness to review before publish.
+- NOT merged into the site file. Next: repeated-name investigation (model-free), then the merge step.
+
+### Invented-image check, real tier, 2026-11-25 18:28 Mini time
+- Reading new texts side by side found Sonnet sometimes invents a material image (wire, pipe, rope...) that is not in the pair's own facts ("Chubbo ... like bent wire" when the facts say marker tip). The rules could not catch it. Model-free test: material words in the text that appear nowhere in `R.d.brief(i)`. 75 of 2,711 flagged (list: `edit-pass/invented-imagery-real-tier.json`).
+- Added `invented()` to `edit_fill.py` acceptance (kit on Air and Mini) with a plain reason in the retry note. Run 3 (`out-real3/`, `worklist-real3.json`): 74 of 75 fixed. 1 left: `curated-gf-ribeye-marrow-gf-gowun-dodum` (second try named a business, "brand"). Retry once the five-hour meter drops (88% at 18:28).
+- All current best texts for the real tier, combined: `edit-pass/real-tier-final-texts.json` (2,711 ids; 2,710 pass rules plus the invented-image test, 1 pending retry).
+- The same check should run on any later tier (repeated-name, near-length) before merge.
+
+## Status at usage limit, 2026-11-25 ~9:50 PM ET
+- Real tier DONE: all 2,711 pass rules plus the invented-image test. Final texts: `edit-pass/real-tier-final-texts.json`. Last retry (ribeye-marrow) passed (`out-real4/`). NOT merged, NOT deployed.
+- Repeated-name blind grade (100 sampled, `edit-pass/name-grade-output.json`, script `name-grade-run.py`): A 40, B 35, C 25. So about 25 percent (range 17-33, roughly 990 to 2,000 of 5,980) read clumsy and need a rewrite; 75 percent are fine. Only 3 of the 100 used the "does best ... does best" frame, so the 173 template count is not the main cause: the clumsy ones repeat a name back to back ("Atkinson Hyperlegible reads ... Atkinson Hyperlegible takes the lead ...").
+- Cost to fix the clumsy ones: about 1,500 pairs is roughly 45 session points and 3 weekly points, about 2.5 hours of Sonnet. Needs a list of which pairs are C: grade all 5,980 (about 600 calls) or just rewrite all 5,980 (about 9 hours, 2 windows).
+- Usage: five-hour meter hit 96-100 at ~9:50 PM ET; resets 11:30 PM ET. Stop at --cap 97 added to `edit_fill.py` (`--cap N`).
+- Still to do: decide repeated-name approach; build merge (add missing, replace flawed, merge 2,756 overnight repeated-name texts); verify 60,000 pass; her yes; deploy.

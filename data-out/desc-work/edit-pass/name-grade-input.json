@@ -1,0 +1,602 @@
+[
+ {
+  "label": "n001",
+  "id": "curated-gf-itim-gf-rozha-one",
+  "facts": "Heading: Itim (handwritten). Feel: casual, friendly. Build: casual pen-and-paper letters; a short stretch from midline to ascender\nBody: Rozha One (serif). Feel: editorial, refined. Build: high-contrast stroke weight within each character; bold-looking lowercase because the bodies are so tall\nDifference between them: heading has low vs body a swollen thick curve ending in a fine point; a handwritten heading with a serif body",
+  "A": "Rozha One carries a classic serif with dramatic thick and thin strokes, while Itim's casual pen-and-paper letters lead (say, on a hang tag). Itim keeps things friendly and loose, and Rozha adds refined weight beneath it."
+ },
+ {
+  "label": "n002",
+  "id": "gen-dafont-starborn-gf-noto-sans-thai",
+  "facts": "Heading: Starborn (display). Feel: ethereal, dreamy. Build: big stretches of blank space between letters; a thick, dark stripe of lowercase through every line\nBody: Noto Sans Thai (sans-serif). Feel: approachable, neutral. Build: a lowercase swollen like inflated glass beads; rounded letters left open\nDifference between them: a display heading with a sans-serif body",
+  "A": "Rounded lowercase puffed up like glass beads, with every curve left open, gives Noto Sans Thai its friendly read. Starborn floats above it, dreamy and widely spaced, while Noto Sans Thai keeps the text grounded."
+ },
+ {
+  "label": "n003",
+  "id": "gen-megrim-gf-noto-sans-tc",
+  "facts": "Heading: Megrim (display). Feel: angular, futuristic. Build: every stroke ending at the same measured thickness; a c as open as a bent paperclip; a skyward x-height line\nBody: Noto Sans TC (sans-serif). Feel: neutral, approachable. Build: large open counters in tall a, e and s; curves that open outward instead of curling in\nDifference between them: a display heading with a sans-serif body; heading has a smooth tube-like look to each line vs body low",
+  "A": "A smooth, tube-like line gives Megrim its futuristic angles. Megrim is built to announce, while Noto Sans TC is built to read, with curves that open outward instead of curling in."
+ },
+ {
+  "label": "n004",
+  "id": "gen-gf-slackey-fs-asap",
+  "facts": "Heading: Slackey (display). Feel: distinctive, expressive. Build: lowercase letters with a tall, sturdy body; long pauses between letters; horizontals that sit a notch lighter than the uprights\nBody: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals\nDifference between them: heading has strokes that taper like a candle flame, only slightly vs body low; a display heading with a sans-serif body",
+  "A": "A body height that nearly matches the caps is how Asap, a sans-serif, reads. Asap then sits under Slackey's tall, widely spaced lowercase, so the two share a high, open page."
+ },
+ {
+  "label": "n005",
+  "id": "gen-dafont-azonix-gf-noto-sans-oriya",
+  "facts": "Heading: Azonix (display). Feel: authoritative, commanding. Build: capitals only slightly above lowercase; words that need a moment to knit back together; wide-mouthed letters that stay crisp when shrunk\nBody: Noto Sans Oriya (sans-serif). Feel: contemporary, approachable. Build: gaps in the curves that stay generous; small letters almost as tall as the capitals\nDifference between them: heading has the steady line of a technical drafting pen vs body low; a display heading with a sans-serif body",
+  "A": "Noto Sans Oriya keeps its curves generously open and its small letters tall. Azonix does best at holding a technical drafting pen's steady line, Noto Sans Oriya at keeping text open and approachable."
+ },
+ {
+  "label": "n006",
+  "id": "gen-fs-quilon-gf-prompt",
+  "facts": "Heading: Quilon (display). Feel: editorial, commanding. Build: a calm ebb and flow of stroke thickness; large open counters in tall a, e and s\nBody: Prompt (sans-serif). Feel: neutral, approachable. Build: an oversized look to the small letters; easily readable open apertures\nDifference between them: heading has subtle thick and thin modulation vs body low; a display heading with a sans-serif body",
+  "A": "Prompt reads oversized in its small letters, with open apertures that make a plain sans feel approachable and quick to take in. Prompt stays low in contrast under Quilon's subtle modulation, so the editorial heading gets all the drama."
+ },
+ {
+  "label": "n007",
+  "id": "curated-gf-rationale-gf-esteban",
+  "facts": "Heading: Rationale (sans-serif). Feel: professional, approachable. Build: letters tucked together like folded paper fans\nBody: Esteban (serif). Feel: refined, classic. Build: thin parts only slightly slimmer than the stems; lowercase that looks oversized beside its own capitals; a wide-open e that never looks squeezed shut\nDifference between them: a sans-serif heading with a serif body; heading has low vs body a calm thick-thin difference",
+  "A": "Esteban reads warm and open, a text serif with generous lowercase height and counters that let each word breathe. Rationale stays tight and approachable, its letters tucked close, while Esteban relaxes into soft, gentle strokes."
+ },
+ {
+  "label": "n008",
+  "id": "gen-fs-oswald-inter",
+  "facts": "Heading: Oswald (display). Feel: confident, strong. Build: tightly knit rows of text\nBody: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase\nDifference between them: heading has low vs body curves that stay as thick as a drawn thread; a display heading with a sans-serif body",
+  "A": "Oswald opens with a tightly packed, confident presence, its close-set letters carrying strokes that swell and thin as they go. Oswald commands attention, while Inter stays plain sans and neutral."
+ },
+ {
+  "label": "n009",
+  "id": "gen-gf-bellota-gf-encode-sans-semi-condensed",
+  "facts": "Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus\nBody: Encode Sans Semi Condensed (sans-serif). Feel: modern, approachable. Build: an open counter opening on the s\nDifference between them: a display heading with a sans-serif body; heading has no calligraphic modulation vs body low",
+  "A": "Bellota's s hangs its ends far from the spine, and its strokes carry no calligraphic modulation. Encode Sans Semi Condensed is best at open, approachable counters, while Bellota is best at display."
+ },
+ {
+  "label": "n010",
+  "id": "curated-gf-moirai-one-gf-manjari",
+  "facts": "Heading: Moirai One (display). Feel: commanding, distinctive. Build: gaps like the space between tines of a fork; a c that nearly loops back on itself; every stroke the same gauge\nBody: Manjari (sans-serif). Feel: approachable, professional. Build: curves with wide, unclosed terminals; a steady, unvarying line weight\nDifference between them: closed heading letters vs open body letters; a display heading with a sans-serif body",
+  "A": "Moirai One commands attention with loose spacing and tight little counters, closed shapes against Manjari's open ones. Manjari, a plain sans with generous counters, reads comfortably in small doses, handy for a gym membership flyer."
+ },
+ {
+  "label": "n011",
+  "id": "gen-gf-balsamiq-sans-outfit",
+  "facts": "Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves\nBody: Outfit (sans-serif). Feel: clean, approachable. Build: curves that finish well before they close; no swelling or thinning, like cable bent into shapes\nDifference between them: a display heading with a sans-serif body",
+  "A": "Outfit reads clean and approachable, its curves finishing well before they close, like cable bent into shapes. Outfit sits under Balsamiq Sans, whose bold stencil-cut channel makes the headline loud while the text stays friendly."
+ },
+ {
+  "label": "n012",
+  "id": "gen-gf-cambo-switzer",
+  "facts": "Heading: Cambo (serif). Feel: traditional, editorial. Build: a brush stroke with only slight pressure variation; small letters thick with height like bundled cable\nBody: Switzer (sans-serif). Feel: Swiss, approachable. Build: c tips that never creep toward touching; tubular, wire-like letterforms; a tall waist line\nDifference between them: heading has slight but visible thick-thin variation vs body a rope-like consistency in every stem, bowl, and tail; a serif heading with a sans-serif body",
+  "A": "Cambo brings a brushy, traditional serif voice with slight but visible thick-thin variation, over Switzer's tubular, wire-like letterforms. Paragraphs in Switzer run rope-consistent, with tips that never creep shut."
+ },
+ {
+  "label": "n013",
+  "id": "curated-gf-water-brush-gf-junge",
+  "facts": "Heading: Water Brush (handwritten). Feel: personal, relaxed. Build: a snug aperture like an almost welded ring; a low mean line; hairlines only somewhat lighter than stems\nBody: Junge (serif). Feel: authoritative, dignified. Build: gaps in the curves that stay generous; strokes that taper like a candle flame, only slightly\nDifference between them: low vs moderate lowercase height; a handwritten heading with a serif body",
+  "A": "Junge opens wide and dignified, its serif letters carrying a gentle thick-to-thin rhythm that feels composed. Junge's calm authority lets Water Brush's low, snug handwriting read as the relaxed, personal voice up top."
+ },
+ {
+  "label": "n014",
+  "id": "curated-bangers-gf-ubuntu",
+  "facts": "Heading: Bangers (display). Feel: commanding, fun. Build: a w with no thick or thin strokes; a compact skyline where capitals blend into lowercase\nBody: Ubuntu (sans-serif). Feel: modern, professional. Build: a lofty lowercase band\nDifference between them: heading has flat, contrast-free letterforms vs body low; a display heading with a sans-serif body",
+  "A": "Bangers opens loud and tall, every stroke the same weight, pure comic-book swagger. Ubuntu stays modern and professional beneath it, best for brief copy, while Bangers earns its keep big and short, say, on comic sound effects."
+ },
+ {
+  "label": "n015",
+  "id": "curated-cinzel-decorative-gf-braah-one",
+  "facts": "Heading: Cinzel Decorative (display). Feel: refined, commanding. Build: widely spaced capitals; a tall-bodied lowercase with stubby ascender tips; a mild shimmer of weight changes across the words\nBody: Braah One (sans-serif). Feel: clean, modern. Build: s curves hugging their own bowls; a deep midsection in the lowercase\nDifference between them: heading has a light touch of stroke modulation vs body low; open heading letters vs closed body letters",
+  "A": "Braah One reads clean and modern, its compact curves nearly closing up around a large lowercase. Braah One stays tight and dense, while Cinzel Decorative opens wide above it with refined, commanding presence."
+ },
+ {
+  "label": "n016",
+  "id": "gen-dafont-minecraftia-poppins",
+  "facts": "Heading: Minecraftia (display). Feel: familiar, fun. Build: a lingering rhythm, one character per beat; a towering lowercase body; wide gaps between curve ends and stems\nBody: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body\nDifference between them: heading has a heavy stem with a hair-thin arm attached vs body letters traced with one marker; a display heading with a sans-serif body",
+  "A": "Minecraftia opens the pair with airy spacing and big, open-counter lowercase letters that feel familiar and playful, while Poppins answers with uniform, uncrowded strokes. The strongest quality is the contrast in stroke, with Minecraftia's bold-to-fine swing against Poppins' even line."
+ },
+ {
+  "label": "n017",
+  "id": "gen-gf-lakki-reddy-sora",
+  "facts": "Heading: Lakki Reddy (handwritten). Feel: personal, relaxed. Build: the mild thick-thin variation of a letterpress slug; a hand-drawn feel; an opening as wide as a sprung paper clip\nBody: Sora (sans-serif). Feel: precise, geometric. Build: no pressure swell where a curve turns the corner; a c and s that stay widely parted\nDifference between them: a handwritten heading with a sans-serif body; heading has a soft thick-thin difference vs body a stroke that stays one width",
+  "A": "Crisp and geometric, Sora lets its curves turn corners with no swell. Lakki Reddy supplies soft, hand-drawn shading, while Sora, a sans with unvarying strokes, is best for a few lines."
+ },
+ {
+  "label": "n018",
+  "id": "gen-dafont-visitor-gf-chivo",
+  "facts": "Heading: Visitor (display). Feel: nostalgic, digital. Build: gaping mouths on the e; short ascenders above big bowls; strokes pulled like solder through a nozzle\nBody: Chivo (sans-serif). Feel: professional, approachable. Build: lowercase packed up toward the caps; visible daylight through every curved opening\nDifference between them: heading has joins as thick as strokes vs body low; a display heading with a sans-serif body",
+  "A": "Nostalgic and digital, Visitor gapes open on every e. Visitor wins on short ascenders and big bowls; Chivo packs its lowercase up toward the caps, daylight in every curve."
+ },
+ {
+  "label": "n019",
+  "id": "curated-fs-britney-gf-thasadith",
+  "facts": "Heading: Britney (script). Feel: relaxed, expressive. Build: a calligraphic hand; very narrow room around every letter; curves that stay as thick as a drawn thread\nBody: Thasadith (sans-serif). Feel: professional, modern. Build: letters kept close together; curves traced with a broad nib and left unfinished\nDifference between them: a script heading with a sans-serif body; heading has no contrast between stems and joins vs body low",
+  "A": "Modern and professional, this plain sans has generous, open counters that keep each line tidy under Britney. Thasadith reads easily over a longer stretch, while Britney stays with a handful of lines."
+ },
+ {
+  "label": "n020",
+  "id": "curated-gf-crafty-girls-fs-neco",
+  "facts": "Heading: Crafty Girls (handwritten). Feel: personal, relaxed. Build: casual pen-and-paper letters; a line where the bowls feel unclosed and inviting; strokes with no pinching at the curves\nBody: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut\nDifference between them: heading has a single constant stroke width vs body curves that thin out modestly where they turn; a handwritten heading with a serif body",
+  "A": "Neco is a classic serif with soft modulation and roomy letters, dignified enough to sit beside pottery. Crafty Girls keeps one even weight with a relaxed, personal hand, while Neco carries the authority in long lines."
+ },
+ {
+  "label": "n021",
+  "id": "curated-gf-train-one-gf-eczar",
+  "facts": "Heading: Train One (display). Feel: distinctive, expressive. Build: a relaxed, drawn-out cadence under the eye; wirelike strokes of one thickness\nBody: Eczar (serif). Feel: traditional, literary. Build: plain\nDifference between them: heading has diagonals as thick as horizontals vs body low; a display heading with a serif body",
+  "A": "Eczar reads as a traditional, literary serif, plain and unhurried in its manner. Eczar suits quiet text, while Train One goes airy and monoline for expressive display lines (say, a newsletter header image)."
+ },
+ {
+  "label": "n022",
+  "id": "curated-gf-tulpen-one-gf-vesper-libre",
+  "facts": "Heading: Tulpen One (display). Feel: bold, distinctive. Build: letters bent from a single length of wire; an open, welcoming gap in the c; characters jammed shoulder to shoulder like rope strands\nBody: Vesper Libre (serif). Feel: bookish, refined. Build: plain\nDifference between them: heading has letters built like bent tubing, same gauge throughout vs body low; a display heading with a serif body",
+  "A": "Vesper Libre is a refined, bookish text serif that could quietly carry a movie poster tagline. Tulpen One grabs the eye with bold, evenly drawn strokes, while Vesper Libre suits short stretches of reading."
+ },
+ {
+  "label": "n023",
+  "id": "gen-mystery-quest-gf-numans",
+  "facts": "Heading: Mystery Quest (display). Feel: bookish, nostalgic. Build: open jaws on every curved stroke; compact ascenders above tall lowercase\nBody: Numans (sans-serif). Feel: modern, clean. Build: an s whose ends hang far from the spine; lowercase letters swollen like rope coiled tight; tracking pushed well past normal\nDifference between them: a display heading with a sans-serif body",
+  "A": "Numans reads modern and clean, its swollen lowercase spaced far apart. Mystery Quest does its bookish, nostalgic charm through open-jawed curves, while Numans handles the quieter work of reading."
+ },
+ {
+  "label": "n024",
+  "id": "curated-dafont-london-gf-noticia-text",
+  "facts": "Heading: London (display). Feel: authoritative, dramatic. Build: very close sidebearings on every glyph; ascenders barely clearing the x-height\nBody: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height\nDifference between them: a display heading with a serif body",
+  "A": "London opens with dramatic, tightly spaced letters and tall lowercase, maybe a fit for skull tattoo flash. Noticia Text answers with wide-open, literary letter shapes, a classic serif that stays dignified beside London's authoritative shout."
+ },
+ {
+  "label": "n025",
+  "id": "gen-eater-gf-anek-odia",
+  "facts": "Heading: Eater (display). Feel: dark, aggressive. Build: hairline-free thin strokes beside moderately weighty stems; wide letter-to-letter gaps; short ascenders compared to the body height\nBody: Anek Odia (sans-serif). Feel: clean, contemporary. Build: rounds that stay unsealed like an unlatched hook; capitals only slightly above lowercase\nDifference between them: heading has medium-low stress between stem and hairline vs body low; a display heading with a sans-serif body",
+  "A": "Aggressive by temperament, Eater draws medium-low stress between stem and hairline, with wide gaps between letters. Eater makes the statement; Anek Odia, a sans, handles reading with unsealed rounds."
+ },
+ {
+  "label": "n026",
+  "id": "gen-dafont-quantum-gf-atkinson-hyperlegible",
+  "facts": "Heading: Quantum (display). Feel: tech, clean. Build: loose letterfit with lots of breathing space; mouths that stay open on c, e, and a; compressed ascender length\nBody: Atkinson Hyperlegible (sans-serif). Feel: neutral, approachable. Build: ascenders and capitals that feel clipped beside the lowercase; wide-set terminals on s\nDifference between them: heading has the same line width in the curves and straights vs body low; a display heading with a sans-serif body",
+  "A": "Atkinson Hyperlegible reads friendly and plain, with clipped capitals and ascenders sitting just above its lowercase. Atkinson Hyperlegible takes the lead under Quantum, whose loose, spacious tech lettering lets the body text do the steady work."
+ },
+ {
+  "label": "n027",
+  "id": "gen-gf-paprika-gf-pathway-extreme",
+  "facts": "Heading: Paprika (display). Feel: commanding, expressive. Build: letters scattered at a distance; lowercase forms that fill the line like capitals; counters that breathe like a hollow reed cut open\nBody: Pathway Extreme (sans-serif). Feel: modern, clean. Build: clear openings in rounded letters; stubby ascenders and descenders next to a big x-height\nDifference between them: a display heading with a sans-serif body",
+  "A": "Pathway Extreme reads as rounded and open, with stubby ascenders and descenders tucked beside a big x-height. Pathway Extreme keeps a long passage tidy and sociable, a sans that lets Paprika's loud heading stay the only show-off."
+ },
+ {
+  "label": "n028",
+  "id": "gen-flavors-gf-hind-vadodara",
+  "facts": "Heading: Flavors (display). Feel: whimsical, commanding. Build: diagonals that carry the same heft as stems; x-height towering like a stubby carpenter's pencil stroke\nBody: Hind Vadodara (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; spacious terminal gaps in rounded glyphs; big open-looking e and a with tall bowls\nDifference between them: a display heading with a sans-serif body",
+  "A": "Hind Vadodara stays level in thickness, with spacious terminal gaps and big open-looking e and a. Hind Vadodara leaves the commanding moments to Flavors, whose towering x-height does the whimsical shouting."
+ },
+ {
+  "label": "n029",
+  "id": "curated-dafont-edo-sz-poppins",
+  "facts": "Heading: Edo SZ (display). Feel: cultural, classic. Build: a lowercase with the stature of cast iron capitals; a single constant stroke width\nBody: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body\nDifference between them: a display heading with a sans-serif body",
+  "A": "Poppins gives the body a modern, even-weight steadiness, with a tall lowercase and open, uncrowded letters. Poppins also lets Edo SZ keep its cultural, classic character up top, where its generous lowercase height stands out."
+ },
+ {
+  "label": "n030",
+  "id": "gen-dafont-electroharmonix-gf-huninn",
+  "facts": "Heading: Electroharmonix (display). Feel: striking, commanding. Build: open gaps that break each word into single letters; open-handed curves in every round character; a sizable x-height for screen reading\nBody: Huninn (sans-serif). Feel: modern, professional. Build: s terminals that stay clear of the body; lowercase bodies that rise close to cap height; crossbars fat as the stems they connect\nDifference between them: a display heading with a sans-serif body; heading has low vs body a gentle monotone of line thickness",
+  "A": "Huninn is modern and gently monotone, its lowercase rising close to cap height. But Electroharmonix lets its gapped, open-handed letters take the heading while Huninn quietly carries everything beneath."
+ },
+ {
+  "label": "n031",
+  "id": "gen-gf-coming-soon-gf-hind-siliguri",
+  "facts": "Heading: Coming Soon (handwritten). Feel: casual, personal. Build: casual pen-and-paper letters; a ring of an o with a constant wall; lowercase rising close to capitals\nBody: Hind Siliguri (sans-serif). Feel: professional, approachable. Build: rounds that gap like a cracked bangle; a flat gray hum of constant line weight; a gentle bump up from small letters to capitals\nDifference between them: a handwritten heading with a sans-serif body",
+  "A": "Hind Siliguri reads gapping rounds on a constant-weight line with a gentle cap step through copy. Hind Siliguri does the open sans reading, while Coming Soon does the handwritten one-width shout with a constant-wall o."
+ },
+ {
+  "label": "n032",
+  "id": "gen-gf-autour-one-sora",
+  "facts": "Heading: Autour One (display). Feel: expressive, bold. Build: a clear channel leading into each round letter; no hairline-to-stem shift; a minimal cap-to-lowercase step\nBody: Sora (sans-serif). Feel: precise, geometric. Build: no pressure swell where a curve turns the corner; a c and s that stay widely parted\nDifference between them: high vs moderate lowercase height; a display heading with a sans-serif body",
+  "A": "Sora reads precise and geometric, with round letters that keep their openings generous. Sora works nicely at a modest size under Autour One, whose bold display letters carry the loud part."
+ },
+ {
+  "label": "n033",
+  "id": "curated-fs-telma-gf-mukta",
+  "facts": "Heading: Telma (script). Feel: understated, graceful. Build: a wide mouth in the lowercase a; a high mean line across every word; flowing pen-written letters\nBody: Mukta (sans-serif). Feel: clean, neutral. Build: tall-bodied small letters\nDifference between them: a script heading with a sans-serif body; heading has a mild shift from heavy stems to lighter curves vs body low",
+  "A": "Mukta reads as a plain sans, neutral and tall in the lowercase. Telma does its best work in brief stretches, where flowing pen strokes and open counters feel graceful, while Mukta stays steady."
+ },
+ {
+  "label": "n034",
+  "id": "gen-gf-tillana-manrope",
+  "facts": "Heading: Tillana (display). Feel: distinctive, commanding. Build: a chunky, tall midzone; open-ended curves throughout\nBody: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout\nDifference between them: heading has low vs body curves without any thinning; a display heading with a sans-serif body",
+  "A": "Manrope lifts a bright gap at every curve on a single-width stroke. Manrope, a plain sans, handles running text under Tillana's chunky open-ended midzone, so the copy stays open down the column."
+ },
+ {
+  "label": "n035",
+  "id": "gen-dafont-minecraftia-gf-amiko",
+  "facts": "Heading: Minecraftia (display). Feel: familiar, fun. Build: a lingering rhythm, one character per beat; a towering lowercase body; wide gaps between curve ends and stems\nBody: Amiko (sans-serif). Feel: modern, neutral. Build: lowercase strokes as tall as a thick crayon mark; terminals that point outward like a pair of tongs\nDifference between them: a display heading with a sans-serif body; heading has stems like carved stone and serifs like scratched glass vs body low",
+  "A": "Amiko reads modern, with crayon-thick lowercase and outward-pointing terminals. Minecraftia does its best work in a lingering one-character-per-beat rhythm, while Amiko, a sans, simply keeps text moving."
+ },
+ {
+  "label": "n036",
+  "id": "curated-dafont-alien-encounters-bitter",
+  "facts": "Heading: Alien Encounters (display). Feel: otherworldly, technological. Build: big, open gaps between letter pairs; a pronounced, high x-height\nBody: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s\nDifference between them: a display heading with a slab-serif body",
+  "A": "Bitter reads as a sturdy slab-serif with generous, open lowercase letters. Alien Encounters leans into its airy spacing and otherworldly, technological feel, while Bitter keeps everything grounded, dependable, and uncrowded."
+ },
+ {
+  "label": "n037",
+  "id": "curated-gf-fruktur-gf-geist-mono",
+  "facts": "Heading: Fruktur (display). Feel: commanding, distinctive. Build: big open-looking lowercase bowls; mouths so thin that light barely enters\nBody: Geist Mono (monospace). Feel: structured, technical. Build: fixed-width code-style letters; lowercase that rises high; letters with big side gaps\nDifference between them: heading has low vs body a texture of plain, unshaded lines; closed heading letters vs open body letters",
+  "A": "Geist Mono opens roomy and open, its fixed-width monospace letters spaced out like tidy lines of code. Geist Mono also holds steady in one even weight, while Fruktur stays closed and commanding, say, on a bootcamp landing page."
+ },
+ {
+  "label": "n038",
+  "id": "curated-fs-khand-gf-petrona",
+  "facts": "Heading: Khand (sans-serif). Feel: crisp, contemporary. Build: spacing as close as stencil bridges allow; no shift from heavy to light within a stroke\nBody: Petrona (serif). Feel: dignified, editorial. Build: shallow terminal curl, wide gap; a tempered contrast that neither jolts nor flattens\nDifference between them: a sans-serif heading with a serif body; heading has no hairline-to-stem shift vs body hairline-free thin strokes beside moderately weighty stems",
+  "A": "Petrona opens its letters wide and lets the strokes swell and thin softly, a dignified editorial voice. Petrona also reads best a notch larger, while Khand stays crisp and even-weighted up top."
+ },
+ {
+  "label": "n039",
+  "id": "curated-gf-ancizar-sans-gf-quattrocento",
+  "facts": "Heading: Ancizar Sans (sans-serif). Feel: professional, approachable. Build: a clenched, close-fitted run of text\nBody: Quattrocento (serif). Feel: classic, traditional. Build: horizontal strokes slightly slimmer than vertical ones; visible daylight inside every curve\nDifference between them: heading has low vs body a mild tapering where strokes bend and turn; a sans-serif heading with a serif body",
+  "A": "Quattrocento reads as a classic text serif, with strokes that carry a little life and clear, uncrowded letters. Quattrocento keeps a longer stretch of reading easy and unhurried, while Ancizar Sans above it stays approachable and professional."
+ },
+ {
+  "label": "n040",
+  "id": "curated-clash-display-gf-sumana",
+  "facts": "Heading: Clash Display (display). Feel: striking, precise. Build: plain\nBody: Sumana (serif). Feel: dignified, classic. Build: a mid-range gap between the boldest and faintest strokes\nDifference between them: heading has low vs body stems just a touch thicker than the connecting strokes; a display heading with a serif body",
+  "A": "Striking and precise, Clash Display leads with plain strokes. Sumana, a dignified serif, follows with a hint of stroke variation, and Clash Display earns its keep big and short (a law firm monogram, say)."
+ },
+ {
+  "label": "n041",
+  "id": "gen-fs-britney-fs-rowan",
+  "facts": "Heading: Britney (script). Feel: relaxed, expressive. Build: a calligraphic hand; very narrow room around every letter; curves that stay as thick as a drawn thread\nBody: Rowan (serif). Feel: literary, friendly. Build: generous openings in every curve; thin strokes about half the weight of thick ones\nDifference between them: a script heading with a serif body; heading has the constant weight of a stencil-cut channel vs body a slight tug of heavier verticals against lighter horizontals",
+  "A": "Rowan is a classic serif, friendly and literary, with open, uncrowded letters. Britney's relaxed calligraphic hand keeps one even monoline stroke, while Rowan's softly varied weight makes the pair comfortable in small doses."
+ },
+ {
+  "label": "n042",
+  "id": "curated-gf-hachi-maru-pop-gf-kaisei-decol",
+  "facts": "Heading: Hachi Maru Pop (handwritten). Feel: relaxed, inviting. Build: stretched-out letter spacing; a hand-drawn feel; an e whose eye opens clearly to the right\nBody: Kaisei Decol (serif). Feel: literary, authoritative. Build: sturdy thick verticals with feathery fine horizontals; curves that leave daylight like a rope's open bight\nDifference between them: heading has a wire-like line quality vs body very steep thick-thin variation in the strokes; a handwritten heading with a serif body",
+  "A": "Kaisei Decol arrives as a classic serif, its strokes swelling and thinning with a literary, authoritative air. Kaisei Decol sits under Hachi Maru Pop's loose, hand-drawn heading, so relaxed warmth and quiet formality share one page, kinder to brief copy."
+ },
+ {
+  "label": "n043",
+  "id": "gen-gf-funnel-display-gf-comme",
+  "facts": "Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height\nBody: Comme (sans-serif). Feel: modern, contemporary. Build: a smooth read with no clogged curves; lowercase bodies taking up most of the letter height\nDifference between them: a display heading with a sans-serif body; heading has flat, contrast-free letterforms vs body low",
+  "A": "Flat and contrast-free, with spaghetti lines: that's Funnel Display. Funnel Display gets noticed, while Comme smooths the reading with unclogged curves and lowercase bodies filling most of the letter height."
+ },
+ {
+  "label": "n044",
+  "id": "gen-zen-dots-gf-ysabeau-sc",
+  "facts": "Heading: Zen Dots (display). Feel: tech, friendly. Build: lots of room around every letter shape; openings that stay generous at every weight\nBody: Ysabeau SC (sans-serif). Feel: professional, modern. Build: a visibly gaping c at any size\nDifference between them: a display heading with a sans-serif body",
+  "A": "Ysabeau SC reads professional and modern, with a visibly gaping c that holds at any size. Ysabeau SC gives the spacious, techy Zen Dots a steady partner, one that echoes its openness in a more restrained way."
+ },
+ {
+  "label": "n045",
+  "id": "gen-dafont-galaxy-gf-stack-sans-text",
+  "facts": "Heading: Galaxy (display). Feel: cosmic, commanding. Build: uninterrupted line width on every letter; a dense, tall lowercase band; loose letterfit with lots of breathing space\nBody: Stack Sans Text (sans-serif). Feel: modern, neutral. Build: a marker-like constant line; curve endings kept well apart; big-bodied lowercase letters\nDifference between them: a display heading with a sans-serif body",
+  "A": "Marker-like and big-bodied, Stack Sans Text keeps its curve endings well apart beneath the loose, uninterrupted line of Galaxy. Stack Sans Text is the pair's strongest quality: a commanding heading over a body that stays open and easy going."
+ },
+ {
+  "label": "n046",
+  "id": "gen-dafont-ozone-lora",
+  "facts": "Heading: Ozone (display). Feel: geometric, technical. Build: stems and crossbars sharing one thickness; capital letters barely standing out from the lowercase; wide-set curve ends in every round form\nBody: Lora (serif). Feel: literary, bookish. Build: modest hairline thinning at the curves; a c with a broad, welcoming opening\nDifference between them: heading has a wire-like line quality vs body a faint swell in each curve, like pulled taffy; a display heading with a serif body",
+  "A": "Bookish and literary, Lora swells faintly in each curve like pulled taffy. Lora, a classic serif with a broad c, would settle into a long passage far more warmly than wire-like Ozone ever could."
+ },
+ {
+  "label": "n047",
+  "id": "gen-fs-red-hat-display-gf-sanchez",
+  "facts": "Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve\nBody: Sanchez (serif). Feel: bookish, dignified. Build: a c opened like a pair of calipers\nDifference between them: heading has horizontals that are not thinner than verticals vs body low; a display heading with a serif body",
+  "A": "Sanchez opens the c like a pair of calipers on the serif. Sanchez then carries that bookish reading down the column under Red Hat Display's one-width shout."
+ },
+ {
+  "label": "n048",
+  "id": "curated-gf-ewert-fs-alpino",
+  "facts": "Heading: Ewert (display). Feel: commanding, expressive. Build: loose, stretched-out word shapes; apertures thin as a hairline scratched in glass; a faint but real thick-thin shift\nBody: Alpino (sans-serif). Feel: cozy, casual. Build: short-looking ascenders because the body is so tall; spacing as stingy as a drafting pen's thinnest line; curve endings kept well apart\nDifference between them: heading has a steady, mellow modulation under the eye vs body low; a display heading with a sans-serif body",
+  "A": "Alpino opens the pair with tall lowercase and a cozy, casual hush, while Ewert above it spreads wide and commands attention. Alpino keeps its letters close and relaxed beside Ewert's lively strokes, though neither is really built for long paragraphs."
+ },
+ {
+  "label": "n049",
+  "id": "curated-gf-ms-madi-gf-mooli",
+  "facts": "Heading: Ms Madi (handwritten). Feel: inviting, casual. Build: a dense texture from closely placed letters; casual pen-and-paper letters; a, e, and s with squeezed mouths\nBody: Mooli (sans-serif). Feel: contemporary, neutral. Build: open round letters that read clearly at small sizes\nDifference between them: heading has a middling contrast like a flat brush held half-turned vs body low; low vs moderate lowercase height",
+  "A": "Mooli reads open and neutral, a plain sans with generous room inside every letter. Mooli suits small sizes, nothing built for long paragraphs, while the handwritten Ms Madi leans close and casual."
+ },
+ {
+  "label": "n050",
+  "id": "gen-gf-unkempt-gf-exo",
+  "facts": "Heading: Unkempt (display). Feel: expressive, commanding. Build: a t with crossbar and stem of matching weight; gaps that keep c from looking like o\nBody: Exo (sans-serif). Feel: approachable, clean. Build: wide gaps that keep tiny sizes crisp\nDifference between them: heading has strokes of constant width, like bent pipe vs body low; a display heading with a sans-serif body",
+  "A": "Exo is an approachable sans-serif whose wide gaps keep even tiny sizes crisp. Unkempt, with strokes like bent pipe, handles the loud announcing, and Exo handles the quiet, steady reading."
+ },
+ {
+  "label": "n051",
+  "id": "curated-dafont-gunplay-gf-laila",
+  "facts": "Heading: Gunplay (display). Feel: geometric, sharp. Build: nearly closed round forms\nBody: Laila (serif). Feel: editorial, traditional. Build: generous space between curve ends and the stem\nDifference between them: closed heading letters vs open body letters; a display heading with a serif body",
+  "A": "Laila, a classic serif with open, roomy letters, could soften an electrician business card against Gunplay's tight geometry. Gunplay's snug, enclosed counters give the heading sharp, compact punch, and the roomy body lets a handful of lines breathe easily."
+ },
+ {
+  "label": "n052",
+  "id": "gen-fs-nippo-gf-sofia-sans",
+  "facts": "Heading: Nippo (display). Feel: contemporary, technical. Build: small letters standing proud and almost capital-sized; letter strokes that look cut from wire\nBody: Sofia Sans (sans-serif). Feel: modern, professional. Build: no thick-and-thin modulation at all; rounded letters with a clearly open side; lowercase glyphs standing tall like cut acrylic stencil pieces\nDifference between them: a display heading with a sans-serif body",
+  "A": "Sofia Sans has rounded letters with a clearly open side and no thick-and-thin modulation. Sofia Sans quietly carries the text like cut acrylic stencil pieces while Nippo takes the technical spotlight."
+ },
+ {
+  "label": "n053",
+  "id": "curated-gf-vibur-gf-prata",
+  "facts": "Heading: Vibur (handwritten). Feel: relaxed, casual. Build: the line weight of a technical drawing pen; casual pen-and-paper letters; reduced letter spacing\nBody: Prata (serif). Feel: authoritative, traditional. Build: c tips that never creep toward touching; a sudden drop from bold stem to hairline\nDifference between them: a handwritten heading with a serif body; heading has monoline strokes throughout vs body letters made of fat bars and fine threads",
+  "A": "Relaxed, pen-and-paper letters in Vibur lead with an even stroke, tucked close together, while Prata answers with dramatic thick-to-thin contrast. Vibur is best at easy, casual warmth, and the classic serif Prata is best at formal polish."
+ },
+ {
+  "label": "n054",
+  "id": "curated-fs-chubbo-gf-stick-no-bills",
+  "facts": "Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip\nBody: Stick No Bills (sans-serif). Feel: clean, neutral. Build: an open counter opening on the s; tightly clustered letterforms\nDifference between them: heading has round letters with walls as heavy as straight ones vs body low; a display heading with a sans-serif body",
+  "A": "Chubbo opens its c and e wide, with every stroke the same weight. Stick No Bills sits beside it as a quiet sans, tight-set and neutral, so shrinking Chubbo would drain its friendly roundness."
+ },
+ {
+  "label": "n055",
+  "id": "curated-gf-playwrite-au-qld-gf-josefin-slab",
+  "facts": "Heading: Playwrite AU QLD (handwritten). Feel: inviting, personal. Build: a pen line that holds one width throughout; a wide gap between x-height and cap height; casual pen-and-paper letters\nBody: Josefin Slab (serif). Feel: classic, bookish. Build: no pressure swells where the eye slows down; low lowercase, lofty capitals; a read that never snags on a closed-up bowl\nDifference between them: a handwritten heading with a serif body",
+  "A": "Loose pen-and-paper lettering from Playwrite AU QLD, with Josefin Slab's tidy classic serif below. Over a long stretch the two feel too casual and airy, so Playwrite AU QLD wants brevity."
+ },
+ {
+  "label": "n056",
+  "id": "curated-gf-playwrite-tz-gf-noto-sans-rejang",
+  "facts": "Heading: Playwrite TZ (handwritten). Feel: relaxed, friendly. Build: lowercase proportions that favor tall stems; wide gaps in the e; cut-out strokes like a fixed-width router bit\nBody: Noto Sans Rejang (sans-serif). Feel: professional, contemporary. Build: lowercase counters like wide glass portholes; distinct open gaps in c, e, s, and a\nDifference between them: heading has no shift from heavy to light within a stroke vs body low; low vs high lowercase height",
+  "A": "Noto Sans Rejang reads as a plain sans, big and roomy in the lowercase, handy for macrame and weaving. Noto Sans Rejang stays wide open while Playwrite TZ sits low in one even line, earning its keep big and short."
+ },
+ {
+  "label": "n057",
+  "id": "gen-gf-warnes-fs-supreme",
+  "facts": "Heading: Warnes (display). Feel: expressive, bold. Build: ink strokes that taper out before touching; stroke contrast of exactly none; stretched, spacious tracking\nBody: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut\nDifference between them: a display heading with a sans-serif body; heading has a texture of plain, unshaded lines vs body low",
+  "A": "Warnes stretches out, its tapered ink strokes all drawn without contrast. Supreme sets plain sans text in a dense, heavy-looking strip, so a small Warnes heading would lose its stretched swagger beside it."
+ },
+ {
+  "label": "n058",
+  "id": "gen-gf-underdog-gf-ar-one-sans",
+  "facts": "Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe\nBody: AR One Sans (sans-serif). Feel: contemporary, modern. Build: brush ends lifted away before the curve closes\nDifference between them: a display heading with a sans-serif body; heading has bowls and stems drawn at the same weight vs body low",
+  "A": "AR One Sans is contemporary and modern, with brush-like ends that lift away before each curve can close. AR One Sans gives long text a lively, light-handed feel, a nice foil to Underdog's heavy, uniform-wall display letters."
+ },
+ {
+  "label": "n059",
+  "id": "gen-gf-iansui-fs-supreme",
+  "facts": "Heading: Iansui (handwritten). Feel: personal, friendly. Build: diagonals just as thick as the upright strokes; gently flared curve ends that stay apart; a hand-drawn feel\nBody: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut\nDifference between them: heading has a line width that never swells or tapers vs body low; moderate vs high lowercase height",
+  "A": "Supreme runs a thick, heavy-looking strip of text, letters held open rather than curled shut. Supreme keeps extended reading crisp and weighty, beneath Iansui's hand-drawn line that never swells or tapers."
+ },
+ {
+  "label": "n060",
+  "id": "roboto-slab-dm-sans",
+  "facts": "Heading: Roboto Slab (slab-serif). Feel: structured, modern. Build: tall lowercase that makes words look sturdy and large; rope-loose curves that never knot at the ends\nBody: DM Sans (sans-serif). Feel: approachable, friendly. Build: wide-set terminals on s\nDifference between them: high vs moderate lowercase height; a slab-serif heading with a sans-serif body",
+  "A": "Sturdy slabs up top: Roboto Slab has tall lowercase letters with generous open counters, giving a structured, modern feel against DM Sans's friendlier, more moderate height. Roboto Slab commands attention while DM Sans stays approachable and easy to read."
+ },
+ {
+  "label": "n061",
+  "id": "curated-fs-chubbo-gf-alata",
+  "facts": "Heading: Chubbo (display). Feel: casual, inviting. Build: a smooth, unobstructed path around each bend; letters drawn as if with a marker tip\nBody: Alata (sans-serif). Feel: modern, clean. Build: plain\nDifference between them: a display heading with a sans-serif body; heading has letters sketched with a pencil that never presses harder vs body low",
+  "A": "Round, friendly, wide open: Chubbo draws its c and e with airy gaps. Chubbo does best at grabbing attention with that easy warmth, while Alata does best at carrying text in a modern, tidy way."
+ },
+ {
+  "label": "n062",
+  "id": "curated-gf-akaya-kanadaka-gf-noto-sans-kawi",
+  "facts": "Heading: Akaya Kanadaka (display). Feel: commanding, expressive. Build: terminals pulled well back; close-knit glyph spacing\nBody: Noto Sans Kawi (sans-serif). Feel: clean, neutral. Build: an open-jawed c like a pair of pliers\nDifference between them: a display heading with a sans-serif body",
+  "A": "Noto Sans Kawi stays neutral and open, with plenty of air inside every letter shape. Noto Sans Kawi reads comfortably in brief copy, calm beneath the commanding, expressive Akaya Kanadaka heading."
+ },
+ {
+  "label": "n063",
+  "id": "gen-gf-geostar-fill-author",
+  "facts": "Heading: Geostar Fill (display). Feel: expressive, distinctive. Build: bowls that swell only slightly where they are widest; generous tracking throughout\nBody: Author (serif). Feel: refined, dignified. Build: slight swell on the bowls\nDifference between them: a display heading with a serif body",
+  "A": "Author reads refined and dignified, its bowls swelling just slightly. Author keeps a gentle hand against Geostar Fill's expressive, widely tracked display letters, and that restraint is the pair's strongest quality."
+ },
+ {
+  "label": "n064",
+  "id": "gen-fs-pencerio-newsreader",
+  "facts": "Heading: Pencerio (script). Feel: graceful, formal. Build: a calligraphic hand; a clenched, closely fitted word shape\nBody: Newsreader (serif). Feel: authoritative, refined. Build: a restrained difference between stem and connecting stroke; open jaws on every curved stroke\nDifference between them: a script heading with a serif body; heading has low vs body a soft contrast that never looks flat or stark",
+  "A": "A calligraphic hand gives Pencerio its graceful, formal air, with words fitted close and clenched. Newsreader handles the refined, authoritative reading, leaving Pencerio to do its best work in a line or two."
+ },
+ {
+  "label": "n065",
+  "id": "gen-gf-gabarito-gf-shippori-antique-b1",
+  "facts": "Heading: Gabarito (display). Feel: expressive, distinctive. Build: a drawn-with-one-nib look; terminals cut open so the counters flow outward\nBody: Shippori Antique B1 (sans-serif). Feel: modern, neutral. Build: visible daylight through every curved opening; the plain line of a fixed-width stencil brush\nDifference between them: a display heading with a sans-serif body",
+  "A": "Gabarito looks drawn with one nib, its ends cut open and expressive. Shippori Antique B1 stays modern and plain, daylight showing through every curve, and Gabarito belongs up in display-sized lines."
+ },
+ {
+  "label": "n066",
+  "id": "gen-dafont-nulshock-gf-anek-tamil",
+  "facts": "Heading: Nulshock (display). Feel: technical, bold. Build: stretched, spacious tracking; capitals only slightly above lowercase; a steady, unshaded outline\nBody: Anek Tamil (sans-serif). Feel: modern, contemporary. Build: big round lowercase bowls; c and s shapes that look half unwrapped\nDifference between them: a display heading with a sans-serif body; heading has a monoline stroke from start to finish vs body low",
+  "A": "Anek Tamil brings big round lowercase bowls, their curves looking half unwrapped. Anek Tamil is the plain sans for reading, while Nulshock, a monoline stroke from start to finish, is the one for announcing."
+ },
+ {
+  "label": "n067",
+  "id": "curated-gf-playwrite-dk-uloopet-gf-oxygen-mono",
+  "facts": "Heading: Playwrite DK Uloopet (handwritten). Feel: friendly, casual. Build: a consistently thick-only outline; casual pen-and-paper letters; visible daylight through every curved opening\nBody: Oxygen Mono (monospace). Feel: technical, structured. Build: fixed-width code-style letters; characters kept at a comfortable arm's length; a line without any tight, pinched curves\nDifference between them: low vs moderate lowercase height; heading has no pressure swell where a curve turns the corner vs body low",
+  "A": "Oxygen Mono sets the tone first, a fixed-width monospace with airy spacing and roomy, open letters. Oxygen Mono then sits against Playwrite DK Uloopet's loose, pen-drawn lines, so structure meets casual handwriting."
+ },
+ {
+  "label": "n068",
+  "id": "gen-dafont-galaxy-gf-noto-sans-cham",
+  "facts": "Heading: Galaxy (display). Feel: cosmic, commanding. Build: uninterrupted line width on every letter; a dense, tall lowercase band; loose letterfit with lots of breathing space\nBody: Noto Sans Cham (sans-serif). Feel: modern, clean. Build: open c shapes with plenty of entry space; tall rounded lowercase forms\nDifference between them: heading has letters that look bent from a single wire vs body low; a display heading with a sans-serif body",
+  "A": "Noto Sans Cham rounds out tall lowercase forms with generous entry space, easing off the bent-wire strokes of Galaxy. Noto Sans Cham brings an inviting softness that tames the wire-bent heading."
+ },
+ {
+  "label": "n069",
+  "id": "curated-gf-dekko-gf-matangi",
+  "facts": "Heading: Dekko (handwritten). Feel: friendly, casual. Build: a c opened like a pair of calipers; casual pen-and-paper letters; a tall midsection like a squat brush-pen belly\nBody: Matangi (sans-serif). Feel: contemporary, modern. Build: strokes like twine pressed into a flat surface; rounded letters left open; a hefty lowercase body\nDifference between them: a handwritten heading with a sans-serif body; heading has low vs body a gentle monotone of line thickness",
+  "A": "Matangi opens things up with its uniform monoline strokes and roomy lowercase, giving the sans-serif body plenty of breathing space. Dekko brings casual pen-and-paper charm and tall lowercase, while Matangi stays comfortable in small doses."
+ },
+ {
+  "label": "n070",
+  "id": "gen-gf-comic-relief-gf-brygada-1918",
+  "facts": "Heading: Comic Relief (display). Feel: bold, commanding. Build: no visible difference between up and side strokes; bowls that are left unfinished on one side\nBody: Brygada 1918 (serif). Feel: traditional, dignified. Build: the mild swelling of a worn felt marker; a c that looks like a wide-open ring\nDifference between them: a display heading with a serif body; heading has a rope-like consistency in every stem, bowl, and tail vs body curved strokes that lighten mildly toward the ends",
+  "A": "Brygada 1918 reads a wide-open ring c with mild swelling on the curves. Brygada 1918 then carries that classic serif under Comic Relief, so open-sided one-width bowls versus mild swelling is the tell."
+ },
+ {
+  "label": "n071",
+  "id": "gen-dafont-quark-fs-paquito",
+  "facts": "Heading: Quark (sans-serif). Feel: geometric, technical. Build: a spacious opening on the c; a texture where the middle zone dominates the line; contrast-free strokes from stem to terminal\nBody: Paquito (serif). Feel: confident, approachable. Build: minimal gap between x-height and caps\nDifference between them: heading has no modulation between stems and connecting strokes vs body low; a sans-serif heading with a serif body",
+  "A": "Paquito brings a big, roomy lowercase that feels confident and approachable. Quark keeps its geometric, technical letters clear and uncrowded, while the classic serif above it lets Paquito carry the warmth."
+ },
+ {
+  "label": "n072",
+  "id": "gen-dafont-bushcraft-gf-lexend-exa",
+  "facts": "Heading: Bushcraft (display). Feel: expressive, artistic. Build: no shift in weight along any curve; capital letters barely standing out from the lowercase; extra-wide spacing between characters\nBody: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height\nDifference between them: closed heading letters vs open body letters; a display heading with a sans-serif body",
+  "A": "Lexend Exa has a big x-height and stubby ascenders, with curves that stay wide open. Bushcraft does its best work in closed, widely spaced display letters, while Lexend Exa handles the sustained reading in a sans with unvarying thickness."
+ },
+ {
+  "label": "n073",
+  "id": "gen-dafont-klaudia-work-sans",
+  "facts": "Heading: Klaudia (script). Feel: casual, luxurious. Build: a skeleton outline given one fixed stroke thickness; wide-set terminals on s; flowing pen-written letters\nBody: Work Sans (sans-serif). Feel: contemporary, modern. Build: c tips that never creep toward touching; joins as thick as strokes; a mean line set high\nDifference between them: a script heading with a sans-serif body; moderate vs high lowercase height",
+  "A": "Work Sans reads modern and sturdy, with a high mean line and c tips held clearly apart. Klaudia does the flowing, pen-written flourish, while Work Sans does the quiet, dependable carrying of the text."
+ },
+ {
+  "label": "n074",
+  "id": "gen-fs-bevellier-gf-noto-sans-old-persian",
+  "facts": "Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders\nBody: Noto Sans Old Persian (sans-serif). Feel: contemporary, clean. Build: open counters that breathe into the white space; a lofty, tall lowercase body\nDifference between them: heading has a drawn-with-one-pen-tip look vs body low; a display heading with a sans-serif body",
+  "A": "Noto Sans Old Persian reads lofty and open, its counters breathing into the white space around them. Noto Sans Old Persian handles the steady reading, while Bevellier, drawn as if with one pen tip, supplies the graceful, stencil-flat flourish."
+ },
+ {
+  "label": "n075",
+  "id": "gen-gf-balsamiq-sans-gf-bai-jamjuree",
+  "facts": "Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves\nBody: Bai Jamjuree (sans-serif). Feel: approachable, neutral. Build: a light, unpinched feel in round letters; no thick-and-thin modulation at all\nDifference between them: a display heading with a sans-serif body",
+  "A": "Bai Jamjuree keeps its round letters light and unpinched, with no thick-and-thin shifts anywhere. Over a long page, Bai Jamjuree reads smoothly beside the bolder Balsamiq Sans heading, a plain sans that never fusses or tires the eye."
+ },
+ {
+  "label": "n076",
+  "id": "gen-dafont-nordic-gf-noto-sans-thai-looped",
+  "facts": "Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout\nBody: Noto Sans Thai Looped (sans-serif). Feel: clean, professional. Build: bold-looking lowercase because the bodies are so tall; spacious gaps at curve terminals\nDifference between them: heading has stems that match the hairlines because there are none vs body low; a display heading with a sans-serif body",
+  "A": "Noto Sans Thai Looped has lowercase bodies so large they look bold, with wide gaps at the curve ends. Noto Sans Thai Looped feels clean beside Nordic, whose single stroke weight and scattered spacing read ancient."
+ },
+ {
+  "label": "n077",
+  "id": "gen-dafont-dogica-gf-lexend",
+  "facts": "Heading: Dogica (display). Feel: heavy, commanding. Build: lowercase rising close to capitals; a distinctly wide tracking value; a clear opening at the end of every curve\nBody: Lexend (sans-serif). Feel: approachable, neutral. Build: lowercase with outsized proportions; open jaws on every curved stroke; thickness that stays put around curves\nDifference between them: heading has low vs body wirelike strokes of one thickness; a display heading with a sans-serif body",
+  "A": "Heavy blocks over open, outsized lowercase: Dogica's wirelike strokes of one thickness meet Lexend's curves that stay wide open. Dogica commands attention, and Lexend, a plain sans, simply keeps things approachable."
+ },
+ {
+  "label": "n078",
+  "id": "gen-fs-red-hat-display-gf-rosario",
+  "facts": "Heading: Red Hat Display (display). Feel: contemporary, bold. Build: a constant-width line, like a marker; visible daylight inside every curve\nBody: Rosario (sans-serif). Feel: contemporary, approachable. Build: ends of the c that never turn inward\nDifference between them: a display heading with a sans-serif body; heading has round letters with walls as heavy as straight ones vs body low",
+  "A": "Rosario lets the ends of its c never curl inward, giving this sans-serif text an approachable feel. Rosario holds a paragraph gently next to Red Hat Display, whose round letters carry walls matching its straight ones."
+ },
+ {
+  "label": "n079",
+  "id": "gen-dafont-nordic-inter",
+  "facts": "Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout\nBody: Inter (sans-serif). Feel: professional, neutral. Build: counters that breathe like a hollow reed cut open; a smooth tube-like look to each line; big counters in a tall lowercase\nDifference between them: closed heading letters vs open body letters; a display heading with a sans-serif body",
+  "A": "Inter opens with wide, roomy letters and a big lowercase, a calm sans-serif answer to Nordic's tight little counters and ancient swagger. Nordic's airy spacing keeps the heading from feeling cramped, while Inter stays plain."
+ },
+ {
+  "label": "n080",
+  "id": "gen-audiowide-gf-noto-sans-devanagari",
+  "facts": "Heading: Audiowide (display). Feel: futuristic, tech. Build: no thick-thin shift between downstrokes and the connecting curves; tall lowercase relative to capitals; glyphs set like tiles with wide grout lines\nBody: Noto Sans Devanagari (sans-serif). Feel: neutral, modern. Build: a lowercase g with an open lower curve; a compact skyline where capitals blend into lowercase\nDifference between them: a display heading with a sans-serif body; heading has a signage-like plainness in every line weight vs body low",
+  "A": "Noto Sans Devanagari keeps a compact skyline, with capitals melting into lowercase. Noto Sans Devanagari handles the quiet running lines, while Audiowide stamps out wide-grouted, tile-like glyphs with one plain weight."
+ },
+ {
+  "label": "n081",
+  "id": "curated-dafont-blackpine-fs-neco",
+  "facts": "Heading: Blackpine (script). Feel: casual, expressive. Build: a rope-like consistency in every stem, bowl, and tail; a calligraphic hand; tightly drawn letter spacing\nBody: Neco (serif). Feel: authoritative, dignified. Build: a measured swell from hairline to stem; letters that never seem to pinch shut\nDifference between them: closed heading letters vs open body letters; a script heading with a serif body",
+  "A": "Blackpine moves in one even stroke, a casual calligraphic hand with huddled letters. Neco, a classic serif, answers with soft modulation and roomy open counters, handling the dignified work while Blackpine supplies the quick, expressive flourish."
+ },
+ {
+  "label": "n082",
+  "id": "curated-fs-new-title-gf-lexend-giga",
+  "facts": "Heading: New Title (display). Feel: bold, modern. Build: tall lowercase relative to capitals; letters locked together like links in a fine chain\nBody: Lexend Giga (sans-serif). Feel: modern, professional. Build: flat, single-weight linework; generous tracking that opens each word; ascenders barely clearing the x-height\nDifference between them: heading has low vs body a single flat line weight running through every glyph; a display heading with a sans-serif body",
+  "A": "Lexend Giga reads wide and airy, its sans-serif strokes even and its lowercase standing tall. New Title hits hard with a large lowercase and tight spacing, while Lexend Giga keeps things open and easy to follow."
+ },
+ {
+  "label": "n083",
+  "id": "curated-gf-gochi-hand-gf-noto-serif-display",
+  "facts": "Heading: Gochi Hand (handwritten). Feel: inviting, friendly. Build: lowercase that crowds up toward the cap line; a hand-drawn feel\nBody: Noto Serif Display (serif). Feel: classic, editorial. Build: extreme modulation from stout stems to slender hairlines; short ascenders compared to the body height\nDifference between them: heading has low vs body wide, heavy verticals against paper-thin horizontals; a handwritten heading with a serif body",
+  "A": "Noto Serif Display reads classic and editorial, with dramatic swings from thick to thin and big lowercase letters. Noto Serif Display handles polished, high-contrast text, while Gochi Hand brings a loose, friendly, hand-drawn warmth best in small doses."
+ },
+ {
+  "label": "n084",
+  "id": "gen-tourney-gf-mukta-malar",
+  "facts": "Heading: Tourney (display). Feel: bold, athletic. Build: every stroke cut to one width; words stretched by wide tracking; bulky, oversized small letters\nBody: Mukta Malar (sans-serif). Feel: neutral, approachable. Build: compressed ascender length\nDifference between them: a display heading with a sans-serif body; heading has a bit like laser-cut sheet with one stroke width vs body low",
+  "A": "Mukta Malar is a sans whose ascenders stay compressed. What stands out is the split: Tourney looks laser-cut from sheet with one stroke width, while Mukta Malar stays low-key and approachable."
+ },
+ {
+  "label": "n085",
+  "id": "gen-tourney-fs-erode",
+  "facts": "Heading: Tourney (display). Feel: bold, athletic. Build: every stroke cut to one width; words stretched by wide tracking; bulky, oversized small letters\nBody: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight\nDifference between them: a display heading with a serif body; heading has crossbars as thick as stems vs body hairlines of reasonable sturdiness",
+  "A": "Erode opens with a dignified serif body whose lowercase reads big and breathes, set against Tourney's bold, athletic headings drawn at one even weight. Over a long stretch, Erode stays easy and unhurried."
+ },
+ {
+  "label": "n086",
+  "id": "gen-gf-autour-one-gf-maven-pro",
+  "facts": "Heading: Autour One (display). Feel: expressive, bold. Build: a clear channel leading into each round letter; no hairline-to-stem shift; a minimal cap-to-lowercase step\nBody: Maven Pro (sans-serif). Feel: modern, neutral. Build: an open, welcoming gap in the c; a gentle monotone of line thickness; a high-waisted lowercase\nDifference between them: a display heading with a sans-serif body",
+  "A": "Expressive and bold up top, Autour One keeps its round letters smooth with no hairline-to-stem shift. But the real strength is the gap between them: Maven Pro stays modest and open-gapped while Autour One gets to be loud."
+ },
+ {
+  "label": "n087",
+  "id": "curated-archivo-black-gf-noto-serif-telugu",
+  "facts": "Heading: Archivo Black (display). Feel: authoritative, urban. Build: a x-height that fills the line's middle; lots of room around every letter shape\nBody: Noto Serif Telugu (serif). Feel: traditional, refined. Build: a gentle thick to thin shift; tall lowercase letters that nearly reach the capitals\nDifference between them: heading has low vs body a soft difference between fat and slim strokes; a display heading with a serif body",
+  "A": "Noto Serif Telugu is a classic serif with a little life in its tall, refined lowercase. Noto Serif Telugu would read warm and traditional over many lines, under the big, authoritative Archivo Black."
+ },
+ {
+  "label": "n088",
+  "id": "gen-gf-aboreto-gf-slabo-13px",
+  "facts": "Heading: Aboreto (display). Feel: expressive, commanding. Build: open bowls like a ladle tipped toward you; a wide stretch of blank space between each letter; a high x-height that makes lowercase look big\nBody: Slabo 13px (serif). Feel: bookish, dignified. Build: large open counters in tall a, e and s; clear openings in rounded letters\nDifference between them: heading has a pale thread running between two black stems vs body low; a display heading with a serif body",
+  "A": "Slabo 13px reads bookish and open, with large counters in its tall a, e and s. Slabo 13px, a classic serif, gives Aboreto's black stems and pale threads something sturdy to lean on."
+ },
+ {
+  "label": "n089",
+  "id": "curated-fs-britney-gf-ysabeau-office",
+  "facts": "Heading: Britney (script). Feel: relaxed, expressive. Build: a calligraphic hand; very narrow room around every letter; curves that stay as thick as a drawn thread\nBody: Ysabeau Office (sans-serif). Feel: contemporary, modern. Build: an open-ended look on every curved letter\nDifference between them: heading has a steady, unshaded outline vs body low; a script heading with a sans-serif body",
+  "A": "Britney opens with a relaxed, calligraphic hand, every stroke drawn at one even weight. Britney is comfortable in small doses, giving a few words real personality, while Ysabeau Office keeps its clear, uncrowded sans-serif letters easy for longer reading."
+ },
+ {
+  "label": "n090",
+  "id": "gen-gf-fira-code-gf-lexend-tera",
+  "facts": "Heading: Fira Code (monospace). Feel: precise, structured. Build: every letter given wide berth; tall, generous lowercase letterforms; typewriter-like even-width letters\nBody: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones\nDifference between them: heading has low vs body unshaded, constant strokes; a monospace heading with a sans-serif body",
+  "A": "Unshaded plotter-pen strokes run through both fonts, though Fira Code packs letters into rigid columns and Lexend Tera spreads them wide. Fira Code is best at structure, Lexend Tera at open curves."
+ },
+ {
+  "label": "n091",
+  "id": "gen-gf-nanum-pen-script-outfit",
+  "facts": "Heading: Nanum Pen Script (handwritten). Feel: inviting, friendly. Build: gaping mouths on the e; a hand-drawn feel; compressed letter spacing\nBody: Outfit (sans-serif). Feel: clean, approachable. Build: curves that finish well before they close; no swelling or thinning, like cable bent into shapes\nDifference between them: a handwritten heading with a sans-serif body",
+  "A": "Outfit is a plain sans of cable-like curves that stop short of closing. Nanum Pen Script handles the headline with its handwritten, tightly spaced charm, so give Outfit modest sizing and keep it away from long paragraphs."
+ },
+ {
+  "label": "n092",
+  "id": "gen-gf-bruno-ace-gf-kulim-park",
+  "facts": "Heading: Bruno Ace (display). Feel: distinctive, expressive. Build: counters that stay connected to the outside; a lingering rhythm, one character per beat; a ruler-drawn, constant-width line\nBody: Kulim Park (sans-serif). Feel: approachable, neutral. Build: wide gaps in the e; terminals that end at the same width they began\nDifference between them: a display heading with a sans-serif body",
+  "A": "Kulim Park reads as a friendly, unfussy sans-serif, its c and e opening wide and every stroke drawn at one even weight. Bruno Ace shouts the loudest, while Kulim Park keeps quietly steady."
+ },
+ {
+  "label": "n093",
+  "id": "curated-gf-share-gf-bona-nova",
+  "facts": "Heading: Share (sans-serif). Feel: contemporary, modern. Build: letters huddled like bristles on a stiff brush\nBody: Bona Nova (serif). Feel: editorial, bookish. Build: a restrained swell in curved strokes; curves that hold their mouths open\nDifference between them: heading has low vs body a gentle thick-thin rhythm; a sans-serif heading with a serif body",
+  "A": "Bona Nova reads like a classic serif, bookish and editorial, with strokes that feel lived in. Bona Nova's airy c and e would carry a long read easily, while Share keeps the headings contemporary and compact."
+ },
+ {
+  "label": "n094",
+  "id": "gen-gf-gugi-gf-inder",
+  "facts": "Heading: Gugi (display). Feel: distinctive, bold. Build: tall lowercase letters that nearly reach the capitals; terminals cut open so the counters flow outward; curves that match the stems exactly\nBody: Inder (sans-serif). Feel: professional, clean. Build: little height difference between cases\nDifference between them: heading has letters traced with one marker vs body low; a display heading with a sans-serif body",
+  "A": "Bold from end to end, Gugi looks traced with a single marker, its lowercase rising nearly to cap height. Gugi grabs attention, while Inder, a sans with little height difference between cases, keeps things clean and tidy."
+ },
+ {
+  "label": "n095",
+  "id": "gen-gf-oxanium-gf-athiti",
+  "facts": "Heading: Oxanium (display). Feel: commanding, distinctive. Build: a high x-height that makes lowercase look big; curves that end in clear daylight; uninterrupted monoline strokes\nBody: Athiti (sans-serif). Feel: contemporary, approachable. Build: a gap you can see through in each s; a mean line set high; sign-shop vinyl cut to a single line width\nDifference between them: a display heading with a sans-serif body",
+  "A": "Athiti reads friendly, with a see-through gap in every s and a high mean line. Oxanium handles the commanding work up top, and Athiti does the gentle reading below."
+ },
+ {
+  "label": "n096",
+  "id": "gen-dafont-dogica-gf-noto-sans-hebrew",
+  "facts": "Heading: Dogica (display). Feel: heavy, commanding. Build: lowercase rising close to capitals; a distinctly wide tracking value; a clear opening at the end of every curve\nBody: Noto Sans Hebrew (sans-serif). Feel: professional, modern. Build: a dominant midsection that swallows the line's height; wide gaps between curve ends and stems\nDifference between them: a display heading with a sans-serif body",
+  "A": "Heavy and wide-tracked, Dogica keeps its lowercase close to capital height while Noto Sans Hebrew follows beneath. Dogica commands; Noto Sans Hebrew fills its line with a dominant midsection."
+ },
+ {
+  "label": "n097",
+  "id": "gen-gf-fuzzy-bubbles-instrument-sans",
+  "facts": "Heading: Fuzzy Bubbles (handwritten). Feel: relaxed, personal. Build: rounded letters that stay open and inviting; the steady line of a technical drafting pen; small letters almost as tall as the capitals\nBody: Instrument Sans (sans-serif). Feel: clean, modern. Build: the c's two ends pointing apart like open pincers; a minimal cap-to-lowercase step; stroke weight that never varies\nDifference between them: a handwritten heading with a sans-serif body",
+  "A": "Fuzzy Bubbles opens rounded letters on a drafting-pen line, with small letters almost matching the caps. And Instrument Sans does the open-pincer c reading, while Fuzzy Bubbles does the handwritten shout."
+ },
+ {
+  "label": "n098",
+  "id": "gen-gf-pixelify-sans-gf-cantarell",
+  "facts": "Heading: Pixelify Sans (display). Feel: bold, expressive. Build: a steady, unvarying line weight; a c as open as a bent paperclip\nBody: Cantarell (sans-serif). Feel: approachable, neutral. Build: c shapes with tips pulled well apart; r, n and m with arches matching their stems\nDifference between them: a display heading with a sans-serif body",
+  "A": "Cantarell takes the text, approachable and unfussy, with c shapes whose tips pull well apart and arches matching their stems. Cantarell against the bold, steady-weight Pixelify Sans makes a pair whose strongest quality is plain, friendly clarity."
+ },
+ {
+  "label": "n099",
+  "id": "curated-fs-telma-gf-archivo-narrow",
+  "facts": "Heading: Telma (script). Feel: understated, graceful. Build: a wide mouth in the lowercase a; a high mean line across every word; flowing pen-written letters\nBody: Archivo Narrow (sans-serif). Feel: contemporary, approachable. Build: bulky, oversized small letters; a cramped pace that rushes the reading\nDifference between them: heading has thicks and thins in moderation vs body low; a script heading with a sans-serif body",
+  "A": "Flowing and a little hushed, Telma writes its letters like a pen, with open counters. And Telma shapes graceful movement in a line, while Archivo Narrow stays approachable and compact, better for brief copy."
+ },
+ {
+  "label": "n100",
+  "id": "curated-gf-medula-one-gf-hanuman",
+  "facts": "Heading: Medula One (display). Feel: distinctive, commanding. Build: a dense, close-knit rhythm; tall lowercase against small caps\nBody: Hanuman (serif). Feel: traditional, refined. Build: a high-waisted lowercase; wide-set terminals on s\nDifference between them: a display heading with a serif body",
+  "A": "Hanuman opens with wide, refined letter shapes and tall lowercase, a calm text serif with a traditional manner. Hanuman would stay comfortable over a few paragraphs, though Medula One's tight, commanding display letters aren't built for long stretches."
+ }
+]
