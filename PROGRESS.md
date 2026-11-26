@@ -157,3 +157,9 @@ After it finishes
 - Cost to fix the clumsy ones: about 1,500 pairs is roughly 45 session points and 3 weekly points, about 2.5 hours of Sonnet. Needs a list of which pairs are C: grade all 5,980 (about 600 calls) or just rewrite all 5,980 (about 9 hours, 2 windows).
 - Usage: five-hour meter hit 96-100 at ~9:50 PM ET; resets 11:30 PM ET. Stop at --cap 97 added to `edit_fill.py` (`--cap N`).
 - Still to do: decide repeated-name approach; build merge (add missing, replace flawed, merge 2,756 overnight repeated-name texts); verify 60,000 pass; her yes; deploy.
+
+## Repeated-name tier fully graded, 2026-11-25 ~11:50 PM ET (her ask: find which actually need repairs)
+- Sonnet graded all 5,980 (A fine / B acceptable / C clumsy): **A 1,278, B 2,568, C 2,134**. So 36 percent (2,134) need a rewrite; 64 percent are fine as they are. Final grades: `edit-pass/name-grade-final.json` (id to A/B/C); raw output `name-grade-all-output.json`; scripts `name-grade-run.py`, scratchpad `name-grade-all.py`. A single rater, no second opinion; earlier 100-pair sample said 25 percent, the full run says 36.
+- C by source: 1,260 already live in the site file, 873 overnight-only (not merged yet).
+- Cost to rewrite the 2,134 C ones with the tightened instructions plus the invented-image test: about 21 waves of 100, about 3.5 hours of Sonnet, about 65 session points (one five-hour window, close to its stop; run with `--cap 97`), about 4 weekly points. Runs on the Mini via `job-cap.sh <tier>`; needs a `worklist-name2.json` of the C ids (from `name-grade-final.json`).
+- Waiting on her call: rewrite the 2,134, or leave them (they already pass the rules; they are clumsy, not broken).
