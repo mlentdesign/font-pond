@@ -1,0 +1,30 @@
+{
+ "finished": "2026-11-25 20:03:11",
+ "tier": "real4",
+ "stopped_because": "list finished",
+ "on_list": 1,
+ "edited": 1,
+ "set_aside": 0,
+ "not_reached": 0,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {},
+ "overused_count": 0,
+ "calls": 0,
+ "tokens": {
+  "in": 0,
+  "cache_read": 0,
+  "cache_write": 0,
+  "out": 0
+ },
+ "minutes": 0.0,
+ "meter_start": {
+  "session": 100,
+  "weekly_all": 26
+ },
+ "meter_end": {
+  "session": 100,
+  "weekly_all": 26
+ },
+ "fail_reasons": []
+}
