@@ -1,0 +1,136 @@
+{
+ "finished": "2026-11-25 23:21:09",
+ "tier": "nametest",
+ "stopped_because": "list finished",
+ "on_list": 100,
+ "edited": 98,
+ "set_aside": 2,
+ "not_reached": 0,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-bebas-neue-fs-karma": {
+   "phrases": [
+    "text serif with"
+   ],
+   "words": []
+  },
+  "curated-bebas-neue-gf-markazi-text": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "curated-bebas-neue-gf-rozha-one": {
+   "phrases": [
+    "a text serif"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-sen": {
+   "phrases": [
+    "a plain sans",
+    "a plain sans with",
+    "is a plain sans"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-stick": {
+   "phrases": [
+    "a plain sans",
+    "is a plain sans"
+   ],
+   "words": []
+  },
+  "curated-bubblegum-sans-bitter": {
+   "phrases": [
+    "serif with a"
+   ],
+   "words": []
+  },
+  "curated-bubblegum-sans-gf-almendra": {
+   "phrases": [
+    "a text serif",
+    "text serif with",
+    "serif with a",
+    "a text serif with"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-ibm-plex-sans-jp": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-m-plus-1p": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-m-plus-rounded-1c": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-quantico": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-sofia-sans": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-suse": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-yusei-magic": {
+   "phrases": [
+    "sans serif body"
+   ],
+   "words": []
+  }
+ },
+ "overused_count": 14,
+ "calls": 13,
+ "tokens": {
+  "in": 26,
+  "cache_read": 31845,
+  "cache_write": 71675,
+  "out": 65617
+ },
+ "minutes": 3.9,
+ "meter_start": {
+  "session": 81,
+  "weekly_all": 34
+ },
+ "meter_end": {
+  "session": 84,
+  "weekly_all": 34
+ },
+ "fail_reasons": [
+  [
+   "no-comma-soup",
+   1
+  ],
+  [
+   "person:brand",
+   1
+  ]
+ ]
+}

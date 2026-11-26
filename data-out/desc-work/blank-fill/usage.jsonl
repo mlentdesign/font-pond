@@ -96,3 +96,5 @@
 {"t": "01:29:00", "in": 2, "cache_read": 2661, "cache_write": 801, "out": 105}
 {"t": "01:29:12", "in": 2, "cache_read": 2661, "cache_write": 868, "out": 925}
 {"t": "20:46:00", "in": 2, "cache_read": 0, "cache_write": 3187, "out": 65}
+{"t": "23:26:19", "in": 2, "cache_read": 0, "cache_write": 6304, "out": 960}
+{"t": "23:26:19", "in": 2, "cache_read": 0, "cache_write": 6280, "out": 964}
