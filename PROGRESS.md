@@ -221,3 +221,11 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Tests before the run (400 texts): first reader alone, pilot 1 = 39 flags nearly all false; pilot 2 after prompt fixes = 29 flags, still mostly false, planted errors caught 100 of 131. Second reader on those 59 false flags + 100 caught plants: test 1 kept 12 false, test 2 kept 0 and confirmed 78, test 3 (final) kept 2 and confirmed 81. Known weak spot: spacing errors worded vaguely.
 - Next: when `verify-out.jsonl.DONE` exists, build `edit-pass/worklist-facts.json` from items with any `real` true (`fails` = the confirmed `why` sentences), run `edit_fill.py run --thinking-off --worklist facts`, put `out-facts/texts.json` first in `merge_final.py` REWRITES, re-merge (backs up first), rerun the rule check, update `plan-status.json`.
 - Mistake found 2026-11-26 ~9:57 AM ET: job `com.meddy.fontpond-grade` removed the wrong label, so the Mini relaunched it 3,629 times from Nov 25 ~5:24 PM ET, each run calling Sonnet. Stopped; every job script now removes its own label.
+
+### Fact check redesigned and restarted, 2026-11-26 10:33 AM ET (replaces the method above)
+
+- She said: fix the weak spot, test, then run, on the Mini. First run stopped at 1,720 read (kept as `check2/out-old-prompt-1720.jsonl`, not used).
+- Final method is ONE step: `check2.py run` with a reader told to record leaning claims; no second reader (`verify.py` was dropping real errors: 53 of 392 in test 3). No `build_vin.py`/`verify.py` step any more.
+- Tests on 400 clean texts + 400 errors planted by Sonnet in natural wording (`check2/pilot3-planted.json`): test 3 caught 392 of 400 with 6 false flags; test 4 (final prompt, serif rule added) caught 399 of 400 with 7 false flags, all lowercase-height misreads. A false flag only causes a harmless rewrite.
+- Running: `launchctl submit -l com.meddy.fontpond-factrun -- /bin/bash /Users/mel/.cache/font-pond-blank-fill/job-fact.sh run` → `check2/out.jsonl`, `check2/run.DONE`. Waits 15 minutes and retries when usage is out.
+- Next when `run.DONE` exists: worklist-facts.json from every line with a non-empty `why` (`fails` = those sentences), then the rewrite, merge and rule check as listed above.

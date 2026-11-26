@@ -1,5 +1,5 @@
 {
- "finished": "2026-11-25 22:13:03",
+ "finished": "2026-11-26 06:56:29",
  "tier": "real4",
  "stopped_because": "list finished",
  "on_list": 1,
@@ -19,12 +19,12 @@
  },
  "minutes": 0.0,
  "meter_start": {
-  "session": 55,
-  "weekly_all": 31
+  "session": 32,
+  "weekly_all": 50
  },
  "meter_end": {
-  "session": 55,
-  "weekly_all": 31
+  "session": 32,
+  "weekly_all": 50
  },
  "fail_reasons": []
 }
