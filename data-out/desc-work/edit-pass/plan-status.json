@@ -1,7 +1,7 @@
 {
- "updated": "Nov 26, 7:15 AM ET",
+ "updated": "Nov 26, 9:35 AM ET",
  "total": 60000,
- "status": "Least-edits cleanup running on the Mini (Sonnet)",
+ "status": "Least-edits cleanup done and merged locally. Not published",
  "watch": [
   "musts"
  ],
@@ -11,38 +11,38 @@
  "stats": [
   {
    "n": "60,000",
-   "l": "Pairs that have a description ready (0 blank)"
+   "l": "Pairs with a description in the local site file (0 blank)"
   },
   {
-   "n": "56,485",
-   "l": "Live on the site today"
+   "n": "52,818",
+   "l": "Pass every written rule"
   },
   {
-   "n": "3,515",
-   "l": "New, waiting for the merge"
+   "n": "7,182",
+   "l": "Small leftovers: name said twice or a word or two long"
   },
   {
    "n": "0",
    "l": "Published from this round so far"
   }
  ],
- "stand_note": "Nothing is merged or published yet. The merge is one step that backs up the site file first, and publishing waits for your yes.",
+ "stand_note": "Merged into the local site file on Nov 26 at 7:54 AM ET, after a backup. The live site is unchanged: nothing is built or published until you say yes.",
  "groups": [
   {
    "name": "Pass every rule",
-   "count": 51201,
+   "count": 49218,
    "what": "Meet every written rule. A 277-text spot check suggests about 3 in 100 still hold a small factual slip and about 2 in 100 read garbled; which ones is unknown without reading all of them.",
    "plan": "Keep. Only the most thorough plan reads them all."
   },
   {
-   "name": "Known problem, being rewritten now",
+   "name": "Known problem, now rewritten",
    "count": 793,
    "what": "434 mention a material or object the font's facts never give, 305 say both font names twice, 68 were flagged by the spot check as wrong or garbled.",
-   "plan": "Least-edits plan. Running now."
+   "plan": "Done. All 793 rewritten with Sonnet and passing; none set aside."
   },
   {
    "name": "Font name said twice",
-   "count": 5665,
+   "count": 5660,
    "what": "Correct, but one font's name appears twice, which can read clumsy. In a blind test the rewrite was preferred 72 times, the original 13.",
    "plan": "Middle plan rewrites all of them."
   },
@@ -54,8 +54,8 @@
   },
   {
    "name": "Rewritten earlier, all pass",
-   "count": 2811,
-   "what": "The texts with real rule failures, already rewritten and passing.",
+   "count": 2807,
+   "what": "The texts with real rule failures (2,707) and 100 over-length ones, already rewritten and passing.",
    "plan": "Done."
   }
  ],
@@ -63,7 +63,7 @@
  "plans": [
   {
    "name": "1. Least edits",
-   "pick": "Running now",
+   "pick": "Done",
    "what": "Merge the 3,515 ready texts and the 2,052 fixes, and rewrite only the 793 texts with a known problem.",
    "rows": [
     [
@@ -80,10 +80,10 @@
     ],
     [
      "Running time",
-     "about 35 minutes"
+     "23 minutes (measured)"
     ]
    ],
-   "leaves": "Leaves 5,665 texts with a repeated name, 1,522 slightly long, and the unknown 3-in-100 factual slips among texts nobody has read."
+   "leaves": "Leaves 5,660 texts with a repeated name, 1,522 slightly long, and the unknown 3-in-100 factual slips among texts nobody has read."
   },
   {
    "name": "2. Middle",
@@ -138,14 +138,13 @@
  ],
  "findings": [
   "New instructions: 86 of 100 first drafts pass, up from 69 of 100 on the same pairs.",
-  "Merge dry run: all 60,000 pairs get a text, 0 blank, 0 unexpected rule failures.",
+  "Final merge: all 60,000 pairs have a text, 0 blank, 0 unexpected rule failures. 52,818 pass every rule.",
   "Spot check of 277 rule-passing texts: the checker flagged 51 as contradicting the facts. Reading the flags by hand, about 1 in 6 is real (for example 'uncrowded' for a font whose facts say tightly packed). That is roughly 3 in 100 texts.",
   "5 of the 277 (about 2 in 100) were flagged as garbled, such as a sentence that stops making sense.",
   "The 'clumsy' grade is unreliable: the same text got the same grade only 51 of 98 times."
  ],
  "next": [
-  "Now: the 793 rewrites finish on the Mini.",
-  "Then: run the merge (backs up the site file first) and check all 60,000 against the rules.",
+  "Done: 793 known-problem texts rewritten, and all 60,000 merged into the local site file.",
   "Your call: stop at plan 1, or go on to plan 2 or 3.",
   "Your yes is needed before anything is built or published."
  ]

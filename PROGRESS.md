@@ -201,3 +201,23 @@ After it finishes
 - **Plan 2, middle:** plan 1 + rewrite all repeated-name (about 5,665) and over-length (1,522): about 240 percent of a five-hour window (2.5 windows), 24 percent weekly, 5.5 hours of running.
 - **Plan 3, most thorough:** plan 2 + check all 60,000, second opinion on flags, rewrite confirmed: about 1,330 percent (13 to 14 windows), about 133 percent weekly so it spans two weeks, about 3 days.
 - The Mini's own meter reading went stale at 53 while the real five-hour meter was 80; do not trust the in-run cap until that is fixed.
+
+## Least-edits cleanup done and merged locally, 2026-11-26 ~9:35 AM ET
+- **793 rewrites finished** (Sonnet, 100 calls, 22.7 minutes, 0 set aside): `edit-pass/out-musts/texts.json`, copied to the Air.
+- **Merge written** with `python3 edit-pass/merge_final.py --write`: `src/data/pair-descriptions.json` now holds 60,000 texts, 0 blank. Backup of the file before the merge: `data-out/desc-work/backup-site-pair-descriptions-before-final-merge-2026-11-26-0454.json` (56,485 entries).
+- **Rule check on all 60,000:** 52,818 pass every rule, 5,660 say one font name twice (not rewritten), 1,522 are one or two words over, 0 other failures.
+- **Not done:** nothing built or deployed; needs her yes. Her decision pending: stop at plan 1 or go on to plan 2 (about 24 percent weekly) or plan 3.
+- Page data refreshed in `edit-pass/plan-status.json`.
+- Mini leftovers to ask her about: labels `com.meddy.fontpond-grade`, `com.meddy.fontpond-cap2-real4`. The Mini copy of `merge_final.py` lacks the `out-musts` entry.
+
+## Fact check of all 60,000 descriptions, started 2026-11-26 10:10 AM ET
+
+Goal (her ask): find descriptions that state a measured trait wrongly and repair them with Sonnet. Nothing published.
+
+- Method, two Sonnet steps plus model-free comparison, all on the Mini in `/Users/mel/.cache/font-pond-blank-fill/`:
+  1. `check2.py run`: Sonnet reads each description blind and lists what it says about spacing, contrast, lowercase height, openings, class; the script compares with the measurements. Output `edit-pass/check2/out.jsonl` (resumable).
+  2. `build_vin.py` then `verify.py`: a stricter Sonnet second reader must quote the exact words; a script veto drops "short lowercase" flags whose quote is about ascenders or capitals. Output `edit-pass/check2/verify-out.jsonl` (+ `.DONE`).
+- Job: `launchctl submit -l com.meddy.fontpond-factrun -- /bin/bash /Users/mel/.cache/font-pond-blank-fill/job-factrun.sh` (removes its own label; waits 15 minutes and retries when usage is out).
+- Tests before the run (400 texts): first reader alone, pilot 1 = 39 flags nearly all false; pilot 2 after prompt fixes = 29 flags, still mostly false, planted errors caught 100 of 131. Second reader on those 59 false flags + 100 caught plants: test 1 kept 12 false, test 2 kept 0 and confirmed 78, test 3 (final) kept 2 and confirmed 81. Known weak spot: spacing errors worded vaguely.
+- Next: when `verify-out.jsonl.DONE` exists, build `edit-pass/worklist-facts.json` from items with any `real` true (`fails` = the confirmed `why` sentences), run `edit_fill.py run --thinking-off --worklist facts`, put `out-facts/texts.json` first in `merge_final.py` REWRITES, re-merge (backs up first), rerun the rule check, update `plan-status.json`.
+- Mistake found 2026-11-26 ~9:57 AM ET: job `com.meddy.fontpond-grade` removed the wrong label, so the Mini relaunched it 3,629 times from Nov 25 ~5:24 PM ET, each run calling Sonnet. Stopped; every job script now removes its own label.
