@@ -1,0 +1,528 @@
+{
+ "curated-amatic-sc-gf-noto-sans-bamum": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Rustic and quirky, Amatic SC draws the heading in a single steady line, like toothpaste squeezed from a tube. Noto Sans Bamum gives the body big, open spaces inside small letters."
+ },
+ "curated-comfortaa-fs-supreme": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Supreme, a crisp sans-serif, shapes its small letters tall and open, so each word reads clearly on the page. Comfortaa's heading, drawn like neon tubing, brings the pair its friendly warmth."
+ },
+ "curated-comfortaa-gf-lexend-giga": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Friendly round letters in Comfortaa make the heading feel like glowing neon tubing, say for a product hunt launch. And Lexend Giga body text sets flat, single-weight letters far apart, so paragraphs unroll at a leisurely pace."
+ },
+ "curated-dafont-franchise-gf-victor-mono": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Franchise gives the heading tall, tightly jammed letters that look like bent tubing. Victor Mono, the monospace body, spaces its letters loosely, and that gap between them is the strength."
+ },
+ "curated-dafont-groovy-satoshi": {
+  "from": "site",
+  "fails": [
+   "invented:marker"
+  ],
+  "text": "Friendly and funky, Groovy has loose, marker-round letters whose c nearly closes into a slit. The sans-serif body is Satoshi, tall and open, so try a bigger heading over smaller body text."
+ },
+ "curated-dafont-pricedown-switzer": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Switzer, the body text, draws wiry tube-like letters whose c tips stay well apart from each other. But Pricedown, the heading, has tall bulb-shaped lowercase that looks best big and short, say, on a bubble tea label."
+ },
+ "curated-fs-britney-gf-rufina": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Rufina, the body text serif, joins fat black stems with hairline connectors. Britney's heading keeps a single pen pressure for a loose, expressive look (say, an anthology cover), though long paragraphs strain both."
+ },
+ "curated-fs-chubbo-gf-crete-round": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Marker-drawn, neon-tube-thick letters give the Chubbo heading a smooth sweep around every bend. Crete Round gives the serif body text a classic, dignified tone, while the heading stays casual and inviting."
+ },
+ "curated-fs-kalam-gf-bhutuka-expanded-one": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Quick pen scrawl: Kalam's hand-drawn letters sit tightly bundled and cozy. BhuTuka Expanded One, a text serif with curvy letters and a line that never thins, slows the pace to a stroll."
+ },
+ "curated-fs-pramukh-rounded-gf-ubuntu-sans": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Soft and tightly packed, Pramukh Rounded makes a compact heading with strokes of fairly low contrast. Ubuntu Sans takes the body, with big round eyes and smooth tube-like strokes."
+ },
+ "curated-fs-rosaline-gf-kosugi-maru": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Kosugi Maru, the sans-serif body, reads like neon tubing, one line thickness throughout. Rosaline gives the heading heavy stems and hairline strokes, while the body keeps every line visible, which suits brief reading."
+ },
+ "curated-fs-rosaline-gf-sawarabi-mincho": {
+  "from": "site",
+  "fails": [
+   "invented:ink"
+  ],
+  "text": "Dramatic and delicate: Rosaline writes the heading with fat dark strokes against hairlines, flowing like fresh ink. Sawarabi Mincho, the text serif body, reads gently across a few lines."
+ },
+ "curated-gf-bacasime-antique-gf-liter": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Swelling strokes and hairline curves: Bacasime Antique gives the heading a dignified, pen-nib look. Liter draws the body with straight and curved strokes sharing one width, and that crisp opposition is the real draw."
+ },
+ "curated-gf-estonia-gf-belanosima": {
+  "from": "site",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Belanosima body text looks like bent paperclip wire, maybe for a hang tag. Estonia, the handwritten heading, has friendly open curves that work big and short, but long paragraphs would strain it."
+ },
+ "curated-gf-monsieur-la-doulaise-gf-momo-trust-sans": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Momo Trust Sans, the body text, reads clean and approachable, with wide, open curves. Monsieur La Doulaise, the handwritten heading, brings a friendly pen-pressed look, maybe for a dear diary, rather than long paragraphs."
+ },
+ "curated-gf-playwrite-co-gf-sarala": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Playwrite CO, the heading, has loose pen-and-paper letters that suit a photo caption without trying hard. Sarala follows as the body text, a sans with neon-tube thickness and clear gaps in its c, e and s."
+ },
+ "curated-gf-playwrite-is-guides-gf-elms-sans": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Relaxed and inviting, the heading Playwrite IS Guides looks hand-drawn, with short lowercase letters and tube-like strokes. Elms Sans, the sans-serif body, uses a plain ballpoint-like line and is best for quick bits of text."
+ },
+ "curated-gf-playwrite-is-guides-gf-overpass-mono": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Inviting and hand-drawn, Playwrite IS Guides sets the heading with low, tube-like strokes. Overpass Mono, the monospace body, gives every letter equal width, so brief stretches of text move in a structured, widely spaced rhythm."
+ },
+ "curated-gf-rancho-gf-m-plus-1": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Rancho, the handwritten heading, packs casual, friendly lowercase tightly, leaving plenty of empty space above the letters. M PLUS 1 body text has smooth, tube-like strokes, pleasant in moderation."
+ },
+ "curated-gf-ribeye-marrow-gf-gowun-dodum": {
+  "from": "site",
+  "fails": [
+   "invented:string"
+  ],
+  "text": "Ribeye Marrow strings its heading letters out loosely, with curls that pinch shut, which could suit a personal training logo. Gowun Dodum, a smooth open sans-serif body, is better kept off lengthy pages."
+ },
+ "curated-gf-stalemate-gf-cinzel": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Pen-drawn and relaxed, Stalemate heads the pair with low tight letters for a couple of lines, say, memoir notes. Cinzel, the serif body, stands taller and looser beside it."
+ },
+ "curated-gf-the-girl-next-door-gf-major-mono-display": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Personal and hand-written, The Girl Next Door gives the heading a big lowercase with a broad hooked c and constant strokes. Major Mono Display answers the body with monospace letters that look like glowing neon tubing."
+ },
+ "curated-henny-penny-gf-fustat": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Fustat, the sans-serif body, draws smooth tube-like lines and leaves a wide gap where the c ends. But Henny Penny, the heading, squeezes its letters nearly shut, best kept to a line or two."
+ },
+ "curated-libre-caslon-display-instrument-sans": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Instrument Sans as body text reads crisp and simple, each letter drawn as if with one pen tip. Libre Caslon Display, the heading, adds bold verticals against whisper-thin horizontals."
+ },
+ "curated-space-mono-gf-abel": {
+  "from": "site",
+  "fails": [
+   "invented:string"
+  ],
+  "text": "Abel, the sans body text, strings its letters close together like beads on a thread, each stroke the same weight. Space Mono, the heading, looks best big and short, in fixed-width code-style letters."
+ },
+ "gen-dafont-bushcraft-gf-noto-sans-mandaic": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Bushcraft draws every letter like a pen line of constant width, with capitals that barely stand apart from lowercase. Noto Sans Mandaic, a plain sans, loosens things with curvy, relaxed body letters."
+ },
+ "gen-dafont-college-gf-ovo": {
+  "from": "overnight",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "The body text reads soft and classic, its thin strokes only slightly lighter than the thick ones. Ovo picks up after College's tube-squeezed heading strokes, letting the text land softly."
+ },
+ "gen-dafont-early-gameboy-gf-liter": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Liter, the body sans, looks like bent paperclip wire, with no variation in line weight. And Early GameBoy, the heading, does its best work big and short, where its restrained stroke contrast shows."
+ },
+ "gen-dafont-eight-bit-dragon-gf-abeezee": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Tall, spaced-out and a bit adventurous: that is Eight Bit Dragon, with strokes that shift slightly in width. ABeeZee, the body text, draws smooth neon-tube strokes with open endings, so paragraphs feel light."
+ },
+ "gen-dafont-eraser-gf-hepta-slab": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Bold strokes that never swell or thin give the Eraser heading the look of bent wire. But the Hepta Slab body, a serif with wide-set words and open letter shapes, makes paragraphs easy to settle into."
+ },
+ "gen-dafont-espresso-dolce-fs-plein": {
+  "from": "overnight",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Neon-tube script: Espresso Dolce writes the heading in a calligraphic hand, best saved for big, short lines. Plein makes the body text clean and reliable, though it isn't built for page after page of reading."
+ },
+ "gen-dafont-neon-fs-quicksand": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Glowing Neon headings run in tube-like lines of uninterrupted width. Quicksand, the body font, adds tall, rounded lowercase bowls like blown glass bulbs, which softly match that glow."
+ },
+ "gen-dafont-neon-fs-trench-slab": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Trench Slab, the body serif, reads dignified and refined. Neon, the heading, looks like glowing glass tubing, with uniform lines and open spacing, so the quieter serif text feels steadier."
+ },
+ "gen-dafont-neuropolitical-gf-anek-bangla": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Neuropolitical looks like neon tubing, its letters pulled apart and every line the same width. Anek Bangla, the body text, feels friendlier next to it, with wide, gently curved s shapes."
+ },
+ "gen-dafont-neuropolitical-gf-faustina": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Neon tubes pulled apart, letter by letter: that is the Neuropolitical heading, drawn with a pen-like fixed-width line. Faustina, the body text serif, handles the reading with gently thinning bowls."
+ },
+ "gen-dafont-neuropolitical-gf-lexend-giga": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Pulled-apart neon tubing makes Neuropolitical a bright, glowing heading with a single steady line. And Lexend Giga, the body text, spaces its letters generously, so every word feels open."
+ },
+ "gen-dafont-neuropolitical-gf-noto-sans-kayah-li": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Neuropolitical draws every letter like glowing neon tubing, with a round o that has a constant wall. Noto Sans Kayah Li, the body text, feels softer beside it, its brush-like ends lifting away from the curves."
+ },
+ "gen-dafont-neuropolitical-gf-noto-sans-mandaic": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Noto Sans Mandaic, the body text, reads loose, with curvy letters. Neuropolitical, the heading, holds every curve at full thickness like neon tubing, giving the looser body text a glowing partner."
+ },
+ "gen-dafont-neuropolitical-gf-noto-sans-zanabazar-square": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Neuropolitical looks like glowing neon tubing, with no thin hairlines anywhere in its letters. Noto Sans Zanabazar Square, the body text, stands tall with wide gaps that keep tiny sizes crisp on the page."
+ },
+ "gen-dafont-neuropolitical-sora": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Geometric and precise, Sora carries the body text with smooth curves that turn corners without any swelling. Neuropolitical, the heading, looks like glowing neon tubing, its letters pulled well apart from one another."
+ },
+ "gen-fs-chubbo-gf-epunda-slab": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Soft marker-pen headings, then sturdy text: Chubbo draws plain lines of one thickness, and the body text uses a text serif. Epunda Slab has tall rounded lowercase and a visibly gaping c, which steadies the round friendliness."
+ },
+ "gen-fs-excon-gf-major-mono-display": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Excon packs its heading letters tight, with open, easy-to-read line endings. The monospace body, Major Mono Display, looks like neon glass tubing, with wide gaps around each letter that loosen things up."
+ },
+ "gen-fs-karma-instrument-sans": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "The body text reads clean and modern, drawn with one fixed pen width throughout. Instrument Sans carries the text beneath Karma, a serif heading whose thin strokes run only slightly lighter than its thick ones."
+ },
+ "gen-fs-new-title-fs-pally": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Pally, the body text, keeps one fixed pen width with open round bowls, while the New Title heading has tall lowercase. Paragraphs of it feel relaxed and easy on the eye."
+ },
+ "gen-gf-baumans-gf-mingzat": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Mingzat, the body text, looks loose and curvy, with rounded letters that feel relaxed. But Baumans, the heading, has a tidy, bent-wire texture, so the two feel playfully strict beside each other."
+ },
+ "gen-gf-bellota-gf-noto-serif-sc": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Noto Serif SC, a classic serif, has round letters that swell a little at the sides, like writing from a slightly tilted pen. Bellota, the heading, draws every stroke in one plain line."
+ },
+ "gen-gf-bonbon-fs-pilcrow-rounded": {
+  "from": "site",
+  "fails": [
+   "invented:ink"
+  ],
+  "text": "Bonbon gives its casual handwritten letters a heavy strip of ink through the middle, leaving the throats open. Pilcrow Rounded packs its letters tight, so brief copy suits it better."
+ },
+ "gen-gf-comic-relief-gf-telex": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Clean describes Telex, the body text, which uses soft, rounded letters in a sans-serif. Comic Relief, the heading, looks like glowing neon tubing, so the loud title sits over text that stays quiet."
+ },
+ "gen-gf-edu-vic-wa-nt-hand-fs-literata": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Edu VIC WA NT Hand looks genuinely pen-drawn, with small lowercase letters. It looks best large and brief as a heading, while Literata, the serif body text, mixes thin lines with slightly heavier ones."
+ },
+ "gen-gf-bellota-gf-kulim-park": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Bellota, the heading, hangs the ends of its s far from the spine, every stroke one pen width. And Kulim Park, the body text, backs it up with a generous gap in the e and full-width stroke ends."
+ },
+ "gen-gf-funnel-display-gf-noto-sans-hebrew": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Funnel Display draws every stroke at the same thickness, like bent wire. Noto Sans Hebrew, a plain sans for the body text, has a tall middle band and wide gaps where curves meet stems."
+ },
+ "gen-gf-funnel-display-gf-noto-sans-tai-viet": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Expressive and commanding, the heading letters keep curves and stems the same thickness, like a bent wire. Funnel Display would lose that swagger if made small, beside Noto Sans Tai Viet's tall, friendly body text."
+ },
+ "gen-gf-funnel-display-gf-noto-sans-zanabazar-square": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Funnel Display draws its heading in flat, wire-like strokes that never swell or thin. Noto Sans Zanabazar Square then carries the body text with a very tall lowercase and wide gaps, so long reading stays crisp."
+ },
+ "gen-gf-funnel-display-gf-noto-serif-armenian": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Noto Serif Armenian reads traditional and authoritative, with big open spaces inside every small letter. Funnel Display, the heading, stays as thick as tubing through every bend, which gives the body's gentle thick-and-thin rhythm something bold to lean against."
+ },
+ "gen-gf-gugi-gf-major-mono-display": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Major Mono Display reads like glowing neon tubing, a monospace face with wide gaps around every letter. Gugi's tall lowercase gives the heading a bolder voice against that thin, precise text."
+ },
+ "gen-gf-jost-fs-literata": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Literata reads like a warm, bookish serif with gently swelling curves. Jost's round, tube-like heading letters keep one thickness all the way around, so reading page after page stays easygoing."
+ },
+ "gen-gf-love-ya-like-a-sister-gf-alumni-sans-sc": {
+  "from": "overnight",
+  "fails": [
+   "invented:marker"
+  ],
+  "text": "Love Ya Like A Sister writes every letter with a single marker-wide line. Alumni Sans SC, the body text, packs tall lowercase letters tightly, a tidy counterpoint that gives the pair its charm."
+ },
+ "gen-gf-love-ya-like-a-sister-gf-changa": {
+  "from": "overnight",
+  "fails": [
+   "invented:marker"
+  ],
+  "text": "Chunky and marker-bold, with every o equally thick on its sides and top. Love Ya Like A Sister is best at loud headings, while Changa, the sans body text, brings tall, sturdy lowercase letters."
+ },
+ "gen-gf-manuale-switzer": {
+  "from": "site",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Switzer sets the body text in wiry, tube-like letters whose strokes never swell. And in the Manuale heading, strokes swell softly like a pencil's, which is best when words are big and brief."
+ },
+ "gen-gf-phudu-fs-supreme": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Phudu, the heading, draws every curve with one pen-like line, leaving the ends of its curves open. But Supreme, the body text, stands taller and darker, so the two feel like a sketch beside a stamp."
+ },
+ "gen-gf-phudu-gf-aleo": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Aleo, the serif body text, feels dignified, inviting the eye into its letters. Phudu, the heading, uses one fixed-width pen line, so its bold, plain shapes lead into the traditional text."
+ },
+ "gen-gf-shantell-sans-fs-roundo": {
+  "from": "site",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Shantell Sans, the heading, draws every letter with one fixed pen width. Roundo, the body text, saves its effort for tidy, geometric shapes, with small counters that never clog up."
+ },
+ "gen-gf-shantell-sans-gf-telex": {
+  "from": "overnight",
+  "fails": [
+   "invented:marker",
+   "invented:pen"
+  ],
+  "text": "Telex, the body text, has soft, curvy letters that look relaxed rather than squeezed. But the Shantell Sans heading, drawn with one marker-like pen width, adds bounce while the paragraphs underneath flow smoothly."
+ },
+ "gen-gf-shantell-sans-montserrat": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Expressive, the Shantell Sans heading draws every stroke with one pen width and wide-open mouths. But Montserrat, the body text, gives each curve generous white space, so its lines glide smoothly under the eye."
+ },
+ "gen-gf-tektur-gf-noto-sans-balinese": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Bendy, wire-like letters with oversized lowercase: that is the Tektur heading. Noto Sans Balinese, the body text, leaves open room inside every curved letter, the best foil for that wire."
+ },
+ "gen-gf-tektur-gf-noto-sans-mandaic": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Wire-bent and oversized, Tektur is the heading, drawn with a line that never thins. Noto Sans Mandaic, the body, matches that smoothness with rounded lowercase rising nearly to capital height, the pair's best trait."
+ },
+ "gen-gf-tektur-gf-sulphur-point": {
+  "from": "overnight",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Sulphur Point, the body text, reads sturdy and chunky, with bulky lowercase and a marker-like line. And Tektur, the heading, bends wire-like strokes into oversized letters, giving the text a livelier start."
+ },
+ "gen-gf-walter-turncoat-fs-asap": {
+  "from": "overnight",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Walter Turncoat writes the heading in loose, tube-like strokes, as if by hand. Asap, a plain sans for the body text, steadies the page, its lowercase nearly as tall as its capitals."
+ },
+ "gen-gf-walter-turncoat-switzer": {
+  "from": "overnight",
+  "fails": [
+   "invented:tube"
+  ],
+  "text": "Relaxed, Walter Turncoat draws tube-like letters with a tall middle band and short ascenders. And Switzer, the body text, gives that loose heading a tidy, Swiss-style partner with wire-like letters."
+ },
+ "gen-gf-tilt-neon-gf-cossette-titre": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Bold tube-shaped letters in Tilt Neon, the heading, keep one constant line width and a splayed c. And Cossette Titre, the sans body text, tucks open-bowled letters close together, a tight partner for the tubing."
+ },
+ "gen-gf-tilt-neon-gf-puritan": {
+  "from": "overnight",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Tilt Neon draws the heading in a single unvarying line, so every letter looks bent from tubing. Puritan, the sans body text, uses rounded letters with generously open bowls, so paragraphs go down smoothly."
+ },
+ "gen-megrim-gf-sintony": {
+  "from": "overnight",
+  "fails": [
+   "invented:pen"
+  ],
+  "text": "Megrim, the heading, draws every stroke with a single pen tip. It is best at sharp skyward angles, while Sintony, the sans-serif body, is best at smooth chunky lowercase text."
+ },
+ "gen-righteous-gf-asimovian": {
+  "from": "site",
+  "fails": [
+   "invented:wire"
+  ],
+  "text": "Asimovian reads friendly and plain, with every lowercase letter standing tall. Righteous, the heading, is drawn like bent wire too, and that shared single-width stroke is what ties the pair together."
+ },
+ "curated-gf-fuzzy-bubbles-gf-arimo": {
+  "from": "site",
+  "fails": [
+   "invented:tubing"
+  ],
+  "text": "Hollow and hand-drawn like glass tubing, Fuzzy Bubbles is the heading. Arimo, the body text, does the clear work, with tall letters and generous gaps in its rounded shapes."
+ },
+ "curated-jetbrains-mono-gf-roboto-condensed": {
+  "from": "site",
+  "fails": [
+   "invented:string"
+  ],
+  "text": "Pure code-terminal energy: JetBrains Mono, the heading, strings out fixed-width letters, say, for a scrum master resume. Roboto Condensed body text runs narrow and tight against that spacious heading."
+ }
+}
