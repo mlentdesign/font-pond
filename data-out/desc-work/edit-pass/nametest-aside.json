@@ -1,0 +1,14 @@
+{
+ "curated-bangers-gf-ubuntu": {
+  "text": "Bangers is the heading, with flat, contrast-free letters and a compact, skyline-like outline. The body text, Ubuntu, has a lofty lowercase, while the heading is better for a few big words, say, comic sound effects.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-boska-gf-niramit": {
+  "text": "Niramit is the body text, with open, gaping letter curves. Boska, the heading, carries heavy stems and fine hairlines, as in an eyewear brand, while the body keeps things clean.",
+  "fails": [
+   "person:brand"
+  ]
+ }
+}

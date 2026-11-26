@@ -163,3 +163,23 @@ After it finishes
 - C by source: 1,260 already live in the site file, 873 overnight-only (not merged yet).
 - Cost to rewrite the 2,134 C ones with the tightened instructions plus the invented-image test: about 21 waves of 100, about 3.5 hours of Sonnet, about 65 session points (one five-hour window, close to its stop; run with `--cap 97`), about 4 weekly points. Runs on the Mini via `job-cap.sh <tier>`; needs a `worklist-name2.json` of the C ids (from `name-grade-final.json`).
 - Waiting on her call: rewrite the 2,134, or leave them (they already pass the rules; they are clumsy, not broken).
+
+## Rules and guardrails pass, 2026-11-26 ~2:30 AM ET (her ask: raise the success rate)
+**What was wrong (found by reading the checker against the instructions):**
+- The writer was never told the two most-broken rules until after it failed: three "and" in one sentence (and-chain, 1,405 of the 2,711 real-tier failures, 52 percent) and five commas in a sentence (320, 12 percent). They lived only in `guard.py`.
+- The base prompt says font names appear "at least once"; the checker demands exactly once. That mismatch fed the 5,980 repeated-name tier.
+- 310 briefs asked for a kind of work whose own name holds a banned word ("eyewear brand", "yoga studio"). All 37 "names a person or business" failures in the real tier came from these briefs (37 of 37).
+- 1,041 briefs asked for a mention AND told the second sentence to name no use.
+- The "say," mention frame is 2 percent of pairs but 39 percent of the comma failures (125 of 320).
+**What changed (kit, Air and Mini; backups `*.bak-2026-11-25` on the Air, `*.bak-2026-11-25b` on the Mini):**
+- `blank_fill.py`: `LESSONS` = a FINAL CHECKLIST in the checker's own numbers, appended to the system prompt of both writers (`blank_fill.py`, `edit_fill.py`). `fails_writer()` = rules + invented-image guard, used to accept NEW drafts; `fails()` (rules only) still judges existing texts. `plain()`/`note()` give plain reasons for person, phrase and invented failures.
+- `briefs/brief18.py` (now what `run.py` imports): the 310 banned-word mentions become "none"; the 981 ask-and-forbid briefs only ban people; 1,272 "say," briefs carry a three-comma cap. 2,309 briefs changed in all. Briefs are only used for writing (and one "plain sans" check), so no live text is re-judged.
+- `guard.py`: the comma message now matches the code (five or more).
+- `edit_fill.py`: a concrete retry note for repeated names. `pair_grade.py` (edit-pass folder): blind paired grader that only accepts the labels it asked for, re-asks missing ones, saves every call.
+**Correction:** the first invented-image check matched single words. Of the "75 invented images" fixed in the real tier, only 10 are real inventions by the fairer family check (facts say "neon-tube", text says "tubing" is a rewording, not an invention). The 65 extra rewrites still pass, so nothing is harmed, but the 75 was overstated. On the live file the fair check flags 421 texts, mostly harmless similes; they are NOT treated as failing.
+**Tests (100 repeated-name pairs, Sonnet, blind, `nametest-*` and `origtest-*` files):**
+- Rewrite vs original: graders would publish the rewrite 72 times, the original 13, tie 13. Weak grades fell from 35 to 9; top grades rose from 1 to 31.
+- The gain is the same whether the original was first graded fine, acceptable or clumsy (14-2, 33-8, 25-3). And the grader gave the same original the same grade only 51 of 98 times; only 15 of 31 "clumsy" got clumsy again. So the list of 2,134 is NOT a reliable way to choose what to rewrite. Rewrite the whole tier or none of it.
+- Old vs new rewrite instructions (first version of the checklist): no difference (43-43, 12 ties; 13 weak each). Rule pass 100/100 old, 98/100 new; both misses came from the brief contradictions since fixed.
+- NOT yet tested: first-draft pass rate with the final checklist + brief18 on 100 failure-prone pairs (`ab_first_pass.py`, ids `ab-ids.json`). Queued on the Mini as `com.meddy.fontpond-abwait`; runs by itself after the 4:30 AM ET reset, result in `ab-result.json`.
+**Cost learned:** the full 5,880-pair grade took the five-hour meter from 0 to about 81. 100 rewrites cost 3 points (13 calls, 4 minutes). So all 5,980 is about 180 session points: two full windows, about 4 hours of running, and little left for other chats in those windows.
