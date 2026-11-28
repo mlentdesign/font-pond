@@ -51,13 +51,15 @@ def work(items, OUT):
     log(f"start {OUT.split('/')[-1]} {MODEL}: {len(items)} items, {len(done)} done, {BF.meter()}")
     import ledger; guard = OUT.endswith("grok-out.jsonl")
     if guard: ledger.acquire("grok check2_grok.py")
-    empty = 0
+    empty = 0; start_n = len(done)
+    cap = int(float(os.environ.get("POINTS", "0")) * 520)  # POINTS = Grok weekly % to spend this session (~520 descriptions each)
     while (todo := [k for k in items if k not in done and tries[k] < 3]):
         if guard:
             ledger.beat("grok check2_grok.py"); seen = ledger.done_ids()
             todo = [k for k in todo if items[k][0] not in seen]
             if not todo: break
         if (why := over()): log("stopping: " + why); break
+        if cap and len(done) - start_n >= cap: log(f"stopping: session budget of {os.environ['POINTS']} points reached ({len(done)-start_n} read)"); break
         random.shuffle(todo); todo = todo[:int(os.environ.get("PAR", "40")) * N * 2]
         chunks = [[(k, *items[k]) for k in todo[a:a + N]] for a in range(0, len(todo), N)]
         got = 0
