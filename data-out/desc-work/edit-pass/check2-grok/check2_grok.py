@@ -93,6 +93,14 @@ if mode == "pilot":
     print(f"planted errors caught: grok {caught}/{len(P)} answered of {len(planted)} | sonnet {scaught}/{len(planted)} (same 100)")
     print(f"clean texts flagged: grok {sum(1 for x in A.values() if x['why'])}/{len(A)} | sonnet {sum(1 for x in sA.values() if x['why'])}/{len(sA)}")
     print("meter", gmeter())
+elif mode == "canary":  # quality check between units: fresh random 30 planted + 30 clean each time
+    tag = time.strftime("%m%d-%H%M%S")
+    planted = dict(random.sample(list(json.load(open(G + "pilot3-planted.json")).items()), 30))
+    clean = random.sample([json.loads(l)["id"] for l in open(G + "pilot4-A.jsonl") if not json.loads(l)["why"]], 30)
+    P = work({i: (i, x["text"]) for i, x in planted.items()}, G + f"canary-P-{tag}.jsonl")
+    A = work({i: (i, texts[i]) for i in clean}, G + f"canary-A-{tag}.jsonl")
+    caught = sum(1 for i, x in planted.items() if i in P and x["expect"] in P[i]["why"])
+    print(json.dumps({"caught": caught, "planted": 30, "answered_p": len(P), "false": sum(1 for x in A.values() if x["why"]), "clean": len(A)}))
 elif mode == "run":
     import ledger; seen = ledger.done_ids()
     work({i: (i, texts[i]) for i in sorted(texts) if i in R.pairs and i not in seen}, G + "grok-out.jsonl")

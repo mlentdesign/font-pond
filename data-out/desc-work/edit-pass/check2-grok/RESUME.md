@@ -41,3 +41,10 @@ its own *.jsonl in check2-grok/ so it's counted.
 1. Collect flags from both result files ("why" not empty).
 2. Stricter Sonnet second read on the flags (Mini: build_vin.py then verify.py).
 3. Sonnet repairs only what the second read confirms; merge locally. Nothing published without her yes.
+
+## Her standing go (2026-11-28)
+After a Grok reset, run in units of 10% of the week, max 4 units, under 50% total incl. checks,
+checking after each. `auto-run.sh` does exactly this (started for the 11-28 6:17 PM ET reset):
+quality check first (30 fresh planted errors, must catch 27+; 30 clean, at most 3 flagged),
+then each unit must read 500+ with a 0.5-8% flag rate and pass a fresh check, or it stops.
+Each future week: start it again with `nohup bash .../check2-grok/auto-run.sh &`.

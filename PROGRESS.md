@@ -252,3 +252,4 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - `EXPECTED-COUNTS.json` records each result file's size when a runner stops; a Mac whose copy is smaller refuses to start (sync behind). Proven: the Mini refuses right now because Grok's file hasn't reached it.
 - Mini's old `~/.cache/font-pond-blank-fill/job-fact.sh` and `job-factrun.sh` now refuse on line 2 (originals kept as `*.pre-guard-2026-11-28`).
 - Tested: lock held elsewhere → refused; missing results → refused; normal → 17,490 done.
+- 2026-11-28: auto-run.sh waiting for 6:17 PM ET reset; her go = max 4 units of 10%, <50% of week, quality check after each.

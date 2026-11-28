@@ -8,7 +8,7 @@ import glob, json, os, socket, sys, time
 from pathlib import Path
 EP = Path.home() / "Developer/projects/font-pond/data-out/desc-work/edit-pass"
 LOCK = EP / "check2-grok/RUNNING.lock"
-SKIP = ("old-prompt", "pilot", "test", "verify", "calls", "vin")
+SKIP = ("old-prompt", "canary", "pilot", "test", "verify", "calls", "vin")
 def result_files():
     return [f for d in ("check2", "check2-grok") for f in sorted(glob.glob(str(EP / d / "*.jsonl")))
             if not any(s in os.path.basename(f) for s in SKIP)]

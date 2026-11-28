@@ -1,3 +1,4 @@
 13:36 Grok pilot passed: caught 991 of 100 planted errors, flagged 1 of 100 clean. Full run starting.
 14:02 Full run restarted at 10 per call (tested: 98 of 100 planted errors caught).
 14:24 Paused by Meddy at Grok 100%; 8,250 of 50,760 read; resume: CHUNK=10 PAR=40 run-notify.sh
+11-28 15:02 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
