@@ -31,6 +31,7 @@ def over():
     return None
 N = int(os.environ.get("CHUNK", "5"))
 BF.meter = lambda: f"grok {gmeter()[0]}"
+BUG = []
 def one(chunk):
     lab = {"k%d" % n: c for n, c in enumerate(chunk, 1)}
     body = "\n\n".join(f"[{k}]\nHeading font: {R.pairs[i]['h']['name']}\nBody font: {R.pairs[i]['b']['name']}\nDescription: {t}" for k, (_, i, t) in lab.items())
@@ -43,7 +44,9 @@ def one(chunk):
             res = json.loads(re.search(r"\{.*\}", d.get("text", ""), re.S).group(0))
             out = {lab[k][0]: c for k, v in res.items() if k in lab and (c := clean(v))}
             if len(out) >= len(lab) - 1: return out
-        except Exception: pass
+        except Exception as e:
+            if isinstance(e, (TypeError, NameError, AttributeError)): BUG.append(repr(e)[:200])
+            open(O + "errors.log", "a").write(json.dumps({"t": time.time(), "err": repr(e)[:200], "rc": getattr(locals().get("r"), "returncode", None), "out": getattr(locals().get("r"), "stdout", "")[:1500]}) + "\n")
     return {}
 _work = work
 def work(items, OUT):
@@ -70,6 +73,7 @@ def work(items, OUT):
                     x = {"key": k, "id": items[k][0], "v": v, "why": compare(items[k][0], v), "by": MODEL}
                     f.write(json.dumps(x, ensure_ascii=False) + "\n"); done[k] = x
                 f.flush()
+        if BUG: log(f"stopping: bug in our code, not Grok: {BUG[0]}"); raise SystemExit(f"bug: {BUG[0]}")
         for k in todo:
             if k not in done: tries[k] += 1
         log(f"round +{got}/{len(todo)}, {len(done)}/{len(items)}, {calls} calls, {BF.meter()}")
@@ -96,9 +100,9 @@ if mode == "pilot":
 elif mode == "canary":  # quality check between units: fresh random 30 planted + 30 clean each time
     tag = time.strftime("%m%d-%H%M%S")
     planted = dict(random.sample(list(json.load(open(G + "pilot3-planted.json")).items()), 30))
-    clean = random.sample([json.loads(l)["id"] for l in open(G + "pilot4-A.jsonl") if not json.loads(l)["why"]], 30)
+    clean_ids = random.sample([json.loads(l)["id"] for l in open(G + "pilot4-A.jsonl") if not json.loads(l)["why"]], 30)
     P = work({i: (i, x["text"]) for i, x in planted.items()}, G + f"canary-P-{tag}.jsonl")
-    A = work({i: (i, texts[i]) for i in clean}, G + f"canary-A-{tag}.jsonl")
+    A = work({i: (i, texts[i]) for i in clean_ids}, G + f"canary-A-{tag}.jsonl")
     caught = sum(1 for i, x in planted.items() if i in P and x["expect"] in P[i]["why"])
     print(json.dumps({"caught": caught, "planted": 30, "answered_p": len(P), "false": sum(1 for x in A.values() if x["why"]), "clean": len(A)}))
 elif mode == "run":

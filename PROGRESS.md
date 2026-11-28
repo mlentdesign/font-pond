@@ -253,3 +253,4 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Mini's old `~/.cache/font-pond-blank-fill/job-fact.sh` and `job-factrun.sh` now refuse on line 2 (originals kept as `*.pre-guard-2026-11-28`).
 - Tested: lock held elsewhere → refused; missing results → refused; normal → 17,490 done.
 - 2026-11-28: auto-run.sh waiting for 6:17 PM ET reset; her go = max 4 units of 10%, <50% of week, quality check after each.
+- 2026-11-28 6:20-6:50 PM ET: post-reset start failed on OUR bug (canary mode reused the name `clean`, overwriting the answer-reading function; a bare `except` hid it). Fixed (`clean_ids`), errors now go to `check2-grok/errors.log`, a code fault stops the run and is named in the notification. Quality check then passed 30/30 caught, 0 false. First 10% unit running (UNITS=1); wait for her before any more.

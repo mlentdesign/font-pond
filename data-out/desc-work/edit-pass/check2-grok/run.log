@@ -29,3 +29,22 @@
 11-28 15:21:28 start canary-P-1128-152128.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 0
 11-28 15:23:08 round +0/30, 0/30, 6 calls, grok 1
 11-28 15:23:08 almost nothing back: waiting 5 min
+11-28 15:29:46 round +0/30, 0/30, 12 calls, grok 1
+11-28 15:29:46 stopping: two rounds with almost nothing back (usage limit)
+11-28 15:29:46 start canary-A-1128-152128.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:31:03 round +0/30, 0/30, 6 calls, grok 1
+11-28 15:31:03 almost nothing back: waiting 5 min
+11-28 15:37:53 round +0/30, 0/30, 12 calls, grok 1
+11-28 15:37:53 stopping: two rounds with almost nothing back (usage limit)
+11-28 15:38:35 start canary-P-1128-153835.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:40:26 round +0/30, 0/30, 3 calls, grok 1
+11-28 15:40:26 almost nothing back: waiting 5 min
+11-28 15:45:50 start canary-P-1128-154550.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:46:45 round +30/30, 30/30, 3 calls, grok 1
+11-28 15:46:45 start canary-A-1128-154550.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:47:40 round +30/30, 30/30, 3 calls, grok 1
+11-28 15:47:49 start canary-P-1128-154749.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:48:38 round +30/30, 30/30, 3 calls, grok 1
+11-28 15:48:38 start canary-A-1128-154749.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
+11-28 15:49:27 round +30/30, 30/30, 3 calls, grok 1
+11-28 15:49:30 start grok-out.jsonl grok-4.7-build-fast: 42510 items, 8250 done, grok 1
