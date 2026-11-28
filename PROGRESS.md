@@ -236,3 +236,12 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Saved so far: `edit-pass/check2/out.jsonl` on the Mini (9,240 of 60,000 read with the final prompt, about 4 in 100 flagged). The run is resumable and skips what is already read.
 - To resume (only when she says so): `ssh mini 'launchctl submit -l com.meddy.fontpond-factrun -- /bin/bash /Users/mel/.cache/font-pond-blank-fill/job-fact.sh run'`. Needs about 3.8 more five-hour usage windows.
 - Still open for her: resume the fact check or not; plan 2 (rewrite 5,660 repeated-name and 1,522 over-length); her yes before any build or publish.
+
+## Fact check moved to Grok, 2026-11-28 4:30-5:25 PM ET
+- Grok version: `data-out/desc-work/edit-pass/check2-grok/check2_grok.py` (same blind-extraction prompt, word lists and model-free compare as the Mini's `check2.py`; Grok only extracts). Pilots: 99/100 planted errors caught at 5 per call, 98/100 at 10 per call; 1/100 clean texts flagged.
+- Done: Sonnet 9,240 (Mini `check2/out.jsonl`) + Grok 8,250 (`check2-grok/grok-out.jsonl`, 220 flagged) = 17,490 of 60,000, 0 overlap (checked by id). Left: 42,510.
+- Cost: about 520 descriptions per Grok weekly point at 10 per call; finishing needs about 80% of a Grok week (75-90).
+- Paused at Grok 100% (her call). Resume: `CHUNK=10 PAR=40 check2-grok/run-notify.sh` (Mac notifications; log `check2-grok/chain.log`). It skips both Sonnet's and Grok's done ids.
+- DO NOT resume the Mini's `job-fact.sh` / `check2.py run` as-is: it skips only its own file and would redo Grok's 8,250.
+- Fix before resuming: GrokMeter file froze at 94 so the 99% stop never fired; the run only stopped because Grok refused. Add a stop after a round with almost nothing back.
+- Next after reading: stricter Sonnet second read (`build_vin.py` + `verify.py`) on flags from BOTH files, then Sonnet repairs. Nothing merged or published.
