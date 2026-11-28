@@ -17,6 +17,7 @@ mode = sys.argv[1]; MODEL = sys.argv[2] if len(sys.argv) > 2 else "grok-4.7-buil
 argv = sys.argv; sys.argv = ["x", "none"]
 exec(src.split("texts = json.load")[0].replace('mode = sys.argv[1]; arg = sys.argv[2] if len(sys.argv) > 2 else None; sys.argv = ["x"]; ', ""))
 sys.argv = argv
+sys.path.insert(0, G)
 STOP = 99; METER = os.path.expanduser("~/Library/Application Support/GrokMeter/last_usage.json")
 def gmeter():
     try:
@@ -48,7 +49,14 @@ _work = work
 def work(items, OUT):
     done = load(OUT); tries = collections.Counter(); calls = 0
     log(f"start {OUT.split('/')[-1]} {MODEL}: {len(items)} items, {len(done)} done, {BF.meter()}")
+    import ledger; guard = OUT.endswith("grok-out.jsonl")
+    if guard: ledger.acquire("grok check2_grok.py")
+    empty = 0
     while (todo := [k for k in items if k not in done and tries[k] < 3]):
+        if guard:
+            ledger.beat("grok check2_grok.py"); seen = ledger.done_ids()
+            todo = [k for k in todo if items[k][0] not in seen]
+            if not todo: break
         if (why := over()): log("stopping: " + why); break
         random.shuffle(todo); todo = todo[:int(os.environ.get("PAR", "40")) * N * 2]
         chunks = [[(k, *items[k]) for k in todo[a:a + N]] for a in range(0, len(todo), N)]
@@ -63,7 +71,12 @@ def work(items, OUT):
         for k in todo:
             if k not in done: tries[k] += 1
         log(f"round +{got}/{len(todo)}, {len(done)}/{len(items)}, {calls} calls, {BF.meter()}")
-        if got < len(todo) * 0.1: log("almost nothing back: waiting 5 min"); time.sleep(300)
+        if got < len(todo) * 0.1:
+            empty += 1
+            if empty >= 2: log("stopping: two rounds with almost nothing back (usage limit)"); break
+            log("almost nothing back: waiting 5 min"); time.sleep(300)
+        else: empty = 0
+    if guard: ledger.release()
     return done
 texts = json.load(open(D + "merged-final.json"))
 if mode == "pilot":
@@ -79,5 +92,5 @@ if mode == "pilot":
     print(f"clean texts flagged: grok {sum(1 for x in A.values() if x['why'])}/{len(A)} | sonnet {sum(1 for x in sA.values() if x['why'])}/{len(sA)}")
     print("meter", gmeter())
 elif mode == "run":
-    sonnet = {json.loads(l)["id"] for l in open(G + "sonnet-out-mini.jsonl")}
-    work({i: (i, texts[i]) for i in sorted(texts) if i in R.pairs and i not in sonnet}, G + "grok-out.jsonl")
+    import ledger; seen = ledger.done_ids()
+    work({i: (i, texts[i]) for i in sorted(texts) if i in R.pairs and i not in seen}, G + "grok-out.jsonl")

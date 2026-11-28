@@ -245,3 +245,10 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - DO NOT resume the Mini's `job-fact.sh` / `check2.py run` as-is: it skips only its own file and would redo Grok's 8,250.
 - Fix before resuming: GrokMeter file froze at 94 so the 99% stop never fired; the run only stopped because Grok refused. Add a stop after a round with almost nothing back.
 - Next after reading: stricter Sonnet second read (`build_vin.py` + `verify.py`) on flags from BOTH files, then Sonnet repairs. Nothing merged or published.
+
+## Duplicate-work guard, 2026-11-28 (built in code, not notes)
+- `check2-grok/ledger.py` is the ONE done-list: it reads every result file in `check2/` and `check2-grok/` (except pilot/test/verify/old-prompt), so any new runner's output counts automatically. Done now: 17,490.
+- Every runner must call `ledger.acquire()` (one runner at a time across both Macs via `RUNNING.lock`, stale after 15 min) and filter with `ledger.done_ids()` before EVERY round, not just at start.
+- `EXPECTED-COUNTS.json` records each result file's size when a runner stops; a Mac whose copy is smaller refuses to start (sync behind). Proven: the Mini refuses right now because Grok's file hasn't reached it.
+- Mini's old `~/.cache/font-pond-blank-fill/job-fact.sh` and `job-factrun.sh` now refuse on line 2 (originals kept as `*.pre-guard-2026-11-28`).
+- Tested: lock held elsewhere → refused; missing results → refused; normal → 17,490 done.
