@@ -25,3 +25,7 @@
 11-28 14:20:57 round +650/800, 8250/50760, 480 calls, grok 94
 11-28 14:22:06 round +0/800, 8250/50760, 560 calls, grok 94
 11-28 14:22:06 almost nothing back: waiting 5 min
+11-28 15:21:12 start canary-P-1128-152112.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 0
+11-28 15:21:28 start canary-P-1128-152128.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 0
+11-28 15:23:08 round +0/30, 0/30, 6 calls, grok 1
+11-28 15:23:08 almost nothing back: waiting 5 min

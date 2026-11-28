@@ -21,7 +21,7 @@ sys.path.insert(0, G)
 STOP = 99; METER = os.path.expanduser("~/Library/Application Support/GrokMeter/last_usage.json")
 def gmeter():
     try:
-        u = json.load(open(METER))["usage"]["seven_day"]; return u["utilization"], u["resets_at"]
+        u = json.load(open(METER))["usage"]["seven_day"]; return u.get("utilization") or 0, u["resets_at"]
     except Exception: return None, None
 RESET = gmeter()[1]
 def over():
