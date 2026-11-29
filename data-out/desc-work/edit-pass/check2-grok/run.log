@@ -48,3 +48,14 @@
 11-28 15:48:38 start canary-A-1128-154749.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 1
 11-28 15:49:27 round +30/30, 30/30, 3 calls, grok 1
 11-28 15:49:30 start grok-out.jsonl grok-4.7-build-fast: 42510 items, 8250 done, grok 1
+11-28 15:52:25 round +800/800, 9050/42510, 80 calls, grok 1
+11-28 15:55:55 round +800/800, 9850/42510, 160 calls, grok 4
+11-28 15:59:26 round +800/800, 10650/42510, 240 calls, grok 5
+11-28 16:02:50 round +800/800, 11450/42510, 320 calls, grok 6
+11-28 16:06:58 round +800/800, 12250/42510, 400 calls, grok 8
+11-28 16:11:15 round +800/800, 13050/42510, 480 calls, grok 10
+11-28 16:14:51 round +800/800, 13850/42510, 560 calls, grok 11
+11-28 16:14:51 stopping: session budget of 10 points reached (5600 read)
+11-28 16:15:12 start canary-P-1128-161512.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 11
+11-28 16:16:05 round +30/30, 30/30, 3 calls, grok 12
+11-28 16:16:05 start canary-A-1128-161512.jsonl grok-4.7-build-fast: 30 items, 0 done, grok 12
