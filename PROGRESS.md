@@ -254,3 +254,10 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Tested: lock held elsewhere → refused; missing results → refused; normal → 17,490 done.
 - 2026-11-28: auto-run.sh waiting for 6:17 PM ET reset; her go = max 4 units of 10%, <50% of week, quality check after each.
 - 2026-11-28 6:20-6:50 PM ET: post-reset start failed on OUR bug (canary mode reused the name `clean`, overwriting the answer-reading function; a bare `except` hid it). Fixed (`clean_ids`), errors now go to `check2-grok/errors.log`, a code fault stops the run and is named in the notification. Quality check then passed 30/30 caught, 0 false. First 10% unit running (UNITS=1); wait for her before any more.
+
+## First 10% unit after the Grok reset, 2026-11-28 6:47-7:17 PM ET
+
+- Done: 5,600 read, 126 flagged (2.3%). Quality check after: 29 of 30 planted errors caught, 0 of 30 false.
+- Live total: 23,090 of 60,000 (Sonnet 9,240 + Grok 13,850, 0 overlap by id). 36,910 left.
+- Grok meter 1% -> 12%, quality checks included. 4 calls failed (3 timed out, 1 unreadable answer); rounds still finished, causes in check2-grok/errors.log.
+- Next: waiting on her. Up to 3 more units allowed this week (under 50% total): `UNITS=<n> NOWAIT=1 CHUNK=10 nohup bash check2-grok/auto-run.sh &`.

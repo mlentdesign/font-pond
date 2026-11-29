@@ -24,4 +24,4 @@ for unit in $(seq 1 ${UNITS:-4}); do
   ok "$C" || { say "Stopped: quality check failed after unit $unit. Last cause: $(why)"; exit 1; }
   python3 -I $G/ledger.py | tail -1 | grep -q "done 60000" && { say "All 60,000 read."; exit 0; }
 done
-say "Done for this week: 4 units. $(python3 -I $G/ledger.py | tail -1)"
+say "Finished all ${UNITS:-4} approved unit(s). $(python3 -I $G/ledger.py | tail -1)"

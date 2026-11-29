@@ -11,3 +11,5 @@
 11-28 15:38 AUTO Grok reset (meter 1). Checking quality before spending.
 11-28 15:47 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
 11-28 15:47 AUTO Grok reset (meter 1). Checking quality before spending.
+11-28 16:17 AUTO Unit 1: 5600 read, 126 flagged, check {"caught": 29, "planted": 30, "answered_p": 30, "false": 0, "clean": 30}, meter 12
+11-28 16:17 AUTO Done for this week: 4 units. done 23090 | lock None
