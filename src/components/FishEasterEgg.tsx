@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import { usePathname } from "next/navigation";
 import { useAppState } from "@/lib/store";
+import { watchBottomBounce } from "@/lib/bottom-bounce";
 
 interface Fish {
   id: number;
@@ -60,7 +61,6 @@ export function FishEasterEgg() {
   const hadFoodRef = useRef(false);
   const foodGoneTimerRef = useRef(0);
   const pausedRef = useRef(false);
-  const wasAtBottomRef = useRef(false);
   const mouseRef = useRef({ x: -1, y: -1 });
   const pathname = usePathname();
   const { hasSearched } = useAppState();
@@ -71,7 +71,6 @@ export function FishEasterEgg() {
   useEffect(() => {
     fishRef.current = [];
     foodRef.current = [];
-    wasAtBottomRef.current = false;
   }, [pathname]);
 
   // Spawn one fish on home landing so there's always something swimming
@@ -135,9 +134,9 @@ export function FishEasterEgg() {
 
     fishRef.current.push({
       id: ++fishIdCounter,
-      x: startLeft ? -40 : vw + 40,
+      x: startLeft ? -20 : vw + 20,
       y: bottomThird + Math.random() * (vh * 0.28),
-      vx: 0,
+      vx: startLeft ? 1.5 : -1.5,
       vy: 0,
       size: 16 + Math.random() * 8,
       phase: Math.random() * Math.PI * 2,
@@ -164,31 +163,8 @@ export function FishEasterEgg() {
     }
   }, []);
 
-  // Scroll-to-bottom detection (all pages except home landing)
-  useEffect(() => {
-    if (isHomeLanding) return;
-
-    const poll = setInterval(() => {
-      const scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
-      const docHeight = Math.max(
-        document.body.scrollHeight || 0,
-        document.documentElement.scrollHeight || 0,
-        document.body.offsetHeight || 0,
-        document.documentElement.offsetHeight || 0
-      );
-      const winHeight = window.innerHeight || 0;
-      const atBottom = (scrollTop + winHeight) >= (docHeight - 100);
-
-      if (atBottom && !wasAtBottomRef.current) {
-        wasAtBottomRef.current = true;
-        addFish();
-      } else if (!atBottom) {
-        wasAtBottomRef.current = false;
-      }
-    }, 500);
-
-    return () => clearInterval(poll);
-  }, [addFish, isHomeLanding, pathname]);
+  // Every visit to the bottom of the page, or bounce off it, brings a new fish
+  useEffect(() => watchBottomBounce(addFish), [addFish, pathname]);
 
   // Home landing only: click in open water to spawn fish
   // Must be >80px from any existing fish (otherwise the feed handler handles it)

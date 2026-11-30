@@ -2,10 +2,7 @@
 
 import { useLayoutEffect, useRef } from "react";
 import { useAppState, DEFAULT_HEADLINE, DEFAULT_BODY } from "@/lib/store";
-
-function sliderFill(value: number, min: number, max: number): string {
-  return `${((value - min) / (max - min)) * 100}%`;
-}
+import { sliderFill } from "@/lib/slider-fill";
 
 export function SampleTextInputs({ alwaysShow = false }: { alwaysShow?: boolean } = {}) {
   const {
