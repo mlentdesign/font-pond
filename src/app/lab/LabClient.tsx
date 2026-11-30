@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { DetailPageHeader } from "@/components/DetailPageHeader";
 import { SectionCard } from "@/components/SectionCard";
 import { fonts, getFont } from "@/data/fonts";
@@ -8,16 +8,8 @@ import type { Font } from "@/data/types";
 import { loadFont, pinFonts, ensureFontsRendered, getFontFamily } from "@/lib/fonts";
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
-
-type CaseMode = "as-typed" | "upper" | "sentence" | "lower" | "title";
-
-const CASES: { id: CaseMode; label: string }[] = [
-  { id: "as-typed", label: "As typed" },
-  { id: "upper", label: "All caps" },
-  { id: "sentence", label: "Sentence case" },
-  { id: "lower", label: "All lowercase" },
-  { id: "title", label: "Proper case" },
-];
+import { sliderFill } from "@/lib/slider-fill";
+import { CaseMenu, LockButton, SampleField, type CaseMode } from "./LabControls";
 
 function applyCase(text: string, mode: CaseMode): string {
   switch (mode) {
@@ -35,32 +27,11 @@ interface Saved {
   headline: string; body: string;
   headerCase: CaseMode; bodyCase: CaseMode;
   headerSize: number; bodySize: number;
+  headerLocked: boolean; bodyLocked: boolean;
 }
 
 const DEFAULT_HEADER_ID = "playfair-display";
 const DEFAULT_BODY_ID = "inter";
-
-function CaseChips({ label, value, onChange }: { label: string; value: CaseMode; onChange: (c: CaseMode) => void }) {
-  return (
-    <div role="group" aria-label={label} className="flex flex-wrap" style={{ gap: "8px" }}>
-      {CASES.map((c) => {
-        const on = c.id === value;
-        return (
-          <button
-            key={c.id}
-            type="button"
-            aria-pressed={on}
-            onClick={() => onChange(c.id)}
-            className="rounded-lg hover:opacity-80"
-            style={{ fontSize: "14px", padding: "8px", cursor: "pointer", background: on ? "var(--btn-bg)" : "var(--bg-input)", color: on ? "var(--btn-text)" : "var(--text-heading)", border: on ? "2px solid var(--btn-bg)" : "2px solid var(--border)" }}
-          >
-            {c.label}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
 
 function Slider({ id, label, value, min, max, onChange }: { id: string; label: string; value: number; min: number; max: number; onChange: (n: number) => void }) {
   return (
@@ -69,13 +40,13 @@ function Slider({ id, label, value, min, max, onChange }: { id: string; label: s
         <span>{label}</span>
         <span className="tabular-nums">{value}px</span>
       </label>
-      <input id={id} type="range" min={min} max={max} value={value} onChange={(e) => onChange(Number(e.target.value))} className="w-full" style={{ accentColor: "var(--accent)" }} />
+      <input id={id} type="range" min={min} max={max} value={value} onChange={(e) => onChange(Number(e.target.value))} className="w-full cursor-pointer" style={{ ["--slider-fill" as string]: sliderFill(value, min, max) }} />
     </div>
   );
 }
 
 const fieldLabel = { fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" } as const;
-const fieldBox = { fontSize: "16px", background: "var(--bg-input)", color: "var(--text-heading)", boxShadow: "var(--shadow-input)", padding: "8px 16px" } as const;
+const LOCKED_MESSAGE = "Unlock the header or the body font to see a shuffle happen";
 
 export default function LabClient() {
   const sorted = useMemo(() => [...fonts].sort((a, b) => a.name.localeCompare(b.name)), []);
@@ -88,21 +59,12 @@ export default function LabClient() {
   const [headerSize, setHeaderSize] = useState(DEFAULT_HEADER_SIZE);
   const [bodySize, setBodySize] = useState(DEFAULT_BODY_SIZE);
   const [ready, setReady] = useState(false);
-  const bodyBoxRef = useRef<HTMLTextAreaElement>(null);
-
-  // Grow the sample text box to fit its text so it never scrolls. Re-fit when
-  // the text changes, the page first shows, or the window width changes.
-  useLayoutEffect(() => {
-    const fit = () => {
-      const el = bodyBoxRef.current;
-      if (!el) return;
-      el.style.height = "auto";
-      el.style.height = `${el.scrollHeight}px`;
-    };
-    fit();
-    window.addEventListener("resize", fit);
-    return () => window.removeEventListener("resize", fit);
-  }, [bodyText, ready]);
+  const [headerLocked, setHeaderLocked] = useState(false);
+  const [bodyLocked, setBodyLocked] = useState(false);
+  const [expanded, setExpanded] = useState<"header" | "body" | null>(null); // one text box open at a time
+  const [notice, setNotice] = useState(false);
+  const noticeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(noticeTimer.current), []);
 
   // Restore the last session (localStorage only, never the URL).
   useEffect(() => {
@@ -116,14 +78,16 @@ export default function LabClient() {
     if (s.bodyCase) setBodyCase(s.bodyCase);
     if (s.headerSize) setHeaderSize(s.headerSize);
     if (s.bodySize) setBodySize(s.bodySize);
+    setHeaderLocked(s.headerLocked === true);
+    setBodyLocked(s.bodyLocked === true);
     setReady(true);
   }, [sorted]);
 
   useEffect(() => {
     if (!ready || !header || !bodyFont) return;
-    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize };
+    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, headerLocked, bodyLocked };
     try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch { /* ignore */ }
-  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize]);
+  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, headerLocked, bodyLocked]);
 
   // Load and pin just the two chosen fonts so the CDN cap never evicts them.
   useEffect(() => {
@@ -144,13 +108,30 @@ export default function LabClient() {
     }
     return pool[0];
   };
-  const shuffleHeader = () => setHeader((h) => pick(headerPool, h));
-  const shuffleBody = () => setBodyFont((b) => pick(bodyPool, b));
-  const shuffleBoth = () => { shuffleHeader(); shuffleBody(); };
+  // Shuffle changes only the unlocked fonts.
+  const shuffle = () => {
+    clearTimeout(noticeTimer.current);
+    if (headerLocked && bodyLocked) {
+      setNotice(true);
+      noticeTimer.current = setTimeout(() => setNotice(false), 4000);
+      return;
+    }
+    setNotice(false);
+    if (!headerLocked) setHeader((h) => pick(headerPool, h));
+    if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
+  };
 
+  // A lock belongs to its font, so it moves with it on a swap.
   const swap = () => {
     setHeader(bodyFont);
     setBodyFont(header);
+    setHeaderLocked(bodyLocked);
+    setBodyLocked(headerLocked);
+  };
+
+  const toggleLock = (set: React.Dispatch<React.SetStateAction<boolean>>) => {
+    setNotice(false);
+    set((v) => !v);
   };
 
   if (!header || !bodyFont) {
@@ -171,50 +152,43 @@ export default function LabClient() {
           Pick any two of {fonts.length.toLocaleString()} fonts, swap them, and test your own text.
         </p>
 
-        <div className="grid lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
+        <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
           {/* Controls: left column on desktop, below the sample on tablet and phone */}
           <SectionCard className="flex flex-col" style={{ gap: "24px" }}>
-            <div className="flex flex-col" style={{ gap: "8px" }}>
-              <FontPicker label="Header font" fonts={sorted} value={header} onChange={setHeader} onShuffle={shuffleHeader} />
-              <div className="flex" style={{ gap: "8px" }}>
-              <button
-                type="button"
-                onClick={swap}
-                aria-label="Swap header and body fonts"
-                className="flex flex-1 items-center justify-center rounded-lg hover:opacity-70"
-                style={{ height: "40px", gap: "4px", cursor: "pointer", background: "var(--bg-input)", border: "2px solid var(--border)", color: "var(--accent)", fontSize: "14px" }}
-              >
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path d="M7 4v12m0 0-3-3m3 3 3-3M13 16V4m0 0-3 3m3-3 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                Swap fonts
-              </button>
-              <button
-                type="button"
-                onClick={shuffleBoth}
-                aria-label="Shuffle both fonts"
-                className="flex flex-1 items-center justify-center rounded-lg hover:opacity-70"
-                style={{ height: "40px", gap: "4px", cursor: "pointer", background: "var(--bg-input)", border: "2px solid var(--border)", color: "var(--accent)", fontSize: "14px" }}
-              >
-                <ShuffleIcon />
-                Shuffle both
-              </button>
+            <div className="flex flex-col" style={{ gap: "16px" }}>
+              <FontPicker label="Header font" fonts={sorted} value={header} onChange={setHeader}
+                action={<LockButton label="header font" locked={headerLocked} onToggle={() => toggleLock(setHeaderLocked)} />} />
+              <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={setBodyFont}
+                action={<LockButton label="body font" locked={bodyLocked} onToggle={() => toggleLock(setBodyLocked)} />} />
+              <div className="flex" style={{ gap: "8px", position: "relative" }}>
+                <button type="button" onClick={shuffle} className="lab-button flex flex-1 items-center justify-center rounded-lg hover:opacity-70" style={{ gap: "4px" }}>
+                  <ShuffleIcon />
+                  Shuffle
+                </button>
+                <button type="button" onClick={swap} aria-label="Swap header and body fonts" className="lab-button flex flex-1 items-center justify-center rounded-lg hover:opacity-70" style={{ gap: "4px" }}>
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 4v12m0 0-3-3m3 3 3-3M13 16V4m0 0-3 3m3-3 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                  Swap fonts
+                </button>
+                <div role="status" style={{ position: "absolute", left: 0, right: 0, top: "100%", marginTop: "4px", zIndex: 10, pointerEvents: "none" }}>
+                  {notice && <div className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{LOCKED_MESSAGE}</div>}
+                </div>
               </div>
-              <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={setBodyFont} onShuffle={shuffleBody} />
             </div>
 
-            <div style={{ borderTop: "1px solid var(--border)", paddingTop: "24px" }}>
-              <label htmlFor="lab-headline" className="block uppercase text-neutral-400" style={fieldLabel}>Header text</label>
-              <input id="lab-headline" type="text" value={headline} onChange={(e) => setHeadline(e.target.value)} className="w-full rounded-lg outline-none" style={fieldBox} />
-              <div style={{ marginTop: "16px" }}><CaseChips label="Header text case" value={headerCase} onChange={setHeaderCase} /></div>
-              <div style={{ marginTop: "16px" }}><Slider id="lab-header-size" label="Header size" value={headerSize} min={16} max={96} onChange={setHeaderSize} /></div>
+            <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
+              <SampleField id="lab-headline" label="Header text" value={headline} onChange={setHeadline}
+                expanded={expanded === "header"} onExpand={(o) => setExpanded(o ? "header" : null)}
+                menu={<CaseMenu label="Header text style" value={headerCase} onChange={setHeaderCase} />} />
+              <Slider id="lab-header-size" label="Header size" value={headerSize} min={16} max={96} onChange={setHeaderSize} />
             </div>
 
-            <div style={{ borderTop: "1px solid var(--border)", paddingTop: "24px" }}>
-              <label htmlFor="lab-body" className="block uppercase text-neutral-400" style={fieldLabel}>Body text</label>
-              <textarea ref={bodyBoxRef} id="lab-body" rows={1} value={bodyText} onChange={(e) => setBodyText(e.target.value)} className="w-full rounded-lg outline-none" style={{ ...fieldBox, resize: "none", overflow: "hidden", display: "block" }} />
-              <div style={{ marginTop: "16px" }}><CaseChips label="Body text case" value={bodyCase} onChange={setBodyCase} /></div>
-              <div style={{ marginTop: "16px" }}><Slider id="lab-body-size" label="Body size" value={bodySize} min={10} max={32} onChange={setBodySize} /></div>
+            <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
+              <SampleField id="lab-body" label="Body text" value={bodyText} onChange={setBodyText}
+                expanded={expanded === "body"} onExpand={(o) => setExpanded(o ? "body" : null)}
+                menu={<CaseMenu label="Body text style" value={bodyCase} onChange={setBodyCase} />} />
+              <Slider id="lab-body-size" label="Body size" value={bodySize} min={10} max={32} onChange={setBodySize} />
             </div>
           </SectionCard>
 
@@ -224,7 +198,7 @@ export default function LabClient() {
               <div className="uppercase text-neutral-400" style={{ ...fieldLabel, marginBottom: "16px" }}>
                 {header.name} + {bodyFont.name}
               </div>
-              <h2 style={{ fontFamily: getFontFamily(header.name, header.source), fontSize: `${headerSize}px`, lineHeight: 1.15, color: "var(--text-heading)", fontWeight: 700, marginBottom: "16px", overflowWrap: "anywhere" }}>
+              <h2 style={{ fontFamily: getFontFamily(header.name, header.source), fontSize: `${headerSize}px`, lineHeight: 1.15, color: "var(--text-heading)", fontWeight: 700, marginBottom: "16px", overflowWrap: "anywhere", whiteSpace: "pre-wrap" }}>
                 {applyCase(headline, headerCase)}
               </h2>
               <p style={{ fontFamily: getFontFamily(bodyFont.name, bodyFont.source), fontSize: `${bodySize}px`, lineHeight: 1.6, color: "var(--text-body, var(--text-heading))", maxWidth: "70ch", whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>

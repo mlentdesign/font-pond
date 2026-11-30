@@ -34,10 +34,10 @@ interface Props {
   fonts: Font[];
   value: Font | null;
   onChange: (font: Font) => void;
-  onShuffle?: () => void;
+  action?: React.ReactNode; // button shown beside the search box
 }
 
-export function FontPicker({ label, fonts, value, onChange, onShuffle }: Props) {
+export function FontPicker({ label, fonts, value, onChange, action }: Props) {
   const id = useId();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -79,23 +79,10 @@ export function FontPicker({ label, fonts, value, onChange, onShuffle }: Props) 
 
   return (
     <div ref={wrapRef} style={{ position: "relative" }}>
-      <div className="flex items-center justify-between" style={{ marginBottom: "8px" }}>
-        <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em" }}>
-          {label}
-        </label>
-        {onShuffle && (
-          <button
-            type="button"
-            onClick={onShuffle}
-            aria-label={`Shuffle ${label.toLowerCase()}`}
-            className="flex items-center hover:opacity-70"
-            style={{ gap: "4px", cursor: "pointer", background: "none", border: "none", color: "var(--accent)", fontSize: "14px", padding: 0 }}
-          >
-            <ShuffleIcon />
-            Shuffle
-          </button>
-        )}
-      </div>
+      <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>
+        {label}
+      </label>
+      <div className="flex" style={{ gap: "8px" }}>
       <input
         id={id}
         type="text"
@@ -109,9 +96,11 @@ export function FontPicker({ label, fonts, value, onChange, onShuffle }: Props) 
         onFocus={() => setOpen(true)}
         onChange={(e) => { setQuery(e.target.value); setOpen(true); }}
         onKeyDown={onKeyDown}
-        className="w-full rounded-lg outline-none"
-        style={{ fontSize: "16px", background: "var(--bg-input)", color: "var(--text-heading)", boxShadow: "var(--shadow-input)", padding: "8px 16px", height: "44px" }}
+        className="flex-1 min-w-0 rounded-lg outline-none"
+        style={{ fontSize: "16px", background: "var(--bg-input)", color: "var(--text-heading)", boxShadow: "var(--shadow-input)", padding: "8px 16px", height: "40px" }}
       />
+      {action}
+      </div>
       {open && (
         <ul
           ref={listRef}
