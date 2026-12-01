@@ -5,11 +5,11 @@ import { DetailPageHeader } from "@/components/DetailPageHeader";
 import { SectionCard } from "@/components/SectionCard";
 import { fonts, getFont } from "@/data/fonts";
 import type { Font } from "@/data/types";
-import { loadFont, pinFonts, ensureFontsRendered, getFontFamily } from "@/lib/fonts";
+import { loadFont, pinFonts, ensureFontsRendered, getFontFamily, waitForFace } from "@/lib/fonts";
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
 import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseMode } from "./LabControls";
-import { NO_MINIMUMS, clearsBar, isFiltering, meetBar, pickPair, readMinimums, type Minimums } from "./quality";
+import { NO_MINIMUMS, QUALITY, clearsBar, freshPair, isFiltering, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
 import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
@@ -68,6 +68,8 @@ export default function LabClient() {
   const [expanded, setExpanded] = useState<"header" | "body" | null>(null); // one text box open at a time
   const [notice, setNotice] = useState<string | null>(null);
   const [minimums, setMinimums] = useState<Minimums>(NO_MINIMUMS);
+  const [noMatch, setNoMatch] = useState(false); // the last minimum change found no pair
+  const [shownPair, setShownPair] = useState(""); // the pair whose font files have arrived
   const noticeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(noticeTimer.current), []);
   const noticeRef = useRef<HTMLDivElement>(null);
@@ -111,6 +113,17 @@ export default function LabClient() {
     ensureFontsRendered(chosen.map((f) => f.name));
     return pinFonts(chosen);
   }, [header, bodyFont]);
+
+  // The sample waits behind a spinner until both new fonts can be drawn.
+  const pairKey = header && bodyFont ? `${header.id} ${bodyFont.id}` : "";
+  useEffect(() => {
+    if (!header || !bodyFont) return;
+    let current = true;
+    Promise.all([waitForFace(header.name, 700), waitForFace(bodyFont.name, 400)])
+      .then(() => { if (current) setShownPair(`${header.id} ${bodyFont.id}`); });
+    return () => { current = false; };
+  }, [header, bodyFont]);
+  const loading = pairKey !== shownPair;
 
   // Shuffle picks only fonts that suit the role, so results stay usable.
   const headerPool = useMemo(() => sorted.filter((f) => f.isHeaderSuitable), [sorted]);
@@ -180,13 +193,16 @@ export default function LabClient() {
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
   };
 
-  // A changed minimum applies to the pair on screen straight away.
+  // Every step of a minimum brings in a matching pair straight away.
   const changeMinimums = (next: Minimums) => {
+    if (QUALITY.every((q) => next[q.key] === minimums[q.key])) return;
     setNotice(null);
     setMinimums(next);
-    if (!header || !bodyFont) return;
-    const found = meetBar(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
-    if (!found || (found[0] === header && found[1] === bodyFont)) return;
+    setNoMatch(false);
+    if (!header || !bodyFont || !isFiltering(next)) return;
+    const found = freshPair(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
+    if (!found) return setNoMatch(true);
+    if (found[0] === header && found[1] === bodyFont) return;
     refit();
     setHeader(found[0]);
     setBodyFont(found[1]);
@@ -218,6 +234,7 @@ export default function LabClient() {
   // Said in the menu when the pair on screen is below the minimums (a lock or a swap can leave it there).
   const warning = !filtering || clearsBar(header, bodyFont, minimums) ? null
     : headerLocked || bodyLocked ? "A locked font keeps this pair below these scores. Unlock it or lower a score"
+    : noMatch ? "No pair meets all of these scores. Lower one"
     : "This pair is below these scores. Shuffle for one that meets them";
 
   return (
@@ -229,7 +246,7 @@ export default function LabClient() {
         <div className="lab-title flex items-center justify-between" style={{ gap: "16px", marginBottom: "24px" }}
           onChangeCapture={holdTarget} onClickCapture={holdTarget} onKeyDownCapture={holdTarget} onBlurCapture={holdTarget}>
           <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px" }}>Font lab</h1>
-          <QualityMenu value={minimums} onChange={changeMinimums} warning={warning} />
+          <QualityMenu value={minimums} onChange={changeMinimums} warning={warning} loading={loading} />
         </div>
 
         <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
@@ -279,7 +296,7 @@ export default function LabClient() {
 
           {/* Sample: between the two control cards on phone and tablet, right column and sticky on desktop */}
           <div className="lab-sample min-w-0 lg:sticky" style={{ top: "96px" }}>
-            <div ref={sample.card}>
+            <div ref={sample.card} data-loading={loading} aria-busy={loading} style={{ position: "relative" }}>
             <SectionCard style={{ padding: "32px 24px" }}>
               <div className="uppercase text-neutral-400" style={fieldLabel}>
                 {header.name} + {bodyFont.name}
@@ -291,6 +308,7 @@ export default function LabClient() {
                 {bodyShown}
               </p>
             </SectionCard>
+            {loading && <div role="status" aria-label="Loading fonts" className="lab-loader"><span aria-hidden="true" className="lab-spinner" /></div>}
             </div>
           </div>
         </div>
