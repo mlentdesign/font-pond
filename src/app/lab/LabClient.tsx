@@ -9,7 +9,7 @@ import { loadFont, pinFonts, ensureFontsRendered, getFontFamily, waitForFace } f
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
 import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseMode } from "./LabControls";
-import { NO_MINIMUMS, QUALITY, clearsBar, freshPair, isFiltering, pickPair, readMinimums, type Minimums } from "./quality";
+import { NO_MINIMUMS, QUALITY, clearsBar, isFiltering, meetBar, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
 import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
@@ -193,14 +193,14 @@ export default function LabClient() {
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
   };
 
-  // Every step of a minimum brings in a matching pair straight away.
+  // A changed minimum applies to the pair on screen straight away.
   const changeMinimums = (next: Minimums) => {
     if (QUALITY.every((q) => next[q.key] === minimums[q.key])) return;
     setNotice(null);
     setMinimums(next);
     setNoMatch(false);
-    if (!header || !bodyFont || !isFiltering(next)) return;
-    const found = freshPair(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
+    if (!header || !bodyFont) return;
+    const found = meetBar(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
     if (!found) return setNoMatch(true);
     if (found[0] === header && found[1] === bodyFont) return;
     refit();

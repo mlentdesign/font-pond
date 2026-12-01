@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { fonts, getFont } from "@/data/fonts";
-import { NO_MINIMUMS, QUALITY, clearsBar, freshPair, pairScores, pickPair, readMinimums } from "./quality";
+import { NO_MINIMUMS, QUALITY, clearsBar, meetBar, pairScores, pickPair, readMinimums } from "./quality";
 
 const headers = fonts.filter((f) => f.isHeaderSuitable);
 const bodies = fonts.filter((f) => f.isBodySuitable);
@@ -32,26 +32,21 @@ describe("lab quality filters", () => {
     pickPair(headers, bodies, current, free, { ...NO_MINIMUMS, legibility: 10 });
     expect(headers.map((f) => f.id).join()).toBe(before);
   });
-  it("brings a new matching pair even when the one on screen already matches", () => {
-    const m = { ...NO_MINIMUMS, personalityContrast: 5 };
-    const [h, b] = freshPair(headers, bodies, current, free, m)!;
-    expect(clearsBar(h, b, m)).toBe(true);
-    expect(h.id).not.toBe(current.header.id);
-    expect(b.id).not.toBe(current.body.id);
+  it("keeps the pair on screen when it already meets the minimums", () => {
+    expect(meetBar(headers, bodies, current, free, NO_MINIMUMS)).toEqual([current.header, current.body]);
   });
-  it("changes only the unlocked font", () => {
-    const m = { ...NO_MINIMUMS, legibility: 8 };
-    const [h, b] = freshPair(headers, bodies, current, { header: true, body: false }, m)!;
-    expect(h.id).toBe(current.header.id);
-    expect(b.id).not.toBe(current.body.id);
+  it("replaces a pair that falls short, changing one font when that is enough", () => {
+    const m = { ...NO_MINIMUMS, personalityContrast: 8 };
+    const start = { header: current.header, body: bodies.find((b) => !clearsBar(current.header, b, m))! };
+    const [h, b] = meetBar(headers, bodies, start, free, m)!;
     expect(clearsBar(h, b, m)).toBe(true);
+    expect(h.id === start.header.id || b.id === start.body.id).toBe(true);
   });
   it("never moves a locked font to meet the minimums", () => {
     const poor = { header: current.header, body: fonts.find((f) => f.bodyLegibilityScore === 1)! };
     const m = { ...NO_MINIMUMS, legibility: 9 };
-    expect(freshPair(headers, bodies, poor, { header: false, body: true }, m)).toBeNull();
-    expect(freshPair(headers, bodies, poor, { header: true, body: false }, m)![0].id).toBe(current.header.id);
-    expect(freshPair(headers, bodies, poor, { header: true, body: true }, m)).toBeNull();
+    expect(meetBar(headers, bodies, poor, { header: false, body: true }, m)).toBeNull();
+    expect(meetBar(headers, bodies, poor, { header: true, body: false }, m)![0].id).toBe(current.header.id);
   });
   it("clamps saved values", () => {
     expect(readMinimums({ legibility: 99, xHeightHarmony: 1 })).toEqual({ ...NO_MINIMUMS, legibility: 10 });
