@@ -24,7 +24,8 @@ export function readMinimums(saved?: Partial<Minimums>): Minimums {
   return out;
 }
 
-export const isFiltering = (m: Minimums) => QUALITY.some((q) => m[q.key] > q.min);
+export const countFilters = (m: Minimums) => QUALITY.filter((q) => m[q.key] > q.min).length;
+export const isFiltering = (m: Minimums) => countFilters(m) > 0;
 
 /** Scores for one pair, with the same markdowns the pair pages give fonts that cannot really be read. */
 export function pairScores(header: Font, body: Font): Minimums {
@@ -55,6 +56,20 @@ export function pickPair(headers: Font[], bodies: Font[], current: { header: Fon
     heads[at] = heads[left - 1];
     const partners = tails.filter((body) => body.id !== header.id && clearsBar(header, body, m));
     if (partners.length) return [header, partners[Math.floor(random() * partners.length)]];
+  }
+  return null;
+}
+
+/**
+ * The pair to show once the minimums change. The one on screen stays if it clears them; otherwise as little as
+ * possible changes: the body font first, then the header, then both. Locked fonts never move. Null when none can.
+ */
+export function meetBar(headers: Font[], bodies: Font[], current: { header: Font; body: Font }, locked: { header: boolean; body: boolean }, m: Minimums, random = Math.random): [Font, Font] | null {
+  if (clearsBar(current.header, current.body, m)) return [current.header, current.body];
+  for (const keep of [{ header: true, body: locked.body }, { header: locked.header, body: true }, locked]) {
+    if (keep.header && keep.body) continue;
+    const found = pickPair(headers, bodies, current, keep, m, random);
+    if (found) return found;
   }
   return null;
 }

@@ -3,7 +3,8 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { sliderFill } from "@/lib/slider-fill";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
-import { NO_MINIMUMS, QUALITY, isFiltering, type Minimums } from "./quality";
+import { NO_MINIMUMS, QUALITY, countFilters, type Minimums } from "./quality";
+import { nearMenu } from "./hover-area";
 
 export type CaseMode = "as-typed" | "upper" | "sentence" | "lower" | "title";
 
@@ -55,7 +56,7 @@ interface Leading { name: string; value: number; auto: boolean; min: number; max
 const menuHeading = { fontSize: "12px", color: "var(--text-label)", marginBottom: "8px" } as const;
 
 /** A three-dot button that opens a small panel beside it. */
-function KebabMenu({ label, buttonClass = "", dot = false, children }: { label: string; buttonClass?: string; dot?: boolean; children: (api: { close: () => void; panel: React.RefObject<HTMLDivElement | null> }) => React.ReactNode }) {
+function KebabMenu({ label, buttonClass = "", count = 0, children }: { label: string; buttonClass?: string; count?: number; children: (api: { close: () => void; panel: React.RefObject<HTMLDivElement | null> }) => React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -74,6 +75,36 @@ function KebabMenu({ label, buttonClass = "", dot = false, children }: { label: 
     document.addEventListener("pointerdown", onDown);
     menuRef.current?.querySelector<HTMLElement>('[aria-checked="true"], input[type="range"]')?.focus({ preventScroll: true });
     return () => document.removeEventListener("pointerdown", onDown);
+  }, [open]);
+
+  // With a mouse, moving away closes the menu. The path between the button and the menu counts as still on it.
+  useEffect(() => {
+    if (!open) return;
+    let leaving: ReturnType<typeof setTimeout> | undefined;
+    let visited = false; // a menu opened from the keyboard ignores a mouse that was never on it
+    const stay = () => { clearTimeout(leaving); leaving = undefined; };
+    const leave = () => {
+      if (!visited || leaving) return;
+      leaving = setTimeout(() => {
+        const typing = document.activeElement as HTMLElement | null;
+        if (typing && menuRef.current?.contains(typing)) typing.blur();
+        setOpen(false);
+      }, 200);
+    };
+    const onMove = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" || !buttonRef.current || !menuRef.current) return;
+      // A held button means a slider is being dragged, which may wander outside.
+      if (e.buttons || nearMenu(e.clientX, e.clientY, buttonRef.current.getBoundingClientRect(), menuRef.current.getBoundingClientRect())) { visited = true; stay(); }
+      else leave();
+    };
+    const onExit = (e: PointerEvent) => { if (e.pointerType === "mouse" && !e.buttons) leave(); };
+    document.addEventListener("pointermove", onMove);
+    document.documentElement.addEventListener("pointerleave", onExit);
+    return () => {
+      stay();
+      document.removeEventListener("pointermove", onMove);
+      document.documentElement.removeEventListener("pointerleave", onExit);
+    };
   }, [open]);
 
   const close = () => { setOpen(false); buttonRef.current?.focus({ preventScroll: true }); };
@@ -103,12 +134,12 @@ function KebabMenu({ label, buttonClass = "", dot = false, children }: { label: 
         title={label}
         className={`lab-icon flex items-center justify-center rounded-lg ${buttonClass}`}
       >
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        {count > 0 && <span aria-hidden="true" className="lab-count tabular-nums">{count}</span>}
+        <svg width={buttonClass ? 15 : 20} height="20" viewBox={buttonClass ? "2.5 0 15 20" : "0 0 20 20"} fill="currentColor" aria-hidden="true">
           <circle cx="4" cy="10" r="1.5" />
           <circle cx="10" cy="10" r="1.5" />
           <circle cx="16" cy="10" r="1.5" />
         </svg>
-        {dot && <span aria-hidden="true" className="lab-dot" />}
       </button>
       {open && (
         <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "256px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
@@ -163,11 +194,11 @@ function MenuReset({ label, disabled, panel, onClick }: { label: string; disable
   );
 }
 
-/** The font card's menu: the lowest pair scores that may appear in shuffles and font lists. */
-export function QualityMenu({ value, onChange }: { value: Minimums; onChange: (m: Minimums) => void }) {
-  const on = isFiltering(value);
+/** The page's menu: the lowest pair scores that may be shown, shuffled to or listed. */
+export function QualityMenu({ value, onChange, warning }: { value: Minimums; onChange: (m: Minimums) => void; warning: string | null }) {
+  const count = countFilters(value);
   return (
-    <KebabMenu label={on ? "Quality filters, on" : "Quality filters"} buttonClass="lab-corner" dot={on}>
+    <KebabMenu label={count ? `Quality filters, ${count} on` : "Quality filters"} buttonClass="lab-corner" count={count}>
       {({ panel }) => (
         <>
           <div className="uppercase tracking-wider font-medium" style={menuHeading}>Minimum scores</div>
@@ -177,7 +208,8 @@ export function QualityMenu({ value, onChange }: { value: Minimums; onChange: (m
                 value={value[q.key]} min={q.min} max={q.max} onChange={(n) => onChange({ ...value, [q.key]: n })} />
             ))}
           </div>
-          <MenuReset label="Reset filters" disabled={!on} panel={panel} onClick={() => onChange(NO_MINIMUMS)} />
+          <div role="status">{warning && <p style={{ marginTop: "16px", fontSize: "14px", lineHeight: "24px", color: "var(--text-ransom)" }}>{warning}</p>}</div>
+          <MenuReset label="Reset filters" disabled={!count} panel={panel} onClick={() => onChange(NO_MINIMUMS)} />
         </>
       )}
     </KebabMenu>
