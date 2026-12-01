@@ -2,16 +2,17 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { sliderFill } from "@/lib/slider-fill";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 
 export type CaseMode = "as-typed" | "upper" | "sentence" | "lower" | "title";
 
-// "mark" is the little sample of each style shown on the menu button and rows.
-const CASES: { id: CaseMode; label: string; mark: string }[] = [
-  { id: "as-typed", label: "As typed", mark: "Aa" },
-  { id: "upper", label: "All caps", mark: "AA" },
-  { id: "sentence", label: "Sentence case", mark: "Aa." },
-  { id: "lower", label: "All lowercase", mark: "aa" },
-  { id: "title", label: "Proper case", mark: "Aa Bb" },
+// "sample" shows which letters each style capitalizes; "As typed" shows a typing cursor instead.
+const CASES: { id: CaseMode; label: string; sample?: string }[] = [
+  { id: "as-typed", label: "As typed" },
+  { id: "upper", label: "All caps", sample: "AA BB" },
+  { id: "sentence", label: "Sentence case", sample: "Aa bb" },
+  { id: "lower", label: "All lowercase", sample: "aa bb" },
+  { id: "title", label: "Proper case", sample: "Aa Bb" },
 ];
 
 function Icon({ d, size = 20 }: { d: string; size?: number }) {
@@ -22,9 +23,9 @@ function Icon({ d, size = 20 }: { d: string; size?: number }) {
   );
 }
 
-const MENU_LINES = "M4 6h12M4 10h12M4 14h12";
 const PENCIL = "M12.5 4.5l3 3L7 16l-3.75.75L4 13zM11 6l3 3";
 const CHECK = "m4.5 10.5 3.5 3.5 7.5-8";
+const TYPING = "M7 3.5c2 0 3 1 3 2.5 0-1.5 1-2.5 3-2.5M7 16.5c2 0 3-1 3-2.5 0 1.5 1 2.5 3 2.5M10 6v8M8 10h4";
 
 export function LockButton({ label, locked, onToggle }: { label: string; locked: boolean; onToggle: () => void }) {
   // Animate only after a click, not when the page first shows.
@@ -36,14 +37,13 @@ export function LockButton({ label, locked, onToggle }: { label: string; locked:
       aria-pressed={locked}
       aria-label={`Lock ${label}`}
       title={locked ? `Unlock ${label}` : `Lock ${label}`}
-      className="outline-btn lab-lock flex shrink-0 items-center justify-center rounded-lg"
+      className="lab-icon lab-lock flex shrink-0 items-center justify-center rounded-lg"
       data-locked={locked}
       data-animate={touched}
     >
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path className="lab-lock-shackle" d="M7 9V6.5a3 3 0 0 1 6 0V9" />
-        <rect x="4.5" y="9" width="11" height="8" rx="2" />
-        <path d="M10 12.25v1.5" />
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="4" y="11" width="16" height="10" rx="2" />
+        <path d={locked ? "M8 11V7a4 4 0 0 1 8 0v4" : "M8 11V7a4 4 0 0 1 7.75-1.4"} />
       </svg>
     </button>
   );
@@ -53,7 +53,8 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
-  const current = CASES.find((c) => c.id === value) ?? CASES[0];
+  const menuRef = useRef<HTMLDivElement>(null);
+  useKeepOnScreen(menuRef, open);
 
   useEffect(() => {
     if (!open) return;
@@ -80,24 +81,26 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
   };
 
   return (
-    <div ref={wrapRef} style={{ position: "relative" }} onKeyDown={onKeyDown}>
+    <div ref={wrapRef} className="shrink-0" style={{ position: "relative" }} onKeyDown={onKeyDown}>
       <button
         ref={buttonRef}
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-haspopup="menu"
         aria-expanded={open}
-        aria-label={`${label}: ${current.label}`}
-        title={current.label}
-        className="outline-btn lab-button flex items-center justify-center rounded-lg"
-        style={{ minWidth: "88px", gap: "8px", padding: "0 12px" }}
+        aria-label={label}
+        title={label}
+        className="lab-icon flex items-center justify-center rounded-lg"
       >
-        <span aria-hidden="true">{current.mark}</span>
-        <Icon d={MENU_LINES} />
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <circle cx="4" cy="10" r="1.5" />
+          <circle cx="10" cy="10" r="1.5" />
+          <circle cx="16" cy="10" r="1.5" />
+        </svg>
       </button>
       {open && (
-        <div role="menu" aria-label={label} className="rounded-lg" style={{ position: "absolute", right: 0, top: "100%", marginTop: "8px", zIndex: 20, width: "224px", background: "var(--bg-card)", border: "2px solid var(--border)", boxShadow: "var(--shadow-input-focus)", padding: "8px 0" }}>
-          <div aria-hidden="true" className="uppercase" style={{ padding: "0 16px 8px", marginBottom: "8px", borderBottom: "1px solid var(--border)", fontSize: "12px", letterSpacing: "0.08em", color: "var(--text-muted)" }}>Text style</div>
+        <div ref={menuRef} role="menu" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "240px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
+          <div aria-hidden="true" className="uppercase tracking-wider font-medium" style={{ fontSize: "12px", color: "var(--text-label)", marginBottom: "8px" }}>Capitalization</div>
           {CASES.map((c) => (
             <button
               key={c.id}
@@ -105,16 +108,12 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
               role="menuitemradio"
               aria-checked={c.id === value}
               onClick={() => { onChange(c.id); close(); }}
-              className="lab-menu-item flex w-full items-center justify-between"
-              style={{ gap: "16px", padding: "8px 16px", fontWeight: c.id === value ? 600 : 400 }}
+              className="lab-menu-item flex w-full items-center"
+              style={{ gap: "8px", padding: "4px 0" }}
             >
-              <span className="flex items-center" style={{ gap: "4px" }}>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style={{ visibility: c.id === value ? "visible" : "hidden" }}>
-                  <path d="m3.5 8.5 3 3 6-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                {c.label}
-              </span>
-              <span aria-hidden="true" style={{ color: "var(--text-muted)" }}>{c.mark}</span>
+              <span aria-hidden="true" className="flex shrink-0" style={{ width: "20px", color: "var(--accent)" }}>{c.id === value && <Icon d={CHECK} />}</span>
+              <span className="flex-1">{c.label}</span>
+              <span aria-hidden="true" className="flex shrink-0" style={{ color: "var(--text-muted)" }}>{c.sample ?? <Icon d={TYPING} />}</span>
             </button>
           ))}
         </div>
@@ -165,11 +164,9 @@ export function SampleField({ id, label, value, onChange, expanded, onExpand, me
 
   return (
     <div>
-      <div className="flex items-center justify-between" style={{ marginBottom: "8px", gap: "8px" }}>
-        <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em" }}>{label}</label>
-        {menu}
-      </div>
-      <div style={{ position: "relative" }}>
+      <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>{label}</label>
+      <div className="flex items-start" style={{ gap: "8px" }}>
+      <div className="flex-1 min-w-0" style={{ position: "relative" }}>
         {expanded ? (
           <textarea ref={boxRef} id={id} rows={1} value={value} onChange={(e) => onChange(e.target.value)} className="lab-field w-full rounded-lg outline-none" style={{ resize: "none", overflow: "hidden", display: "block", paddingRight: "48px" }} />
         ) : (
@@ -188,6 +185,8 @@ export function SampleField({ id, label, value, onChange, expanded, onExpand, me
         >
           <Icon d={expanded ? CHECK : PENCIL} />
         </button>
+      </div>
+      {menu}
       </div>
     </div>
   );

@@ -3,6 +3,8 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Font } from "@/data/types";
 import { formatClassification, getSourceLabel } from "@/lib/text";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+import { loadFont, getFontFamily } from "@/lib/fonts";
 
 const MAX_ROWS = 60;
 
@@ -44,8 +46,23 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
   const [active, setActive] = useState(0);
   const wrapRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
+  useKeepOnScreen(listRef, open);
 
   const results = useMemo(() => rank(fonts, query), [fonts, query]);
+
+  // Each name is set in its own font, loaded only as its row scrolls near.
+  useEffect(() => {
+    const list = listRef.current;
+    if (!open || !list) return;
+    const seen = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        const f = e.isIntersecting ? results[Number((e.target as HTMLElement).dataset.row)] : undefined;
+        if (f) { loadFont(f); seen.unobserve(e.target); }
+      }
+    }, { root: list, rootMargin: "160px 0px" });
+    list.querySelectorAll("[data-row]").forEach((row) => seen.observe(row));
+    return () => seen.disconnect();
+  }, [open, results]);
 
   useEffect(() => { setActive(0); }, [query]);
 
@@ -106,8 +123,8 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
           ref={listRef}
           id={`${id}-list`}
           role="listbox"
-          className="rounded-lg"
-          style={{ position: "absolute", left: 0, right: 0, top: "100%", marginTop: "8px", zIndex: 20, maxHeight: "320px", overflowY: "auto", background: "var(--bg-card)", border: "1px solid var(--border)", boxShadow: "var(--shadow-input-focus)", listStyle: "none", padding: "8px 0" }}
+          className="rounded-xl shadow-lg"
+          style={{ position: "absolute", left: 0, right: 0, top: "calc(100% + 8px)", zIndex: 50, maxHeight: "320px", overflowY: "auto", background: "var(--bg-card)", border: "2px solid var(--border)", listStyle: "none", padding: "8px 0" }}
         >
           {results.length === 0 && (
             <li style={{ padding: "8px 16px", fontSize: "14px", color: "var(--text-muted)" }}>No fonts match that</li>
@@ -116,13 +133,14 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
             <li
               key={f.id}
               role="option"
+              data-row={i}
               aria-selected={value?.id === f.id}
               onMouseEnter={() => setActive(i)}
               onMouseDown={(e) => { e.preventDefault(); choose(f); }}
               className="flex items-center justify-between"
               style={{ gap: "16px", padding: "8px 16px", cursor: "pointer", fontSize: "16px", color: "var(--text-heading)", background: i === active ? "var(--bg-card-hover)" : "transparent", fontWeight: value?.id === f.id ? 600 : 400 }}
             >
-              <span className="truncate">{f.name}</span>
+              <span className="truncate" style={{ fontFamily: getFontFamily(f.name, f.source), fontSize: "20px", lineHeight: "32px" }}>{f.name}</span>
               <span className="shrink-0" style={{ fontSize: "12px", color: "var(--text-muted)" }}>
                 {formatClassification(f.classification)} · {getSourceLabel(f.source)}
               </span>

@@ -3,10 +3,12 @@ import { DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 
 export const HEADER_RANGE = { min: 16, max: 160 };
 export const BODY_RANGE = { min: 10, max: 40 };
-// Auto sizing never goes below these; a very long sample scrolls instead of turning tiny.
+// Auto sizing prefers to stay at or above these, and goes smaller only for a very long sample.
 const AUTO_HEADER_MIN = 24;
 const AUTO_BODY_MIN = 14;
-const BOTTOM_GAP = 32;
+// Line spacing runs from tight (0) to loose (100). Sizes are chosen at REST; spacing then takes up the remainder.
+const REST = 30;
+const leading = (t: number) => ({ heading: 1.05 + (0.35 * t) / 100, body: 1.4 + (0.6 * t) / 100 });
 
 interface Options {
   headerSize: number; bodySize: number;
@@ -16,13 +18,19 @@ interface Options {
   mounted: boolean; // the sample card is on the page
 }
 
-/** Grows (or shrinks) the auto sizes so the sample card ends just above the bottom of the screen. */
+/** True when the sample card sits beside the controls and not above them. */
+export const isSideBySide = () => window.matchMedia("(min-width: 64rem)").matches;
+
+/**
+ * Side by side, sizes the auto text and its line spacing so the sample card is exactly as tall as the
+ * controls panel. Stacked, auto text uses the standard sizes.
+ */
 export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHeaderSize, setBodySize, content, mounted }: Options) {
-  const area = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const body = useRef<HTMLParagraphElement>(null);
-  const [tick, setTick] = useState(0); // the window resized or a font finished loading
+  const [tick, setTick] = useState(0); // the window or panel resized, or a font finished loading
 
   useEffect(() => {
     const again = () => setTick((t) => t + 1);
@@ -35,19 +43,38 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     };
   }, []);
 
-  // A web font arriving changes the card's height without changing any state.
+  // A web font arriving or a text box opening changes a height without changing any size state.
   useEffect(() => {
-    if (!card.current) return;
+    if (!card.current || !panel.current) return;
     const seen = new ResizeObserver(() => setTick((t) => t + 1));
     seen.observe(card.current);
+    seen.observe(panel.current);
     return () => seen.disconnect();
   }, [mounted]);
 
   useLayoutEffect(() => {
-    const a = area.current, c = card.current, h = heading.current, p = body.current;
-    if (!a || !c || !h || !p || (!headerAuto && !bodyAuto)) return;
-    const room = window.innerHeight - (a.getBoundingClientRect().top + window.scrollY) - BOTTOM_GAP;
-    const apply = (hs: number, bs: number) => { h.style.fontSize = `${hs}px`; p.style.fontSize = `${bs}px`; };
+    const side = panel.current, wrap = card.current, h = heading.current, p = body.current;
+    const box = wrap?.firstElementChild as HTMLElement | null | undefined;
+    if (!side || !box || !h || !p) return;
+    const apply = (hs: number, bs: number, t: number) => {
+      h.style.fontSize = `${hs}px`;
+      p.style.fontSize = `${bs}px`;
+      h.style.lineHeight = String(leading(t).heading);
+      p.style.lineHeight = String(leading(t).body);
+    };
+
+    if (!isSideBySide()) {
+      const hs = headerAuto ? DEFAULT_HEADER_SIZE : headerSize;
+      const bs = bodyAuto ? DEFAULT_BODY_SIZE : bodySize;
+      box.style.minHeight = "";
+      apply(hs, bs, REST);
+      setHeaderSize(hs);
+      setBodySize(bs);
+      return;
+    }
+
+    const room = side.offsetHeight;
+    box.style.minHeight = "";
     // Measure with whole words only, so a size that would split a word counts as too big.
     h.style.overflowWrap = p.style.overflowWrap = "normal";
     const wide = (el: HTMLElement) => el.scrollWidth > el.clientWidth + 1;
@@ -58,23 +85,32 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
       }
       return lo;
     };
-    const headerCap = largest(AUTO_HEADER_MIN, HEADER_RANGE.max, (n) => { apply(n, bodySize); return !wide(h); });
-    const bodyCap = largest(AUTO_BODY_MIN, BODY_RANGE.max, (n) => { apply(headerSize, n); return !wide(p); });
+    const headerCap = largest(HEADER_RANGE.min, HEADER_RANGE.max, (n) => { apply(n, bodySize, REST); return !wide(h); });
+    const bodyCap = largest(BODY_RANGE.min, BODY_RANGE.max, (n) => { apply(headerSize, n, REST); return !wide(p); });
+    const fits = (hs: number, bs: number, t: number) => { apply(hs, bs, t); return box.offsetHeight <= room; };
+
     // One scale for both keeps the header-to-body proportion until one of them reaches its limit.
-    const at = (step: number): [number, number] => {
-      const scale = step / 100;
-      return [
-        headerAuto ? Math.min(headerCap, Math.max(AUTO_HEADER_MIN, Math.round(DEFAULT_HEADER_SIZE * scale))) : headerSize,
-        bodyAuto ? Math.min(bodyCap, Math.max(AUTO_BODY_MIN, Math.round(DEFAULT_BODY_SIZE * scale))) : bodySize,
+    const solve = (headerMin: number, bodyMin: number, t: number): [number, number] => {
+      const at = (step: number): [number, number] => [
+        headerAuto ? Math.min(headerCap, Math.max(headerMin, Math.round((DEFAULT_HEADER_SIZE * step) / 100))) : headerSize,
+        bodyAuto ? Math.min(bodyCap, Math.max(bodyMin, Math.round((DEFAULT_BODY_SIZE * step) / 100))) : bodySize,
       ];
+      return at(largest(0, 1000, (n) => fits(...at(n), t)));
     };
-    const step = largest(0, 700, (n) => { apply(...at(n)); return c.offsetHeight <= room; });
-    const [hs, bs] = at(step);
-    apply(hs, bs);
+    let t = REST;
+    let [hs, bs] = solve(AUTO_HEADER_MIN, AUTO_BODY_MIN, t);
+    if (!fits(hs, bs, t)) {
+      t = 0;
+      [hs, bs] = solve(HEADER_RANGE.min, BODY_RANGE.min, t);
+    }
+    // Then spread the lines to use what is left.
+    t = largest(t, 100, (n) => fits(hs, bs, n));
+    apply(hs, bs, t);
     h.style.overflowWrap = p.style.overflowWrap = "anywhere";
+    box.style.minHeight = `${room}px`;
     setHeaderSize(hs);
     setBodySize(bs);
   }, [mounted, content, tick, headerAuto, bodyAuto, headerSize, bodySize, setHeaderSize, setBodySize]);
 
-  return { area, card, heading, body };
+  return { panel, card, heading, body };
 }
