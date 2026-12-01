@@ -7,7 +7,7 @@
  *     measurementId: "G-XXXXXXX",        // Google Analytics 4
  *     siteName: "Party Pal",
  *     policyUrl: "/privacy-app",
- *     geoUrl: "https://…/geo",           // returns { country, region }
+ *     geoUrl: "https://…/geo",           // optional: returns { country, region }; a default lookup covers any site
  *     theme: { … },                      // optional, see DEFAULT_THEME
  *     onChange: (record) => { … },       // optional: save the answer to an account
  *   });
@@ -128,6 +128,11 @@
   // ── Geo ─────────────────────────────────────────────────────────────────
 
   const GEO_KEY = "bakedgood:geo";
+  // Her rule 2026-11-29: every site looks the visitor up, with nothing to set up.
+  // This answers any site, on any host. A site's own geoUrl is tried first; if it
+  // is missing or fails, this one is used. (The shareable kit blanks it.)
+  const DEFAULT_GEO = "https://melware.art/geo";
+
   async function locate(url) {
     try { const c = JSON.parse(sessionStorage.getItem(GEO_KEY) || "null"); if (c) return c; } catch {}
     if (!url) return null;
@@ -154,6 +159,39 @@
     return { analytics_storage: g(analytics), ad_storage: g(ads), ad_user_data: g(ads), ad_personalization: g(ads) };
   }
 
+  // Owner devices: open any site once with ?me=<device> (e.g. ?me=air, ?me=phone) and a cookie on the
+  // whole domain marks that browser; ?me=off clears it. Headless test browsers mark themselves. The mark
+  // is sent to Google Analytics as the visitor_id dimension ("me-air"), so reports can leave the owner's own visits out.
+  function ownerMark() {
+    try {
+      const q = /[?&]me=([\w-]{1,24})/.exec(location.search);
+      if (q) {
+        const val = q[1] === "off" ? "; max-age=0" : q[1] + "; max-age=63072000";
+        const root = "." + location.hostname.split(".").slice(-2).join(".");
+        document.cookie = "mw_me=" + val + "; path=/; SameSite=Lax"; // this host (works on vercel.app and web.app too)
+        document.cookie = "mw_me=" + val + "; path=/; SameSite=Lax; domain=" + root; // every sibling subdomain
+      }
+      const c = /(?:^|; )mw_me=([\w-]+)/.exec(document.cookie);
+      if (c) return "me-" + c[1];
+      if (/HeadlessChrome|Playwright/.test(navigator.userAgent)) return "me-bot";
+    } catch {}
+    return "";
+  }
+
+  // How the site is being seen, in a few fixed words. Nothing here identifies anyone. To read them in
+  // reports, register each name as an event-scoped custom dimension in the property.
+  function visitDetails() {
+    const is = (q) => !!(window.matchMedia && window.matchMedia(q).matches);
+    const w = window.innerWidth;
+    return {
+      layout: w < 530 ? "phone" : w < 1024 ? "tablet" : "desktop",
+      color_scheme: is("(prefers-color-scheme: dark)") ? "dark" : "light",
+      motion: is("(prefers-reduced-motion: reduce)") ? "reduced" : "full",
+      display_mode: is("(display-mode: standalone)") || window.navigator.standalone ? "installed" : "browser",
+      pointer_type: is("(pointer: coarse)") ? "touch" : "mouse",
+    };
+  }
+
   function loadGA(id, analytics, ads) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || gtag;
@@ -163,6 +201,17 @@
     if (!analytics) return;
     gaLoaded = true;
     window.gtag("consent", "default", consentState(analytics, ads));
+    // Every config call (the site's own, and the umbrella one from its init script) carries the visit
+    // details, plus visitor_id on the owner's own browsers.
+    const extra = visitDetails();
+    const mark = ownerMark();
+    if (mark) extra.visitor_id = mark;
+    const base = window.gtag;
+    window.gtag = function () {
+      const a = Array.prototype.slice.call(arguments);
+      if (a[0] === "config") a[2] = Object.assign({}, extra, a[2]);
+      return base.apply(this, a);
+    };
     // pageConfigures: the page queues its own js/config calls on dataLayer (so it can
     // attach extra properties); gtag.js replays them once it loads, so skip ours.
     if (!(state.cfg && state.cfg.pageConfigures)) {
@@ -278,7 +327,7 @@ ${p}[data-bakedgood-modal] [data-bg-root]{max-width:min(${ui.width}, 100%)}
 ${p}[data-bg-body]{margin:0}
 ${p}[data-bg-stack]{display:flex;flex-direction:column;gap:${ui.gap}}
 ${p}[data-bg-actions]:not([class]){display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-${p}[data-bg-actions]>*{flex:1 1 0}
+${p}[data-bg-actions]>*{flex:1 1 0;white-space:nowrap}
 ${p}[data-bg-switch-row]{display:flex;align-items:center;justify-content:space-between;gap:16px}
 ${p}[data-bg-category]{padding:16px 0;border-top:1px solid ${t.border}}
 ${p}[data-bg-desc]{margin:8px 0 0;font-size:13px;line-height:1.4}
@@ -306,7 +355,7 @@ ${p}[data-bg-switch][disabled]{cursor:default;opacity:.72}
 .bg-muted{color:${t.muted}}
 .bg-link{color:inherit}
 .bg-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-.bg-button{font:inherit;font-weight:600;cursor:pointer;padding:12px 24px;border-radius:${t.buttonRadius};
+.bg-button{font:inherit;font-weight:600;cursor:pointer;padding:12px 8px;border-radius:${t.buttonRadius};
   border:1px solid ${t.buttonBorder};background:${t.buttonBg};color:${t.buttonText}}
 .bg-button:focus-visible,.bg-link:focus-visible,[data-bg-switch]:focus-visible{outline:2px solid ${t.focus};outline-offset:2px}
 :host{--bg-switch-on:${t.focus};--bg-switch-off:${t.border};--bg-switch-thumb:${t.surface}}
@@ -497,7 +546,11 @@ ${p}[data-bg-switch][disabled]{cursor:default;opacity:.72}
       if (t) { e.preventDefault(); openChoices(); }
     });
 
-    const geo = cfg.geo || (await locate(cfg.geoUrl));
+    let geo = cfg.geo || (await locate(cfg.geoUrl));
+    if (!geo?.country && DEFAULT_GEO && cfg.geoUrl !== DEFAULT_GEO) {
+      try { sessionStorage.removeItem(GEO_KEY); } catch {}
+      geo = await locate(DEFAULT_GEO);
+    }
     state.tier = tierFor(geo, Date.now());
     // quietOutsideOptIn sites keep their "Your privacy choices" link hidden
     // (<a hidden data-bakedgood-choices>) and reveal it only where a choice is owed.
