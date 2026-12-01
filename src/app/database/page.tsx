@@ -1,5 +1,6 @@
 "use client";
 
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useState, useEffect, useMemo, useRef } from "react";
 import Link from "next/link";
 import { fonts } from "@/data/fonts";
@@ -134,6 +135,8 @@ export default function DatabasePage() {
   const tableRef = useRef<HTMLDivElement>(null);
   const stickyRef = useRef<HTMLDivElement>(null);
   const filterRef = useRef<HTMLDivElement>(null);
+  const filterMenuRef = useRef<HTMLDivElement>(null);
+  useKeepOnScreen(filterMenuRef, filterOpen);
   const headerScrollRef = useRef<HTMLDivElement>(null);
   const bodyScrollRef = useRef<HTMLDivElement>(null);
   const [stickyTop, setStickyTop] = useState(100);
@@ -420,6 +423,7 @@ export default function DatabasePage() {
               {/* Filter dropdown — right-aligned on desktop, left-aligned on mobile */}
               {filterOpen && (
                 <div
+                  ref={filterMenuRef}
                   className="absolute rounded-xl shadow-lg db-filter-dropdown"
                   role="dialog"
                   aria-label="Filter fonts"

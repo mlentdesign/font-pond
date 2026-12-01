@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import { createPortal } from "react-dom";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 
 // Tooltip descriptions for technical typography terms
 const TOOLTIP_DESCRIPTIONS: Record<string, string> = {
@@ -50,6 +51,8 @@ export function InfoTooltip({ label }: { label: string }) {
   const iconRef = useRef<HTMLSpanElement>(null);
   const hideTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isMobile = useIsMobile();
+  const tipRef = useRef<HTMLSpanElement>(null);
+  useKeepOnScreen(tipRef, show && !!pos, iconRef);
 
   const scheduleHide = () => {
     hideTimeout.current = setTimeout(() => setShow(false), 300);
@@ -62,9 +65,9 @@ export function InfoTooltip({ label }: { label: string }) {
     if (iconRef.current) {
       const rect = iconRef.current.getBoundingClientRect();
       // The 240px tooltip centres on the icon. Near either side of a phone screen that
-      // ran it past the edge and cut its text off, so keep it 16px inside the screen.
+      // ran it past the edge and cut its text off, so keep it 8px inside the screen.
       const half = 120;
-      const gutter = 16;
+      const gutter = 8;
       const screenWidth = document.documentElement.clientWidth;
       const center = Math.min(
         Math.max(rect.left + rect.width / 2, half + gutter),
@@ -132,6 +135,7 @@ export function InfoTooltip({ label }: { label: string }) {
       {/* Trailing portal tooltip */}
       {show && pos && typeof document !== "undefined" && createPortal(
         <span
+          ref={tipRef}
           className="rounded-lg shadow-lg"
           onMouseEnter={isMobile ? undefined : cancelHide}
           onMouseLeave={isMobile ? undefined : scheduleHide}

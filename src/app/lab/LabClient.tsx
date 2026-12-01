@@ -9,7 +9,8 @@ import { loadFont, pinFonts, ensureFontsRendered, getFontFamily } from "@/lib/fo
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
 import { CaseMenu, LockButton, SampleField, SizeControl, type CaseMode } from "./LabControls";
-import { HEADER_RANGE, BODY_RANGE, useFitSizes } from "./use-fit-sizes";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+import { HEADER_RANGE, BODY_RANGE, isSideBySide, useFitSizes } from "./use-fit-sizes";
 
 function applyCase(text: string, mode: CaseMode): string {
   switch (mode) {
@@ -48,7 +49,7 @@ export default function LabClient() {
   const [headerSize, setHeaderSize] = useState(DEFAULT_HEADER_SIZE);
   const [bodySize, setBodySize] = useState(DEFAULT_BODY_SIZE);
   const [ready, setReady] = useState(false);
-  // An "auto" size fills the screen; typing or dragging holds it until the next font change.
+  // An "auto" size is chosen by the page. Side by side, a typed or dragged size holds until the next font change.
   const [headerAuto, setHeaderAuto] = useState(true);
   const [bodyAuto, setBodyAuto] = useState(true);
   const [headerLocked, setHeaderLocked] = useState(false);
@@ -57,6 +58,8 @@ export default function LabClient() {
   const [notice, setNotice] = useState(false);
   const noticeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(noticeTimer.current), []);
+  const noticeRef = useRef<HTMLDivElement>(null);
+  useKeepOnScreen(noticeRef, notice);
 
   // Restore the last session (localStorage only, never the URL).
   useEffect(() => {
@@ -109,7 +112,8 @@ export default function LabClient() {
     mounted: !!header && !!bodyFont,
     content: [header?.id, bodyFont?.id, headingShown, bodyShown].join("\n"),
   });
-  const refit = () => { setHeaderAuto(true); setBodyAuto(true); };
+  // Stacked, an edited size stays put.
+  const refit = () => { if (isSideBySide()) { setHeaderAuto(true); setBodyAuto(true); } };
   const chooseHeader = (f: Font) => { refit(); setHeader(f); };
   const chooseBody = (f: Font) => { refit(); setBodyFont(f); };
 
@@ -159,8 +163,9 @@ export default function LabClient() {
           Pick any two of {fonts.length.toLocaleString()} fonts, swap them, and test your own text.
         </p>
 
-        <div ref={sample.area} className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
+        <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
           {/* Controls: left column on desktop, below the sample on tablet and phone */}
+          <div ref={sample.panel} className="min-w-0">
           <SectionCard className="flex flex-col" style={{ gap: "24px" }}>
             <div className="flex flex-col" style={{ gap: "16px" }}>
               <FontPicker label="Header font" fonts={sorted} value={header} onChange={chooseHeader}
@@ -179,7 +184,7 @@ export default function LabClient() {
                   Swap fonts
                 </button>
                 <div role="status" style={{ position: "absolute", left: 0, right: 0, top: "100%", marginTop: "4px", zIndex: 10, pointerEvents: "none" }}>
-                  {notice && <div className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{LOCKED_MESSAGE}</div>}
+                  {notice && <div ref={noticeRef} className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{LOCKED_MESSAGE}</div>}
                 </div>
               </div>
             </div>
@@ -187,17 +192,18 @@ export default function LabClient() {
             <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
               <SampleField id="lab-headline" label="Header text" value={headline} onChange={setHeadline}
                 expanded={expanded === "header"} onExpand={(o) => setExpanded(o ? "header" : null)}
-                menu={<CaseMenu label="Header text style" value={headerCase} onChange={setHeaderCase} />} />
+                menu={<CaseMenu label="Header text options" value={headerCase} onChange={setHeaderCase} />} />
               <SizeControl id="lab-header-size" label="Header size" value={headerSize} {...HEADER_RANGE} onChange={(n) => { setHeaderAuto(false); setHeaderSize(n); }} />
             </div>
 
             <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
               <SampleField id="lab-body" label="Body text" value={bodyText} onChange={setBodyText}
                 expanded={expanded === "body"} onExpand={(o) => setExpanded(o ? "body" : null)}
-                menu={<CaseMenu label="Body text style" value={bodyCase} onChange={setBodyCase} />} />
+                menu={<CaseMenu label="Body text options" value={bodyCase} onChange={setBodyCase} />} />
               <SizeControl id="lab-body-size" label="Body size" value={bodySize} {...BODY_RANGE} onChange={(n) => { setBodyAuto(false); setBodySize(n); }} />
             </div>
           </SectionCard>
+          </div>
 
           {/* Sample: first on phone and tablet, right column and sticky on desktop */}
           <div className="order-first lg:order-none lg:sticky" style={{ top: "96px" }}>

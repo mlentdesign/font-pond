@@ -4,6 +4,7 @@ import { useState, useCallback, useRef, Suspense } from "react";
 import { useRouter } from "next/navigation";
 import { RansomHeader } from "./RansomHeader";
 import { navigateToFont } from "@/lib/navigate";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 
 export function HeaderWithFontInfo() {
   const [currentFont, setCurrentFont] = useState("");
@@ -11,6 +12,8 @@ export function HeaderWithFontInfo() {
   const [showTooltip, setShowTooltip] = useState(false);
   const hideTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const router = useRouter();
+  const tipRef = useRef<HTMLSpanElement>(null);
+  useKeepOnScreen(tipRef, showTooltip);
 
   const handleFontChange = useCallback((fontName: string, fontSlug: string) => {
     setCurrentFont(fontName);
@@ -89,6 +92,7 @@ export function HeaderWithFontInfo() {
 
           {showTooltip && (
             <span
+              ref={tipRef}
               className="absolute rounded-lg shadow-lg card-hover"
               onMouseEnter={cancelHide}
               onMouseLeave={scheduleHide}

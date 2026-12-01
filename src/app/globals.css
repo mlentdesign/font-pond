@@ -444,23 +444,20 @@ input[type="range"]::-moz-range-track {
 .lab-button { height: 40px; cursor: pointer; font-size: 16px; font-weight: 500; }
 .lab-field { min-height: 40px; font-size: 16px; line-height: 24px; padding: 8px 16px; background: var(--bg-input); color: var(--text-heading); box-shadow: var(--shadow-input); }
 .lab-menu-item { cursor: pointer; background: transparent; border: none; text-align: left; font-size: 16px; color: var(--text-heading); }
-.lab-menu-item:hover, .lab-menu-item:focus-visible { background: var(--bg-card-hover); outline: none; }
-.lab-lock { width: 40px; height: 40px; cursor: pointer; transition: background 0.2s, border-color 0.2s, color 0.2s; }
-.lab-lock[data-locked="true"] { background: var(--btn-bg) !important; border-color: var(--btn-bg) !important; color: var(--btn-text) !important; }
+.lab-menu-item { color: var(--text-body); }
+.lab-menu-item:hover { opacity: 0.7; }
+.lab-icon { width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); transition: color 0.2s; }
+.lab-icon:hover, .lab-icon[aria-expanded="true"], .lab-lock[data-locked="true"] { color: var(--text-heading); }
 .lab-edit { position: absolute; top: 0; right: 0; width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); }
 .lab-edit:hover, .lab-edit:focus-visible { color: var(--text-heading); }
 .lab-size { width: 80px; height: 40px; gap: 4px; padding: 8px 12px; white-space: nowrap; }
 .lab-size input { flex: 1 1 0; width: 0; min-width: 0; border: none; padding: 0; text-align: right; font-size: 16px; }
 .lab-size span { flex-shrink: 0; }
-/* Open: the shackle lifts and swings off the right-hand post. Closed: it drops home. */
-.lab-lock-shackle { transform-origin: 7px 9px; transition: transform 0.35s cubic-bezier(0.34, 1.8, 0.64, 1); }
-.lab-lock[data-locked="false"] .lab-lock-shackle { transform: translateY(-1.5px) rotate(-24deg); }
 .lab-lock[data-animate="true"][data-locked="true"] svg { animation: lab-lock-snap 0.35s ease-out; }
 .lab-lock[data-animate="true"][data-locked="false"] svg { animation: lab-lock-wiggle 0.4s ease-out; }
 @keyframes lab-lock-snap { 40% { transform: translateY(2px) scale(0.88); } 70% { transform: scale(1.12); } }
 @keyframes lab-lock-wiggle { 30% { transform: rotate(-12deg); } 60% { transform: rotate(8deg); } }
 @media (prefers-reduced-motion: reduce) {
-  .lab-lock-shackle { transition: none; }
   .lab-lock svg { animation: none !important; }
 }
 

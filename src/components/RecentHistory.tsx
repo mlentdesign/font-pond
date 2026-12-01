@@ -3,6 +3,26 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { useAppState } from "@/lib/store";
+import { fonts } from "@/data/fonts";
+import type { RecentHistoryItem } from "@/data/types";
+import { loadFont, getFontFamily } from "@/lib/fonts";
+import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+
+const byName = new Map(fonts.map((f) => [f.name, f]));
+
+/** The saved label, with each font name set in its own font. */
+function InOwnFont({ item }: { item: RecentHistoryItem }) {
+  const names = item.type === "pair" ? item.label.split(" + ") : [item.label];
+  return names.map((name, i) => {
+    const font = byName.get(name);
+    return (
+      <span key={i}>
+        {i > 0 && " + "}
+        <span style={font && { fontFamily: getFontFamily(font.name, font.source) }}>{name}</span>
+      </span>
+    );
+  });
+}
 
 export function RecentHistory() {
   const { recentItems } = useAppState();
@@ -16,6 +36,17 @@ export function RecentHistory() {
     const id = setTimeout(() => setMenuMounted(false), 160);
     return () => clearTimeout(id);
   }, [isOpen]);
+
+  useKeepOnScreen(menuRef, isOpen && menuMounted, containerRef);
+  useEffect(() => {
+    if (!isOpen) return;
+    for (const item of recentItems) {
+      for (const name of item.label.split(" + ")) {
+        const font = byName.get(name);
+        if (font) loadFont(font);
+      }
+    }
+  }, [isOpen, recentItems]);
 
   // Close on click outside
   useEffect(() => {
@@ -90,7 +121,7 @@ export function RecentHistory() {
             <div style={{ padding: "12px 16px", borderBottom: "1px solid var(--divider)" }}>
               <h3 className="font-medium uppercase tracking-wider" style={{ fontSize: "12px", color: "var(--text-label)" }}>RECENTLY VIEWED</h3>
             </div>
-            <ul className="overflow-y-auto" style={{ maxHeight: "280px" }}>
+            <ul className="overflow-y-auto" style={{ maxHeight: "min(280px, calc(100dvh - 144px))" }}>
               {recentItems.map((item) => (
                 <li key={item.id}>
                   <Link
@@ -110,8 +141,8 @@ export function RecentHistory() {
                     >
                       {item.type === "pair" ? "Pair" : "Font"}
                     </span>
-                    <p className="truncate flex-1" style={{ fontSize: "16px", color: "var(--text-body)" }}>
-                      {item.label}
+                    <p className="truncate flex-1" style={{ fontSize: "16px", lineHeight: "24px", color: "var(--text-body)" }}>
+                      <InOwnFont item={item} />
                     </p>
                   </Link>
                 </li>
