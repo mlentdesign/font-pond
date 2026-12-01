@@ -35,9 +35,11 @@ interface Props {
   value: Font | null;
   onChange: (font: Font) => void;
   action?: React.ReactNode; // button shown inside the field, on the far right
+  corner?: React.ReactNode; // button at the far right of the label's line
+  passes?: (font: Font) => boolean; // quality filter on the list
 }
 
-export function FontPicker({ label, fonts, value, onChange, action }: Props) {
+export function FontPicker({ label, fonts, value, onChange, action, corner, passes }: Props) {
   const id = useId();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -46,7 +48,10 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
   const listRef = useRef<HTMLUListElement>(null);
   useKeepOnScreen(listRef, open);
 
-  const results = useMemo(() => rank(fonts, query), [fonts, query]);
+  // Worked out only while the list is open: filtering scores every font.
+  const matches = useMemo(() => (open ? rank(fonts, query) : []), [open, fonts, query]);
+  const results = useMemo(() => (passes ? matches.filter(passes) : matches), [matches, passes]);
+  const hidden = matches.length - results.length;
 
   // Each name is set in its own font, applied and loaded only as its row scrolls near. Rows stay
   // watched because the loader drops old fonts on a long scroll, and they must come back on the way up.
@@ -78,7 +83,7 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
 
   useEffect(() => {
     if (!open) return;
-    const el = listRef.current?.children[active] as HTMLElement | undefined;
+    const el = listRef.current?.querySelector(`[data-row="${active}"]`);
     el?.scrollIntoView({ block: "nearest" });
   }, [active, open]);
 
@@ -97,9 +102,13 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
 
   return (
     <div ref={wrapRef} style={{ position: "relative" }}>
-      <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>
-        {label}
-      </label>
+      <div style={{ position: "relative", marginBottom: "8px" }}>
+        <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em" }}>
+          {label}
+        </label>
+        {/* Centered on the label's line, and in a column with the lock inside the field below. */}
+        {corner && <div style={{ position: "absolute", right: "8px", top: "50%", transform: "translateY(-50%)", zIndex: 1 }}>{corner}</div>}
+      </div>
       <div className="flex" style={{ position: "relative" }}>
       <input
         id={id}
@@ -127,8 +136,12 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
           className="rounded-xl shadow-lg"
           style={{ position: "absolute", left: 0, right: 0, top: "calc(100% + 8px)", zIndex: 50, maxHeight: "320px", overflowY: "auto", background: "var(--bg-card)", border: "2px solid var(--border)", listStyle: "none", padding: "8px 0" }}
         >
-          {results.length === 0 && (
-            <li style={{ padding: "8px 16px", fontSize: "14px", color: "var(--text-muted)" }}>No fonts match that</li>
+          {(results.length === 0 || hidden > 0) && (
+            <li role="presentation" style={{ padding: "8px 16px", fontSize: "14px", color: "var(--text-muted)" }}>
+              {hidden > 0
+                ? `${results.length === 0 ? "No fonts shown. " : ""}${hidden.toLocaleString("en-US")} hidden by your quality filters`
+                : "No fonts match that"}
+            </li>
           )}
           {results.map((f, i) => (
             <li
