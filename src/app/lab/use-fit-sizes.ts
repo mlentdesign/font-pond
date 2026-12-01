@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 
 export const HEADER_RANGE = { min: 16, max: 160 };
-export const BODY_RANGE = { min: 10, max: 40 };
+export const BODY_RANGE = { min: 14, max: 40 };
 export const HEADER_LEADING = { min: 0.8, max: 2, auto: 1.15 };
 export const BODY_LEADING = { min: 1, max: 2.4, auto: 1.6 };
 // Auto sizing prefers to stay at or above these, and goes smaller only for a very long sample.
@@ -22,6 +22,22 @@ interface Options {
   setHeaderLeading: (n: number) => void; setBodyLeading: (n: number) => void;
   content: string; // changes whenever the fonts or the shown text change
   mounted: boolean; // the sample card is on the page
+}
+
+let ruler: CanvasRenderingContext2D | null = null;
+/**
+ * Pulls the headline up by the empty space its font and leading leave above the letters, so the visible
+ * gap under the font names matches the gap between a field label and its field.
+ */
+function trimTop(h: HTMLElement) {
+  ruler ??= document.createElement("canvas").getContext("2d");
+  if (!ruler) return;
+  const style = getComputedStyle(h);
+  ruler.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+  const m = ruler.measureText("Hbdhkl");
+  const space = (parseFloat(style.lineHeight) - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2
+    + m.fontBoundingBoxAscent - m.actualBoundingBoxAscent;
+  h.style.marginTop = `${-Math.round(space)}px`; // the label's own 8px margin remains
 }
 
 /** True when the sample card sits beside the controls and not above them. */
@@ -72,6 +88,7 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
       p.style.fontSize = `${bs}px`;
       h.style.lineHeight = String(lines(t).heading);
       p.style.lineHeight = String(lines(t).body);
+      trimTop(h);
     };
 
     if (!isSideBySide()) {
@@ -83,6 +100,7 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
       const bl = bodyLeadingAuto ? BODY_LEADING.auto : bodyLeading;
       h.style.lineHeight = String(hl);
       p.style.lineHeight = String(bl);
+      trimTop(h);
       setHeaderLeading(hl);
       setBodyLeading(bl);
       setHeaderSize(hs);
