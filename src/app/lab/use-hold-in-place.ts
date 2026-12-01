@@ -9,6 +9,7 @@ export function useHoldInPlace() {
   const above = useRef<HTMLDivElement>(null);
   const below = useRef<HTMLDivElement>(null);
   const held = useRef<{ el: Element; top: number } | null>(null);
+  const last = useRef<{ el: Element; top: number } | null>(null);
   const frame = useRef(0);
 
   const resize = (el: HTMLElement, by: number) => { el.style.height = `${Math.max(0, el.offsetHeight + by)}px`; };
@@ -18,10 +19,13 @@ export function useHoldInPlace() {
     const h = held.current, a = above.current, b = below.current;
     if (!h || !a || !b || !h.el.isConnected) return;
     const off = () => h.el.getBoundingClientRect().top - h.top;
-    if (off() > 0.5 && a.offsetHeight) resize(a, -off());
-    if (Math.abs(off()) > 0.5) scroll(off());
-    if (off() > 0.5) { resize(b, off()); scroll(off()); }
-    else if (off() < -0.5) resize(a, -off());
+    // Several passes: while the page is shorter than the screen it is centered, so a spacer only moves half as far.
+    for (let pass = 0; pass < 12 && Math.abs(off()) >= 1; pass++) {
+      if (off() > 0 && a.offsetHeight) resize(a, -Math.ceil(off()));
+      if (Math.abs(off()) >= 1) scroll(off());
+      if (off() >= 1) { resize(b, Math.ceil(off())); scroll(off()); }
+      else if (off() <= -1) resize(a, Math.ceil(-off()));
+    }
   };
 
   // Runs after every change to the page, once the sample has been re-fitted.
@@ -44,7 +48,9 @@ export function useHoldInPlace() {
 
   /** Call with the control just before a change that may move it. */
   const hold = (el: Element) => {
-    held.current = { el, top: el.getBoundingClientRect().top };
+    // Further changes to the same control aim for the same spot, so rounding can't make it creep.
+    const now = el.getBoundingClientRect().top, was = last.current;
+    held.current = last.current = { el, top: was && was.el === el && Math.abs(was.top - now) < 1.5 ? was.top : now };
     cancelAnimationFrame(frame.current);
     frame.current = requestAnimationFrame(() => {
       frame.current = requestAnimationFrame(() => { settle(); held.current = null; });

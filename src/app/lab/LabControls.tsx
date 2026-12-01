@@ -59,7 +59,7 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  useKeepOnScreen(menuRef, open);
+  useKeepOnScreen(menuRef, open, undefined, true); // stays put while its slider is dragged
 
   useEffect(() => {
     if (!open) return;
@@ -131,7 +131,7 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
           <div style={{ borderTop: "1px solid var(--border)", marginTop: "8px", paddingTop: "16px" }}>
             <SizeControl id={`${leading.name.toLowerCase().replace(/\s+/g, "-")}`} label="Leading" name={leading.name}
               value={leading.value} min={leading.min} max={leading.max} decimals={2} onChange={leading.onChange} />
-            <button type="button" onClick={() => leading.onChange(null)} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
+            <button type="button" onClick={() => { leading.onChange(null); menuRef.current?.querySelector<HTMLElement>('input[type="range"]')?.focus({ preventScroll: true }); }} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
               Reset to automatic
             </button>
           </div>
