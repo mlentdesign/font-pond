@@ -149,49 +149,33 @@
   "Your yes is needed before anything is built or published."
  ],
  "research": {
-  "title": "Research · Could Haiku 5.5 do the fact check?",
+  "title": "Haiku 5.5 test · Quality",
   "date": "Dec 1, 2026. Research, then a small Haiku test on the subscription. No library descriptions were checked or changed.",
   "verdict": "Small test: Haiku 5.5 finds the planted errors, but flags too many correct descriptions, mostly by misreading one kind of wording. At 5 per call it is close to usable. It is not ready for a full run yet. Writing and repairs stay on Sonnet.",
   "head": [
-   "For the 36,910 unread descriptions",
-   "Haiku 5.5, Batch API",
-   "Haiku 5.5, subscription",
-   "Sonnet, for comparison"
+   "",
+   "Haiku 5.5",
+   "Sonnet"
   ],
   "rows": [
    [
-    "Reading and checking",
-    "About $2 to $3 (from the test's token counts)",
-    "About 1% to 9% of a week (estimate, never measured)",
-    "About $20 on Batch, or about 28% of a week"
-   ],
-   [
-    "Sonnet second look and repairs on flagged text",
-    "About $5 if Haiku flags like Sonnet, about $17 if it flags three times as much",
-    "About 7% of a week, up to about 24%",
-    "About $5, or about 7% of a week"
-   ],
-   [
-    "Total",
-    "About $6 to $23",
-    "About 8% to 33% of a week",
-    "About $25, or about 35% of a week"
-   ],
-   [
-    "Quality so far",
-    "Same model, so the subscription test applies. Cost estimated from its token counts; no Batch test needed",
+    "Same 200 texts (100 planted errors, 100 correct)",
     "5 per call: 95 of 95 answered planted errors caught (5 got no answer); 4 of 100 correct flagged. 20 per call: 100 of 100 caught; 13 of 100 correct flagged",
     "Same 200 texts: 100 of 100 caught; 1 of 100 correct flagged"
+   ],
+   [
+    "Larger Sonnet test, Nov 26",
+    "Not run",
+    "399 of 400 planted errors caught; 7 of 400 correct texts flagged"
    ]
   ],
   "points": [
    "Test on Dec 1: the same 100 planted errors and 100 correct descriptions used for the Grok trial, with Sonnet's instructions and the same scoring script. Grok at 5 per call: 99 caught, 1 flagged.",
    "Most false flags are one mistake: wording such as 'short ascenders' means a tall lowercase, and Haiku records a short one. That was 10 of the 15 wrong claims at 20 per call and 3 of the 5 at 5 per call.",
-   "False flags do no damage, because Sonnet takes a second look, but they cost money. At 20 per call there would be nearly four times as many flags, above the top of the cost range here. At 5 per call, under twice as many.",
-   "Subscription use was too small to read on the meter, so the weekly percentage is still an estimate.",
-   "Next step, only with your go: add an instruction about ascender wording and test it on a fresh set of the other 300 planted and 300 correct texts."
+   "Next step, only with your go: add an instruction about ascender wording and test it on a fresh set of the other 300 planted and 300 correct texts.",
+   "False flags do no damage when Sonnet takes a second look, but they cost money."
   ],
-  "basis": "How these were worked out: official Haiku 5.5 Batch price $0.05 in and $0.25 out per million tokens (prompts up to 100,000 tokens), about 175 tokens in and 80 out per description, estimated from text length. Sonnet reading was measured on Nov 26 at about 0.75% of a five-hour window per 100, with ten window points about 1 weekly point. Haiku subscription use is assumed to fall between 1/20 (its price ratio) and 1/3 of Sonnet's. This replaces the Nov 30 subscription figure of 22% to 29%, which looks low. The old price table in batch.py still lists earlier Haiku and Sonnet prices.",
+  "basis": "Costs for each route are in the totals section above. The old price table in batch.py still lists earlier Haiku and Sonnet prices.",
   "links": [
    [
     "Anthropic pricing",
@@ -204,6 +188,74 @@
    [
     "Outside test write-up",
     "https://www.datacamp.com/blog/claude-haiku-5-5"
+   ]
+  ]
+ },
+ "totals": {
+  "title": "Totals · Finish the fact check and fix what it finds",
+  "date": "Dec 1, 2026. Estimates only. Covers reading the 36,910 unread descriptions, plus fixing what is flagged there and the 749 already flagged among the 23,090 read.",
+  "verdict": "On the Batch API the whole job is about $9 to $36. On the subscription it is about 5% to 43% of one week. Haiku with a Sonnet second look is the cheapest range.",
+  "head": [
+   "Whole job",
+   "1. Sonnet reads, second look and repairs",
+   "2. Haiku reads, Sonnet second look and repairs",
+   "3. Haiku reads, Sonnet repairs every flag"
+  ],
+  "rows": [
+   [
+    "Total on Batch API",
+    "About $28 to $36",
+    "About $9 to $19",
+    "About $16"
+   ],
+   [
+    "Total on subscription (weekly limit)",
+    "About 32% to 43%",
+    "About 5% to 26%",
+    "About 11% to 26%"
+   ],
+   [
+    "Reading: Batch / subscription",
+    "$23 / 28%",
+    "$3 / 1% to 9%",
+    "$3 / 1% to 9%"
+   ],
+   [
+    "Second look: Batch / subscription",
+    "$2 to $5 / 2% to 4%",
+    "$4 to $7 / 3% to 5%",
+    "None"
+   ],
+   [
+    "Repairs: Batch / subscription",
+    "$2 to $9 / 2% to 12%",
+    "$2 to $9 / 2% to 12%",
+    "$13 / 10% to 17%"
+   ],
+   [
+    "Flagged texts to handle",
+    "About 2,360",
+    "About 3,480",
+    "About 3,480"
+   ],
+   [
+    "Main drawback",
+    "Highest cost",
+    "Haiku's quality is proven only on a small test",
+    "Rewrites roughly 1,100 or more correct descriptions"
+   ]
+  ],
+  "points": [
+   "Repair ranges: the low end assumes a quarter of flags are confirmed as real errors, the high end all of them. The real share is unknown.",
+   "Haiku is priced at 5 descriptions per call. At 20 per call it flags about 6,800 texts, and route 2 comes to about $11 to $25 on Batch.",
+   "The second look has a cost in quality: in the Nov 26 test it confirmed 339 of 391 planted errors that had been flagged, so it let about 1 in 8 go. It rejected all 6 wrong flags on correct texts.",
+   "The weekly limit showed about 80% used on Dec 1 and resets Dec 3 at 11:59 PM ET. Route 1 does not fit in what is left, and routes 2 and 3 may not."
+  ],
+  "basis": "Batch prices per million tokens (in / out): Sonnet 5.5 $1 / $5, Haiku 5.5 $0.05 / $0.25. Haiku reading uses token counts from the Dec 1 test. Sonnet reading is estimated at 175 tokens in and 90 out per description. A repair uses 816 in and 579 out, taken from the Nov 25 Sonnet rewrite run of new descriptions. The second look is the weakest figure: assumed at $1 to $2 per 1,000 flags on Batch, or 0.75% to 1.5% of a week per 1,000. Subscription: Sonnet reading about 0.075% of a week per 100, repairs 0.3% to 0.5% per 100; Haiku use was never measured.",
+  "links": [
+   [
+    "Anthropic pricing",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
    ]
   ]
  }
