@@ -8,7 +8,8 @@ import type { Font } from "@/data/types";
 import { loadFont, pinFonts, ensureFontsRendered, getFontFamily } from "@/lib/fonts";
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
-import { CaseMenu, LockButton, SampleField, SizeControl, type CaseMode } from "./LabControls";
+import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseMode } from "./LabControls";
+import { NO_MINIMUMS, clearsBar, isFiltering, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
 import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
@@ -33,6 +34,7 @@ interface Saved {
   headerLeading: number; bodyLeading: number;
   headerLeadingAuto: boolean; bodyLeadingAuto: boolean;
   headerLocked: boolean; bodyLocked: boolean;
+  minimums: Minimums;
 }
 
 const DEFAULT_HEADER_ID = "playfair-display";
@@ -40,6 +42,7 @@ const DEFAULT_BODY_ID = "inter";
 
 const fieldLabel = { fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" } as const;
 const LOCKED_MESSAGE = "Unlock the header or the body font to see a shuffle happen";
+const NO_PAIR_MESSAGE = "No other pair clears your quality filters. Lower one to shuffle";
 
 export default function LabClient() {
   const sorted = useMemo(() => [...fonts].sort((a, b) => a.name.localeCompare(b.name)), []);
@@ -63,11 +66,12 @@ export default function LabClient() {
   const [headerLocked, setHeaderLocked] = useState(false);
   const [bodyLocked, setBodyLocked] = useState(false);
   const [expanded, setExpanded] = useState<"header" | "body" | null>(null); // one text box open at a time
-  const [notice, setNotice] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
+  const [minimums, setMinimums] = useState<Minimums>(NO_MINIMUMS);
   const noticeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(noticeTimer.current), []);
   const noticeRef = useRef<HTMLDivElement>(null);
-  useKeepOnScreen(noticeRef, notice);
+  useKeepOnScreen(noticeRef, !!notice);
 
   // Restore the last session (localStorage only, never the URL).
   useEffect(() => {
@@ -89,14 +93,15 @@ export default function LabClient() {
     setBodyLeadingAuto(s.bodyLeadingAuto !== false);
     setHeaderLocked(s.headerLocked === true);
     setBodyLocked(s.bodyLocked === true);
+    setMinimums(readMinimums(s.minimums));
     setReady(true);
   }, [sorted]);
 
   useEffect(() => {
     if (!ready || !header || !bodyFont) return;
-    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked };
+    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums };
     try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch { /* ignore */ }
-  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked]);
+  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums]);
 
   // Load and pin just the two chosen fonts so the CDN cap never evicts them.
   useEffect(() => {
@@ -117,6 +122,10 @@ export default function LabClient() {
     }
     return pool[0];
   };
+  // With a quality filter set, each font list offers only fonts that clear it beside the other chosen font.
+  const filtering = isFiltering(minimums);
+  const headerPasses = useMemo(() => (filtering && bodyFont ? (f: Font) => clearsBar(f, bodyFont, minimums) : undefined), [filtering, bodyFont, minimums]);
+  const bodyPasses = useMemo(() => (filtering && header ? (f: Font) => clearsBar(header, f, minimums) : undefined), [filtering, header, minimums]);
   const headingShown = applyCase(headline, headerCase);
   const bodyShown = applyCase(bodyText, bodyCase);
   const sample = useFitSizes({
@@ -150,12 +159,22 @@ export default function LabClient() {
   // Shuffle changes only the unlocked fonts.
   const shuffle = () => {
     clearTimeout(noticeTimer.current);
-    if (headerLocked && bodyLocked) {
-      setNotice(true);
-      noticeTimer.current = setTimeout(() => setNotice(false), 4000);
+    const say = (message: string) => {
+      setNotice(message);
+      noticeTimer.current = setTimeout(() => setNotice(null), 4000);
+    };
+    if (headerLocked && bodyLocked) return say(LOCKED_MESSAGE);
+    if (filtering) {
+      if (!header || !bodyFont) return;
+      const found = pickPair(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, minimums);
+      if (!found) return say(NO_PAIR_MESSAGE);
+      setNotice(null);
+      refit();
+      setHeader(found[0]);
+      setBodyFont(found[1]);
       return;
     }
-    setNotice(false);
+    setNotice(null);
     refit();
     if (!headerLocked) setHeader((h) => pick(headerPool, h));
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
@@ -171,7 +190,7 @@ export default function LabClient() {
   };
 
   const toggleLock = (set: React.Dispatch<React.SetStateAction<boolean>>) => {
-    setNotice(false);
+    setNotice(null);
     set((v) => !v);
   };
 
@@ -196,9 +215,10 @@ export default function LabClient() {
           {/* One card in the left column on desktop. Stacked, it splits: fonts and buttons, the sample, then text settings. */}
           <div ref={sample.panel} className="lab-controls min-w-0 rounded-xl border border-neutral-200 bg-white">
             <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "16px" }}>
-              <FontPicker label="Header font" fonts={sorted} value={header} onChange={chooseHeader}
+              <FontPicker label="Header font" fonts={sorted} value={header} onChange={chooseHeader} passes={headerPasses}
+                corner={<QualityMenu value={minimums} onChange={(m) => { setNotice(null); setMinimums(m); }} />}
                 action={<LockButton label="header font" locked={headerLocked} onToggle={() => toggleLock(setHeaderLocked)} />} />
-              <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={chooseBody}
+              <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={chooseBody} passes={bodyPasses}
                 action={<LockButton label="body font" locked={bodyLocked} onToggle={() => toggleLock(setBodyLocked)} />} />
               <div className="flex flex-wrap" style={{ gap: "8px", position: "relative" }}>
                 <button type="button" onClick={swap} aria-label="Swap header and body fonts" className="outline-btn lab-button flex flex-1 items-center justify-center rounded-lg" style={{ gap: "4px" }}>
@@ -212,7 +232,7 @@ export default function LabClient() {
                   Shuffle
                 </button>
                 <div role="status" style={{ position: "absolute", left: 0, right: 0, top: "100%", marginTop: "4px", zIndex: 10, pointerEvents: "none" }}>
-                  {notice && <div ref={noticeRef} className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{LOCKED_MESSAGE}</div>}
+                  {notice && <div ref={noticeRef} className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{notice}</div>}
                 </div>
               </div>
             </div>

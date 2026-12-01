@@ -3,6 +3,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { sliderFill } from "@/lib/slider-fill";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+import { NO_MINIMUMS, QUALITY, isFiltering, type Minimums } from "./quality";
 
 export type CaseMode = "as-typed" | "upper" | "sentence" | "lower" | "title";
 
@@ -53,8 +54,8 @@ interface Leading { name: string; value: number; auto: boolean; min: number; max
 
 const menuHeading = { fontSize: "12px", color: "var(--text-label)", marginBottom: "8px" } as const;
 
-/** The three-dot menu for one text: capitalization and leading. */
-export function CaseMenu({ label, value, onChange, leading }: { label: string; value: CaseMode; onChange: (c: CaseMode) => void; leading: Leading }) {
+/** A three-dot button that opens a small panel beside it. */
+function KebabMenu({ label, buttonClass = "", dot = false, children }: { label: string; buttonClass?: string; dot?: boolean; children: (api: { close: () => void; panel: React.RefObject<HTMLDivElement | null> }) => React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -65,13 +66,13 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
     if (!open) return;
     const onDown = (e: Event) => {
       if (wrapRef.current?.contains(e.target as Node)) return;
-      // Leaving the leading box saves what was typed before the menu goes away.
+      // Leaving a number box saves what was typed before the menu goes away.
       const typing = document.activeElement as HTMLElement | null;
       if (typing && menuRef.current?.contains(typing)) typing.blur();
       setOpen(false);
     };
     document.addEventListener("pointerdown", onDown);
-    wrapRef.current?.querySelector<HTMLElement>('[aria-checked="true"]')?.focus({ preventScroll: true });
+    menuRef.current?.querySelector<HTMLElement>('[aria-checked="true"], input[type="range"]')?.focus({ preventScroll: true });
     return () => document.removeEventListener("pointerdown", onDown);
   }, [open]);
 
@@ -83,7 +84,7 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
     else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       const items = Array.from(wrapRef.current!.querySelectorAll<HTMLElement>('[role="menuitemradio"]'));
       const at = items.indexOf(document.activeElement as HTMLElement);
-      if (at < 0) return; // the slider keeps its own arrow keys
+      if (at < 0) return; // sliders keep their own arrow keys
       e.preventDefault();
       items[(at + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length].focus();
     }
@@ -100,16 +101,30 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
         aria-expanded={open}
         aria-label={label}
         title={label}
-        className="lab-icon flex items-center justify-center rounded-lg"
+        className={`lab-icon flex items-center justify-center rounded-lg ${buttonClass}`}
       >
         <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
           <circle cx="4" cy="10" r="1.5" />
           <circle cx="10" cy="10" r="1.5" />
           <circle cx="16" cy="10" r="1.5" />
         </svg>
+        {dot && <span aria-hidden="true" className="lab-dot" />}
       </button>
       {open && (
         <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "256px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
+          {children({ close, panel: menuRef })}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** The three-dot menu for one text: capitalization and leading. */
+export function CaseMenu({ label, value, onChange, leading }: { label: string; value: CaseMode; onChange: (c: CaseMode) => void; leading: Leading }) {
+  return (
+    <KebabMenu label={label}>
+      {({ close, panel }) => (
+        <>
           <div aria-hidden="true" className="uppercase tracking-wider font-medium" style={menuHeading}>Capitalization</div>
           <div role="menu" aria-label="Capitalization">
           {CASES.map((c) => (
@@ -131,13 +146,41 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
           <div style={{ borderTop: "1px solid var(--border)", marginTop: "8px", paddingTop: "16px" }}>
             <SizeControl id={`${leading.name.toLowerCase().replace(/\s+/g, "-")}`} label="Leading" name={leading.name}
               value={leading.value} min={leading.min} max={leading.max} decimals={2} onChange={leading.onChange} />
-            <button type="button" onClick={() => { leading.onChange(null); menuRef.current?.querySelector<HTMLElement>('input[type="range"]')?.focus({ preventScroll: true }); }} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
-              Reset to automatic
-            </button>
+            <MenuReset label="Reset to automatic" disabled={leading.auto} panel={panel} onClick={() => leading.onChange(null)} />
           </div>
-        </div>
+        </>
       )}
-    </div>
+    </KebabMenu>
+  );
+}
+
+/** Resetting disables its own button, so focus moves to the first slider and Escape still closes the menu. */
+function MenuReset({ label, disabled, panel, onClick }: { label: string; disabled: boolean; panel: React.RefObject<HTMLDivElement | null>; onClick: () => void }) {
+  return (
+    <button type="button" onClick={() => { onClick(); panel.current?.querySelector<HTMLElement>('input[type="range"]')?.focus({ preventScroll: true }); }} disabled={disabled} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
+      {label}
+    </button>
+  );
+}
+
+/** The font card's menu: the lowest pair scores that may appear in shuffles and font lists. */
+export function QualityMenu({ value, onChange }: { value: Minimums; onChange: (m: Minimums) => void }) {
+  const on = isFiltering(value);
+  return (
+    <KebabMenu label={on ? "Quality filters, on" : "Quality filters"} buttonClass="lab-corner" dot={on}>
+      {({ panel }) => (
+        <>
+          <div className="uppercase tracking-wider font-medium" style={menuHeading}>Minimum scores</div>
+          <div className="flex flex-col" style={{ gap: "16px", marginTop: "16px" }}>
+            {QUALITY.map((q) => (
+              <SizeControl key={q.key} id={`quality-${q.key}`} label={q.label} name={`Minimum ${q.label.toLowerCase()}`}
+                value={value[q.key]} min={q.min} max={q.max} onChange={(n) => onChange({ ...value, [q.key]: n })} />
+            ))}
+          </div>
+          <MenuReset label="Reset filters" disabled={!on} panel={panel} onClick={() => onChange(NO_MINIMUMS)} />
+        </>
+      )}
+    </KebabMenu>
   );
 }
 
