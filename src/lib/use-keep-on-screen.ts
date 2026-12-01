@@ -18,12 +18,15 @@ function place(el: HTMLElement, anchor: Element) {
   const from = anchor.getBoundingClientRect();
   let x = 0;
   let y = 0;
+  // The sticky top bar covers page menus, so for them the screen starts below it.
+  const bar = document.querySelector("header");
+  const top = EDGE + (bar && !bar.contains(el) ? Math.max(0, bar.getBoundingClientRect().bottom) : 0);
 
   // Not enough room below: open upward if that fits better, and scroll if neither side fits.
   if (box.bottom > height - EDGE) {
     const gap = Math.max(0, box.top - from.bottom);
     const below = height - EDGE - box.top;
-    const above = from.top - gap - EDGE;
+    const above = from.top - gap - top;
     const room = box.height <= above ? box.height : Math.max(above, below);
     if (room < box.height) {
       el.style.maxHeight = `${Math.max(room, 40)}px`;
@@ -31,7 +34,7 @@ function place(el: HTMLElement, anchor: Element) {
     }
     if (box.height <= above || above > below) y = from.top - gap - room - box.top;
   }
-  if (box.top + y < EDGE) y = EDGE - box.top;
+  if (box.top + y < top) y = top - box.top;
 
   if (box.right > width - EDGE) x = width - EDGE - box.right;
   if (box.left + x < EDGE) x = EDGE - box.left;

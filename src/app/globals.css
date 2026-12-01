@@ -286,6 +286,9 @@ header { z-index: 30; }
 footer { z-index: 20; position: relative; }
 .footer-left { gap: 16px; }
 main { z-index: 10; position: relative; }
+/* An open menu inside the page sits above the footer and the History button. */
+main:has([role="menu"], [role="listbox"], .db-filter-dropdown) { z-index: 25; }
+body:has(main :is([role="menu"], [role="listbox"], .db-filter-dropdown)) .history-chip-fixed { z-index: 20; }
 
 /* ── Footer layout ── */
 /* Desktop: left side is a row (tagline + copyright inline with gap) */
@@ -441,6 +444,19 @@ input[type="range"]::-moz-range-track {
 }
 
 /* Font lab controls */
+/* Lab layout: stacked, three cards (fonts, sample, text settings); side by side, the two control parts share one card. */
+.lab-controls { display: contents; }
+.lab-part { padding: 24px; border: 1px solid transparent; border-radius: 12px; box-shadow: var(--shadow-card); }
+.lab-part:first-child { order: -2; }
+.lab-sample { order: -1; }
+@media (min-width: 64rem) {
+  .lab-controls { display: flex; flex-direction: column; gap: 24px; padding: 24px; }
+  .lab-sample { order: 0; }
+  .lab-controls > .lab-part { order: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; background: transparent !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .lab-controls > .lab-part + .lab-part { border-top: 1px solid var(--border); padding-top: 24px; }
+}
+/* The blur traps a card's popups inside it, so a card with one open rises above its neighbors. */
+:is(.lab-controls, .lab-part):has([role="menu"], [role="listbox"], [role="status"] > div) { position: relative; z-index: 2; }
 .lab-button { height: 40px; cursor: pointer; font-size: 16px; font-weight: 500; }
 .lab-field { min-height: 40px; font-size: 16px; line-height: 24px; padding: 8px 16px; background: var(--bg-input); color: var(--text-heading); box-shadow: var(--shadow-input); }
 .lab-menu-item { cursor: pointer; background: transparent; border: none; text-align: left; font-size: 16px; color: var(--text-heading); }

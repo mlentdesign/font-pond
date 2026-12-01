@@ -164,10 +164,9 @@ export default function LabClient() {
         </p>
 
         <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
-          {/* Controls: left column on desktop, below the sample on tablet and phone */}
-          <div ref={sample.panel} className="min-w-0">
-          <SectionCard className="flex flex-col" style={{ gap: "24px" }}>
-            <div className="flex flex-col" style={{ gap: "16px" }}>
+          {/* One card in the left column on desktop. Stacked, it splits: fonts and buttons, the sample, then text settings. */}
+          <div ref={sample.panel} className="lab-controls min-w-0 rounded-xl border border-neutral-200 bg-white">
+            <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "16px" }}>
               <FontPicker label="Header font" fonts={sorted} value={header} onChange={chooseHeader}
                 action={<LockButton label="header font" locked={headerLocked} onToggle={() => toggleLock(setHeaderLocked)} />} />
               <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={chooseBody}
@@ -189,7 +188,8 @@ export default function LabClient() {
               </div>
             </div>
 
-            <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
+            <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "24px" }}>
+            <div className="flex flex-col" style={{ gap: "16px" }}>
               <SampleField id="lab-headline" label="Header text" value={headline} onChange={setHeadline}
                 expanded={expanded === "header"} onExpand={(o) => setExpanded(o ? "header" : null)}
                 menu={<CaseMenu label="Header text options" value={headerCase} onChange={setHeaderCase} />} />
@@ -202,11 +202,11 @@ export default function LabClient() {
                 menu={<CaseMenu label="Body text options" value={bodyCase} onChange={setBodyCase} />} />
               <SizeControl id="lab-body-size" label="Body size" value={bodySize} {...BODY_RANGE} onChange={(n) => { setBodyAuto(false); setBodySize(n); }} />
             </div>
-          </SectionCard>
+            </div>
           </div>
 
-          {/* Sample: first on phone and tablet, right column and sticky on desktop */}
-          <div className="order-first lg:order-none lg:sticky" style={{ top: "96px" }}>
+          {/* Sample: between the two control cards on phone and tablet, right column and sticky on desktop */}
+          <div className="lab-sample min-w-0 lg:sticky" style={{ top: "96px" }}>
             <div ref={sample.card}>
             <SectionCard style={{ padding: "32px 24px" }}>
               <div className="uppercase text-neutral-400" style={{ ...fieldLabel, marginBottom: "16px" }}>
