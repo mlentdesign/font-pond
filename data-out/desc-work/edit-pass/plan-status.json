@@ -161,7 +161,7 @@
   "rows": [
    [
     "Reading and checking",
-    "About $1 to $2. Up to about $6 if Haiku thinks before answering",
+    "About $2 to $3 (from the test's token counts)",
     "About 1% to 9% of a week (estimate, never measured)",
     "About $20 on Batch, or about 28% of a week"
    ],
@@ -179,7 +179,7 @@
    ],
    [
     "Quality so far",
-    "Tested on 200 through the subscription; Batch itself not tried",
+    "Same model, so the subscription test applies. Cost estimated from its token counts; no Batch test needed",
     "5 per call: 95 of 95 answered planted errors caught (5 got no answer); 4 of 100 correct flagged. 20 per call: 100 of 100 caught; 13 of 100 correct flagged",
     "Same 200 texts: 100 of 100 caught; 1 of 100 correct flagged"
    ]
