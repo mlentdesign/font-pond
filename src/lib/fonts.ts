@@ -184,6 +184,22 @@ export function waitForFontReady(fontName: string, timeoutMs = 2000): Promise<bo
   });
 }
 
+/** Resolves once the font file has arrived (or failed), waiting for its stylesheet if need be. */
+export function waitForFace(fontName: string, weight: number, timeoutMs = 4000): Promise<void> {
+  if (typeof window === "undefined" || !document.fonts) return Promise.resolve();
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => { done = true; clearTimeout(timer); resolve(); };
+    const timer = setTimeout(finish, timeoutMs);
+    // An empty result means the stylesheet that declares the font is still on its way.
+    const attempt = () => document.fonts.load(`${weight} 16px "${fontName}"`).then((faces) => {
+      if (done) return;
+      if (faces.length) finish(); else setTimeout(attempt, 50);
+    }, finish);
+    attempt();
+  });
+}
+
 export function loadGoogleFont(family: string): void {
   loadFont({ name: family, slug: family.toLowerCase().replace(/\s+/g, "-"), source: "google-fonts", googleFontsFamily: family });
 }

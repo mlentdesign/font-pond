@@ -61,15 +61,15 @@ export function pickPair(headers: Font[], bodies: Font[], current: { header: Fon
 }
 
 /**
- * The pair to show once the minimums change. The one on screen stays if it clears them; otherwise as little as
- * possible changes: the body font first, then the header, then both. Locked fonts never move. Null when none can.
+ * The pair to show when a minimum moves: a new one that clears it, so every step is visible. If only one font
+ * can change, the body goes before the header. Locked fonts never move. The pair on screen stays when it is
+ * the only match. Null when nothing can clear the bar.
  */
-export function meetBar(headers: Font[], bodies: Font[], current: { header: Font; body: Font }, locked: { header: boolean; body: boolean }, m: Minimums, random = Math.random): [Font, Font] | null {
-  if (clearsBar(current.header, current.body, m)) return [current.header, current.body];
-  for (const keep of [{ header: true, body: locked.body }, { header: locked.header, body: true }, locked]) {
+export function freshPair(headers: Font[], bodies: Font[], current: { header: Font; body: Font }, locked: { header: boolean; body: boolean }, m: Minimums, random = Math.random): [Font, Font] | null {
+  for (const keep of [locked, { header: true, body: locked.body }, { header: locked.header, body: true }]) {
     if (keep.header && keep.body) continue;
     const found = pickPair(headers, bodies, current, keep, m, random);
     if (found) return found;
   }
-  return null;
+  return clearsBar(current.header, current.body, m) ? [current.header, current.body] : null;
 }

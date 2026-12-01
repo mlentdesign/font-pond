@@ -195,13 +195,16 @@ function MenuReset({ label, disabled, panel, onClick }: { label: string; disable
 }
 
 /** The page's menu: the lowest pair scores that may be shown, shuffled to or listed. */
-export function QualityMenu({ value, onChange, warning }: { value: Minimums; onChange: (m: Minimums) => void; warning: string | null }) {
+export function QualityMenu({ value, onChange, warning, loading }: { value: Minimums; onChange: (m: Minimums) => void; warning: string | null; loading: boolean }) {
   const count = countFilters(value);
   return (
     <KebabMenu label={count ? `Quality filters, ${count} on` : "Quality filters"} buttonClass="lab-corner" count={count}>
       {({ panel }) => (
         <>
-          <div className="uppercase tracking-wider font-medium" style={menuHeading}>Minimum scores</div>
+          <div className="flex items-center justify-between" style={{ height: "16px" }}>
+            <div className="uppercase tracking-wider font-medium" style={{ ...menuHeading, marginBottom: 0 }}>Minimum scores</div>
+            {loading && <span aria-hidden="true" className="lab-spinner lab-spinner-small" />}
+          </div>
           <div className="flex flex-col" style={{ gap: "16px", marginTop: "16px" }}>
             {QUALITY.map((q) => (
               <SizeControl key={q.key} id={`quality-${q.key}`} label={q.label} name={`Minimum ${q.label.toLowerCase()}`}
