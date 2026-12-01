@@ -10,6 +10,7 @@ import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE 
 import { FontPicker, ShuffleIcon } from "./FontPicker";
 import { CaseMenu, LockButton, SampleField, SizeControl, type CaseMode } from "./LabControls";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+import { useHoldInPlace } from "./use-hold-in-place";
 import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
 
 function applyCase(text: string, mode: CaseMode): string {
@@ -51,7 +52,7 @@ export default function LabClient() {
   const [headerSize, setHeaderSize] = useState(DEFAULT_HEADER_SIZE);
   const [bodySize, setBodySize] = useState(DEFAULT_BODY_SIZE);
   const [ready, setReady] = useState(false);
-  // An "auto" size is chosen by the page. Side by side, a typed or dragged size holds until the next font change.
+  // An "auto" size is chosen by the page. Side by side, typing or dragging a size turns auto off for both, until the next font change.
   const [headerAuto, setHeaderAuto] = useState(true);
   const [bodyAuto, setBodyAuto] = useState(true);
   // Leading chosen in a text menu holds until it is reset.
@@ -124,18 +125,27 @@ export default function LabClient() {
     mounted: !!header && !!bodyFont,
     content: [header?.id, bodyFont?.id, headingShown, bodyShown].join("\n"),
   });
+  const steady = useHoldInPlace(); // after useFitSizes, so it corrects the finished layout
+  const holdTarget = (e: React.SyntheticEvent) => steady.hold(e.target as Element);
   // Stacked, an edited size stays put.
   const refit = () => { if (isSideBySide()) { setHeaderAuto(true); setBodyAuto(true); } };
   const chooseHeader = (f: Font) => { refit(); setHeader(f); };
   const chooseBody = (f: Font) => { refit(); setBodyFont(f); };
 
-  // Changing leading keeps the text sizes where they are, so only the line spacing moves.
-  const chooseLeading = (set: (n: number) => void, setAuto: (a: boolean) => void) => (n: number | null) => {
+  // Setting either size by hand makes the whole sample manual.
+  const chooseSize = (set: (n: number) => void) => (n: number) => {
     setHeaderAuto(false);
     setBodyAuto(false);
-    setAuto(n === null);
-    if (n === null) { setHeaderAuto(true); setBodyAuto(true); } else set(n);
+    set(n);
   };
+  // Auto sizes refit around a chosen leading. Reset hands the leading (and, side by side, the sizes) back to the page.
+  const chooseLeading = (set: (n: number) => void, setAuto: (a: boolean) => void) => (n: number | null) => {
+    setAuto(n === null);
+    if (n !== null) set(n);
+    else refit();
+  };
+  // Nothing to reset when the leading is automatic and, side by side, the sizes are too.
+  const isAuto = (leadingAuto: boolean) => leadingAuto && ((headerAuto && bodyAuto) || !isSideBySide());
 
   // Shuffle changes only the unlocked fonts.
   const shuffle = () => {
@@ -177,8 +187,10 @@ export default function LabClient() {
   return (
     <div className="flex-1 flex flex-col">
       <DetailPageHeader />
-      <main id="main-content" className="flex-1 mx-auto w-full content-padding" style={{ paddingTop: "24px", paddingBottom: "80px", maxWidth: "1280px" }}>
-        <h1 className="sr-only">Font lab</h1>
+      {/* Equal space above and below: 80px from the header to the first card (the heading sits inside it) and from the last card to the footer. */}
+      <main id="main-content" className="flex-1 flex flex-col justify-center mx-auto w-full content-padding" style={{ paddingTop: "24px", paddingBottom: "80px", maxWidth: "1280px" }}>
+        <div ref={steady.above} aria-hidden="true" className="shrink-0" />
+        <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px", marginBottom: "24px" }}>Font lab</h1>
 
         <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
           {/* One card in the left column on desktop. Stacked, it splits: fonts and buttons, the sample, then text settings. */}
@@ -205,21 +217,22 @@ export default function LabClient() {
               </div>
             </div>
 
-            <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "24px" }}>
+            <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "24px" }}
+              onChangeCapture={holdTarget} onClickCapture={holdTarget} onKeyDownCapture={holdTarget} onBlurCapture={holdTarget}>
             <div className="flex flex-col" style={{ gap: "16px" }}>
               <SampleField id="lab-headline" label="Header text" value={headline} onChange={setHeadline}
                 expanded={expanded === "header"} onExpand={(o) => setExpanded(o ? "header" : null)}
                 menu={<CaseMenu label="Header text options" value={headerCase} onChange={setHeaderCase}
-                  leading={{ name: "Header leading", value: headerLeading, auto: headerLeadingAuto, min: HEADER_LEADING.min, max: HEADER_LEADING.max, onChange: chooseLeading(setHeaderLeading, setHeaderLeadingAuto) }} />} />
-              <SizeControl id="lab-header-size" label="Header size" value={headerSize} {...HEADER_RANGE} onChange={(n) => { setHeaderAuto(false); setHeaderSize(n); }} />
+                  leading={{ name: "Header leading", value: headerLeading, auto: isAuto(headerLeadingAuto), min: HEADER_LEADING.min, max: HEADER_LEADING.max, onChange: chooseLeading(setHeaderLeading, setHeaderLeadingAuto) }} />} />
+              <SizeControl id="lab-header-size" label="Header size" value={headerSize} {...HEADER_RANGE} unit="px" onChange={chooseSize(setHeaderSize)} />
             </div>
 
             <div className="flex flex-col" style={{ borderTop: "1px solid var(--border)", paddingTop: "24px", gap: "16px" }}>
               <SampleField id="lab-body" label="Body text" value={bodyText} onChange={setBodyText}
                 expanded={expanded === "body"} onExpand={(o) => setExpanded(o ? "body" : null)}
                 menu={<CaseMenu label="Body text options" value={bodyCase} onChange={setBodyCase}
-                  leading={{ name: "Body leading", value: bodyLeading, auto: bodyLeadingAuto, min: BODY_LEADING.min, max: BODY_LEADING.max, onChange: chooseLeading(setBodyLeading, setBodyLeadingAuto) }} />} />
-              <SizeControl id="lab-body-size" label="Body size" value={bodySize} {...BODY_RANGE} onChange={(n) => { setBodyAuto(false); setBodySize(n); }} />
+                  leading={{ name: "Body leading", value: bodyLeading, auto: isAuto(bodyLeadingAuto), min: BODY_LEADING.min, max: BODY_LEADING.max, onChange: chooseLeading(setBodyLeading, setBodyLeadingAuto) }} />} />
+              <SizeControl id="lab-body-size" label="Body size" value={bodySize} {...BODY_RANGE} unit="px" onChange={chooseSize(setBodySize)} />
             </div>
             </div>
           </div>
@@ -241,6 +254,7 @@ export default function LabClient() {
             </div>
           </div>
         </div>
+        <div ref={steady.below} aria-hidden="true" className="shrink-0" />
       </main>
     </div>
   );

@@ -78,10 +78,12 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     const side = panel.current, wrap = card.current, h = heading.current, p = body.current;
     const box = wrap?.firstElementChild as HTMLElement | null | undefined;
     if (!side || !box || !h || !p) return;
+    // Once a size is set by hand nothing adjusts itself: sizes and leading stay as they are.
+    const manual = !headerAuto && !bodyAuto;
     // A chosen leading holds; an automatic one follows t.
     const lines = (t: number) => ({
-      heading: headerLeadingAuto ? leading(t).heading : headerLeading,
-      body: bodyLeadingAuto ? leading(t).body : bodyLeading,
+      heading: headerLeadingAuto && !manual ? leading(t).heading : headerLeading,
+      body: bodyLeadingAuto && !manual ? leading(t).body : bodyLeading,
     });
     const apply = (hs: number, bs: number, t: number) => {
       h.style.fontSize = `${hs}px`;

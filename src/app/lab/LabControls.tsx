@@ -59,12 +59,16 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  useKeepOnScreen(menuRef, open);
+  useKeepOnScreen(menuRef, open, undefined, true); // stays put while its slider is dragged
 
   useEffect(() => {
     if (!open) return;
     const onDown = (e: Event) => {
-      if (!wrapRef.current?.contains(e.target as Node)) setOpen(false);
+      if (wrapRef.current?.contains(e.target as Node)) return;
+      // Leaving the leading box saves what was typed before the menu goes away.
+      const typing = document.activeElement as HTMLElement | null;
+      if (typing && menuRef.current?.contains(typing)) typing.blur();
+      setOpen(false);
     };
     document.addEventListener("pointerdown", onDown);
     wrapRef.current?.querySelector<HTMLElement>('[aria-checked="true"]')?.focus({ preventScroll: true });
@@ -105,7 +109,7 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
         </svg>
       </button>
       {open && (
-        <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "240px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
+        <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "256px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
           <div aria-hidden="true" className="uppercase tracking-wider font-medium" style={menuHeading}>Capitalization</div>
           <div role="menu" aria-label="Capitalization">
           {CASES.map((c) => (
@@ -125,14 +129,9 @@ export function CaseMenu({ label, value, onChange, leading }: { label: string; v
           ))}
           </div>
           <div style={{ borderTop: "1px solid var(--border)", marginTop: "8px", paddingTop: "16px" }}>
-            <div aria-hidden="true" className="flex justify-between uppercase tracking-wider font-medium" style={menuHeading}>
-              <span>Leading</span>
-              <span className="tabular-nums" style={{ color: "var(--text-heading)" }}>{leading.value.toFixed(2)}</span>
-            </div>
-            <input type="range" aria-label={leading.name} min={leading.min} max={leading.max} step={0.01} value={leading.value}
-              onChange={(e) => leading.onChange(Number(e.target.value))} className="block w-full cursor-pointer"
-              style={{ ["--slider-fill" as string]: sliderFill(leading.value, leading.min, leading.max) }} />
-            <button type="button" onClick={() => leading.onChange(null)} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
+            <SizeControl id={`${leading.name.toLowerCase().replace(/\s+/g, "-")}`} label="Leading" name={leading.name}
+              value={leading.value} min={leading.min} max={leading.max} decimals={2} onChange={leading.onChange} />
+            <button type="button" onClick={() => { leading.onChange(null); menuRef.current?.querySelector<HTMLElement>('input[type="range"]')?.focus({ preventScroll: true }); }} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
               Reset to automatic
             </button>
           </div>
@@ -212,14 +211,19 @@ export function SampleField({ id, label, value, onChange, expanded, onExpand, me
   );
 }
 
-interface SizeControlProps { id: string; label: string; value: number; min: number; max: number; onChange: (n: number) => void }
+interface SizeControlProps {
+  id: string; label: string; value: number; min: number; max: number; onChange: (n: number) => void;
+  name?: string; // spoken name, when the visible label alone is ambiguous
+  decimals?: number; unit?: string;
+}
 
-/** Slider with a box on the same line for typing an exact size. */
-export function SizeControl({ id, label, value, min, max, onChange }: SizeControlProps) {
+/** Slider with a box on the same line for typing an exact value. */
+export function SizeControl({ id, label, value, min, max, onChange, name, decimals = 0, unit }: SizeControlProps) {
   const [draft, setDraft] = useState<string | null>(null); // what is being typed, until Enter or leaving the box
-  const clamp = (n: number) => Math.min(max, Math.max(min, n));
+  const step = 1 / 10 ** decimals;
+  const clamp = (n: number) => Math.min(max, Math.max(min, Number(n.toFixed(decimals))));
   const commit = () => {
-    const n = parseInt(draft ?? "", 10);
+    const n = parseFloat(draft ?? "");
     if (!Number.isNaN(n)) onChange(clamp(n));
     setDraft(null);
   };
@@ -228,28 +232,28 @@ export function SizeControl({ id, label, value, min, max, onChange }: SizeContro
     <div>
       <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>{label}</label>
       <div className="flex items-center" style={{ gap: "16px" }}>
-        <input id={id} type="range" min={min} max={max} value={value} onChange={(e) => { setDraft(null); onChange(Number(e.target.value)); }} className="flex-1 min-w-0 cursor-pointer" style={{ ["--slider-fill" as string]: sliderFill(value, min, max) }} />
+        <input id={id} type="range" aria-label={name} min={min} max={max} step={step} value={value} onChange={(e) => { setDraft(null); onChange(Number(e.target.value)); }} className="flex-1 min-w-0 cursor-pointer" style={{ ["--slider-fill" as string]: sliderFill(value, min, max) }} />
         <div className="lab-field lab-size flex shrink-0 items-center rounded-lg">
           <input
             type="text"
-            inputMode="numeric"
-            aria-label={`${label} in pixels`}
-            value={draft ?? String(value)}
-            onChange={(e) => setDraft(e.target.value.replace(/\D/g, "").slice(0, 3))}
+            inputMode={decimals ? "decimal" : "numeric"}
+            aria-label={unit ? `${label} in pixels` : `${name ?? label} value`}
+            value={draft ?? value.toFixed(decimals)}
+            onChange={(e) => setDraft(e.target.value.replace(",", ".").replace(decimals ? /[^\d.]/g : /\D/g, "").slice(0, decimals ? 4 : 3))}
             onFocus={(e) => e.target.select()}
             onBlur={commit}
             onKeyDown={(e) => {
               if (e.key === "Enter") commit();
-              else if (e.key === "Escape") setDraft(null);
+              else if (e.key === "Escape") { if (draft !== null) e.stopPropagation(); setDraft(null); }
               else if (e.key === "ArrowUp" || e.key === "ArrowDown") {
                 e.preventDefault();
                 setDraft(null);
-                onChange(clamp(value + (e.key === "ArrowUp" ? 1 : -1)));
+                onChange(clamp(value + (e.key === "ArrowUp" ? step : -step)));
               }
             }}
             className="tabular-nums outline-none"
           />
-          <span aria-hidden="true" style={{ color: "var(--text-muted)" }}>px</span>
+          {unit && <span aria-hidden="true" style={{ color: "var(--text-muted)" }}>{unit}</span>}
         </div>
       </div>
     </div>

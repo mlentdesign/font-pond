@@ -43,8 +43,11 @@ function place(el: HTMLElement, anchor: Element) {
   el.scrollTop = scrolled;
 }
 
-/** Keeps an open menu or popover at least 8px inside the screen on every side. */
-export function useKeepOnScreen(ref: RefObject<HTMLElement | null>, open: boolean, anchorRef?: RefObject<Element | null>) {
+/**
+ * Keeps an open menu or popover at least 8px inside the screen on every side. It re-places after each render;
+ * `once` places it only on opening and resizing, for a menu whose controls must not move while in use.
+ */
+export function useKeepOnScreen(ref: RefObject<HTMLElement | null>, open: boolean, anchorRef?: RefObject<Element | null>, once = false) {
   useLayoutEffect(() => {
     if (!open) return;
     const run = () => {
@@ -59,5 +62,5 @@ export function useKeepOnScreen(ref: RefObject<HTMLElement | null>, open: boolea
       window.removeEventListener("resize", run);
       window.visualViewport?.removeEventListener("resize", run);
     };
-  });
+  }, once ? [open] : undefined); // eslint-disable-line react-hooks/exhaustive-deps
 }
