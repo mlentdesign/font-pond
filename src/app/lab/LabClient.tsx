@@ -79,7 +79,7 @@ export default function LabClient() {
     if (s.headerCase) setHeaderCase(s.headerCase);
     if (s.bodyCase) setBodyCase(s.bodyCase);
     if (s.headerSize) setHeaderSize(s.headerSize);
-    if (s.bodySize) setBodySize(s.bodySize);
+    if (s.bodySize) setBodySize(Math.max(BODY_RANGE.min, s.bodySize));
     setHeaderAuto(s.headerAuto !== false);
     setBodyAuto(s.bodyAuto !== false);
     if (s.headerLeading) setHeaderLeading(s.headerLeading);
@@ -188,16 +188,16 @@ export default function LabClient() {
                 action={<LockButton label="header font" locked={headerLocked} onToggle={() => toggleLock(setHeaderLocked)} />} />
               <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={chooseBody}
                 action={<LockButton label="body font" locked={bodyLocked} onToggle={() => toggleLock(setBodyLocked)} />} />
-              <div className="flex" style={{ gap: "8px", position: "relative" }}>
-                <button type="button" onClick={shuffle} className="outline-btn lab-button flex flex-1 items-center justify-center rounded-lg" style={{ gap: "4px" }}>
-                  <ShuffleIcon />
-                  Shuffle
-                </button>
+              <div className="flex flex-wrap" style={{ gap: "8px", position: "relative" }}>
                 <button type="button" onClick={swap} aria-label="Swap header and body fonts" className="outline-btn lab-button flex flex-1 items-center justify-center rounded-lg" style={{ gap: "4px" }}>
                   <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M7 4v12m0 0-3-3m3 3 3-3M13 16V4m0 0-3 3m3-3 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                   Swap fonts
+                </button>
+                <button type="button" onClick={shuffle} className="btn-generate lab-button flex flex-1 items-center justify-center rounded-lg" style={{ gap: "4px" }}>
+                  <ShuffleIcon />
+                  Shuffle
                 </button>
                 <div role="status" style={{ position: "absolute", left: 0, right: 0, top: "100%", marginTop: "4px", zIndex: 10, pointerEvents: "none" }}>
                   {notice && <div ref={noticeRef} className="rounded-lg shadow-lg" style={{ background: "var(--bg-input)", border: "2px solid var(--border)", padding: "8px 16px", fontSize: "16px", lineHeight: 1.4, color: "var(--text-ransom)" }}>{LOCKED_MESSAGE}</div>}
@@ -228,13 +228,13 @@ export default function LabClient() {
           <div className="lab-sample min-w-0 lg:sticky" style={{ top: "96px" }}>
             <div ref={sample.card}>
             <SectionCard style={{ padding: "32px 24px" }}>
-              <div className="uppercase text-neutral-400" style={{ ...fieldLabel, marginBottom: "16px" }}>
+              <div className="uppercase text-neutral-400" style={fieldLabel}>
                 {header.name} + {bodyFont.name}
               </div>
               <h2 ref={sample.heading} style={{ fontFamily: getFontFamily(header.name, header.source), fontSize: `${headerSize}px`, lineHeight: headerLeading, color: "var(--text-heading)", fontWeight: 700, marginBottom: "16px", overflowWrap: "anywhere", whiteSpace: "pre-wrap" }}>
                 {headingShown}
               </h2>
-              <p ref={sample.body} style={{ fontFamily: getFontFamily(bodyFont.name, bodyFont.source), fontSize: `${bodySize}px`, lineHeight: bodyLeading, color: "var(--text-body, var(--text-heading))", maxWidth: "70ch", whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>
+              <p ref={sample.body} style={{ fontFamily: getFontFamily(bodyFont.name, bodyFont.source), fontSize: `${bodySize}px`, lineHeight: bodyLeading, color: "var(--text-body, var(--text-heading))", whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>
                 {bodyShown}
               </p>
             </SectionCard>
