@@ -59,7 +59,7 @@
    "plan": "Done."
   }
  ],
- "meter_note": "Shared across all your Macs and chats. Measured cost on Sonnet: 100 rewrites use about 3 points of the five-hour window; 100 quality checks use about 1.4. Ten points of the five-hour window are about 1 point of the weekly limit. The weekly limit resets tonight, so what is unused this week does not carry over.",
+ "meter_note": "Shared across all your Macs and chats. Measured cost on Sonnet: 100 rewrites use about 3 points of the five-hour window; 100 quality checks use about 1.4. Ten points of the five-hour window are about 1 point of the weekly limit.",
  "plans": [
   {
    "name": "1. Least edits",
@@ -147,5 +147,66 @@
   "Done: 793 known-problem texts rewritten, and all 60,000 merged into the local site file.",
   "Your call: stop at plan 1, or go on to plan 2 or 3.",
   "Your yes is needed before anything is built or published."
- ]
+ ],
+ "research": {
+  "title": "Research · Could Haiku 5.5 do the fact check?",
+  "date": "Dec 1, 2026. Research only: no checks, descriptions or paid calls were run.",
+  "verdict": "Worth testing, not yet trustworthy. The check only asks a model to note what each description claims, and a script judges that against the font measurements. That is the kind of job Haiku 5.5 is sold for, but it has never been tried on Font Pond text. Writing and repairs stay on Sonnet.",
+  "head": [
+   "For the 36,910 unread descriptions",
+   "Haiku 5.5, Batch API",
+   "Haiku 5.5, subscription",
+   "Sonnet, for comparison"
+  ],
+  "rows": [
+   [
+    "Reading and checking",
+    "About $1 to $2. Up to about $6 if Haiku thinks before answering",
+    "About 1% to 9% of a week (estimate, never measured)",
+    "About $20 on Batch, or about 28% of a week"
+   ],
+   [
+    "Sonnet second look and repairs on flagged text",
+    "About $5 if Haiku flags like Sonnet, about $17 if it flags three times as much",
+    "About 7% of a week, up to about 24%",
+    "About $5, or about 7% of a week"
+   ],
+   [
+    "Total",
+    "About $6 to $23",
+    "About 8% to 33% of a week",
+    "About $25, or about 35% of a week"
+   ],
+   [
+    "Quality so far",
+    "Untested",
+    "Untested. Same model, so expect similar quality",
+    "399 of 400 planted errors caught; 7 of 400 correct texts flagged"
+   ]
+  ],
+  "points": [
+   "All 60,000 from scratch would cost about $2 to $3 for the Haiku Batch reading alone. The 23,090 already read do not need repeating.",
+   "The main risk is a missed error, which nobody sees. Extra false flags only cost money, because Sonnet takes a second look.",
+   "The hard part is loose wording, such as reading 'huddled' as tight spacing. Anthropic lists classification and extraction as Haiku 5.5 jobs, but publishes no accuracy figure for this. Outside blog tests are small, and Sonnet 5.5 leads on the published benchmarks.",
+   "Batch is the better route: it leaves the weekly limit alone, thinking can be set explicitly, and results arrive within 24 hours. The subscription adds setup text to every call and stops at the limit.",
+   "Earlier Haiku writing here failed (16% of 1,000 still broke rules against a 1% bar) and thinking used up the reply limit. That was writing, so it does not settle checking.",
+   "Test before any full run, only with your go: the same 400 planted errors and 400 correct texts. Suggested pass mark: at least 390 caught and no more than 12 correct texts flagged. About 5 cents on Batch, or under 1% of a week.",
+   "If it passes, compare it on 500 real unread texts too, since planted errors can be easier to spot than natural ones."
+  ],
+  "basis": "How these were worked out: official Haiku 5.5 Batch price $0.05 in and $0.25 out per million tokens (prompts up to 100,000 tokens), about 175 tokens in and 80 out per description, estimated from text length. Sonnet reading was measured on Nov 26 at about 0.75% of a five-hour window per 100, with ten window points about 1 weekly point. Haiku subscription use is assumed to fall between 1/20 (its price ratio) and 1/3 of Sonnet's. This replaces the Nov 30 subscription figure of 22% to 29%, which looks low. The old price table in batch.py still lists earlier Haiku and Sonnet prices.",
+  "links": [
+   [
+    "Anthropic pricing",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
+   ],
+   [
+    "Anthropic Haiku page",
+    "https://www.anthropic.com/claude/haiku"
+   ],
+   [
+    "Outside test write-up",
+    "https://www.datacamp.com/blog/claude-haiku-5-5"
+   ]
+  ]
+ }
 }
