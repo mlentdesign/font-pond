@@ -9,7 +9,7 @@ import { loadFont, pinFonts, ensureFontsRendered, getFontFamily } from "@/lib/fo
 import { DEFAULT_HEADLINE, DEFAULT_BODY, DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 import { FontPicker, ShuffleIcon } from "./FontPicker";
 import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseMode } from "./LabControls";
-import { NO_MINIMUMS, clearsBar, isFiltering, pickPair, readMinimums, type Minimums } from "./quality";
+import { NO_MINIMUMS, clearsBar, isFiltering, meetBar, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
 import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
@@ -180,6 +180,18 @@ export default function LabClient() {
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
   };
 
+  // A changed minimum applies to the pair on screen straight away.
+  const changeMinimums = (next: Minimums) => {
+    setNotice(null);
+    setMinimums(next);
+    if (!header || !bodyFont) return;
+    const found = meetBar(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
+    if (!found || (found[0] === header && found[1] === bodyFont)) return;
+    refit();
+    setHeader(found[0]);
+    setBodyFont(found[1]);
+  };
+
   // A lock belongs to its font, so it moves with it on a swap.
   const swap = () => {
     refit();
@@ -203,20 +215,28 @@ export default function LabClient() {
     );
   }
 
+  // Said in the menu when the pair on screen is below the minimums (a lock or a swap can leave it there).
+  const warning = !filtering || clearsBar(header, bodyFont, minimums) ? null
+    : headerLocked || bodyLocked ? "A locked font keeps this pair below these scores. Unlock it or lower a score"
+    : "This pair is below these scores. Shuffle for one that meets them";
+
   return (
     <div className="flex-1 flex flex-col">
       <DetailPageHeader />
-      {/* Equal space above and below: 80px from the header to the first card (the heading sits inside it) and from the last card to the footer. */}
-      <main id="main-content" className="flex-1 flex flex-col justify-center mx-auto w-full content-padding" style={{ paddingTop: "24px", paddingBottom: "80px", maxWidth: "1280px" }}>
+      {/* Equal space above and below: 80px from the header to the title and from the last card to the footer. */}
+      <main id="main-content" className="flex-1 flex flex-col justify-center mx-auto w-full content-padding" style={{ paddingTop: "80px", paddingBottom: "80px", maxWidth: "1280px" }}>
         <div ref={steady.above} aria-hidden="true" className="shrink-0" />
-        <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px", marginBottom: "24px" }}>Font lab</h1>
+        <div className="lab-title flex items-center justify-between" style={{ gap: "16px", marginBottom: "24px" }}
+          onChangeCapture={holdTarget} onClickCapture={holdTarget} onKeyDownCapture={holdTarget} onBlurCapture={holdTarget}>
+          <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px" }}>Font lab</h1>
+          <QualityMenu value={minimums} onChange={changeMinimums} warning={warning} />
+        </div>
 
         <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
           {/* One card in the left column on desktop. Stacked, it splits: fonts and buttons, the sample, then text settings. */}
           <div ref={sample.panel} className="lab-controls min-w-0 rounded-xl border border-neutral-200 bg-white">
             <div className="lab-part bg-white flex flex-col min-w-0" style={{ gap: "16px" }}>
               <FontPicker label="Header font" fonts={sorted} value={header} onChange={chooseHeader} passes={headerPasses}
-                corner={<QualityMenu value={minimums} onChange={(m) => { setNotice(null); setMinimums(m); }} />}
                 action={<LockButton label="header font" locked={headerLocked} onToggle={() => toggleLock(setHeaderLocked)} />} />
               <FontPicker label="Body font" fonts={sorted} value={bodyFont} onChange={chooseBody} passes={bodyPasses}
                 action={<LockButton label="body font" locked={bodyLocked} onToggle={() => toggleLock(setBodyLocked)} />} />

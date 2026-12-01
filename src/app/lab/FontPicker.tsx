@@ -35,11 +35,10 @@ interface Props {
   value: Font | null;
   onChange: (font: Font) => void;
   action?: React.ReactNode; // button shown inside the field, on the far right
-  corner?: React.ReactNode; // button at the far right of the label's line
   passes?: (font: Font) => boolean; // quality filter on the list
 }
 
-export function FontPicker({ label, fonts, value, onChange, action, corner, passes }: Props) {
+export function FontPicker({ label, fonts, value, onChange, action, passes }: Props) {
   const id = useId();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
@@ -102,13 +101,9 @@ export function FontPicker({ label, fonts, value, onChange, action, corner, pass
 
   return (
     <div ref={wrapRef} style={{ position: "relative" }}>
-      <div style={{ position: "relative", marginBottom: "8px" }}>
-        <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em" }}>
-          {label}
-        </label>
-        {/* Centered on the label's line, and in a column with the lock inside the field below. */}
-        {corner && <div style={{ position: "absolute", right: "8px", top: "50%", transform: "translateY(-50%)", zIndex: 1 }}>{corner}</div>}
-      </div>
+      <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>
+        {label}
+      </label>
       <div className="flex" style={{ position: "relative" }}>
       <input
         id={id}

@@ -467,8 +467,11 @@ html:has(.lab-controls) { overflow-anchor: none; } /* the lab keeps the adjusted
 .lab-menu-reset:disabled { opacity: 0.4; cursor: default; }
 .lab-icon { width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); transition: color 0.2s; }
 .lab-icon:hover, .lab-icon[aria-expanded="true"], .lab-lock[data-locked="true"] { color: var(--text-heading); }
-.lab-corner { position: relative; width: 32px; height: 32px; }
-.lab-dot { position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.lab-title { position: relative; }
+.lab-title:has([role="dialog"]) { z-index: 3; }
+/* The dots end flush with the cards' right edge; the count sits before them. */
+.lab-corner { min-width: 32px; width: auto; height: 32px; gap: 4px; padding: 0 8px; margin-right: -8px; }
+.lab-count { display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); color: var(--bg); font-size: 12px; font-weight: 700; line-height: 16px; }
 .lab-edit { position: absolute; top: 0; right: 0; width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); }
 .lab-edit:hover, .lab-edit:focus-visible { color: var(--text-heading); }
 .lab-size { width: 80px; height: 40px; gap: 4px; padding: 8px 12px; white-space: nowrap; }
