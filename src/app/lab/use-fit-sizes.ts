@@ -3,17 +3,23 @@ import { DEFAULT_HEADER_SIZE, DEFAULT_BODY_SIZE } from "@/lib/store";
 
 export const HEADER_RANGE = { min: 16, max: 160 };
 export const BODY_RANGE = { min: 10, max: 40 };
+export const HEADER_LEADING = { min: 0.8, max: 2, auto: 1.15 };
+export const BODY_LEADING = { min: 1, max: 2.4, auto: 1.6 };
 // Auto sizing prefers to stay at or above these, and goes smaller only for a very long sample.
 const AUTO_HEADER_MIN = 24;
 const AUTO_BODY_MIN = 14;
 // Line spacing runs from tight (0) to loose (100). Sizes are chosen at REST; spacing then takes up the remainder.
 const REST = 30;
-const leading = (t: number) => ({ heading: 1.05 + (0.35 * t) / 100, body: 1.4 + (0.6 * t) / 100 });
+const hundredths = (n: number) => Math.round(n * 100) / 100;
+const leading = (t: number) => ({ heading: hundredths(1.05 + (0.35 * t) / 100), body: hundredths(1.4 + (0.6 * t) / 100) });
 
 interface Options {
   headerSize: number; bodySize: number;
   headerAuto: boolean; bodyAuto: boolean;
   setHeaderSize: (n: number) => void; setBodySize: (n: number) => void;
+  headerLeading: number; bodyLeading: number;
+  headerLeadingAuto: boolean; bodyLeadingAuto: boolean;
+  setHeaderLeading: (n: number) => void; setBodyLeading: (n: number) => void;
   content: string; // changes whenever the fonts or the shown text change
   mounted: boolean; // the sample card is on the page
 }
@@ -25,7 +31,7 @@ export const isSideBySide = () => window.matchMedia("(min-width: 64rem)").matche
  * Side by side, sizes the auto text and its line spacing so the sample card is exactly as tall as the
  * controls panel. Stacked, auto text uses the standard sizes.
  */
-export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHeaderSize, setBodySize, content, mounted }: Options) {
+export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading, content, mounted }: Options) {
   const panel = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -56,11 +62,16 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     const side = panel.current, wrap = card.current, h = heading.current, p = body.current;
     const box = wrap?.firstElementChild as HTMLElement | null | undefined;
     if (!side || !box || !h || !p) return;
+    // A chosen leading holds; an automatic one follows t.
+    const lines = (t: number) => ({
+      heading: headerLeadingAuto ? leading(t).heading : headerLeading,
+      body: bodyLeadingAuto ? leading(t).body : bodyLeading,
+    });
     const apply = (hs: number, bs: number, t: number) => {
       h.style.fontSize = `${hs}px`;
       p.style.fontSize = `${bs}px`;
-      h.style.lineHeight = String(leading(t).heading);
-      p.style.lineHeight = String(leading(t).body);
+      h.style.lineHeight = String(lines(t).heading);
+      p.style.lineHeight = String(lines(t).body);
     };
 
     if (!isSideBySide()) {
@@ -68,6 +79,12 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
       const bs = bodyAuto ? DEFAULT_BODY_SIZE : bodySize;
       box.style.minHeight = "";
       apply(hs, bs, REST);
+      const hl = headerLeadingAuto ? HEADER_LEADING.auto : headerLeading;
+      const bl = bodyLeadingAuto ? BODY_LEADING.auto : bodyLeading;
+      h.style.lineHeight = String(hl);
+      p.style.lineHeight = String(bl);
+      setHeaderLeading(hl);
+      setBodyLeading(bl);
       setHeaderSize(hs);
       setBodySize(bs);
       return;
@@ -110,7 +127,9 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     box.style.minHeight = `${room}px`;
     setHeaderSize(hs);
     setBodySize(bs);
-  }, [mounted, content, tick, headerAuto, bodyAuto, headerSize, bodySize, setHeaderSize, setBodySize]);
+    setHeaderLeading(lines(t).heading);
+    setBodyLeading(lines(t).body);
+  }, [mounted, content, tick, headerAuto, bodyAuto, headerSize, bodySize, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading]);
 
   return { panel, card, heading, body };
 }

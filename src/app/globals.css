@@ -456,12 +456,13 @@ input[type="range"]::-moz-range-track {
   .lab-controls > .lab-part + .lab-part { border-top: 1px solid var(--border); padding-top: 24px; }
 }
 /* The blur traps a card's popups inside it, so a card with one open rises above its neighbors. */
-:is(.lab-controls, .lab-part):has([role="menu"], [role="listbox"], [role="status"] > div) { position: relative; z-index: 2; }
+:is(.lab-controls, .lab-part):has([role="dialog"], [role="listbox"], [role="status"] > div) { position: relative; z-index: 2; }
 .lab-button { height: 40px; cursor: pointer; font-size: 16px; font-weight: 500; }
 .lab-field { min-height: 40px; font-size: 16px; line-height: 24px; padding: 8px 16px; background: var(--bg-input); color: var(--text-heading); box-shadow: var(--shadow-input); }
 .lab-menu-item { cursor: pointer; background: transparent; border: none; text-align: left; font-size: 16px; color: var(--text-heading); }
 .lab-menu-item { color: var(--text-body); }
 .lab-menu-item:hover { opacity: 0.7; }
+.lab-menu-reset:disabled { opacity: 0.4; cursor: default; }
 .lab-icon { width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); transition: color 0.2s; }
 .lab-icon:hover, .lab-icon[aria-expanded="true"], .lab-lock[data-locked="true"] { color: var(--text-heading); }
 .lab-edit { position: absolute; top: 0; right: 0; width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); }

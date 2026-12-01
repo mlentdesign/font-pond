@@ -6,11 +6,9 @@ import { formatClassification, getSourceLabel } from "@/lib/text";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { loadFont, getFontFamily } from "@/lib/fonts";
 
-const MAX_ROWS = 60;
-
 function rank(fonts: Font[], query: string): Font[] {
   const q = query.trim().toLowerCase();
-  if (!q) return fonts.slice(0, MAX_ROWS);
+  if (!q) return fonts;
   const starts: Font[] = [];
   const wordStarts: Font[] = [];
   const contains: Font[] = [];
@@ -20,7 +18,7 @@ function rank(fonts: Font[], query: string): Font[] {
     else if (n.split(/[\s-]+/).some((w) => w.startsWith(q))) wordStarts.push(f);
     else if (n.includes(q)) contains.push(f);
   }
-  return [...starts, ...wordStarts, ...contains].slice(0, MAX_ROWS);
+  return [...starts, ...wordStarts, ...contains];
 }
 
 export function ShuffleIcon() {
@@ -50,14 +48,17 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
 
   const results = useMemo(() => rank(fonts, query), [fonts, query]);
 
-  // Each name is set in its own font, loaded only as its row scrolls near.
+  // Each name is set in its own font, applied and loaded only as its row scrolls near. Rows stay
+  // watched because the loader drops old fonts on a long scroll, and they must come back on the way up.
   useEffect(() => {
     const list = listRef.current;
     if (!open || !list) return;
     const seen = new IntersectionObserver((entries) => {
       for (const e of entries) {
         const f = e.isIntersecting ? results[Number((e.target as HTMLElement).dataset.row)] : undefined;
-        if (f) { loadFont(f); seen.unobserve(e.target); }
+        if (!f) continue;
+        loadFont(f);
+        (e.target.firstElementChild as HTMLElement).style.fontFamily = getFontFamily(f.name, f.source);
       }
     }, { root: list, rootMargin: "160px 0px" });
     list.querySelectorAll("[data-row]").forEach((row) => seen.observe(row));
@@ -138,9 +139,9 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
               onMouseEnter={() => setActive(i)}
               onMouseDown={(e) => { e.preventDefault(); choose(f); }}
               className="flex items-center justify-between"
-              style={{ gap: "16px", padding: "8px 16px", cursor: "pointer", fontSize: "16px", color: "var(--text-heading)", background: i === active ? "var(--bg-card-hover)" : "transparent", fontWeight: value?.id === f.id ? 600 : 400 }}
+              style={{ gap: "16px", padding: "8px 16px", contentVisibility: "auto", containIntrinsicSize: "auto 48px", cursor: "pointer", fontSize: "16px", color: "var(--text-heading)", background: i === active ? "var(--bg-card-hover)" : "transparent", fontWeight: value?.id === f.id ? 600 : 400 }}
             >
-              <span className="truncate" style={{ fontFamily: getFontFamily(f.name, f.source), fontSize: "20px", lineHeight: "32px" }}>{f.name}</span>
+              <span className="truncate" style={{ fontSize: "20px", lineHeight: "32px" }}>{f.name}</span>
               <span className="shrink-0" style={{ fontSize: "12px", color: "var(--text-muted)" }}>
                 {formatClassification(f.classification)} · {getSourceLabel(f.source)}
               </span>

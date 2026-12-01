@@ -49,7 +49,12 @@ export function LockButton({ label, locked, onToggle }: { label: string; locked:
   );
 }
 
-export function CaseMenu({ label, value, onChange }: { label: string; value: CaseMode; onChange: (c: CaseMode) => void }) {
+interface Leading { name: string; value: number; auto: boolean; min: number; max: number; onChange: (n: number | null) => void } // null: back to automatic
+
+const menuHeading = { fontSize: "12px", color: "var(--text-label)", marginBottom: "8px" } as const;
+
+/** The three-dot menu for one text: capitalization and leading. */
+export function CaseMenu({ label, value, onChange, leading }: { label: string; value: CaseMode; onChange: (c: CaseMode) => void; leading: Leading }) {
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -71,22 +76,23 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
   const onKeyDown = (e: React.KeyboardEvent) => {
     if (!open) return;
     if (e.key === "Escape") { e.preventDefault(); close(); }
-    else if (e.key === "Tab") setOpen(false);
     else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-      e.preventDefault();
       const items = Array.from(wrapRef.current!.querySelectorAll<HTMLElement>('[role="menuitemradio"]'));
       const at = items.indexOf(document.activeElement as HTMLElement);
+      if (at < 0) return; // the slider keeps its own arrow keys
+      e.preventDefault();
       items[(at + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length].focus();
     }
   };
 
   return (
-    <div ref={wrapRef} className="shrink-0" style={{ position: "relative" }} onKeyDown={onKeyDown}>
+    <div ref={wrapRef} className="shrink-0" style={{ position: "relative" }} onKeyDown={onKeyDown}
+      onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) setOpen(false); }}>
       <button
         ref={buttonRef}
         type="button"
         onClick={() => setOpen((o) => !o)}
-        aria-haspopup="menu"
+        aria-haspopup="dialog"
         aria-expanded={open}
         aria-label={label}
         title={label}
@@ -99,8 +105,9 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
         </svg>
       </button>
       {open && (
-        <div ref={menuRef} role="menu" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "240px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
-          <div aria-hidden="true" className="uppercase tracking-wider font-medium" style={{ fontSize: "12px", color: "var(--text-label)", marginBottom: "8px" }}>Capitalization</div>
+        <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "240px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
+          <div aria-hidden="true" className="uppercase tracking-wider font-medium" style={menuHeading}>Capitalization</div>
+          <div role="menu" aria-label="Capitalization">
           {CASES.map((c) => (
             <button
               key={c.id}
@@ -116,6 +123,19 @@ export function CaseMenu({ label, value, onChange }: { label: string; value: Cas
               <span aria-hidden="true" className="flex shrink-0" style={{ color: "var(--text-muted)" }}>{c.sample ?? <Icon d={TYPING} />}</span>
             </button>
           ))}
+          </div>
+          <div style={{ borderTop: "1px solid var(--border)", marginTop: "8px", paddingTop: "16px" }}>
+            <div aria-hidden="true" className="flex justify-between uppercase tracking-wider font-medium" style={menuHeading}>
+              <span>Leading</span>
+              <span className="tabular-nums" style={{ color: "var(--text-heading)" }}>{leading.value.toFixed(2)}</span>
+            </div>
+            <input type="range" aria-label={leading.name} min={leading.min} max={leading.max} step={0.01} value={leading.value}
+              onChange={(e) => leading.onChange(Number(e.target.value))} className="block w-full cursor-pointer"
+              style={{ ["--slider-fill" as string]: sliderFill(leading.value, leading.min, leading.max) }} />
+            <button type="button" onClick={() => leading.onChange(null)} disabled={leading.auto} className="lab-menu-item lab-menu-reset flex w-full items-center" style={{ padding: "4px 0", marginTop: "8px" }}>
+              Reset to automatic
+            </button>
+          </div>
         </div>
       )}
     </div>
