@@ -36,7 +36,7 @@ interface Props {
   fonts: Font[];
   value: Font | null;
   onChange: (font: Font) => void;
-  action?: React.ReactNode; // button shown beside the search box
+  action?: React.ReactNode; // button shown inside the field, on the far right
 }
 
 export function FontPicker({ label, fonts, value, onChange, action }: Props) {
@@ -99,7 +99,7 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
       <label htmlFor={id} className="block uppercase text-neutral-400" style={{ fontSize: "12px", letterSpacing: "0.08em", marginBottom: "8px" }}>
         {label}
       </label>
-      <div className="flex" style={{ gap: "8px" }}>
+      <div className="flex" style={{ position: "relative" }}>
       <input
         id={id}
         type="text"
@@ -113,10 +113,10 @@ export function FontPicker({ label, fonts, value, onChange, action }: Props) {
         onFocus={() => setOpen(true)}
         onChange={(e) => { setQuery(e.target.value); setOpen(true); }}
         onKeyDown={onKeyDown}
-        className="flex-1 min-w-0 rounded-lg outline-none"
-        style={{ fontSize: "16px", background: "var(--bg-input)", color: "var(--text-heading)", boxShadow: "var(--shadow-input)", padding: "8px 16px", height: "40px" }}
+        className="flex-1 min-w-0 rounded-lg outline-none text-ellipsis"
+        style={{ fontSize: "16px", background: "var(--bg-input)", color: "var(--text-heading)", boxShadow: "var(--shadow-input)", padding: "8px 16px", paddingRight: action ? "48px" : "16px", height: "40px" }}
       />
-      {action}
+      {action && <div style={{ position: "absolute", top: 0, right: "4px" }}>{action}</div>}
       </div>
       {open && (
         <ul
