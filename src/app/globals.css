@@ -326,6 +326,7 @@ body.min-h-full {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  min-height: 20px;
   font-size: 14px;
   line-height: 16px;
   font-weight: 200;
@@ -371,8 +372,17 @@ nav { position: relative; z-index: 10; }
 .hover\:opacity-80:hover { opacity: 1 !important; }
 .hover\:opacity-90:hover { opacity: 1 !important; }
 
-/* Cards are 90% opaque so the water canvas shows faintly through (dropdowns and table bodies stay solid). */
-.bg-white { background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important; -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+/* Cards, table, and overlay panels are 90% opaque so the water canvas shows faintly through. */
+.bg-white,
+.glass-panel,
+.db-table-body,
+.db-sticky-clip,
+.db-pagination-footer,
+.db-filter-dropdown {
+  background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
 .hover\:bg-neutral-50:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
 .card-hover:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
 .btn-generate { background: var(--generate-bg); color: var(--generate-text); border: 2px solid transparent; }
@@ -411,6 +421,8 @@ nav { position: relative; z-index: 10; }
 }
 /* When on a card, use card background */
 .bg-white .outline-btn,
+.glass-panel .outline-btn,
+.db-table-body .outline-btn,
 [style*="bg-card"] .outline-btn {
   background: color-mix(in srgb, var(--bg-card) 90%, transparent);
 }
@@ -1069,12 +1081,28 @@ body.animations-paused #water-bg * {
 }
 
 /* Database sticky header — box-shadow only appears when header is stuck.
-   Top radius removed when stuck so the box-shadow has no rounded corners
-   and leaves no gap for content to peek through. */
+   Keep the 12px top radius. Square pie-slice plugs hide table rows in the
+   rounded cutouts without flattening the corners. */
 .db-sticky-clip.is-stuck {
   box-shadow: 0 -500px 0 500px var(--bg);
-  border-top-left-radius: 0 !important;
-  border-top-right-radius: 0 !important;
+}
+.db-sticky-clip.is-stuck::before,
+.db-sticky-clip.is-stuck::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  z-index: 1;
+}
+.db-sticky-clip.is-stuck::before {
+  left: 0;
+  background: radial-gradient(circle 12px at 12px 12px, transparent 12px, var(--bg) 12px);
+}
+.db-sticky-clip.is-stuck::after {
+  right: 0;
+  background: radial-gradient(circle 12px at 0 12px, transparent 12px, var(--bg) 12px);
 }
 
 /* Database search — matches main text entry focus behavior */

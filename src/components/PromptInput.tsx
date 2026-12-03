@@ -430,14 +430,13 @@ export function PromptInput() {
       {generateHover && (
         <div style={{ position: "relative", height: 0 }}>
           <div
-            className="rounded-lg shadow-lg"
+            className="rounded-lg shadow-lg glass-panel"
             style={{
               position: "absolute",
               top: "8px",
               right: 0,
               maxWidth: "100%",
               width: "fit-content",
-              background: "var(--bg-card)",
               border: "2px solid var(--border)",
               padding: "8px 16px",
               fontSize: "14px",

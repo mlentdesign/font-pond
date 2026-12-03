@@ -369,7 +369,6 @@ export default function DatabasePage() {
 
   const thClass = "text-left uppercase tracking-wider cursor-pointer hover:opacity-70 select-none";
   const thStyle = { fontSize: "12px", padding: "20px 16px", whiteSpace: "nowrap" as const, color: "var(--text-label)" };
-  const headerFooterBg = "var(--bg-chip)";
 
   return (
     <div className="flex-1 flex flex-col">
@@ -430,7 +429,6 @@ export default function DatabasePage() {
                   style={{
                     top: "calc(100% + 8px)",
                     right: 0,
-                    background: "var(--bg-card)",
                     border: "2px solid var(--border)",
                     padding: "16px",
                     width: "240px",
@@ -540,7 +538,6 @@ export default function DatabasePage() {
               position: "sticky",
               top: `${stickyTop}px`,
               zIndex: 10,
-              background: headerFooterBg,
               border: "2px solid var(--border)",
               borderBottom: "1px solid var(--divider)",
               borderRadius: "12px 12px 0 0",
@@ -581,7 +578,7 @@ export default function DatabasePage() {
           </div>
 
           {/* Table body — horizontal scroll for mobile, z-index below sticky header */}
-          <div ref={bodyScrollRef} className="db-table-body" style={{ overflowX: "auto", background: "var(--bg-card)", position: "relative", zIndex: 1 }}>
+          <div ref={bodyScrollRef} className="db-table-body" style={{ overflowX: "auto", position: "relative", zIndex: 1 }}>
             <table className="w-full db-body-table" style={{ fontSize: "16px", borderCollapse: "collapse", tableLayout: "fixed", minWidth: "800px" }}>
               <colgroup>
                 <col style={{ width: "20%" }} />
@@ -650,7 +647,6 @@ export default function DatabasePage() {
             style={{
               borderTop: "1px solid var(--divider)",
               padding: "16px",
-              background: headerFooterBg,
               borderRadius: "0 0 12px 12px",
               minHeight: "56px",
             }}

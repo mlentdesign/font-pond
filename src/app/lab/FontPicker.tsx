@@ -128,8 +128,8 @@ export function FontPicker({ label, fonts, value, onChange, action, passes }: Pr
           ref={listRef}
           id={`${id}-list`}
           role="listbox"
-          className="rounded-xl shadow-lg"
-          style={{ position: "absolute", left: 0, right: 0, top: "calc(100% + 8px)", zIndex: 50, maxHeight: "320px", overflowY: "auto", background: "var(--bg-card)", border: "2px solid var(--border)", listStyle: "none", padding: "8px 0" }}
+          className="rounded-xl shadow-lg glass-panel"
+          style={{ position: "absolute", left: 0, right: 0, top: "calc(100% + 8px)", zIndex: 50, maxHeight: "320px", overflowY: "auto", border: "2px solid var(--border)", listStyle: "none", padding: "8px 0" }}
         >
           {(results.length === 0 || hidden > 0) && (
             <li role="presentation" style={{ padding: "8px 16px", fontSize: "14px", color: "var(--text-muted)" }}>

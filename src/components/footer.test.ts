@@ -33,6 +33,7 @@ describe("footer page links", () => {
   });
 
   it("sets the page links smaller and lighter, and gives the Beta chip 2px more height", () => {
+    expect(cssSrc).toMatch(/\.footer-page-link \{[\s\S]*?min-height:\s*20px/);
     expect(cssSrc).toMatch(/\.footer-page-link \{[\s\S]*?font-size:\s*14px/);
     expect(cssSrc).toMatch(/\.footer-page-link \{[\s\S]*?font-weight:\s*200/);
     expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?height:\s*20px/);
@@ -74,5 +75,36 @@ describe("pair heart water ripples", () => {
     expect(waterSrc).toContain("role='button'");
     expect(waterSrc).toMatch(/EDGE_MARGIN = 24/);
     expect(waterSrc).toContain("edgeDist >= EDGE_MARGIN");
+  });
+});
+
+const databaseSrc = readFileSync(resolve(__dirname, "../app/database/page.tsx"), "utf8");
+const fontPickerSrc = readFileSync(resolve(__dirname, "../app/lab/FontPicker.tsx"), "utf8");
+const historySrc = readFileSync(resolve(__dirname, "RecentHistory.tsx"), "utf8");
+const qrSrc = readFileSync(resolve(__dirname, "CopyrightQR.tsx"), "utf8");
+
+describe("table and overlay glass", () => {
+  it("uses the same 90% card mix and 2px blur as the pair cards", () => {
+    expect(cssSrc).toMatch(/\.glass-panel,[\s\S]*?color-mix\(in srgb, var\(--bg-card\) 90%, transparent\)/);
+    expect(cssSrc).toMatch(/\.db-table-body,[\s\S]*?backdrop-filter:\s*blur\(2px\)/);
+    expect(cssSrc).toContain(".db-sticky-clip");
+    expect(cssSrc).toContain(".db-pagination-footer");
+    expect(cssSrc).toContain(".db-filter-dropdown");
+  });
+
+  it("does not paint the table or overlay panels with solid card color", () => {
+    expect(databaseSrc).not.toMatch(/background:\s*["']var\(--bg-card\)["']/);
+    expect(databaseSrc).not.toMatch(/headerFooterBg/);
+    expect(labControlsSrc).toContain("glass-panel");
+    expect(fontPickerSrc).toContain("glass-panel");
+    expect(historySrc).toContain("glass-panel");
+    expect(qrSrc).toContain("glass-panel");
+  });
+
+  it("keeps the database header's 12px top corners when it sticks", () => {
+    expect(databaseSrc).toContain('borderRadius: "12px 12px 0 0"');
+    expect(cssSrc).not.toMatch(/\.db-sticky-clip\.is-stuck \{[\s\S]*?border-top-left-radius:\s*0/);
+    expect(cssSrc).toMatch(/\.db-sticky-clip\.is-stuck::before/);
+    expect(cssSrc).toMatch(/radial-gradient\(circle 12px at 12px 12px/);
   });
 });

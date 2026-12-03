@@ -79,9 +79,9 @@ export function CopyrightQR() {
     >
       <div
         onClick={(e) => e.stopPropagation()}
+        className="glass-panel"
         style={{
           position: "relative",
-          background: "var(--bg-card)",
           borderRadius: "16px",
           boxShadow: "var(--shadow-hover)",
           border: "var(--border-edge)",
