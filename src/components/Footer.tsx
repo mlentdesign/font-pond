@@ -5,6 +5,7 @@ import Link from "next/link";
 import { setHeaderAnimationPaused } from "./RansomHeader";
 import { CopyrightQR } from "./CopyrightQR";
 import { useAppState } from "@/lib/store";
+import { watchFooterLatch } from "@/lib/footer-latch";
 
 const PAGE_LINKS = [
   { href: "/lab", label: "Test the Font lab", beta: true },
@@ -21,6 +22,7 @@ export function Footer() {
   const hasHistory = recentItems.length >= 2;
   const footerRef = useRef<HTMLElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
+  const pagesRef = useRef<HTMLElement>(null);
 
   // Restore pause state on mount
   useEffect(() => {
@@ -52,6 +54,16 @@ export function Footer() {
     };
   }, []);
 
+  // Compact bar sticks at the fold for a second of scrolling, then extra links
+  // come up. Each visit from above adds a fish; the real page bottom adds another.
+  useEffect(() => {
+    return watchFooterLatch(
+      () => barRef.current,
+      () => pagesRef.current,
+      () => window.dispatchEvent(new Event("pond-add-fish")),
+    );
+  }, []);
+
   const togglePause = () => {
     const next = !paused;
     setPaused(next);
@@ -66,7 +78,6 @@ export function Footer() {
       ref={footerRef}
       className="w-full mt-auto shell-padding site-footer footer-wrap"
       style={{
-        background: "var(--bg-footer)",
         boxShadow: "var(--shadow-edge-top)",
         borderTop: "var(--border-edge)",
       }}
@@ -132,7 +143,7 @@ export function Footer() {
         </div>
       </div>
 
-      <nav className="footer-pages" aria-label="Site pages">
+      <nav ref={pagesRef} className="footer-pages" aria-label="Site pages">
         {PAGE_LINKS.map((item) => (
           <Link
             key={item.href}

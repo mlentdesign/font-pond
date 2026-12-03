@@ -295,6 +295,11 @@ body:has(main :is([role="menu"], [role="listbox"], .db-filter-dropdown)) .histor
 body.min-h-full {
   min-height: calc(100dvh + var(--footer-extra, 0px));
 }
+.site-footer {
+  background: color-mix(in srgb, var(--bg-footer) 90%, transparent);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
 .footer-wrap {
   display: flex;
   flex-direction: column;
@@ -315,15 +320,15 @@ body.min-h-full {
   align-items: flex-start;
   gap: 8px;
   margin-top: 24px;
-  padding-bottom: 24px;
+  padding-bottom: 56px;
 }
 .footer-page-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 300;
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 200;
   color: var(--text-ransom);
   text-decoration: none;
 }
@@ -333,10 +338,10 @@ body.min-h-full {
 .footer-beta {
   display: inline-flex;
   align-items: center;
-  height: 16px;
+  height: 20px;
   padding: 0 8px;
   font-size: 12px;
-  line-height: 16px;
+  line-height: 20px;
   font-weight: 400;
   border-radius: 4px;
   background: var(--accent);
@@ -1503,12 +1508,14 @@ th:nth-child(4), td:nth-child(4) {
     min-height: auto !important;
   }
   .footer-pages {
-    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
   }
   .footer-tagline,
-  .footer-left p,
-  .footer-page-link {
+  .footer-left p {
     font-size: 14px !important;
+  }
+  .footer-page-link {
+    font-size: 12px !important;
   }
 
   /* Footer mobile: compact bar stays a row; extra links stack under it */
