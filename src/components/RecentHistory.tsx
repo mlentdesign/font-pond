@@ -146,8 +146,8 @@ export function RecentHistory() {
         {menuMounted && (
           <div
             ref={menuRef}
-            className={`absolute bottom-full right-0 rounded-xl shadow-lg overflow-hidden ${isOpen ? "history-menu-in" : "history-menu-out"}`}
-            style={{ background: "var(--bg-card)", border: "2px solid var(--border)", marginBottom: "8px", width: "260px" }}
+            className={`absolute bottom-full right-0 rounded-xl shadow-lg overflow-hidden glass-panel ${isOpen ? "history-menu-in" : "history-menu-out"}`}
+            style={{ border: "2px solid var(--border)", marginBottom: "8px", width: "260px" }}
           >
             <div style={{ padding: "12px 16px", borderBottom: "1px solid var(--divider)" }}>
               <h3 className="font-medium uppercase tracking-wider" style={{ fontSize: "12px", color: "var(--text-label)" }}>RECENTLY VIEWED</h3>

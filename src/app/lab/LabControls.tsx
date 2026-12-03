@@ -142,7 +142,7 @@ function KebabMenu({ label, buttonClass = "", count = 0, children }: { label: st
         </svg>
       </button>
       {open && (
-        <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "256px", background: "var(--bg-card)", border: "2px solid var(--border)", padding: "16px" }}>
+        <div ref={menuRef} role="dialog" aria-label={label} className="rounded-xl shadow-lg glass-panel" style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 50, width: "256px", border: "2px solid var(--border)", padding: "16px" }}>
           {children({ close, panel: menuRef })}
         </div>
       )}
