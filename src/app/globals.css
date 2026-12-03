@@ -334,13 +334,14 @@ body.min-h-full {
   display: inline-flex;
   align-items: center;
   height: 16px;
-  padding: 0 12px;
+  padding: 0 8px;
   font-size: 12px;
   line-height: 16px;
   font-weight: 400;
-  border-radius: 8px;
+  border-radius: 4px;
   background: var(--accent);
-  color: var(--btn-text);
+  color: var(--bg);
+  -webkit-text-fill-color: var(--bg);
 }
 /* Desktop: left side is a row (tagline + copyright inline with gap) */
 .footer-left {

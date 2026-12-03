@@ -36,6 +36,10 @@ describe("footer page links", () => {
     expect(cssSrc).toMatch(/\.footer-page-link \{[\s\S]*?font-weight:\s*300/);
     expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?height:\s*16px/);
     expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?line-height:\s*16px/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?padding:\s*0 8px/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?border-radius:\s*4px/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?background:\s*var\(--accent\)/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?color:\s*var\(--bg\)/);
     expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?font-weight:\s*400/);
   });
 });
