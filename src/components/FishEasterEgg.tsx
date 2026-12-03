@@ -163,8 +163,18 @@ export function FishEasterEgg() {
     }
   }, []);
 
-  // Every visit to the bottom of the page, or bounce off it, brings a new fish
-  useEffect(() => watchBottomBounce(addFish), [addFish, pathname]);
+  // Compact-footer latch and the real page bottom each add a fish on any screen.
+  useEffect(() => {
+    const onAdd = () => addFish();
+    window.addEventListener("pond-add-fish", onAdd);
+    const stop = watchBottomBounce(() => {
+      window.dispatchEvent(new Event("pond-add-fish"));
+    });
+    return () => {
+      stop();
+      window.removeEventListener("pond-add-fish", onAdd);
+    };
+  }, [addFish, pathname]);
 
   // Home landing only: click in open water to spawn fish
   // Must be >80px from any existing fish (otherwise the feed handler handles it)

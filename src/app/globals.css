@@ -321,9 +321,9 @@ body.min-h-full {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 16px;
-  line-height: 24px;
-  font-weight: 300;
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 200;
   color: var(--text-ransom);
   text-decoration: none;
 }
@@ -333,10 +333,10 @@ body.min-h-full {
 .footer-beta {
   display: inline-flex;
   align-items: center;
-  height: 16px;
+  height: 20px;
   padding: 0 8px;
   font-size: 12px;
-  line-height: 16px;
+  line-height: 20px;
   font-weight: 400;
   border-radius: 4px;
   background: var(--accent);
@@ -1506,9 +1506,11 @@ th:nth-child(4), td:nth-child(4) {
     padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
   }
   .footer-tagline,
-  .footer-left p,
-  .footer-page-link {
+  .footer-left p {
     font-size: 14px !important;
+  }
+  .footer-page-link {
+    font-size: 12px !important;
   }
 
   /* Footer mobile: compact bar stays a row; extra links stack under it */
