@@ -4,6 +4,7 @@ import { resolve } from "path";
 import { historyChipBottom } from "@/lib/history-chip";
 
 const footerSrc = readFileSync(resolve(__dirname, "Footer.tsx"), "utf8");
+const cssSrc = readFileSync(resolve(__dirname, "../app/globals.css"), "utf8");
 const labControlsSrc = readFileSync(resolve(__dirname, "../app/lab/LabControls.tsx"), "utf8");
 const waterSrc = readFileSync(resolve(__dirname, "WaterBackground.tsx"), "utf8");
 
@@ -29,6 +30,13 @@ describe("footer page links", () => {
     expect(footerSrc).toContain('href: "/favorites"');
     expect(footerSrc).toContain("footer-beta");
     expect(footerSrc).toContain("Beta");
+  });
+
+  it("sets the page links lighter than the rest of the footer and tightens the Beta chip", () => {
+    expect(cssSrc).toMatch(/\.footer-page-link \{[\s\S]*?font-weight:\s*300/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?height:\s*16px/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?line-height:\s*16px/);
+    expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?font-weight:\s*400/);
   });
 });
 
