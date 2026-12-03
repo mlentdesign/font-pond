@@ -44,6 +44,16 @@ describe("footer page links", () => {
     expect(cssSrc).toMatch(/\.footer-beta \{[\s\S]*?font-weight:\s*400/);
   });
 
+  it("uses the same 90% mix and 2px blur as the cards", () => {
+    expect(cssSrc).toMatch(/\.site-footer \{[\s\S]*?color-mix\(in srgb, var\(--bg-footer\) 90%, transparent\)/);
+    expect(cssSrc).toMatch(/\.site-footer \{[\s\S]*?backdrop-filter:\s*blur\(2px\)/);
+    expect(footerSrc).not.toMatch(/background:\s*"var\(--bg-footer\)"/);
+  });
+
+  it("matches the space under the last link to the gap above the first extra link", () => {
+    expect(cssSrc).toMatch(/\.footer-pages \{[\s\S]*?padding-bottom:\s*56px/);
+  });
+
   it("sticks the compact bar then adds a fish from the latch and from the real bottom", () => {
     expect(footerSrc).toContain("watchFooterLatch");
     expect(footerSrc).toContain("pond-add-fish");

@@ -78,7 +78,6 @@ export function Footer() {
       ref={footerRef}
       className="w-full mt-auto shell-padding site-footer footer-wrap"
       style={{
-        background: "var(--bg-footer)",
         boxShadow: "var(--shadow-edge-top)",
         borderTop: "var(--border-edge)",
       }}
