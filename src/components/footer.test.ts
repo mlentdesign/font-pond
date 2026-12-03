@@ -22,7 +22,7 @@ describe("history chip nests on the compact footer bar", () => {
 
 describe("footer page links", () => {
   it("lists Font lab, the database and favorites as written text", () => {
-    expect(footerSrc).toContain("Test the Font lab");
+    expect(footerSrc).toContain("Test the font lab");
     expect(footerSrc).toContain("See the full font database");
     expect(footerSrc).toContain("Review your favorites");
     expect(footerSrc).toContain('href: "/lab"');
