@@ -595,6 +595,14 @@ html:has(.lab-controls) { overflow-anchor: none; } /* the lab keeps the adjusted
 .specimen-18 { font-size: 18px !important; }
 .specimen-16 { font-size: 16px !important; }
 .specimen-14 { font-size: 14px !important; }
+/* Charted and pixel fonts only ship Regular. Fake bold fills in the stitches. */
+.specimen-48,
+.specimen-32,
+.specimen-18,
+.specimen-16,
+.specimen-14 {
+  font-synthesis: none;
+}
 
 /* ══════════════════════════════════════════
    SMOOTH TRANSITIONS — only during theme toggle

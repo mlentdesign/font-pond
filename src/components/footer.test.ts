@@ -126,3 +126,13 @@ describe("table and overlay glass", () => {
     expect(cssSrc).toMatch(/\.db-table-body,[\s\S]*?overflow-x:\s*hidden/);
   });
 });
+
+const fontDetailSrc = readFileSync(resolve(__dirname, "../app/font/FontDetailClient.tsx"), "utf8");
+
+describe("font specimens do not fake bold", () => {
+  it("turns off font-synthesis and uses a real weight on the big sample", () => {
+    expect(cssSrc).toMatch(/\.specimen-48,[\s\S]*?font-synthesis:\s*none/);
+    expect(fontDetailSrc).toContain("font.weights.includes(700)");
+    expect(fontDetailSrc).not.toMatch(/fontWeight:\s*700,\s*fontSize:\s*"48px"/);
+  });
+});
