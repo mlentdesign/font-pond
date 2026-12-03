@@ -1,5 +1,7 @@
 import { describe, it, expect } from "vitest";
-import { computeSpecimenSizing, headerLetterOffset } from "./specimen-sizing";
+import { readFileSync } from "fs";
+import { resolve } from "path";
+import { computeSpecimenSizing, headerLetterOffset, os2WinAscent, os2WinDescent, specimenLineHeight } from "./specimen-sizing";
 import { RENDER_METRICS } from "@/data/gf-render-metrics";
 
 // The audit (project_font_pond_approaches_log) requires a full-corpus
@@ -101,6 +103,49 @@ describe("headerLetterOffset — corpus sweep", () => {
       if (Math.abs(parseFloat(headerLetterOffset(slug))) > 0.3) extreme++;
     }
     expect(extreme / slugs.length).toBeLessThan(0.15);
+  });
+});
+
+describe("os2WinAscent / os2WinDescent — corrupt tables", () => {
+  it("keeps Minecraftia and 28 Days Later on measured ink instead of 40em descent", () => {
+    const mc = RENDER_METRICS.minecraftia;
+    const later = RENDER_METRICS["28-days-later"];
+    expect(mc[10]).toBeGreaterThan(2);
+    expect(later[10]).toBeGreaterThan(2);
+    expect(os2WinDescent(mc)).toBeCloseTo(mc[5], 5);
+    expect(os2WinDescent(later)).toBeCloseTo(later[5], 5);
+    expect(os2WinAscent(mc)).toBe(mc[9]);
+    expect(specimenLineHeight("minecraftia")).toBeLessThanOrEqual(3);
+    expect(specimenLineHeight("minecraftia")).toBeCloseTo(mc[9] + mc[5], 5);
+  });
+
+  it("leaves a normal font's OS/2 ratios alone", () => {
+    const inter = RENDER_METRICS.inter;
+    expect(inter[9]).toBeLessThanOrEqual(2);
+    expect(inter[10]).toBeLessThanOrEqual(2);
+    expect(os2WinAscent(inter)).toBe(inter[9]);
+    expect(os2WinDescent(inter)).toBe(inter[10]);
+  });
+
+  it("is what the pair result cards use for padding", () => {
+    const src = readFileSync(resolve(__dirname, "../components/PairCard.tsx"), "utf8");
+    expect(src).toContain("os2WinAscent");
+    expect(src).toContain("os2WinDescent");
+  });
+
+  it("does not let Minecraftia pair-card padding explode at 36px", () => {
+    const m = RENDER_METRICS.minecraftia;
+    const os2A = os2WinAscent(m);
+    const os2D = os2WinDescent(m);
+    const asc = m[11] ?? m[4];
+    const headerSize = 36;
+    const headerLineHeight = 1.15;
+    const inkTop = Math.round(((headerLineHeight + os2A - os2D) / 2 - asc) * headerSize);
+    const padTop = Math.max(8, 24 - inkTop);
+    expect(padTop).toBeLessThan(80);
+    const inkTop22 = Math.round(((1.3 + os2A - os2D) / 2 - asc) * 22);
+    const labelMargin = Math.max(4, 4 + Math.max(0, -inkTop22));
+    expect(labelMargin).toBeLessThan(24);
   });
 });
 
