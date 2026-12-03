@@ -372,16 +372,24 @@ nav { position: relative; z-index: 10; }
 .hover\:opacity-80:hover { opacity: 1 !important; }
 .hover\:opacity-90:hover { opacity: 1 !important; }
 
-/* Cards, table, and overlay panels are 90% opaque so the water canvas shows faintly through. */
+/* Cards, table, and overlay panels are 90% opaque so the water canvas shows faintly through.
+   Blur stays off .db-table-body — overflow-x plus backdrop-filter paints a horizontal scrollbar. */
 .bg-white,
 .glass-panel,
-.db-table-body,
+.db-table-wrap,
 .db-sticky-clip,
 .db-pagination-footer,
 .db-filter-dropdown {
   background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important;
   -webkit-backdrop-filter: blur(2px);
   backdrop-filter: blur(2px);
+}
+.db-table-body {
+  background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important;
+}
+.db-table-body,
+.db-table-header {
+  overflow-x: hidden;
 }
 .hover\:bg-neutral-50:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
 .card-hover:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
@@ -587,6 +595,14 @@ html:has(.lab-controls) { overflow-anchor: none; } /* the lab keeps the adjusted
 .specimen-18 { font-size: 18px !important; }
 .specimen-16 { font-size: 16px !important; }
 .specimen-14 { font-size: 14px !important; }
+/* Charted and pixel fonts only ship Regular. Fake bold fills in the stitches. */
+.specimen-48,
+.specimen-32,
+.specimen-18,
+.specimen-16,
+.specimen-14 {
+  font-synthesis: none;
+}
 
 /* ══════════════════════════════════════════
    SMOOTH TRANSITIONS — only during theme toggle
@@ -1080,29 +1096,18 @@ body.animations-paused #water-bg * {
   }
 }
 
-/* Database sticky header — box-shadow only appears when header is stuck.
-   Keep the 12px top radius. Square pie-slice plugs hide table rows in the
-   rounded cutouts without flattening the corners. */
-.db-sticky-clip.is-stuck {
-  box-shadow: 0 -500px 0 500px var(--bg);
-}
-.db-sticky-clip.is-stuck::before,
-.db-sticky-clip.is-stuck::after {
+/* Database sticky header — cover only the page above the bar when it sticks.
+   A spread box-shadow followed the 12px radius and showed as a shadow corner
+   behind the rounding; an upward square mask leaves the corners clean. */
+.db-sticky-clip.is-stuck::before {
   content: "";
   position: absolute;
-  top: 0;
-  width: 12px;
-  height: 12px;
-  pointer-events: none;
-  z-index: 1;
-}
-.db-sticky-clip.is-stuck::before {
   left: 0;
-  background: radial-gradient(circle 12px at 12px 12px, transparent 12px, var(--bg) 12px);
-}
-.db-sticky-clip.is-stuck::after {
   right: 0;
-  background: radial-gradient(circle 12px at 0 12px, transparent 12px, var(--bg) 12px);
+  bottom: 100%;
+  height: 500px;
+  background: var(--bg);
+  pointer-events: none;
 }
 
 /* Database search — matches main text entry focus behavior */
@@ -1364,6 +1369,10 @@ th:nth-child(4), td:nth-child(4) {
   }
   .db-table-header colgroup {
     display: none !important;
+  }
+  .db-table-body,
+  .db-table-header {
+    overflow-x: auto;
   }
 }
 

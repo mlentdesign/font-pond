@@ -349,7 +349,7 @@ export default function FontDetailPage({ slugOverride }: { slugOverride?: string
         {/* Specimen */}
         <SectionCard style={{ marginBottom: "24px" }}>
           <div className="space-y-4">
-            <p style={{ fontFamily: family, fontWeight: 700, fontSize: "48px" }} className="specimen-48 text-neutral-900 leading-tight">
+            <p style={{ fontFamily: family, fontWeight: font.weights.includes(700) ? 700 : Math.max(...(font.weights.length ? font.weights : [400])), fontSize: "48px" }} className="specimen-48 text-neutral-900 leading-tight">
               The quick brown fox
             </p>
             <p style={{ fontFamily: family, fontWeight: 400, fontSize: "32px" }} className="specimen-32 text-neutral-700 leading-snug">

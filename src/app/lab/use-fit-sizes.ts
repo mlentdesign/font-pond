@@ -43,6 +43,12 @@ function trimTop(h: HTMLElement) {
 /** True when the sample card sits beside the controls and not above them. */
 export const isSideBySide = () => window.matchMedia("(min-width: 64rem)").matches;
 
+/** Checkbox starts on. Only a Settings click is remembered as an explicit off. */
+export function labAutoResizeOn(saved: { autoResize?: boolean; autoResizeUserSet?: boolean } | null | undefined): boolean {
+  if (!saved?.autoResizeUserSet) return true;
+  return saved.autoResize !== false;
+}
+
 /**
  * Height the stacked sample should fill: a square of the card width, capped at half the viewport
  * so a wide tablet column does not grow a towering block.

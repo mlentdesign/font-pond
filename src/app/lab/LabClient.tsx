@@ -12,7 +12,7 @@ import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseM
 import { NO_MINIMUMS, QUALITY, clearsBar, isFiltering, meetBar, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
-import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, useFitSizes } from "./use-fit-sizes";
+import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, labAutoResizeOn, useFitSizes } from "./use-fit-sizes";
 
 function applyCase(text: string, mode: CaseMode): string {
   switch (mode) {
@@ -31,6 +31,7 @@ interface Saved {
   headerCase: CaseMode; bodyCase: CaseMode;
   headerSize: number; bodySize: number;
   autoResize: boolean;
+  autoResizeUserSet?: boolean; // true only after the Settings checkbox is clicked
   headerAuto?: boolean; bodyAuto?: boolean; // older sessions, before the Settings checkbox
   headerLeading: number; bodyLeading: number;
   headerLeadingAuto: boolean; bodyLeadingAuto: boolean;
@@ -56,8 +57,10 @@ export default function LabClient() {
   const [headerSize, setHeaderSize] = useState(DEFAULT_HEADER_SIZE);
   const [bodySize, setBodySize] = useState(DEFAULT_BODY_SIZE);
   const [ready, setReady] = useState(false);
-  // Checked in Settings: sizes fill the sample for this layout. Unchecked (or a typed size) freezes them.
+  // Checked in Settings: sizes fill the sample for this layout. A typed size pauses until a new font.
   const [autoResize, setAutoResize] = useState(true);
+  const [autoResizeUserSet, setAutoResizeUserSet] = useState(false);
+  const [autoFitPaused, setAutoFitPaused] = useState(false);
   // Leading chosen in a text menu holds until it is reset.
   const [headerLeading, setHeaderLeading] = useState(HEADER_LEADING.auto);
   const [bodyLeading, setBodyLeading] = useState(BODY_LEADING.auto);
@@ -87,11 +90,8 @@ export default function LabClient() {
     if (s.bodyCase) setBodyCase(s.bodyCase);
     if (s.headerSize) setHeaderSize(s.headerSize);
     if (s.bodySize) setBodySize(Math.max(BODY_RANGE.min, s.bodySize));
-    setAutoResize(
-      typeof s.autoResize === "boolean"
-        ? s.autoResize
-        : s.headerAuto !== false && s.bodyAuto !== false,
-    );
+    setAutoResize(labAutoResizeOn(s));
+    setAutoResizeUserSet(s.autoResizeUserSet === true);
     if (s.headerLeading) setHeaderLeading(s.headerLeading);
     if (s.bodyLeading) setBodyLeading(s.bodyLeading);
     setHeaderLeadingAuto(s.headerLeadingAuto !== false);
@@ -104,9 +104,9 @@ export default function LabClient() {
 
   useEffect(() => {
     if (!ready || !header || !bodyFont) return;
-    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums };
+    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, autoResizeUserSet, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums };
     try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch { /* ignore */ }
-  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums]);
+  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, autoResizeUserSet, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums]);
 
   // Load and pin just the two chosen fonts so the CDN cap never evicts them.
   useEffect(() => {
@@ -145,19 +145,20 @@ export default function LabClient() {
   const headingShown = applyCase(headline, headerCase);
   const bodyShown = applyCase(bodyText, bodyCase);
   const sample = useFitSizes({
-    headerSize, bodySize, autoResize, setHeaderSize, setBodySize,
+    headerSize, bodySize, autoResize: autoResize && !autoFitPaused, setHeaderSize, setBodySize,
     headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading,
     mounted: !!header && !!bodyFont,
     content: [header?.id, bodyFont?.id, headingShown, bodyShown].join("\n"),
   });
   const steady = useHoldInPlace(); // after useFitSizes, so it corrects the finished layout
   const holdTarget = (e: React.SyntheticEvent) => steady.hold(e.target as Element);
-  const chooseHeader = (f: Font) => setHeader(f);
-  const chooseBody = (f: Font) => setBodyFont(f);
+  const resumeFit = () => setAutoFitPaused(false);
+  const chooseHeader = (f: Font) => { resumeFit(); setHeader(f); };
+  const chooseBody = (f: Font) => { resumeFit(); setBodyFont(f); };
 
-  // Setting either size by hand turns auto-resize off so the typed size holds across breakpoints.
+  // A typed or dragged size pauses auto-resize; the checkbox stays as the user left it.
   const chooseSize = (set: (n: number) => void) => (n: number) => {
-    setAutoResize(false);
+    setAutoFitPaused(true);
     set(n);
   };
   // Auto sizes refit around a chosen leading. Reset hands the leading back to the page.
@@ -179,11 +180,13 @@ export default function LabClient() {
       const found = pickPair(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, minimums);
       if (!found) return say(NO_PAIR_MESSAGE);
       setNotice(null);
+      resumeFit();
       setHeader(found[0]);
       setBodyFont(found[1]);
       return;
     }
     setNotice(null);
+    resumeFit();
     if (!headerLocked) setHeader((h) => pick(headerPool, h));
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
   };
@@ -198,12 +201,14 @@ export default function LabClient() {
     const found = meetBar(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
     if (!found) return setNoMatch(true);
     if (found[0] === header && found[1] === bodyFont) return;
+    resumeFit();
     setHeader(found[0]);
     setBodyFont(found[1]);
   };
 
   // A lock belongs to its font, so it moves with it on a swap.
   const swap = () => {
+    resumeFit();
     setHeader(bodyFont);
     setBodyFont(header);
     setHeaderLocked(bodyLocked);
@@ -241,7 +246,11 @@ export default function LabClient() {
           <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px" }}>Font lab</h1>
           <QualityMenu
             autoResize={autoResize}
-            onAutoResize={setAutoResize}
+            onAutoResize={(on) => {
+              setAutoResizeUserSet(true);
+              setAutoResize(on);
+              setAutoFitPaused(false);
+            }}
             value={minimums}
             onChange={changeMinimums}
             warning={warning}

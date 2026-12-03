@@ -61,11 +61,23 @@ describe("footer page links", () => {
   });
 });
 
+const labClientSrc = readFileSync(resolve(__dirname, "../app/lab/LabClient.tsx"), "utf8");
+
 describe("font lab auto-resize setting", () => {
   it("puts the checkbox first in the settings menu and focuses it", () => {
     expect(labControlsSrc).toContain("Automatically resize pair");
     expect(labControlsSrc).toContain('className="db-checkbox"');
     expect(labControlsSrc).toContain('input[type="checkbox"], [aria-checked="true"], input[type="range"]');
+  });
+
+  it("pauses on a size drag and resumes when the fonts change, without unchecking", () => {
+    expect(labClientSrc).toContain("setAutoFitPaused(true)");
+    expect(labClientSrc).not.toMatch(/chooseSize[\s\S]{0,160}setAutoResize\(false\)/);
+    expect(labClientSrc).toContain("labAutoResizeOn");
+    expect(labClientSrc).toMatch(/chooseHeader[\s\S]{0,80}resumeFit/);
+    expect(labClientSrc).toMatch(/chooseBody[\s\S]{0,80}resumeFit/);
+    expect(labClientSrc).toMatch(/const swap[\s\S]{0,80}resumeFit/);
+    expect(labClientSrc).toContain("resumeFit()");
   });
 });
 
@@ -86,10 +98,11 @@ const qrSrc = readFileSync(resolve(__dirname, "CopyrightQR.tsx"), "utf8");
 describe("table and overlay glass", () => {
   it("uses the same 90% card mix and 2px blur as the pair cards", () => {
     expect(cssSrc).toMatch(/\.glass-panel,[\s\S]*?color-mix\(in srgb, var\(--bg-card\) 90%, transparent\)/);
-    expect(cssSrc).toMatch(/\.db-table-body,[\s\S]*?backdrop-filter:\s*blur\(2px\)/);
+    expect(cssSrc).toMatch(/\.db-table-wrap,[\s\S]*?backdrop-filter:\s*blur\(2px\)/);
     expect(cssSrc).toContain(".db-sticky-clip");
     expect(cssSrc).toContain(".db-pagination-footer");
     expect(cssSrc).toContain(".db-filter-dropdown");
+    expect(cssSrc).not.toMatch(/\.db-table-body \{[\s\S]{0,120}backdrop-filter:\s*blur\(2px\)/);
   });
 
   it("does not paint the table or overlay panels with solid card color", () => {
@@ -104,7 +117,22 @@ describe("table and overlay glass", () => {
   it("keeps the database header's 12px top corners when it sticks", () => {
     expect(databaseSrc).toContain('borderRadius: "12px 12px 0 0"');
     expect(cssSrc).not.toMatch(/\.db-sticky-clip\.is-stuck \{[\s\S]*?border-top-left-radius:\s*0/);
-    expect(cssSrc).toMatch(/\.db-sticky-clip\.is-stuck::before/);
-    expect(cssSrc).toMatch(/radial-gradient\(circle 12px at 12px 12px/);
+    expect(cssSrc).not.toMatch(/box-shadow:\s*0 -500px 0 500px/);
+    expect(cssSrc).toMatch(/\.db-sticky-clip\.is-stuck::before \{[\s\S]*?bottom:\s*100%/);
+  });
+
+  it("does not put a horizontal scrollbar on the desktop table", () => {
+    expect(databaseSrc).not.toMatch(/overflowX:\s*"auto"/);
+    expect(cssSrc).toMatch(/\.db-table-body,[\s\S]*?overflow-x:\s*hidden/);
+  });
+});
+
+const fontDetailSrc = readFileSync(resolve(__dirname, "../app/font/FontDetailClient.tsx"), "utf8");
+
+describe("font specimens do not fake bold", () => {
+  it("turns off font-synthesis and uses a real weight on the big sample", () => {
+    expect(cssSrc).toMatch(/\.specimen-48,[\s\S]*?font-synthesis:\s*none/);
+    expect(fontDetailSrc).toContain("font.weights.includes(700)");
+    expect(fontDetailSrc).not.toMatch(/fontWeight:\s*700,\s*fontSize:\s*"48px"/);
   });
 });
