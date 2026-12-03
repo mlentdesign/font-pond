@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sizesAtStep, stackedRoom } from "./use-fit-sizes";
+import { labAutoResizeOn, sizesAtStep, stackedRoom } from "./use-fit-sizes";
 
 describe("stacked sample room", () => {
   it("fills a square of the card width on a phone", () => {
@@ -10,6 +10,20 @@ describe("stacked sample room", () => {
   });
   it("never shrinks below 160px", () => {
     expect(stackedRoom(100, 200)).toBe(160);
+  });
+});
+
+describe("auto-resize checkbox restore", () => {
+  it("starts on when the person has never used the checkbox", () => {
+    expect(labAutoResizeOn({})).toBe(true);
+    expect(labAutoResizeOn({ autoResize: false })).toBe(true);
+    expect(labAutoResizeOn(undefined)).toBe(true);
+  });
+  it("keeps an explicit off from Settings", () => {
+    expect(labAutoResizeOn({ autoResizeUserSet: true, autoResize: false })).toBe(false);
+  });
+  it("keeps an explicit on from Settings", () => {
+    expect(labAutoResizeOn({ autoResizeUserSet: true, autoResize: true })).toBe(true);
   });
 });
 

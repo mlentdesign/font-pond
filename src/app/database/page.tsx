@@ -523,6 +523,7 @@ export default function DatabasePage() {
 
         <div
           ref={tableRef}
+          className="db-table-wrap"
           style={{
             border: "2px solid var(--border)",
             borderRadius: "12px",
@@ -545,7 +546,7 @@ export default function DatabasePage() {
             }}
           >
             {/* Horizontal scroll wrapper for mobile */}
-            <div ref={headerScrollRef} className="db-table-header" style={{ overflowX: "auto", width: "100%" }}>
+            <div ref={headerScrollRef} className="db-table-header" style={{ width: "100%" }}>
               <table className="w-full" style={{ fontSize: "16px", borderCollapse: "collapse", tableLayout: "fixed", minWidth: "800px" }}>
                 <colgroup>
                   <col style={{ width: "20%" }} />
@@ -578,7 +579,7 @@ export default function DatabasePage() {
           </div>
 
           {/* Table body — horizontal scroll for mobile, z-index below sticky header */}
-          <div ref={bodyScrollRef} className="db-table-body" style={{ overflowX: "auto", position: "relative", zIndex: 1 }}>
+          <div ref={bodyScrollRef} className="db-table-body" style={{ position: "relative", zIndex: 1 }}>
             <table className="w-full db-body-table" style={{ fontSize: "16px", borderCollapse: "collapse", tableLayout: "fixed", minWidth: "800px" }}>
               <colgroup>
                 <col style={{ width: "20%" }} />
