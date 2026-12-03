@@ -291,12 +291,66 @@ main:has([role="menu"], [role="listbox"], .db-filter-dropdown) { z-index: 25; }
 body:has(main :is([role="menu"], [role="listbox"], .db-filter-dropdown)) .history-chip-fixed { z-index: 20; }
 
 /* ── Footer layout ── */
+/* Compact bar first; extra page links sit below so further scroll reveals them. */
+body.min-h-full {
+  min-height: calc(100dvh + var(--footer-extra, 0px));
+}
+.footer-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.footer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 88px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  width: 100%;
+}
+.footer-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 24px;
+  padding-bottom: 24px;
+}
+.footer-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-ransom);
+  text-decoration: none;
+}
+.footer-page-link:hover .footer-page-text {
+  text-decoration: underline;
+}
+.footer-beta {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 12px;
+  font-size: 12px;
+  line-height: 24px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--btn-text);
+}
 /* Desktop: left side is a row (tagline + copyright inline with gap) */
 .footer-left {
   flex-wrap: wrap;
   gap: 0 16px;
 }
 .footer-pause-label { display: inline; }
+.history-chip-fixed {
+  --history-float-bottom: 24px;
+  --history-nested-bottom: 0px;
+  bottom: max(var(--history-float-bottom), var(--history-nested-bottom));
+}
 .fixed { z-index: 40; }
 nav { position: relative; z-index: 10; }
 
@@ -1208,7 +1262,7 @@ body.animations-paused #water-bg * {
   }
 }
 
-/* Footer layout — controlled entirely via inline styles in Footer.tsx */
+/* Footer extra page links and compact bar — see .footer-bar / .footer-pages above */
 
 
 /* Mobile "Add image" — hidden by default, shown on mobile via media query */
@@ -1430,30 +1484,34 @@ th:nth-child(4), td:nth-child(4) {
     margin-bottom: 40px !important;
   }
 
-  /* History chip — vertically centered in footer.
-     Footer inner content is ~44px (two text lines), padding 16px top/bottom.
-     Content center = 16 + 22 = 38px from bottom. Chip is 40px, so
-     bottom = 38 - 20 = 18px + safe-area. */
+  /* History chip — floats 18px + safe-area, then rides .footer-bar via --history-nested-bottom. */
   .history-chip-fixed {
-    bottom: calc(18px + env(safe-area-inset-bottom, 0px)) !important;
+    --history-float-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
     right: 16px !important;
   }
 
-  /* Footer mobile — symmetric 16px padding, auto height, smaller text */
+  /* Footer mobile — compact bar keeps 16px padding; extra links and safe-area sit below */
   .site-footer {
-    padding-top: 16px !important;
-    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
     min-height: auto !important;
   }
+  .footer-bar {
+    min-height: auto !important;
+  }
+  .footer-pages {
+    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  }
   .footer-tagline,
-  .footer-left p {
+  .footer-left p,
+  .footer-page-link {
     font-size: 14px !important;
   }
 
-  /* Footer mobile: everything vertically centered */
+  /* Footer mobile: compact bar stays a row; extra links stack under it */
   .footer-wrap {
     flex-wrap: nowrap !important;
-    align-items: center !important;
+    align-items: stretch !important;
   }
   .footer-left {
     flex-direction: column !important;

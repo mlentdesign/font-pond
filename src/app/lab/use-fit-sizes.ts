@@ -15,7 +15,7 @@ const leading = (t: number) => ({ heading: hundredths(1.05 + (0.35 * t) / 100), 
 
 interface Options {
   headerSize: number; bodySize: number;
-  headerAuto: boolean; bodyAuto: boolean;
+  autoResize: boolean;
   setHeaderSize: (n: number) => void; setBodySize: (n: number) => void;
   headerLeading: number; bodyLeading: number;
   headerLeadingAuto: boolean; bodyLeadingAuto: boolean;
@@ -44,10 +44,33 @@ function trimTop(h: HTMLElement) {
 export const isSideBySide = () => window.matchMedia("(min-width: 64rem)").matches;
 
 /**
- * Side by side, sizes the auto text and its line spacing so the sample card is exactly as tall as the
- * controls panel. Stacked, auto text uses the standard sizes.
+ * Height the stacked sample should fill: a square of the card width, capped at half the viewport
+ * so a wide tablet column does not grow a towering block.
  */
-export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading, content, mounted }: Options) {
+export function stackedRoom(width: number, viewportHeight: number): number {
+  return Math.max(160, Math.min(Math.round(width), Math.round(viewportHeight * 0.5)));
+}
+
+/** Header and body sizes at one scale step, keeping the 36:16 pair ratio until a cap. */
+export function sizesAtStep(
+  step: number,
+  headerCap: number,
+  bodyCap: number,
+  headerMin: number,
+  bodyMin: number,
+): [number, number] {
+  return [
+    Math.min(headerCap, Math.max(headerMin, Math.round((DEFAULT_HEADER_SIZE * step) / 100))),
+    Math.min(bodyCap, Math.max(bodyMin, Math.round((DEFAULT_BODY_SIZE * step) / 100))),
+  ];
+}
+
+/**
+ * Sizes the auto text and its line spacing for the current layout. Side by side, the sample card
+ * fills the controls panel. Stacked, the same header-to-body ratio fills the mobile/tablet space.
+ * Listens to page width so a breakpoint change picks new sizes.
+ */
+export function useFitSizes({ headerSize, bodySize, autoResize, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading, content, mounted }: Options) {
   const panel = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -59,9 +82,15 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     window.addEventListener("resize", again);
     document.fonts.addEventListener("loadingdone", again);
     document.fonts.ready.then(again);
+    const queries = ["(min-width: 64rem)", "(min-width: 48rem)", "(min-width: 530px)"].map((q) => {
+      const mql = window.matchMedia(q);
+      mql.addEventListener("change", again);
+      return mql;
+    });
     return () => {
       window.removeEventListener("resize", again);
       document.fonts.removeEventListener("loadingdone", again);
+      queries.forEach((mql) => mql.removeEventListener("change", again));
     };
   }, []);
 
@@ -77,13 +106,14 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
   useLayoutEffect(() => {
     const side = panel.current, wrap = card.current, h = heading.current, p = body.current;
     const box = wrap?.firstElementChild as HTMLElement | null | undefined;
-    if (!side || !box || !h || !p) return;
-    // Once a size is set by hand nothing adjusts itself: sizes and leading stay as they are.
-    const manual = !headerAuto && !bodyAuto;
-    // A chosen leading holds; an automatic one follows t.
+    if (!box || !h || !p) return;
+    const sideBySide = isSideBySide();
+    if (sideBySide && !side) return;
+
+    // A chosen leading holds; an automatic one follows t while auto-resize is on.
     const lines = (t: number) => ({
-      heading: headerLeadingAuto && !manual ? leading(t).heading : headerLeading,
-      body: bodyLeadingAuto && !manual ? leading(t).body : bodyLeading,
+      heading: headerLeadingAuto && autoResize ? leading(t).heading : headerLeading,
+      body: bodyLeadingAuto && autoResize ? leading(t).body : bodyLeading,
     });
     const apply = (hs: number, bs: number, t: number) => {
       h.style.fontSize = `${hs}px`;
@@ -93,24 +123,13 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
       trimTop(h);
     };
 
-    if (!isSideBySide()) {
-      const hs = headerAuto ? DEFAULT_HEADER_SIZE : headerSize;
-      const bs = bodyAuto ? DEFAULT_BODY_SIZE : bodySize;
+    if (!autoResize) {
       box.style.minHeight = "";
-      apply(hs, bs, REST);
-      const hl = headerLeadingAuto ? HEADER_LEADING.auto : headerLeading;
-      const bl = bodyLeadingAuto ? BODY_LEADING.auto : bodyLeading;
-      h.style.lineHeight = String(hl);
-      p.style.lineHeight = String(bl);
       trimTop(h);
-      setHeaderLeading(hl);
-      setBodyLeading(bl);
-      setHeaderSize(hs);
-      setBodySize(bs);
       return;
     }
 
-    const room = side.offsetHeight;
+    const room = sideBySide && side ? side.offsetHeight : stackedRoom(box.clientWidth, window.innerHeight);
     box.style.minHeight = "";
     // Measure with whole words only, so a size that would split a word counts as too big.
     h.style.overflowWrap = p.style.overflowWrap = "normal";
@@ -128,10 +147,7 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
 
     // One scale for both keeps the header-to-body proportion until one of them reaches its limit.
     const solve = (headerMin: number, bodyMin: number, t: number): [number, number] => {
-      const at = (step: number): [number, number] => [
-        headerAuto ? Math.min(headerCap, Math.max(headerMin, Math.round((DEFAULT_HEADER_SIZE * step) / 100))) : headerSize,
-        bodyAuto ? Math.min(bodyCap, Math.max(bodyMin, Math.round((DEFAULT_BODY_SIZE * step) / 100))) : bodySize,
-      ];
+      const at = (step: number) => sizesAtStep(step, headerCap, bodyCap, headerMin, bodyMin);
       return at(largest(0, 1000, (n) => fits(...at(n), t)));
     };
     let t = REST;
@@ -144,12 +160,12 @@ export function useFitSizes({ headerSize, bodySize, headerAuto, bodyAuto, setHea
     t = largest(t, 100, (n) => fits(hs, bs, n));
     apply(hs, bs, t);
     h.style.overflowWrap = p.style.overflowWrap = "anywhere";
-    box.style.minHeight = `${room}px`;
+    if (sideBySide) box.style.minHeight = `${room}px`;
     setHeaderSize(hs);
     setBodySize(bs);
     setHeaderLeading(lines(t).heading);
     setBodyLeading(lines(t).body);
-  }, [mounted, content, tick, headerAuto, bodyAuto, headerSize, bodySize, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading]);
+  }, [mounted, content, tick, autoResize, headerSize, bodySize, setHeaderSize, setBodySize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading]);
 
   return { panel, card, heading, body };
 }

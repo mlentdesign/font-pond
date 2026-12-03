@@ -7,6 +7,7 @@ import { fonts } from "@/data/fonts";
 import type { RecentHistoryItem } from "@/data/types";
 import { loadFont, getFontFamily } from "@/lib/fonts";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
+import { historyChipBottom } from "@/lib/history-chip";
 
 const byName = new Map(fonts.map((f) => [f.name, f]));
 
@@ -27,6 +28,7 @@ function InOwnFont({ item }: { item: RecentHistoryItem }) {
 export function RecentHistory() {
   const { recentItems } = useAppState();
   const [isOpen, setIsOpen] = useState(false);
+  const chipRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   // Keep the menu mounted for a moment after closing so it can play its exit animation
@@ -85,10 +87,39 @@ export function RecentHistory() {
     return () => document.removeEventListener("mousemove", handleMouseMove);
   }, [isOpen, handleMouseMove]);
 
+  // Float until the compact footer bar arrives, then ride that bar so pause,
+  // tagline and history stay on one line as extra footer links come into view.
+  useEffect(() => {
+    const chip = chipRef.current;
+    if (!chip) return;
+    let raf = 0;
+    const schedule = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const bar = document.querySelector(".footer-bar");
+        if (!bar) return;
+        const r = bar.getBoundingClientRect();
+        chip.style.setProperty(
+          "--history-nested-bottom",
+          `${historyChipBottom(window.innerHeight, r.top, r.height, chip.offsetHeight, 0)}px`,
+        );
+      });
+    };
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, [recentItems.length]);
+
   if (recentItems.length < 2) return null;
 
   return (
-    <div className="fixed z-50 fixed-right history-chip-fixed" style={{ bottom: "24px" }}>
+    <div ref={chipRef} className="fixed z-50 fixed-right history-chip-fixed">
       <div className="relative" ref={containerRef}>
         <button
           onClick={() => setIsOpen(!isOpen)}

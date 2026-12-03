@@ -73,7 +73,7 @@ function KebabMenu({ label, buttonClass = "", count = 0, children }: { label: st
       setOpen(false);
     };
     document.addEventListener("pointerdown", onDown);
-    menuRef.current?.querySelector<HTMLElement>('[aria-checked="true"], input[type="range"]')?.focus({ preventScroll: true });
+    menuRef.current?.querySelector<HTMLElement>('input[type="checkbox"], [aria-checked="true"], input[type="range"]')?.focus({ preventScroll: true });
     return () => document.removeEventListener("pointerdown", onDown);
   }, [open]);
 
@@ -194,14 +194,27 @@ function MenuReset({ label, disabled, panel, onClick }: { label: string; disable
   );
 }
 
-/** The page's menu: the lowest pair scores that may be shown, shuffled to or listed. */
-export function QualityMenu({ value, onChange, warning, loading }: { value: Minimums; onChange: (m: Minimums) => void; warning: string | null; loading: boolean }) {
+/** The page's menu: auto-resize, then the lowest pair scores that may be shown, shuffled to or listed. */
+export function QualityMenu({ autoResize, onAutoResize, value, onChange, warning, loading }: {
+  autoResize: boolean; onAutoResize: (on: boolean) => void;
+  value: Minimums; onChange: (m: Minimums) => void; warning: string | null; loading: boolean;
+}) {
   const count = countFilters(value);
   return (
-    <KebabMenu label={count ? `Quality filters, ${count} on` : "Quality filters"} buttonClass="lab-corner" count={count}>
+    <KebabMenu label={count ? `Settings, ${count} filters on` : "Settings"} buttonClass="lab-corner" count={count}>
       {({ panel }) => (
         <>
-          <div className="flex items-center justify-between" style={{ height: "16px" }}>
+          <label className="lab-menu-item flex items-start cursor-pointer" style={{ gap: "8px", padding: "4px 0" }}>
+            <input
+              type="checkbox"
+              className="db-checkbox"
+              checked={autoResize}
+              onChange={(e) => onAutoResize(e.target.checked)}
+              style={{ marginTop: "2px" }}
+            />
+            <span>Automatically resize pair</span>
+          </label>
+          <div className="flex items-center justify-between" style={{ height: "16px", marginTop: "16px", paddingTop: "16px", borderTop: "1px solid var(--border)" }}>
             <div className="uppercase tracking-wider font-medium" style={{ ...menuHeading, marginBottom: 0 }}>Minimum scores</div>
             {loading && <span aria-hidden="true" className="lab-spinner lab-spinner-small" />}
           </div>
