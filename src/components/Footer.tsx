@@ -8,7 +8,7 @@ import { useAppState } from "@/lib/store";
 import { watchFooterLatch } from "@/lib/footer-latch";
 
 const PAGE_LINKS = [
-  { href: "/lab", label: "Test the Font lab", beta: true },
+  { href: "/lab", label: "Test the font lab", beta: true },
   { href: "/database", label: "See the full font database" },
   { href: "/favorites", label: "Review your favorites" },
 ] as const;

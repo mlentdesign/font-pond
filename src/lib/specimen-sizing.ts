@@ -9,7 +9,7 @@
 // Previously each page carried its own copy of this math and they drifted
 // (the pair page measured live with canvas even when metrics existed). This
 // is the single source of truth — see project_font_pond_approaches_log.
-import { RENDER_METRICS } from "@/data/gf-render-metrics";
+import { RENDER_METRICS, type RenderMetricsTuple } from "@/data/gf-render-metrics";
 
 // Small line is sized by advance width only; italic/swash/brush terminals
 // extend past the advance. m[14] (smallInkOverflow) covers the measured part;
@@ -31,8 +31,22 @@ const BIG_GAP = 8;
 const SMALL_ROW_GAP = 4;
 // A handful of fonts ship corrupt OS/2 metrics (minecraftia reports 44×,
 // 28-days-later 16×). Unclamped, sectionH / lh crushes the big line to the
-// 12px floor. Real line-heights never exceed ~3, so clamp there.
+// 12px floor, and pair-result cards add hundreds of pixels of empty padding.
+// Real WinAscent/WinDescent ratios never exceed ~2.
 const MAX_LINE_HEIGHT = 3;
+const MAX_OS2_RATIO = 2;
+
+/** OS/2 usWinAscent / UPM, falling back to measured ink when the table is corrupt. */
+export function os2WinAscent(m: RenderMetricsTuple | undefined, fallback = 0.8): number {
+  if (!m) return fallback;
+  return m[9] > MAX_OS2_RATIO ? (m[11] || m[4] || fallback) : m[9];
+}
+
+/** OS/2 usWinDescent / UPM, falling back to measured ink when the table is corrupt. */
+export function os2WinDescent(m: RenderMetricsTuple | undefined, fallback = 0.2): number {
+  if (!m) return fallback;
+  return m[10] > MAX_OS2_RATIO ? Math.min(Math.max(m[5], 0), MAX_OS2_RATIO) : m[10];
+}
 
 /**
  * Big-line line-height for a font, clamped to a sane range.
@@ -42,7 +56,7 @@ const MAX_LINE_HEIGHT = 3;
 export function specimenLineHeight(slug: string): number {
   const m = RENDER_METRICS[slug];
   if (!m) return 1.2;
-  return Math.min(MAX_LINE_HEIGHT, Math.max(1, m[9] + m[10]));
+  return Math.min(MAX_LINE_HEIGHT, Math.max(1, os2WinAscent(m) + os2WinDescent(m)));
 }
 
 /**

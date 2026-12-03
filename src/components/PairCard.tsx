@@ -10,6 +10,7 @@ import { chipCase } from "@/lib/text";
 import { distinctiveTags } from "@/lib/chips";
 import type { Font } from "@/data/types";
 import { RENDER_METRICS } from "@/data/gf-render-metrics";
+import { os2WinAscent, os2WinDescent } from "@/lib/specimen-sizing";
 
 // Extra padding needed above a font: ink that exceeds OS/2 usWinAscent (browser already handles the rest).
 function extraTop(slug: string, px: number): number {
@@ -66,12 +67,12 @@ export function PairCard({ pair, isExploring = false, animationDelay = 0 }: { pa
   // inkTopOffset = distance from line-box top to first visible ink (can be NEGATIVE — that means
   //   ink overflows above the line-box top, so padding must be increased, not decreased).
   // Clamping to 0 was wrong: negative values need to ADD to padding, not cancel out.
-  const hOs2A = hm ? hm[9] : 0.8;
-  const hOs2D = hm ? hm[10] : 0.2;
+  const hOs2A = os2WinAscent(hm);
+  const hOs2D = os2WinDescent(hm);
   const hAsc  = hm?.[11] ?? (hm ? hm[4] : 0.72);
   const hDesc = hm ? hm[5] : 0.22;
-  const bOs2A = bm ? bm[9] : 0.8;
-  const bOs2D = bm ? bm[10] : 0.2;
+  const bOs2A = os2WinAscent(bm);
+  const bOs2D = os2WinDescent(bm);
   const bAsc  = bm?.[11] ?? (bm ? bm[4] : 0.72);
   const bDesc = bm ? bm[5] : 0.22;
 
