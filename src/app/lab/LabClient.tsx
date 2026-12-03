@@ -12,7 +12,7 @@ import { CaseMenu, LockButton, QualityMenu, SampleField, SizeControl, type CaseM
 import { NO_MINIMUMS, QUALITY, clearsBar, isFiltering, meetBar, pickPair, readMinimums, type Minimums } from "./quality";
 import { useKeepOnScreen } from "@/lib/use-keep-on-screen";
 import { useHoldInPlace } from "./use-hold-in-place";
-import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, isSideBySide, useFitSizes } from "./use-fit-sizes";
+import { HEADER_RANGE, BODY_RANGE, HEADER_LEADING, BODY_LEADING, useFitSizes } from "./use-fit-sizes";
 
 function applyCase(text: string, mode: CaseMode): string {
   switch (mode) {
@@ -30,7 +30,8 @@ interface Saved {
   headline: string; body: string;
   headerCase: CaseMode; bodyCase: CaseMode;
   headerSize: number; bodySize: number;
-  headerAuto: boolean; bodyAuto: boolean;
+  autoResize: boolean;
+  headerAuto?: boolean; bodyAuto?: boolean; // older sessions, before the Settings checkbox
   headerLeading: number; bodyLeading: number;
   headerLeadingAuto: boolean; bodyLeadingAuto: boolean;
   headerLocked: boolean; bodyLocked: boolean;
@@ -55,9 +56,8 @@ export default function LabClient() {
   const [headerSize, setHeaderSize] = useState(DEFAULT_HEADER_SIZE);
   const [bodySize, setBodySize] = useState(DEFAULT_BODY_SIZE);
   const [ready, setReady] = useState(false);
-  // An "auto" size is chosen by the page. Side by side, typing or dragging a size turns auto off for both, until the next font change.
-  const [headerAuto, setHeaderAuto] = useState(true);
-  const [bodyAuto, setBodyAuto] = useState(true);
+  // Checked in Settings: sizes fill the sample for this layout. Unchecked (or a typed size) freezes them.
+  const [autoResize, setAutoResize] = useState(true);
   // Leading chosen in a text menu holds until it is reset.
   const [headerLeading, setHeaderLeading] = useState(HEADER_LEADING.auto);
   const [bodyLeading, setBodyLeading] = useState(BODY_LEADING.auto);
@@ -87,8 +87,11 @@ export default function LabClient() {
     if (s.bodyCase) setBodyCase(s.bodyCase);
     if (s.headerSize) setHeaderSize(s.headerSize);
     if (s.bodySize) setBodySize(Math.max(BODY_RANGE.min, s.bodySize));
-    setHeaderAuto(s.headerAuto !== false);
-    setBodyAuto(s.bodyAuto !== false);
+    setAutoResize(
+      typeof s.autoResize === "boolean"
+        ? s.autoResize
+        : s.headerAuto !== false && s.bodyAuto !== false,
+    );
     if (s.headerLeading) setHeaderLeading(s.headerLeading);
     if (s.bodyLeading) setBodyLeading(s.bodyLeading);
     setHeaderLeadingAuto(s.headerLeadingAuto !== false);
@@ -101,9 +104,9 @@ export default function LabClient() {
 
   useEffect(() => {
     if (!ready || !header || !bodyFont) return;
-    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums };
+    const saved: Saved = { headerId: header.id, bodyId: bodyFont.id, headline, body: bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums };
     try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch { /* ignore */ }
-  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, headerAuto, bodyAuto, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums]);
+  }, [ready, header, bodyFont, headline, bodyText, headerCase, bodyCase, headerSize, bodySize, autoResize, headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, headerLocked, bodyLocked, minimums]);
 
   // Load and pin just the two chosen fonts so the CDN cap never evicts them.
   useEffect(() => {
@@ -142,32 +145,26 @@ export default function LabClient() {
   const headingShown = applyCase(headline, headerCase);
   const bodyShown = applyCase(bodyText, bodyCase);
   const sample = useFitSizes({
-    headerSize, bodySize, headerAuto, bodyAuto, setHeaderSize, setBodySize,
+    headerSize, bodySize, autoResize, setHeaderSize, setBodySize,
     headerLeading, bodyLeading, headerLeadingAuto, bodyLeadingAuto, setHeaderLeading, setBodyLeading,
     mounted: !!header && !!bodyFont,
     content: [header?.id, bodyFont?.id, headingShown, bodyShown].join("\n"),
   });
   const steady = useHoldInPlace(); // after useFitSizes, so it corrects the finished layout
   const holdTarget = (e: React.SyntheticEvent) => steady.hold(e.target as Element);
-  // Stacked, an edited size stays put.
-  const refit = () => { if (isSideBySide()) { setHeaderAuto(true); setBodyAuto(true); } };
-  const chooseHeader = (f: Font) => { refit(); setHeader(f); };
-  const chooseBody = (f: Font) => { refit(); setBodyFont(f); };
+  const chooseHeader = (f: Font) => setHeader(f);
+  const chooseBody = (f: Font) => setBodyFont(f);
 
-  // Setting either size by hand makes the whole sample manual.
+  // Setting either size by hand turns auto-resize off so the typed size holds across breakpoints.
   const chooseSize = (set: (n: number) => void) => (n: number) => {
-    setHeaderAuto(false);
-    setBodyAuto(false);
+    setAutoResize(false);
     set(n);
   };
-  // Auto sizes refit around a chosen leading. Reset hands the leading (and, side by side, the sizes) back to the page.
+  // Auto sizes refit around a chosen leading. Reset hands the leading back to the page.
   const chooseLeading = (set: (n: number) => void, setAuto: (a: boolean) => void) => (n: number | null) => {
     setAuto(n === null);
     if (n !== null) set(n);
-    else refit();
   };
-  // Nothing to reset when the leading is automatic and, side by side, the sizes are too.
-  const isAuto = (leadingAuto: boolean) => leadingAuto && ((headerAuto && bodyAuto) || !isSideBySide());
 
   // Shuffle changes only the unlocked fonts.
   const shuffle = () => {
@@ -182,13 +179,11 @@ export default function LabClient() {
       const found = pickPair(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, minimums);
       if (!found) return say(NO_PAIR_MESSAGE);
       setNotice(null);
-      refit();
       setHeader(found[0]);
       setBodyFont(found[1]);
       return;
     }
     setNotice(null);
-    refit();
     if (!headerLocked) setHeader((h) => pick(headerPool, h));
     if (!bodyLocked) setBodyFont((b) => pick(bodyPool, b));
   };
@@ -203,14 +198,12 @@ export default function LabClient() {
     const found = meetBar(headerPool, bodyPool, { header, body: bodyFont }, { header: headerLocked, body: bodyLocked }, next);
     if (!found) return setNoMatch(true);
     if (found[0] === header && found[1] === bodyFont) return;
-    refit();
     setHeader(found[0]);
     setBodyFont(found[1]);
   };
 
   // A lock belongs to its font, so it moves with it on a swap.
   const swap = () => {
-    refit();
     setHeader(bodyFont);
     setBodyFont(header);
     setHeaderLocked(bodyLocked);
@@ -246,7 +239,14 @@ export default function LabClient() {
         <div className="lab-title flex items-center justify-between" style={{ gap: "16px", marginBottom: "24px" }}
           onChangeCapture={holdTarget} onClickCapture={holdTarget} onKeyDownCapture={holdTarget} onBlurCapture={holdTarget}>
           <h1 className="font-semibold tracking-tight describe-heading" style={{ color: "var(--text-heading)", fontSize: "24px", lineHeight: "32px" }}>Font lab</h1>
-          <QualityMenu value={minimums} onChange={changeMinimums} warning={warning} loading={loading} />
+          <QualityMenu
+            autoResize={autoResize}
+            onAutoResize={setAutoResize}
+            value={minimums}
+            onChange={changeMinimums}
+            warning={warning}
+            loading={loading}
+          />
         </div>
 
         <div className="grid grid-cols-[minmax(0,1fr)] lg:items-start lg:grid-cols-[400px_minmax(0,1fr)]" style={{ gap: "24px" }}>
@@ -280,7 +280,7 @@ export default function LabClient() {
               <SampleField id="lab-headline" label="Header text" value={headline} onChange={setHeadline}
                 expanded={expanded === "header"} onExpand={(o) => setExpanded(o ? "header" : null)}
                 menu={<CaseMenu label="Header text options" value={headerCase} onChange={setHeaderCase}
-                  leading={{ name: "Header leading", value: headerLeading, auto: isAuto(headerLeadingAuto), min: HEADER_LEADING.min, max: HEADER_LEADING.max, onChange: chooseLeading(setHeaderLeading, setHeaderLeadingAuto) }} />} />
+                  leading={{ name: "Header leading", value: headerLeading, auto: headerLeadingAuto, min: HEADER_LEADING.min, max: HEADER_LEADING.max, onChange: chooseLeading(setHeaderLeading, setHeaderLeadingAuto) }} />} />
               <SizeControl id="lab-header-size" label="Header size" value={headerSize} {...HEADER_RANGE} unit="px" onChange={chooseSize(setHeaderSize)} />
             </div>
 
@@ -288,7 +288,7 @@ export default function LabClient() {
               <SampleField id="lab-body" label="Body text" value={bodyText} onChange={setBodyText}
                 expanded={expanded === "body"} onExpand={(o) => setExpanded(o ? "body" : null)}
                 menu={<CaseMenu label="Body text options" value={bodyCase} onChange={setBodyCase}
-                  leading={{ name: "Body leading", value: bodyLeading, auto: isAuto(bodyLeadingAuto), min: BODY_LEADING.min, max: BODY_LEADING.max, onChange: chooseLeading(setBodyLeading, setBodyLeadingAuto) }} />} />
+                  leading={{ name: "Body leading", value: bodyLeading, auto: bodyLeadingAuto, min: BODY_LEADING.min, max: BODY_LEADING.max, onChange: chooseLeading(setBodyLeading, setBodyLeadingAuto) }} />} />
               <SizeControl id="lab-body-size" label="Body size" value={bodySize} {...BODY_RANGE} unit="px" onChange={chooseSize(setBodySize)} />
             </div>
             </div>
@@ -296,7 +296,7 @@ export default function LabClient() {
 
           {/* Sample: between the two control cards on phone and tablet, right column and sticky on desktop */}
           <div className="lab-sample min-w-0 lg:sticky" style={{ top: "96px" }}>
-            <div ref={sample.card} data-loading={loading} aria-busy={loading} style={{ position: "relative" }}>
+            <div ref={sample.card} data-loading={loading} data-auto-resize={autoResize} aria-busy={loading} style={{ position: "relative" }}>
             <SectionCard style={{ padding: "32px 24px" }}>
               <div className="uppercase text-neutral-400" style={fieldLabel}>
                 {header.name} + {bodyFont.name}

@@ -43,7 +43,7 @@ export function WaterBackground() {
     let buf2 = new Float32Array(width * height);
 
     const DAMPING = 0.985;
-    const EDGE_MARGIN = 16; // absorption zone width in grid cells
+    const EDGE_MARGIN = 24; // absorption zone width in grid cells — keeps UI clicks from lighting the rim
 
     // Add a ripple at a position — variable radius for organic feel
     // Energy fades to zero inside the EDGE_MARGIN absorption zone
@@ -188,7 +188,13 @@ export function WaterBackground() {
     let mouseY = -1;
     let mouseDown = false;
 
+    // Hearts, buttons and fields sit on the water; their pointer events should not splash.
+    const isUiTarget = (target: EventTarget | null) =>
+      target instanceof Element &&
+      !!target.closest("button, a, input, textarea, select, label, [role='button'], [role='link']");
+
     const handleMouseMove = (e: MouseEvent) => {
+      if (isUiTarget(e.target)) return;
       const rect = canvas.getBoundingClientRect();
       mouseX = e.clientX - rect.left;
       mouseY = e.clientY - rect.top;
@@ -197,10 +203,14 @@ export function WaterBackground() {
       }
     };
 
-    const handleMouseDown = () => { mouseDown = true; };
+    const handleMouseDown = (e: MouseEvent) => {
+      if (isUiTarget(e.target)) return;
+      mouseDown = true;
+    };
     const handleMouseUp = () => { mouseDown = false; };
 
     const handleTouchMove = (e: TouchEvent) => {
+      if (isUiTarget(e.target)) return;
       if (e.touches.length > 0) {
         const rect = canvas.getBoundingClientRect();
         mouseX = e.touches[0].clientX - rect.left;
@@ -387,7 +397,10 @@ export function WaterBackground() {
           const angle = side ? 0 : Math.PI;
           addWave(edgeX, edgeY, angle, 5, 25);
         }
-        if (mouseDown && mouseX >= 0) addRipple(mouseX, mouseY, 80, 3);
+        if (mouseDown && mouseX >= 0) {
+          const edgeDist = Math.min(mouseX / SCALE, mouseY / SCALE, width - 1 - mouseX / SCALE, height - 1 - mouseY / SCALE);
+          if (edgeDist >= EDGE_MARGIN) addRipple(mouseX, mouseY, 80, 3);
+        }
 
         simulate();
         render();

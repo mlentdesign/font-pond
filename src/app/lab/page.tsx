@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import LabClient from "./LabClient";
 
-// Unlisted for now: no links, not in the sitemap, kept out of search.
+// Linked from the footer with a Beta tag; not in the sitemap, kept out of search.
 export const metadata: Metadata = {
-  title: "Font lab · Font Pond",
+  title: "Font Pond · Font lab",
   description: "Pick any two fonts, swap header and body, and test your own sample text.",
   robots: { index: false },
 };

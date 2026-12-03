@@ -1,0 +1,50 @@
+import { describe, expect, it } from "vitest";
+import { readFileSync } from "fs";
+import { resolve } from "path";
+import { historyChipBottom } from "@/lib/history-chip";
+
+const footerSrc = readFileSync(resolve(__dirname, "Footer.tsx"), "utf8");
+const labControlsSrc = readFileSync(resolve(__dirname, "../app/lab/LabControls.tsx"), "utf8");
+const waterSrc = readFileSync(resolve(__dirname, "WaterBackground.tsx"), "utf8");
+
+describe("history chip nests on the compact footer bar", () => {
+  it("stays at the floating rest position while the bar is below the viewport", () => {
+    expect(historyChipBottom(800, 900, 88, 40, 24)).toBe(24);
+  });
+  it("matches the 24px float when the 88px bar is flush with the bottom", () => {
+    expect(historyChipBottom(800, 712, 88, 40, 24)).toBe(24);
+  });
+  it("rises with the bar once extra footer links come into view", () => {
+    expect(historyChipBottom(800, 632, 88, 40, 24)).toBe(104);
+  });
+});
+
+describe("footer page links", () => {
+  it("lists Font lab, the database and favorites as written text", () => {
+    expect(footerSrc).toContain("Test the Font lab");
+    expect(footerSrc).toContain("See the full font database");
+    expect(footerSrc).toContain("Review your favorites");
+    expect(footerSrc).toContain('href: "/lab"');
+    expect(footerSrc).toContain('href: "/database"');
+    expect(footerSrc).toContain('href: "/favorites"');
+    expect(footerSrc).toContain("footer-beta");
+    expect(footerSrc).toContain("Beta");
+  });
+});
+
+describe("font lab auto-resize setting", () => {
+  it("puts the checkbox first in the settings menu and focuses it", () => {
+    expect(labControlsSrc).toContain("Automatically resize pair");
+    expect(labControlsSrc).toContain('className="db-checkbox"');
+    expect(labControlsSrc).toContain('input[type="checkbox"], [aria-checked="true"], input[type="range"]');
+  });
+});
+
+describe("pair heart water ripples", () => {
+  it("skips UI targets and keeps a wide edge fade", () => {
+    expect(waterSrc).toContain("isUiTarget");
+    expect(waterSrc).toContain("role='button'");
+    expect(waterSrc).toMatch(/EDGE_MARGIN = 24/);
+    expect(waterSrc).toContain("edgeDist >= EDGE_MARGIN");
+  });
+});
