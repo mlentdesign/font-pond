@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
+import { memo, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import { ScoredPair } from "@/data/types";
 import { useAppState, DEFAULT_HEADLINE, DEFAULT_BODY } from "@/lib/store";
 import { navigateToPair } from "@/lib/navigate";
@@ -33,7 +33,9 @@ function extraLeft(slug: string, px: number): number {
   return Math.max(0, Math.round(m[8] * px));
 }
 
-export function PairCard({ pair, isExploring = false, animationDelay = 0 }: { pair: ScoredPair; isExploring?: boolean; animationDelay?: number }) {
+// Memoized: loading the next batch while scrolling must not re-render every card above it
+// (that stalled the water and fish animation for up to ~700ms per batch).
+export const PairCard = memo(function PairCard({ pair, isExploring = false, animationDelay = 0 }: { pair: ScoredPair; isExploring?: boolean; animationDelay?: number }) {
   const { sampleHeadline, sampleBody, headerSize, bodySize, results } = useAppState();
   const headerPeers = useMemo(() => results.map((r) => r.headerFont), [results]);
   const bodyPeers = useMemo(() => results.map((r) => r.bodyFont), [results]);
@@ -194,7 +196,7 @@ export function PairCard({ pair, isExploring = false, animationDelay = 0 }: { pa
       </div>
     </div>
   );
-}
+});
 
 const MAX_ROWS = 2;
 const CHIP_GAP = 8;
@@ -236,6 +238,20 @@ function ChipRows({ font, peers }: { font: Font; peers: Font[] }) {
         more.textContent = shown === 0 ? `See all ${n} tags` : `+${n} more`;
         more.style.display = n > 0 ? "" : "none";
       };
+      // Measure every chip in ONE layout read, cut at the first chip past the last row,
+      // then only step back while "+N more" itself spills (usually 0-1 times). The old
+      // hide-one-then-remeasure loop forced up to 40 page layouts per card and froze the
+      // pond animation while results loaded during scroll.
+      const origin = el.getBoundingClientRect().top;
+      const rowTops: number[] = [];
+      let cut = tags.length;
+      for (let i = 0; i < tags.length; i++) {
+        const top = Math.round(tags[i].getBoundingClientRect().top - origin);
+        if (!rowTops.includes(top)) rowTops.push(top);
+        if (rowTops.length > MAX_ROWS) { cut = i; break; }
+      }
+      for (let i = cut; i < tags.length; i++) tags[i].style.display = "none";
+      shown = cut;
       label();
       while (shown > 0 && rowCount() > MAX_ROWS) {
         tags[--shown].style.display = "none";

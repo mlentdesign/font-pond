@@ -204,7 +204,11 @@ export function ResultsGrid() {
 
   if (showSkeleton) {
     return (
-      <div className="w-full">
+      <div className="w-full" aria-busy="true">
+        {/* Same heading slot as the results, so cards don't jump when they arrive */}
+        <p className="font-semibold text-neutral-700 animate-pulse" style={{ fontSize: "16px", marginBottom: "16px" }}>
+          Finding pairs…
+        </p>
         <div className="pair-grid-skeleton">
           {Array.from({ length: batchSize }).map((_, i) => (
             <div key={i} className="rounded-xl bg-neutral-50 animate-pulse border border-neutral-100" style={{ height: "320px" }} />

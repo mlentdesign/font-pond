@@ -69,11 +69,15 @@ export function FavoriteButton({
         <path
           className="heart-fill"
           d={HEART_PATH}
+          transform="translate(10 10.2) scale(1.28) translate(-10 -10.2)"
+          vectorEffect="non-scaling-stroke"
           fill="currentColor"
         />
         <path
           className="heart-outline"
           d={HEART_PATH}
+          transform="translate(10 10.2) scale(1.28) translate(-10 -10.2)"
+          vectorEffect="non-scaling-stroke"
           fill="none"
           stroke="currentColor"
           strokeWidth="1.5"
