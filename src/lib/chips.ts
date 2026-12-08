@@ -49,9 +49,19 @@ function index() {
   return (idx = { byTag, total: fonts.length });
 }
 
+// Tag sets come from the shared index, so the same pair is compared again and again across
+// cards. Cache each result: new cards loading mid-scroll used to stall the animation ~350ms.
+const jaccardCache = new WeakMap<Set<string>, WeakMap<Set<string>, number>>();
 function jaccard(a: Set<string>, b: Set<string>) {
+  if (a.size > b.size) [a, b] = [b, a];
+  let row = jaccardCache.get(a);
+  if (!row) jaccardCache.set(a, (row = new WeakMap()));
+  const hit = row.get(b);
+  if (hit !== undefined) return hit;
   let inter = 0; for (const x of a) if (b.has(x)) inter++;
-  return inter / (a.size + b.size - inter || 1);
+  const v = inter / (a.size + b.size - inter || 1);
+  row.set(b, v);
+  return v;
 }
 
 const peerCache = new WeakMap<object, Map<string, number>>();

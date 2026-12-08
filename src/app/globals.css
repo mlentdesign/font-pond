@@ -292,8 +292,14 @@ body:has(main :is([role="menu"], [role="listbox"], .db-filter-dropdown)) .histor
 
 /* ── Footer layout ── */
 /* Compact bar first; extra page links sit below so further scroll reveals them. */
+/* Default matches the rendered extra links (24 margin + 3x20 links + 2x8 gaps + 56 padding)
+   so the first paint already has the room; Footer.tsx refines it after measuring. */
+body { --footer-extra: 156px; }
+@media (max-width: 767px) {
+  body { --footer-extra: calc(156px + env(safe-area-inset-bottom, 0px)); }
+}
 body.min-h-full {
-  min-height: calc(100dvh + var(--footer-extra, 0px));
+  min-height: calc(100dvh + var(--footer-extra));
 }
 .site-footer {
   background: color-mix(in srgb, var(--bg-footer) 90%, transparent);
@@ -429,6 +435,13 @@ nav { position: relative; z-index: 10; }
 }
 /* When on a card, use card background */
 .bg-white .outline-btn,
+/* Menus and dropdowns float over moving water and text: always solid so they read clearly. */
+.glass-panel,
+.db-filter-dropdown {
+  background: var(--bg-card) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
 .glass-panel .outline-btn,
 .db-table-body .outline-btn,
 [style*="bg-card"] .outline-btn {
