@@ -206,7 +206,7 @@ export function ResultsGrid() {
     return (
       <div className="w-full" aria-busy="true">
         {/* Same heading slot as the results, so cards don't jump when they arrive */}
-        <p className="font-semibold text-neutral-700 animate-pulse" style={{ fontSize: "16px", marginBottom: "16px" }}>
+        <p className="font-semibold text-neutral-700" style={{ fontSize: "16px", marginBottom: "16px" }}>
           Finding pairs…
         </p>
         <div className="pair-grid-skeleton">
