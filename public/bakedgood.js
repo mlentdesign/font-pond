@@ -218,10 +218,18 @@
       window.gtag("js", new Date());
       window.gtag("config", id, { allow_google_signals: ads, allow_ad_personalization_signals: ads });
     }
-    const s = document.createElement("script");
-    s.async = true;
-    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
-    document.head.appendChild(s);
+    // Google's script (and the second one it pulls in for the umbrella property) is ~360 KB. Everything above
+    // is already queued on dataLayer, so fetching it after the page has loaded and gone idle loses no
+    // visits or events, and stops it competing with the page's own first paint on slow connections.
+    const fetchGtag = () => {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+      document.head.appendChild(s);
+    };
+    const whenIdle = () => (window.requestIdleCallback ? window.requestIdleCallback(fetchGtag, { timeout: 3000 }) : setTimeout(fetchGtag, 1500));
+    if (document.readyState === "complete") whenIdle();
+    else window.addEventListener("load", whenIdle, { once: true });
   }
 
   function stopGA() {
