@@ -263,5 +263,61 @@
   "fails": [
    "sentence-length-4"
   ]
+ },
+ "curated-gf-cabin-sketch-gf-noto-sans-tai-tham": {
+  "text": "Cabin Sketch draws chunky strokes with stubby little letters, bold enough to carry the heading (a triathlon event poster, say). Noto Sans Tai Tham, a neutral sans-serif, crowds its lowercase up toward the capital line while keeping each c clearly open.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "curated-fs-excon-gf-noto-sans-vithkuqi": {
+  "text": "Excon crowds its tall lowercase together like chalk marks on a full slate, one line weight throughout (fleet vehicle livery, perhaps). Noto Sans Vithkuqi, a plain sans, keeps its a, c, e and s wide open.",
+  "fails": [
+   "phrase:perhaps"
+  ]
+ },
+ "curated-gf-averia-gruesa-libre-gf-noto-sans-new-tai-lue": {
+  "text": "Expressive and a bit offbeat, the heading has light contrast between its upright strokes and curves. Noto Sans New Tai Lue sets round, cupped letters in the body text, easy enough for a few lines on a fitness app workout card.",
+  "fails": [
+   "missing-heading-name",
+   "words-41",
+   "each font name must appear exactly once"
+  ]
+ },
+ "curated-dafont-yeasty-flavors-gf-suez-one": {
+  "text": "Suez One reads bookish and refined, with big e and a shapes. Yeasty Flavors, the heading, feels handcrafted and nostalgic, its soft-pencil swell on the bowls giving a warmer texture than the text.",
+  "fails": [
+   "fact:says Suez One (body) has open letter mouths and roomy counters, but it is measured as closed letter openings"
+  ]
+ },
+ "curated-fs-britney-gf-monda": {
+  "text": "Monda keeps even its smallest counters open and uncluttered. As the heading, Britney is a calligraphic script with curves like drawn thread, though the body text stays easy to follow over many lines.",
+  "fails": [
+   "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
+  ]
+ },
+ "curated-gf-julee-gf-biryani": {
+  "text": "Biryani reads friendly and clean, with a large open eye on every e. Julee, the heading, presses small hand-drawn letters tightly together into a tall, relaxed bundle (a gratitude journal, maybe).",
+  "fails": [
+   "fact:says Julee (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "curated-gf-lemonada-gf-fira-mono": {
+  "text": "Lemonada has a tight vertical rhythm, with barely any ascender poking up and curves of one uniform thickness. Fira Mono, a monospace, spreads its glyphs far apart instead.",
+  "fails": [
+   "fact:says Lemonada (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ]
+ },
+ "curated-gf-tilt-prism-gf-maiden-orange": {
+  "text": "Maiden Orange sets a traditional, authoritative serif with a lofty lowercase packed tight like matchsticks in a box. Tilt Prism, the heading, draws each glyph as if with a single tip, giving bold contrast.",
+  "fails": [
+   "fact:says Tilt Prism (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
+  ]
+ },
+ "curated-fs-telma-gf-noto-sans-elymaic": {
+  "text": "Graceful Telma writes the heading like a moving pen, with a wide-mouthed a and a high mean line. Noto Sans Elymaic, the plain sans text, keeps its apertures open and its lowercase tall, so extended reading stays easy.",
+  "fails": [
+   "fact:says Telma (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
  }
 }

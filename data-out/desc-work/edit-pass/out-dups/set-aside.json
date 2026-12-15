@@ -1,0 +1,245 @@
+{
+ "curated-fs-tanker-roboto-slab": {
+  "text": "Tanker is a heavy, tightly set heading for a farm and homestead sign. Roboto Slab, a slab-serif, keeps its a, c, e and s open, so text stays easy to take in.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-fs-gambarino-gf-gudea": {
+  "text": "Heavy ink, hairline whiskers, plenty of drama. Gambarino swings from thick verticals to thin horizontals in the heading, while Gudea, a sans-serif, draws smooth curves with no hairlines anywhere.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "curated-gf-metamorphous-gf-noto-sans-tai-le": {
+  "text": "Metamorphous gives the heading generous side spacing and a high midline, ideal for something big and brief, like an enamel pin card. Noto Sans Tai Le tapers its strokes gently.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "curated-gf-edu-vic-wa-nt-hand-gf-encode-sans-semi-condensed": {
+  "text": "Modern and friendly, this sans-serif keeps each line easy to follow, thanks to an open s. Edu VIC WA NT Hand adds a relaxed, handwritten heading, say, for a camping logbook.",
+  "fails": [
+   "missing-body-name",
+   "each font name must appear exactly once"
+  ]
+ },
+ "curated-gf-erica-one-gf-cousine": {
+  "text": "Cousine is a tall monospace whose curves sweep open, which fits something like a cli help output. Erica One makes the heading feel cramped and heavy, with gaps like wide stitches in coarse thread.",
+  "fails": [
+   "phrase:something like"
+  ]
+ },
+ "gen-dafont-capture-smallz-gf-noto-sans-old-italic": {
+  "text": "Big, fat-bellied lowercase letters give Capture Smallz its raw, tactical bite in a heading, best when set large and brief. Noto Sans Old Italic stays quiet in the text.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "curated-gf-boldonse-gf-vesper-libre": {
+  "text": "Vesper Libre is a bookish text serif with a refined, plain look. Boldonse stretches the heading wide in blunt, single-width strokes, like a wizard school crest, giving the page a loud opening.",
+  "fails": [
+   "phrase:the page a"
+  ]
+ },
+ "curated-gf-tillana-gf-alexandria": {
+  "text": "Chunky, tall and commanding, Tillana is the heading, its open-ended curves ready for a gym membership flyer, perhaps. Alexandria handles the text with wide open c terminals.",
+  "fails": [
+   "phrase:perhaps"
+  ]
+ },
+ "curated-dafont-quantum-gf-bree-serif": {
+  "text": "Bree Serif sets the text with a literary feel, its lowercase oversized. Quantum is the heading, clean and technical, with loose spacing that keeps its c, e and a open.",
+  "fails": [
+   "article-typo"
+  ]
+ },
+ "curated-fs-chubbo-gf-belanosima": {
+  "text": "Round, marker-drawn letters, casual and inviting. Chubbo suits big, short headings (a cute thank you note, say), while Belanosima keeps the reading text plain and tidy.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "curated-fs-chubbo-gf-bbh-bartle": {
+  "text": "Chubbo looks chunky and marker-drawn, say, for a mascot logo. BBH Bartle sets the text in neutral sans letters, hung with long gaps between them.",
+  "fails": [
+   "words-25"
+  ]
+ },
+ "gen-gf-judson-gf-cascadia-mono": {
+  "text": "Bookish with a touch of drama, Judson pairs ultra-fine hairlines with heavy strokes, while Cascadia Mono draws curves and stems as one thickness. Give the heading extra size.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-dafont-gobold-fs-alpino": {
+  "text": "Wide-spaced letters with curves that refuse to close. Gobold makes that bold geometric heading, while Alpino, a sans-serif, sets cozy, casual text with short-looking ascenders.",
+  "fails": [
+   "words-25"
+  ]
+ },
+ "curated-gf-moulpali-gf-ovo": {
+  "text": "Clean and modern, Moulpali sets the heading in tall lowercase letters packed close together. Ovo, a text serif, leaves soft gaps where its curves end.",
+  "fails": [
+   "words-25"
+  ]
+ },
+ "gen-gf-playpen-sans-deva-outfit": {
+  "text": "Inviting from the first word, the heading looks written by hand with a single pen nib, casual and open. Outfit bends its body strokes like cable, with curves that stop short of closing, comfortable in small doses.",
+  "fails": [
+   "missing-heading-name",
+   "each font name must appear exactly once"
+  ]
+ },
+ "curated-dafont-aaargh-fs-roundo": {
+  "text": "Big, blunt and instantly readable, Aaargh opens the eye of its e generously. Roundo sets the sans text in a geometric lowercase, good for something like a customer case study.",
+  "fails": [
+   "phrase:something like"
+  ]
+ },
+ "curated-fs-teko-gf-ruluko": {
+  "text": "Tight, bent-steel strokes make Teko look bold, and it earns its place big and brief, perhaps on a security and trust page. Ruluko supplies the approachable text, with wide-open counters.",
+  "fails": [
+   "phrase:perhaps",
+   "and-chain"
+  ]
+ },
+ "gen-dafont-groovy-gf-almendra": {
+  "text": "Funky and loose, Groovy leaves only a narrow slit in its c and draws every arm and leg at constant width. Almendra, a classic serif, sits behind it with a deep midsection and a bookish feel.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-silkscreen-gf-assistant": {
+  "text": "Assistant keeps the mouths of its c, e and a open, giving the text a contemporary voice. Silkscreen, the heading, draws horizontals exactly as heavy as its verticals, with space around every letter.",
+  "fails": [
+   "article-typo"
+  ]
+ },
+ "gen-gf-yaldevi-fs-karma": {
+  "text": "Friendly curves, wide open. Yaldevi, the heading, has a generous c and a big midsection, so it earns its place on large, short lines while Karma handles the text.",
+  "fails": [
+   "sentence-length-4"
+  ]
+ },
+ "gen-dafont-neuropolitical-fs-public-sans": {
+  "text": "Public Sans reads sturdy and trustworthy, with a hefty lowercase and broad openings on its c and s. The heading, Neuropolitical, draws glowing neon-tube lines of constant thickness.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-gf-paprika-gf-biryani": {
+  "text": "Loud and scattered, Paprika makes its lowercase fill the line like capitals, while the text face Biryani gives every e a big, clear eye. Use the heading big and short.",
+  "fails": [
+   "sentence-length-6"
+  ]
+ },
+ "curated-fs-new-title-fs-azeret-mono": {
+  "text": "Azeret Mono spaces its open-mouthed letters wide, a fit for something like a status bar and tabs. In the heading, New Title locks bold, tall letters together like chain links above that lowercase.",
+  "fails": [
+   "phrase:something like"
+  ]
+ },
+ "gen-gf-amaranth-fs-literata": {
+  "text": "Modern and contemporary, Amaranth gives a plain heading, while Literata sets the text in a serif with sturdy thin lines and slightly heavier thick ones. It works best big and short.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "curated-gf-playwrite-at-guides-gf-almendra-sc": {
+  "text": "Playwrite AT Guides leaves big gaps between neighboring letter stems, giving the heading a relaxed, personal feel. Almendra SC, a dignified serif, keeps its c, e and a open for the text.",
+  "fails": [
+   "article-typo"
+  ]
+ },
+ "gen-press-start-2p-gf-hind-madurai": {
+  "text": "Hind Madurai fills each line with lowercase as tall as capitals, its stroke ends cut as if from one ribbon. Press Start 2P brings retro fun to the heading.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-starborn-gf-anek-bangla": {
+  "text": "Dreamy, drifting, and full of empty space. Starborn spreads its dark letters far apart in the heading, while Anek Bangla keeps the text grounded with wide, barely curled s curves.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "curated-gf-playwrite-nl-guides-gf-teachers": {
+  "text": "Teachers draws every letter as a thin bent rod, a modern fit for, say, a sticker sheet. Playwrite NL Guides, the heading, strings its separate handwritten characters loosely, with long vertical strokes rising above a small-bodied line.",
+  "fails": [
+   "invented:strings"
+  ]
+ },
+ "curated-boska-gf-sofia-sans": {
+  "text": "Carved stone stems and scratched-glass serifs: pure drama. Boska makes the heading feel bookish, while Sofia Sans offers rounded, open, uniform-width letters that suit, say, a fashion week invitation.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-gf-rakkas-gf-fustat": {
+  "text": "Fustat reads modern, its tube-like lines leaving a wide gap where the c ends. Rakkas, a commanding heading for, say, a haunted tour poster, packs tight, closed letters.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-cinzel-decorative-gf-noto-sans-hanunoo": {
+  "text": "Wide-set capitals, stately and sharp. Cinzel Decorative takes the heading with a faint shimmer of heavier and lighter strokes, while Noto Sans Hanunoo keeps its tall lowercase and open line ends for the text.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "curated-gf-rowdies-gf-volkhov": {
+  "text": "Commanding and a little odd, Rowdies squeezes the mouths of its a, e and s nearly shut. Volkhov brings fuller stems and slimmer links to the text, and the heading does its best work big and brief.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "curated-jetbrains-mono-gf-arsenal": {
+  "text": "In the body text, Arsenal keeps its lowercase nearly as tall as its capitals, which makes it feel approachable. The heading, JetBrains Mono, strings out loose, fixed-width characters that look like code (handy, say, for a remote engineer resume).",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-gf-joti-one-gf-mukta": {
+  "text": "Mukta is a neutral sans with tall small letters, built for text. Joti One makes a bold heading, say, for a Halloween candy label.",
+  "fails": [
+   "words-24"
+  ]
+ },
+ "curated-dafont-neuropolitical-gf-hanuman": {
+  "text": "Letters pulled apart, glowing like neon tubes. Neuropolitical draws its heading with one steady line thickness, while Hanuman is a refined serif with a high-waisted lowercase.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-outrun-future-gf-lisu-bosa": {
+  "text": "Authoritative synthwave lettering sets the heading apart. Outrun Future follows one outline of constant width, and Lisu Bosa gives the text a classic serif with sturdy, tall lowercase.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "curated-dafont-vogue-fs-karma": {
+  "text": "Trustworthy and classic, Karma finishes its stroke ends well clear of the stem, perhaps for a cashmere knitwear label. Vogue, the heading, swings sharply between heavy beams and fine threads.",
+  "fails": [
+   "phrase:perhaps"
+  ]
+ },
+ "curated-gf-cookie-gf-hahmlet": {
+  "text": "Hahmlet is a dignified serif with a faint charcoal shadow in its strokes. Cookie works as the heading, hand-drawn and compact, best set big and short.",
+  "fails": [
+   "phrase:in its strokes"
+  ]
+ },
+ "curated-dafont-amadeus-fs-erode": {
+  "text": "Wide, stretched-out, and unmistakably loud. Amadeus traces each curve with one steady line, while the serif Erode thins its strokes softly, like type pressed into warm metal.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "curated-fs-khand-gf-im-fell-french-canon": {
+  "text": "Crisp and contemporary, the Khand heading draws each letter as if with one pen tip, while IM Fell French Canon pairs bold stems with hairlines that nearly vanish. Make the heading small and it loses its snap.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ }
+}
