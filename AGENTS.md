@@ -19,3 +19,5 @@ Fact check (Sonnet via the Batch API; follow `~/Developer/Playbooks/batch-api-cr
 4. Run `plan_log.py`. Nothing is merged into the site file or published without her yes. Models: reading and repairs on Sonnet (Haiku is not ready, per the planning page).
 
 **Open plan for the last Batch API credit (expires Dec 16, 4 PM PST): `/Users/eddy/Developer/projects/font-pond-desc-kit/batch-plan/PLAN.md`.** Read it first, run `lock.py status` there, take the first open phase, and hand off with `lock.py release`.
+
+**Before ending any turn or handing off, log "WHERE THINGS STAND: done, running now, next" with `plan_log.py`** so another assistant can continue from the planning page alone.
