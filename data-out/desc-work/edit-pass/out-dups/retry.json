@@ -1,1 +1,9 @@
-{}
+{
+ "gen-dafont-starborn-gf-anek-bangla": {
+  "text": "Dreamy and drifting, the heading Starborn leaves wide gaps between its dark letters. Anek Bangla, the text font, feels approachable, with wide s curves that barely curl in.",
+  "fails": [
+   "fact:says Anek Bangla (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "tries": 1
+ }
+}
