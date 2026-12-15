@@ -1,7 +1,7 @@
 {
- "updated": "Nov 26, 9:35 AM ET",
+ "updated": "Dec 15, 1:36 PM",
  "total": 60000,
- "status": "Least-edits cleanup done and merged locally. Not published",
+ "status": "Claude, Dec 15, 1:36 PM: Took phase A: Fact check the unread texts (Sonnet batch, parallel slices, no phase lock needed).",
  "watch": [
   "musts"
  ],
@@ -258,5 +258,58 @@
     "https://platform.claude.com/docs/en/about-claude/pricing"
    ]
   ]
- }
+ },
+ "fact": {
+  "read": 24110,
+  "claimed": 0,
+  "left": 35890,
+  "total": 60000
+ },
+ "activity": [
+  {
+   "t": "Dec 15, 1:36 PM",
+   "who": "Claude",
+   "what": "Took phase A: Fact check the unread texts (Sonnet batch, parallel slices, no phase lock needed)."
+  },
+  {
+   "t": "Dec 15, 1:34 PM",
+   "who": "Claude",
+   "what": "Estimated the whole remaining job on the Batch API: about $66.6 against $82.77 expiring (fact check $22, flagged repairs and proof $9, repeated-name and over-length rewrites $35). Fits with about $16 to spare; stop order written into PLAN.md if it runs short."
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Codex",
+   "what": "Handed back phase B0 (Build the batch rewriter edit_batch.py from edit_fill.py's prompt and acceptance rules). test handback: nothing built"
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Codex",
+   "what": "Took phase B0: Build the batch rewriter edit_batch.py from edit_fill.py's prompt and acceptance rules."
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Claude",
+   "what": "Wrote the plan for the last Batch API credit: batch-plan/PLAN.md with phase locks (lock.py). Fact check the 35,890 unread (about $22), build a batch rewriter, rewrite and prove the flagged texts (about $4), optional repeated-name rewrites (about $8). Total about $27, $35 with the optional one, against $82.77 left. Submit nothing after Dec 16, 10 AM PST."
+  },
+  {
+   "t": "Dec 15, 1:31 PM",
+   "who": "Codex",
+   "what": "Read 500 more fact-check texts through the Batch API (batch msgbatch_01SuUJ6vkpPQDnC41bjGVSyD, Sonnet): 13 flagged, 2.6%. Ledger now 24,110 of 60,000 read, 35,890 unread, none claimed. Next: claim the rest in larger slices before the Max credit expires Dec 16 at 4 PM PST, with her yes."
+  },
+  {
+   "t": "Dec 15, 1:29 PM",
+   "who": "Claude",
+   "what": "Collected fact-check batch codex-1215-131609: 500 texts read, 13 flagged. Nothing merged or published."
+  },
+  {
+   "t": "Dec 15, 1:26 PM",
+   "who": "Grok",
+   "what": "Read 500 more fact-check texts through the Batch API (batch msgbatch_015R8GnrTP9FfRGHFoTJX8qK, Sonnet): 16 flagged, 3.2%, in line with earlier runs. Codex's separate 500 are re-running. Nothing merged or published."
+  },
+  {
+   "t": "Dec 15, 1:26 PM",
+   "who": "Claude",
+   "what": "Fact check now runs through the Batch API on Sonnet (check2_batch.py). Proof of 20 passed; Codex and Grok are each reading a separate 500-text slice. Next: check their flag rates, then claim the rest. Repeated-name rewrites are parked."
+  }
+ ]
 }

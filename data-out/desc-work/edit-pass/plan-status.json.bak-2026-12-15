@@ -1,0 +1,310 @@
+{
+ "updated": "Dec 15, 1:34 PM",
+ "total": 60000,
+ "status": "Claude, Dec 15, 1:34 PM: Estimated the whole remaining job on the Batch API: about $66.6 against $82.77 expiring (fact check $22, flagged repairs and proof $9, repeated-name and over-length rewrites $35). Fits with about $16 to spare; stop order written into PLAN.md if it runs short.",
+ "watch": [
+  "musts"
+ ],
+ "watch_names": {
+  "musts": "least-edits cleanup, 793 on the list"
+ },
+ "stats": [
+  {
+   "n": "60,000",
+   "l": "Pairs with a description in the local site file (0 blank)"
+  },
+  {
+   "n": "52,818",
+   "l": "Pass every written rule"
+  },
+  {
+   "n": "7,182",
+   "l": "Small leftovers: name said twice or a word or two long"
+  },
+  {
+   "n": "0",
+   "l": "Published from this round so far"
+  }
+ ],
+ "stand_note": "Merged into the local site file on Nov 26 at 7:54 AM ET, after a backup. The live site is unchanged: nothing is built or published until you say yes.",
+ "groups": [
+  {
+   "name": "Pass every rule",
+   "count": 49218,
+   "what": "Meet every written rule. A 277-text spot check suggests about 3 in 100 still hold a small factual slip and about 2 in 100 read garbled; which ones is unknown without reading all of them.",
+   "plan": "Keep. Only the most thorough plan reads them all."
+  },
+  {
+   "name": "Known problem, now rewritten",
+   "count": 793,
+   "what": "434 mention a material or object the font's facts never give, 305 say both font names twice, 68 were flagged by the spot check as wrong or garbled.",
+   "plan": "Done. All 793 rewritten with Sonnet and passing; none set aside."
+  },
+  {
+   "name": "Font name said twice",
+   "count": 5660,
+   "what": "Correct, but one font's name appears twice, which can read clumsy. In a blind test the rewrite was preferred 72 times, the original 13.",
+   "plan": "Middle plan rewrites all of them."
+  },
+  {
+   "name": "One or two words over length",
+   "count": 1522,
+   "what": "41 or 42 words where the rule says 40. You said leave these.",
+   "plan": "Keep as is (the middle plan can tidy them)."
+  },
+  {
+   "name": "Rewritten earlier, all pass",
+   "count": 2807,
+   "what": "The texts with real rule failures (2,707) and 100 over-length ones, already rewritten and passing.",
+   "plan": "Done."
+  }
+ ],
+ "meter_note": "Shared across all your Macs and chats. Measured cost on Sonnet: 100 rewrites use about 3 points of the five-hour window; 100 quality checks use about 1.4. Ten points of the five-hour window are about 1 point of the weekly limit.",
+ "plans": [
+  {
+   "name": "1. Least edits",
+   "pick": "Done",
+   "what": "Merge the 3,515 ready texts and the 2,052 fixes, and rewrite only the 793 texts with a known problem.",
+   "rows": [
+    [
+     "Texts rewritten",
+     "793"
+    ],
+    [
+     "Five-hour window",
+     "about 24%"
+    ],
+    [
+     "Weekly limit",
+     "about 2.5%"
+    ],
+    [
+     "Running time",
+     "23 minutes (measured)"
+    ]
+   ],
+   "leaves": "Leaves 5,660 texts with a repeated name, 1,522 slightly long, and the unknown 3-in-100 factual slips among texts nobody has read."
+  },
+  {
+   "name": "2. Middle",
+   "what": "Plan 1, plus rewrite every repeated-name text and every over-length text.",
+   "rows": [
+    [
+     "Texts rewritten",
+     "about 7,980"
+    ],
+    [
+     "Five-hour window",
+     "about 240% (2.5 windows)"
+    ],
+    [
+     "Weekly limit",
+     "about 24%"
+    ],
+    [
+     "Running time",
+     "about 5.5 hours, spread over 10 to 15"
+    ]
+   ],
+   "leaves": "Every text passes every written rule. Still leaves the unknown factual slips among texts nobody has read."
+  },
+  {
+   "name": "3. Most thorough",
+   "what": "Plan 2, plus a fact and quality check of all 60,000, a second opinion on everything flagged, and a rewrite of each confirmed problem.",
+   "rows": [
+    [
+     "Texts checked",
+     "60,000"
+    ],
+    [
+     "Texts rewritten",
+     "about 11,000"
+    ],
+    [
+     "Five-hour window",
+     "about 1,330% (13 to 14 windows)"
+    ],
+    [
+     "Weekly limit",
+     "about 133%, so it spans two weeks"
+    ],
+    [
+     "Running time",
+     "about 3 days around the clock"
+    ]
+   ],
+   "leaves": "The only plan that finds factual slips in texts that pass the rules. The checker is noisy: about 5 of every 6 things it flags turn out fine, which is why it needs the second opinion."
+  }
+ ],
+ "findings": [
+  "New instructions: 86 of 100 first drafts pass, up from 69 of 100 on the same pairs.",
+  "Final merge: all 60,000 pairs have a text, 0 blank, 0 unexpected rule failures. 52,818 pass every rule.",
+  "Spot check of 277 rule-passing texts: the checker flagged 51 as contradicting the facts. Reading the flags by hand, about 1 in 6 is real (for example 'uncrowded' for a font whose facts say tightly packed). That is roughly 3 in 100 texts.",
+  "5 of the 277 (about 2 in 100) were flagged as garbled, such as a sentence that stops making sense.",
+  "The 'clumsy' grade is unreliable: the same text got the same grade only 51 of 98 times."
+ ],
+ "next": [
+  "Done: 793 known-problem texts rewritten, and all 60,000 merged into the local site file.",
+  "Your call: stop at plan 1, or go on to plan 2 or 3.",
+  "Your yes is needed before anything is built or published."
+ ],
+ "research": {
+  "title": "Haiku 5.5 test · Quality",
+  "date": "Dec 1, 2026. Research, then a small Haiku test on the subscription. No library descriptions were checked or changed.",
+  "verdict": "Small test: Haiku 5.5 finds the planted errors, but flags too many correct descriptions, mostly by misreading one kind of wording. At 5 per call it is close to usable. It is not ready for a full run yet. Writing and repairs stay on Sonnet.",
+  "head": [
+   "",
+   "Haiku 5.5",
+   "Sonnet"
+  ],
+  "rows": [
+   [
+    "Same 200 texts (100 planted errors, 100 correct)",
+    "5 per call: 95 of 95 answered planted errors caught (5 got no answer); 4 of 100 correct flagged. 20 per call: 100 of 100 caught; 13 of 100 correct flagged",
+    "Same 200 texts: 100 of 100 caught; 1 of 100 correct flagged"
+   ],
+   [
+    "Larger Sonnet test, Nov 26",
+    "Not run",
+    "399 of 400 planted errors caught; 7 of 400 correct texts flagged"
+   ]
+  ],
+  "points": [
+   "Test on Dec 1: the same 100 planted errors and 100 correct descriptions used for the Grok trial, with Sonnet's instructions and the same scoring script. Grok at 5 per call: 99 caught, 1 flagged.",
+   "Most false flags are one mistake: wording such as 'short ascenders' means a tall lowercase, and Haiku records a short one. That was 10 of the 15 wrong claims at 20 per call and 3 of the 5 at 5 per call.",
+   "Next step, only with your go: add an instruction about ascender wording and test it on a fresh set of the other 300 planted and 300 correct texts.",
+   "False flags do no damage when Sonnet takes a second look, but they cost money."
+  ],
+  "basis": "Costs for each route are in the totals section above. The old price table in batch.py still lists earlier Haiku and Sonnet prices.",
+  "links": [
+   [
+    "Anthropic pricing",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
+   ],
+   [
+    "Anthropic Haiku page",
+    "https://www.anthropic.com/claude/haiku"
+   ],
+   [
+    "Outside test write-up",
+    "https://www.datacamp.com/blog/claude-haiku-5-5"
+   ]
+  ]
+ },
+ "totals": {
+  "title": "Totals · Finish the fact check and fix what it finds",
+  "date": "Dec 1, 2026. Estimates only. Covers reading the 36,910 unread descriptions, plus fixing what is flagged there and the 749 already flagged among the 23,090 read.",
+  "verdict": "On the Batch API the whole job is about $9 to $36. On the subscription it is about 5% to 43% of one week. Haiku with a Sonnet second look is the cheapest range.",
+  "head": [
+   "Whole job",
+   "1. Sonnet reads, second look and repairs",
+   "2. Haiku reads, Sonnet second look and repairs",
+   "3. Haiku reads, Sonnet repairs every flag"
+  ],
+  "rows": [
+   [
+    "Total on Batch API",
+    "About $28 to $36",
+    "About $9 to $19",
+    "About $16"
+   ],
+   [
+    "Total on subscription (weekly limit)",
+    "About 32% to 43%",
+    "About 5% to 26%",
+    "About 11% to 26%"
+   ],
+   [
+    "Reading: Batch / subscription",
+    "$23 / 28%",
+    "$3 / 1% to 9%",
+    "$3 / 1% to 9%"
+   ],
+   [
+    "Second look: Batch / subscription",
+    "$2 to $5 / 2% to 4%",
+    "$4 to $7 / 3% to 5%",
+    "None"
+   ],
+   [
+    "Repairs: Batch / subscription",
+    "$2 to $9 / 2% to 12%",
+    "$2 to $9 / 2% to 12%",
+    "$13 / 10% to 17%"
+   ],
+   [
+    "Flagged texts to handle",
+    "About 2,360",
+    "About 3,480",
+    "About 3,480"
+   ],
+   [
+    "Main drawback",
+    "Highest cost",
+    "Haiku's quality is proven only on a small test",
+    "Rewrites roughly 1,100 or more correct descriptions"
+   ]
+  ],
+  "points": [
+   "Repair ranges: the low end assumes a quarter of flags are confirmed as real errors, the high end all of them. The real share is unknown.",
+   "Haiku is priced at 5 descriptions per call. At 20 per call it flags about 6,800 texts, and route 2 comes to about $11 to $25 on Batch.",
+   "The second look has a cost in quality: in the Nov 26 test it confirmed 339 of 391 planted errors that had been flagged, so it let about 1 in 8 go. It rejected all 6 wrong flags on correct texts.",
+   "The weekly limit showed about 80% used on Dec 1 and resets Dec 3 at 11:59 PM ET. Route 1 does not fit in what is left, and routes 2 and 3 may not."
+  ],
+  "basis": "Batch prices per million tokens (in / out): Sonnet 5.5 $1 / $5, Haiku 5.5 $0.05 / $0.25. Haiku reading uses token counts from the Dec 1 test. Sonnet reading is estimated at 175 tokens in and 90 out per description. A repair uses 816 in and 579 out, taken from the Nov 25 Sonnet rewrite run of new descriptions. The second look is the weakest figure: assumed at $1 to $2 per 1,000 flags on Batch, or 0.75% to 1.5% of a week per 1,000. Subscription: Sonnet reading about 0.075% of a week per 100, repairs 0.3% to 0.5% per 100; Haiku use was never measured.",
+  "links": [
+   [
+    "Anthropic pricing",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
+   ]
+  ]
+ },
+ "fact": {
+  "read": 24110,
+  "claimed": 0,
+  "left": 35890,
+  "total": 60000
+ },
+ "activity": [
+  {
+   "t": "Dec 15, 1:34 PM",
+   "who": "Claude",
+   "what": "Estimated the whole remaining job on the Batch API: about $66.6 against $82.77 expiring (fact check $22, flagged repairs and proof $9, repeated-name and over-length rewrites $35). Fits with about $16 to spare; stop order written into PLAN.md if it runs short."
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Codex",
+   "what": "Handed back phase B0 (Build the batch rewriter edit_batch.py from edit_fill.py's prompt and acceptance rules). test handback: nothing built"
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Codex",
+   "what": "Took phase B0: Build the batch rewriter edit_batch.py from edit_fill.py's prompt and acceptance rules."
+  },
+  {
+   "t": "Dec 15, 1:33 PM",
+   "who": "Claude",
+   "what": "Wrote the plan for the last Batch API credit: batch-plan/PLAN.md with phase locks (lock.py). Fact check the 35,890 unread (about $22), build a batch rewriter, rewrite and prove the flagged texts (about $4), optional repeated-name rewrites (about $8). Total about $27, $35 with the optional one, against $82.77 left. Submit nothing after Dec 16, 10 AM PST."
+  },
+  {
+   "t": "Dec 15, 1:31 PM",
+   "who": "Codex",
+   "what": "Read 500 more fact-check texts through the Batch API (batch msgbatch_01SuUJ6vkpPQDnC41bjGVSyD, Sonnet): 13 flagged, 2.6%. Ledger now 24,110 of 60,000 read, 35,890 unread, none claimed. Next: claim the rest in larger slices before the Max credit expires Dec 16 at 4 PM PST, with her yes."
+  },
+  {
+   "t": "Dec 15, 1:29 PM",
+   "who": "Claude",
+   "what": "Collected fact-check batch codex-1215-131609: 500 texts read, 13 flagged. Nothing merged or published."
+  },
+  {
+   "t": "Dec 15, 1:26 PM",
+   "who": "Grok",
+   "what": "Read 500 more fact-check texts through the Batch API (batch msgbatch_015R8GnrTP9FfRGHFoTJX8qK, Sonnet): 16 flagged, 3.2%, in line with earlier runs. Codex's separate 500 are re-running. Nothing merged or published."
+  },
+  {
+   "t": "Dec 15, 1:26 PM",
+   "who": "Claude",
+   "what": "Fact check now runs through the Batch API on Sonnet (check2_batch.py). Proof of 20 passed; Codex and Grok are each reading a separate 500-text slice. Next: check their flag rates, then claim the rest. Repeated-name rewrites are parked."
+  }
+ ]
+}

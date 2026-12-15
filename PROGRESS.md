@@ -261,3 +261,11 @@ Goal (her ask): find descriptions that state a measured trait wrongly and repair
 - Live total: 23,090 of 60,000 (Sonnet 9,240 + Grok 13,850, 0 overlap by id). 36,910 left.
 - Grok meter 1% -> 12%, quality checks included. 4 calls failed (3 timed out, 1 unreadable answer); rounds still finished, causes in check2-grok/errors.log.
 - Next: waiting on her. Up to 3 more units allowed this week (under 50% total): `UNITS=<n> NOWAIT=1 CHUNK=10 nohup bash check2-grok/auto-run.sh &`.
+
+## Fact check through the Batch API, 2026-12-15 (her ask: test Codex and Grok driving the Batch API on Font Pond work that still needs doing, no duplicates)
+- Why: the monthly Max credit ($83.48) expires 2026-12-16 4 PM PST; the fact check was 23,090 of 60,000 read. Guidance used: the planning page says reading texts and repairs stay on Sonnet (Haiku 5.5 "not ready for a full run"), so the batch uses `claude-sonnet-5-5` at the batch price (half of $2 in / $10 out per million tokens, from `model-costs/compare.json`), about $0.012 per 20-text request.
+- Dropped: two earlier test runs picked repeated-name rewrites, which she parked ("we'll deal with the duplicates later"). Their one stray batch (50 requests) was canceled. Nothing from them was merged.
+- Built: `font-pond-desc-kit/scripts/descriptions/check2_batch.py` (build <who> <n> | collect <results> | left). Same reader prompt, comparison and cleaner as `check2-grok/check2_sonnet_ref.py` (loaded from it, not copied). Output `check2-grok/sonnet-batch-out.jsonl` (the ledger counts it automatically). `check2-grok/batch/claims.json` holds every claimed id, so two chats can never read the same texts; `left` shows unread, claimed, waiting.
+- Proof: 20 texts through one request, 0 flagged, ledger 23,090 to 23,110.
+- Slices running now: Codex 500, Grok 500 (zero overlap, checked). Unread after claims: 35,890.
+- Next: check both returns; if flags look like past runs (about 4 in 100), claim the rest in big slices. Flagged texts go to `edit_fill.py --worklist facts` (Sonnet) only with her yes; nothing merged or published.
