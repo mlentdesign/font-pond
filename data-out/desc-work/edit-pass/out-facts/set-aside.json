@@ -1,72 +1,8 @@
 {
- "curated-gf-bad-script-gf-zen-kurenaido": {
-  "text": "Bad Script writes the heading in friendly pen-and-paper letters with wide gaps. Zen Kurenaido handles the text with open, uncrowded mouths, a good partner for something like a valentine card.",
-  "fails": [
-   "phrase:something like"
-  ]
- },
- "gen-gf-metamorphous-gf-glegoo": {
-  "text": "Stately and wide-set, with a high midline. Metamorphous takes the heading, while Glegoo brings tall lowercase letters with generous openings that feel warmer beside it.",
-  "fails": [
-   "words-25",
-   "sentence-length-7"
-  ]
- },
- "curated-gf-kristi-gf-capriola": {
-  "text": "Kristi writes the heading in casual pen-and-paper letters with open c shapes, and it looks best big and short. Capriola sets the text in a clean, contemporary sans.",
-  "fails": [
-   "and-chain"
-  ]
- },
  "gen-dafont-nasalization-fs-bespoke-slab": {
   "text": "Friendly letters floating well apart. Nasalization leads the heading with short ascenders, while Bespoke Slab carries the text in tall serif lowercase that works best sized up a little.",
   "fails": [
    "sentence-length-5"
-  ]
- },
- "gen-gf-offside-gf-noto-sans-batak": {
-  "text": "Curves that refuse to close. Offside spreads its heading wide and level, while Noto Sans Batak gives the text a tall, sturdy lowercase with an open e.",
-  "fails": [
-   "sentence-length-5"
-  ]
- },
- "gen-dafont-stentiga-fs-plein": {
-  "text": "Spread-out, refined letters take the lead. Stentiga opens its heading tracking wide, while Plein sets the text with a clear channel leading into each round letter.",
-  "fails": [
-   "sentence-length-6"
-  ]
- },
- "curated-fs-chubbo-gf-bbh-hegarty": {
-  "text": "Soft, marker-drawn curves with a friendly feel. Chubbo takes the heading, while BBH Hegarty sets tighter, sparser sans-serif text, handy for a kids birthday invitation.",
-  "fails": [
-   "words-25",
-   "sentence-length-7"
-  ]
- },
- "curated-amatic-sc-gf-black-han-sans": {
-  "text": "Rustic and quirky, like pen on paper. Black Han Sans takes the text, with oversized small letters and stretched word gaps, while Amatic SC makes a thin, handwritten heading.",
-  "fails": [
-   "sentence-length-7"
-  ]
- },
- "gen-gf-oxanium-gf-puritan": {
-  "text": "Tall lowercase, drawn in one unbroken line. Oxanium makes a distinctive heading, and Puritan handles the text with soft, rounded forms.",
-  "fails": [
-   "words-21",
-   "sentence-length-7"
-  ]
- },
- "curated-gf-inspiration-gf-kode-mono": {
-  "text": "Hand-drawn capitals loom over tiny lowercase. Kode Mono, a monospace, spaces its letters widely, so lines of text move in steady, orderly steps beside Inspiration.",
-  "fails": [
-   "words-25",
-   "sentence-length-6"
-  ]
- },
- "gen-dafont-plakkaat-gf-noto-sans-anatolian-hieroglyphs": {
-  "text": "Heavy and bold, these letters hit hard. Noto Sans Anatolian Hieroglyphs points its terminal tips outward in the text, while Plakkaat curls its own around to nearly touch the stem.",
-  "fails": [
-   "sentence-length-7"
   ]
  },
  "curated-gf-borel-gf-noto-sans-old-south-arabian": {
@@ -75,52 +11,34 @@
    "fact:says Borel (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
   ]
  },
+ "gen-dafont-stencilia-gf-noto-sans-ol-chiki": {
+  "text": "Stencilia leaves wide gaps where its curves end, which gives the heading a striking look. Noto Sans Ol Chiki holds its curve tails well back from the letters.",
+  "fails": [
+   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ]
+ },
  "gen-fs-quilon-gf-noto-sans-ol-chiki": {
-  "text": "Words in the text form solid, tidy blocks, since curve tails stay held well back. Noto Sans Ol Chiki handles that job, while Quilon in the heading swells gently, with tall, large counters.",
+  "text": "Words in this text form solid blocks because the curve tails stay well back. Noto Sans Ol Chiki handles that job, while Quilon swells gently in the heading.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
  "gen-fs-red-hat-display-gf-noto-sans-ol-chiki": {
-  "text": "Contemporary and bold, Red Hat Display draws every heading line at marker width with daylight inside each curve. Noto Sans Ol Chiki holds its curve tails back, so the sans text forms solid blocks of words.",
+  "text": "Contemporary and bold, Red Hat Display draws heading lines at marker width with daylight inside every curve. Noto Sans Ol Chiki holds its curve tails back, so text forms solid blocks.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "gen-gf-lemon-fs-paquito": {
-  "text": "Lemon is a bold heading with a nearly circular c and a slim split. Paquito, the text serif, keeps its capitals close to the height of its lowercase.",
-  "fails": [
-   "fact:says Lemon (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
   ]
  },
  "curated-gf-playwrite-is-gf-noto-sans-ol-chiki": {
-  "text": "Flat single-weight lines give Playwrite IS a stunted x-height beside its capitals. Noto Sans Ol Chiki holds its curve tails back, so, say, a vintage handwriting journal stays tidy.",
+  "text": "Flat, single-weight linework gives Playwrite IS a stunted x-height beside its capitals. Noto Sans Ol Chiki holds back its curve tails, making words read as solid blocks.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
- "gen-dafont-stencilia-gf-noto-sans-ol-chiki": {
-  "text": "Stencilia leaves wide gaps where its curves end, which gives the heading a striking look. Noto Sans Ol Chiki holds the tails of its curves well back, so words read as solid blocks.",
+ "curated-fs-chubbo-gf-bbh-hegarty": {
+  "text": "Soft, marker-drawn curves with a friendly wobble. Chubbo handles the heading with open, rounded letters, while BBH Hegarty sets the body text in tight, closed shapes, handy for a kids birthday invitation.",
   "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "gen-flavors-gf-atkinson-hyperlegible-mono": {
-  "text": "Flavors builds its heading from rod-like strokes of one thickness, its lowercase towering like a pencil mark. Atkinson Hyperlegible Mono sets the text with spacing stretched wide and open counters.",
-  "fails": [
-   "fact:says Flavors (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-blockletter-gf-inter-tight": {
-  "text": "Squat and precise, Blockletter gives each heading letter a tall middle, drawn with one steady pencil pressure. Inter Tight, a sans-serif, keeps its ascenders short and curve tails pulled back.",
-  "fails": [
-   "fact:says Inter Tight (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "gen-dafont-blockletter-gf-noto-sans-ol-chiki": {
-  "text": "Precise and modern, Blockletter gives the heading a tall midsection and rims as thick as its stems. Noto Sans Ol Chiki, a plain sans, holds its curve tails back so words look like solid blocks.",
-  "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+   "sentence-length-7"
   ]
  }
 }

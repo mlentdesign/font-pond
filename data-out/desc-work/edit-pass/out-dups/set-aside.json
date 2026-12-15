@@ -1,88 +1,20 @@
 {
- "curated-fs-britney-gf-telex": {
-  "text": "Telex has relaxed, curvy letters that look clean and easy. Britney is the heading, a narrow calligraphic hand that suits a calligraphy invitation, say.",
+ "gen-dafont-starborn-gf-anek-bangla": {
+  "text": "Dreamy and weightless, with dark letters adrift in space. Starborn handles the heading, spacing its heavy lowercase far apart, while Anek Bangla sets the body text with wide, gently curved s shapes that feel friendly.",
   "fails": [
-   "words-24"
-  ]
- },
- "gen-dafont-neuropolitical-fs-public-sans": {
-  "text": "Public Sans has sturdy lowercase letters with wide openings in the c and s. Neuropolitical draws the heading like glowing neon tubes of constant thickness.",
-  "fails": [
-   "words-25"
-  ]
- },
- "curated-gf-fruktur-gf-suez-one": {
-  "text": "Suez One has tall, open-looking bowls in its e and a. Fruktur is the commanding heading, with thin mouths that let barely any light in.",
-  "fails": [
-   "words-25"
-  ]
- },
- "curated-gf-metamorphous-gf-noto-sans-tai-le": {
-  "text": "Metamorphous makes a big, short heading with roomy spacing and a high midline (an enamel pin card, say). Noto Sans Tai Le carries the text with tapered strokes.",
-  "fails": [
-   "sentence-length-7"
-  ]
- },
- "curated-fs-gambarino-gf-gudea": {
-  "text": "Heavy ink and hairline whiskers make a dramatic heading. Gambarino is that heading, while Gudea draws smooth curves with no hairlines anywhere in the text.",
-  "fails": [
-   "words-25"
+   "sentence-length-25"
   ]
  },
  "gen-dafont-commodore-64-fs-amulya": {
-  "text": "Amulya reads modern, with generous gaps in its curves. Commodore 64 sets the heading in snug, closed, fixed-width letters with solid strokes.",
+  "text": "Amulya reads contemporary and open, with generous gaps in its curves. Commodore 64 makes a nostalgic monospace heading, with snug, closed letters and strokes that never turn hair-thin.",
   "fails": [
-   "words-22"
-  ]
- },
- "curated-gf-joti-one-gf-mukta": {
-  "text": "Mukta sets tall-bodied small letters in a clean look, while Joti One gives a bold heading (say, a halloween candy label). Mukta suits only light reading.",
-  "fails": [
-   "sentence-length-5",
-   "each font name must appear exactly once"
-  ]
- },
- "curated-boska-gf-sofia-sans": {
-  "text": "Stone-carved stems, drama from the first word. Boska gives the heading a bookish weight, while Sofia Sans keeps rounded, open letters in the text, say, for a fashion week invitation.",
-  "fails": [
-   "sentence-length-7"
-  ]
- },
- "gen-press-start-2p-gf-hind-madurai": {
-  "text": "Hind Madurai fills each line with lowercase letters as tall as capitals, all with ribbon-cut stroke ends. Press Start 2P adds retro fun to the heading.",
-  "fails": [
-   "sentence-length-7"
-  ]
- },
- "curated-gf-edu-vic-wa-nt-hand-gf-encode-sans-semi-condensed": {
-  "text": "Reading feels modern and friendly in the body text, with an open curve on the s. Edu VIC WA NT Hand gives the heading a loose, hand-drawn look, say, for a camping logbook.",
-  "fails": [
-   "missing-body-name",
-   "each font name must appear exactly once"
-  ]
- },
- "curated-gf-angkor-gf-cousine": {
-  "text": "Cousine is a monospace with tall lowercase, every letter locked to one fixed width. Its curves sweep open, while the Angkor heading keeps its rounded letters tight and closed.",
-  "fails": [
-   "fact:says Angkor (heading) has tightly spaced letters, but it is measured as generously spaced"
+   "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
   ]
  },
  "gen-gf-plaster-fs-paquito": {
-  "text": "Paquito is a confident, approachable serif whose lowercase stands almost as tall as its capitals. Plaster, the heading, spaces its bold, expressive letters far apart and adds hairline entrances to the counters.",
+  "text": "Paquito is a confident, approachable serif whose lowercase stands almost as tall as its capitals. Plaster, the heading, sets big, bold letters far apart with hairline entrances to the counters.",
   "fails": [
    "fact:says Plaster (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
-  ]
- },
- "gen-dafont-galaxy-gf-domine": {
-  "text": "Domine is a classic serif with compact ascenders and a slight pinch where its curves meet the stems. Galaxy, the heading, draws every letter as a glowing neon tube with loose, cosmic spacing.",
-  "fails": [
-   "fact:says Domine (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "curated-dafont-good-times-gf-suez-one": {
-  "text": "Suez One is a bookish, refined serif with big bowls on its e and a. Good Times, the heading, goes geometric and commanding, with an open e and a clear gap.",
-  "fails": [
-   "fact:says Suez One (body) has open letter mouths and roomy counters, but it is measured as closed letter openings"
   ]
  }
 }

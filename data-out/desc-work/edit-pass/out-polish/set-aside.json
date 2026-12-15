@@ -6,30 +6,11 @@
    "sentence-length-4"
   ]
  },
- "gen-fs-trench-slab-archivo": {
-  "text": "Blunt and heavy, with oversized lowercase letters. Trench Slab makes the heading hit hard, while Archivo sets the text in curves that open outward.",
-  "fails": [
-   "words-24",
-   "sentence-length-7"
-  ]
- },
  "gen-indie-flower-fs-literata": {
   "text": "Loose, hand-drawn and inviting. Indie Flower gives the heading rounded strokes, while Literata sets the text with thin lines paired against slightly heavier ones.",
   "fails": [
    "words-24",
    "sentence-length-4"
-  ]
- },
- "gen-dafont-zag-fs-bespoke-slab": {
-  "text": "Tall lowercase letters give this serif text a grounded, refined stance. Zag, the heading, packs bold letters tightly together, while Bespoke Slab carries the paragraphs.",
-  "fails": [
-   "words-25"
-  ]
- },
- "curated-gf-alumni-sans-inline-one-noto-serif": {
-  "text": "Noto Serif reads soft and literary, with a tall lowercase that stays easy to follow. Alumni Sans Inline One gives the heading tight, swollen curves, perhaps for a dark fantasy game title.",
-  "fails": [
-   "phrase:perhaps"
   ]
  },
  "gen-mystery-quest-gf-port-lligat-slab": {
@@ -39,39 +20,6 @@
    "sentence-length-7"
   ]
  },
- "gen-gf-victor-mono-montserrat": {
-  "text": "Spaced out like chalk on slate. Victor Mono cuts bold headings from one uniform stroke, while Montserrat fills the text with friendly curves and roomy openings.",
-  "fails": [
-   "sentence-length-6"
-  ]
- },
- "curated-fs-red-hat-display-gf-b612": {
-  "text": "Marker-bold letters with daylight inside every curve. Red Hat Display draws the heading in one constant-width line, while B612 keeps the text approachable and plain.",
-  "fails": [
-   "words-25",
-   "sentence-length-7"
-  ]
- },
- "gen-gf-autour-one-gf-montserrat-alternates": {
-  "text": "Bold, rounded and a touch theatrical. Autour One keeps its lowercase close to capital height, while Montserrat Alternates draws round letters with rims matching the stems.",
-  "fails": [
-   "sentence-length-6"
-  ]
- },
- "gen-dafont-dogica-fs-quicksand": {
-  "text": "Heavy, wide and loud. Dogica gives the heading lowercase nearly as tall as its capitals, while Quicksand sets the text in round, smooth strokes.",
-  "fails": [
-   "words-24",
-   "sentence-length-4"
-  ]
- },
- "gen-fs-be-vietnam-pro-fs-karma": {
-  "text": "Tall, clean and unfussy. Be Vietnam Pro draws the heading with constant strokes, while Karma's serif text thins gently where arches meet stems.",
-  "fails": [
-   "words-23",
-   "sentence-length-4"
-  ]
- },
  "curated-gf-elsie-instrument-sans": {
   "text": "Fat ribbon stems, hairline joins. Elsie makes a big, short heading land hard, and Instrument Sans keeps the text plain, perhaps for an about us team page.",
   "fails": [
@@ -79,35 +27,10 @@
    "phrase:perhaps"
   ]
  },
- "curated-gf-playwrite-es-deco-gf-josefin-slab": {
-  "text": "Relaxed and casual, the heading looks marker-drawn, a loose fit for tea towel and linen lettering. Josefin Slab pairs short lowercase with tall capitals, so the text never snags.",
-  "fails": [
-   "missing-heading-name",
-   "each font name must appear exactly once"
-  ]
- },
- "gen-fs-nippo-gf-stack-sans-headline": {
-  "text": "Think wire-cut letters with oversized lowercase. Nippo gives the heading a technical edge, while Stack Sans Headline sets the text in one uniform line with wide gaps.",
-  "fails": [
-   "sentence-length-6"
-  ]
- },
- "curated-fs-excon-gf-noto-sans-elymaic": {
-  "text": "Excon packs its tall lowercase tightly, yet open terminals keep each letter readable (handy for glass and window work). Noto Sans Elymaic gives the text open, modern shapes.",
-  "fails": [
-   "sentence-length-7"
-  ]
- },
  "curated-fs-comico-gf-chivo-mono": {
   "text": "Whimsical and heavy, spread wide. Comico makes the heading look like poured lead, while Chivo Mono sets fixed-width, code-style text with small letters nearly as tall as capitals.",
   "fails": [
    "sentence-length-5"
-  ]
- },
- "gen-gf-fira-code-gf-cascadia-mono": {
-  "text": "Typewriter-style letters, each one given generous room. Fira Code sets the heading that way, while Cascadia Mono keeps its text curves as thick as the straight stems.",
-  "fails": [
-   "sentence-length-7"
   ]
  },
  "curated-fs-pencerio-gf-andada-pro": {
@@ -121,12 +44,6 @@
   "fails": [
    "missing-heading-name",
    "each font name must appear exactly once"
-  ]
- },
- "curated-fs-britney-gf-monda": {
-  "text": "Monda keeps even its smallest counters open and uncluttered, which makes the text easy to follow. Britney is a calligraphic script heading with curves as thin as drawn thread.",
-  "fails": [
-   "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
   ]
  }
 }
