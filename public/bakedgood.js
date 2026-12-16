@@ -206,6 +206,13 @@
     const extra = visitDetails();
     const mark = ownerMark();
     if (mark) extra.visitor_id = mark;
+    // Landing or signed in: a Firebase sign-in saves itself in this browser, so its presence says the
+    // visitor is signed in. Only the words "yes" or "no" are sent, never who they are.
+    try {
+      let si = "no";
+      for (let i = 0; i < localStorage.length; i++) if ((localStorage.key(i) || "").indexOf("firebase:authUser:") === 0) { si = "yes"; break; }
+      extra.signed_in = si;
+    } catch {}
     const base = window.gtag;
     window.gtag = function () {
       const a = Array.prototype.slice.call(arguments);
