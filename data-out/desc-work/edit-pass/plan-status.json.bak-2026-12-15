@@ -1,7 +1,7 @@
 {
- "updated": "Dec 15, 4:15 PM",
+ "updated": "Dec 15, 4:44 PM",
  "total": 60000,
- "status": "Claude, Dec 15, 4:15 PM: WHERE THINGS STAND: last 3 rule breaks rewritten and fact checked. Open question to her: second fact check of the ~50,900 unchanged texts (about $25-31, past the $60 plan cap, send before Dec 16 10 AM PST). Merge and publish also need her yes.",
+ "status": "Claude, Dec 15, 4:44 PM: Proof pass 1: re-read 2 rewrites, 2 clean, 0 flagged again (sent back for one more rewrite).",
  "watch": [
   "musts"
  ],
@@ -267,6 +267,41 @@
  },
  "activity": [
   {
+   "t": "Dec 15, 4:44 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 2 rewrites, 2 clean, 0 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:35 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 2 rewrites, 1 clean, 1 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:31 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: set-aside pass through the Batch API finished. All 60,000 pass every writing rule; see counts in chat. Merge and publish still need her yes."
+  },
+  {
+   "t": "Dec 15, 4:30 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 7 rewrites, 5 clean, 2 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:25 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 13 rewrites, 6 clean, 7 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:20 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 12 rewrites, 5 clean, 7 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:17 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: she asked for every set-aside text to be fixed with the Batch API. Running batch-plan/fix_all.sh (up to 3 rounds, drive10.log). Do not start a second copy."
+  },
+  {
    "t": "Dec 15, 4:15 PM",
    "who": "Claude",
    "what": "WHERE THINGS STAND: last 3 rule breaks rewritten and fact checked. Open question to her: second fact check of the ~50,900 unchanged texts (about $25-31, past the $60 plan cap, send before Dec 16 10 AM PST). Merge and publish also need her yes."
@@ -430,41 +465,6 @@
    "t": "Dec 15, 3:10 PM",
    "who": "Claude",
    "what": "Proof pass 1: re-read 127 rewrites, 110 clean, 17 flagged again (sent back for one more rewrite)."
-  },
-  {
-   "t": "Dec 15, 3:07 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-150545 (repeat): kept 287, 185 failed a rule and go back out, 0 unanswered. Kept so far 2015, set aside 11. Cost $0.52."
-  },
-  {
-   "t": "Dec 15, 3:05 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-150325 (repeat): kept 1523, 462 failed a rule and go back out, 11 unanswered. Kept so far 1728, set aside 1. Cost $2.09."
-  },
-  {
-   "t": "Dec 15, 3:04 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-150330 (dups): kept 36, 16 failed a rule and go back out, 0 unanswered. Kept so far 5445, set aside 0. Cost $0.05."
-  },
-  {
-   "t": "Dec 15, 3:03 PM",
-   "who": "Claude",
-   "what": "WHERE THINGS STAND: repetition clean-up running on 2,201 texts (test passed 74 of 100 first try), then one proof over everything (batch-plan/proof_all.py, log drive6.log). The set-aside pass is finishing (drive5.log; flagged list down from 63 to 11). Do not start second copies. For the final merge, out-repeat overrides the other lists. Nothing merged or published."
-  },
-  {
-   "t": "Dec 15, 3:03 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-150105 (polish): kept 5, 19 failed a rule and go back out, 0 unanswered. Kept so far 1460, set aside 19. Cost $0.02."
-  },
-  {
-   "t": "Dec 15, 3:02 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-150049 (repeat): kept 74, 26 failed a rule and go back out, 0 unanswered. Kept so far 205, set aside 0. Cost $0.11."
-  },
-  {
-   "t": "Dec 15, 3:00 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145452 (polish): kept 28, 24 failed a rule and go back out, 0 unanswered. Kept so far 1455, set aside 0. Cost $0.05."
   }
  ]
 }
