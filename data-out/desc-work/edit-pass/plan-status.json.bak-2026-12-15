@@ -1,7 +1,7 @@
 {
- "updated": "Dec 15, 5:28 PM",
+ "updated": "Dec 15, 5:51 PM",
  "total": 60000,
- "status": "Claude, Dec 15, 5:28 PM: WHERE THINGS STAND: second fact check done: 50,888 read, 647 flagged, 147 real and all rewritten, 0 set aside. Not merged. NOT ready to publish: readability sample flagged 87 of 500 (data-out/desc-work/edit-pass/quality/sample-flags.json). About $2.16 of expiring credit left",
+ "status": "Claude, Dec 15, 5:51 PM: WHERE THINGS STAND: Readability finder test done. Haiku flagged 76 of 500, Sonnet 87, both 32; Haiku costs about $2 for all 60,000. Each misses bad texts the other catches. No texts changed. Rewriting is untested; full run waits on her yes. Script batch-plan/readability_haik",
  "watch": [
   "musts"
  ],
@@ -267,6 +267,11 @@
  },
  "activity": [
   {
+   "t": "Dec 15, 5:51 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: Readability finder test done. Haiku flagged 76 of 500, Sonnet 87, both 32; Haiku costs about $2 for all 60,000. Each misses bad texts the other catches. No texts changed. Rewriting is untested; full run waits on her yes. Script batch-plan/readability_haiku.py."
+  },
+  {
    "t": "Dec 15, 5:28 PM",
    "who": "Claude",
    "what": "WHERE THINGS STAND: second fact check done: 50,888 read, 647 flagged, 147 real and all rewritten, 0 set aside. Not merged. NOT ready to publish: readability sample flagged 87 of 500 (data-out/desc-work/edit-pass/quality/sample-flags.json). About $2.16 of expiring credit left; do not spend it until she picks the job."
@@ -460,11 +465,6 @@
    "t": "Dec 15, 3:43 PM",
    "who": "Claude",
    "what": "Rewrite batch Claude-1215-154208 (dups): kept 1, 0 failed a rule and go back out, 0 unanswered. Kept so far 5458, set aside 3. Cost $0.00."
-  },
-  {
-   "t": "Dec 15, 3:42 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-154000 (dups): kept 0, 1 failed a rule and go back out, 0 unanswered. Kept so far 5457, set aside 3. Cost $0.00."
   }
  ]
 }
