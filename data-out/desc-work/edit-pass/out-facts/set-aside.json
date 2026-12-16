@@ -1,1 +1,128 @@
-{}
+{
+ "gen-dafont-dogica-gf-port-lligat-slab": {
+  "text": "The text serif reads literary and traditional, with a big, roomy lowercase and letters that breathe. Port Lligat Slab answers Dogica's heavy, commanding display voice with a calm, old-fashioned murmur, like a shout followed by a story.",
+  "fails": [
+   "fact:says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ]
+ },
+ "gen-dafont-dogica-gf-sarpanch": {
+  "text": "Heavy, wide and blunt, Dogica shouts the heading in no uncertain terms. Sarpanch does the friendlier work beneath, its open-mouthed e and compact lowercase height keeping lines tidy and approachable.",
+  "fails": [
+   "fact:says Sarpanch (body) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-mystery-quest-gf-mukta-malar": {
+  "text": "Wistful, bookish curves with open jaws: that is Mystery Quest, with ascenders kept compact above its lowercase. And Mukta Malar, its ascender length compressed, sits beneath as a modern, approachable counterpart.",
+  "fails": [
+   "fact:says Mystery Quest (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-electroharmonix-gf-noto-sans-ol-chiki": {
+  "text": "Chopped-up and commanding, Electroharmonix leaves gaps that split each word into letters, while Noto Sans Ol Chiki holds its curve tails back. Together on the page, loud meets tidy, each word a solid block.",
+  "fails": [
+   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ]
+ },
+ "gen-dafont-blockletter-gf-noto-sans-pau-cin-hau": {
+  "text": "A squat brush-pen midsection on one-pressure strokes marks Blockletter, the heading, as precise display type. And Noto Sans Pau Cin Hau, a sans-serif, keeps open-ended curves in the body text, fine if that text sits a bit larger.",
+  "fails": [
+   "fact:says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-blockletter-gf-noto-sans-runic": {
+  "text": "Precise, Blockletter, the heading, keeps a squat midsection on one pencil line. Noto Sans Runic, a sans-serif, keeps unclosed curves and a big lowercase in the body text, while the heading does one-weight display.",
+  "fails": [
+   "fact:says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-blockletter-gf-noto-sans-vithkuqi": {
+  "text": "Precise and squat, the heading font Blockletter draws vertical and horizontal strokes with identical weight, as if a pencil never pressed harder. Noto Sans Vithkuqi, the body text, stays light and open in comparison.",
+  "fails": [
+   "fact:says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "curated-gf-annie-use-your-telescope-gf-niramit": {
+  "text": "Inviting and personal, Annie Use Your Telescope writes its heading like quick pen on paper, open and roomy. But Niramit answers with a tidier sans body, its c and e opening wide.",
+  "fails": [
+   "fact:says Annie Use Your Telescope (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ]
+ },
+ "curated-jetbrains-mono-gf-timmana": {
+  "text": "Typewriter-straight and airy, JetBrains Mono spreads its open, evenly drawn letters across the heading with room to spare. Timmana's tight, closed-in sans-serif letters sit low beneath, better for brief copy.",
+  "fails": [
+   "fact:says Timmana (body) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-ethnocentric-gf-lisu-bosa": {
+  "text": "Lisu Bosa reads classic and editorial, its words looking sturdy and large. Against Ethnocentric, fast and aggressive with short ascenders above big bowls, the counters spilling into surrounding space become the pairing's best trick.",
+  "fails": [
+   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-ethnocentric-gf-martel-sans": {
+  "text": "Aggressive and quick, Ethnocentric pushes its letters apart over big bowls and short ascenders. And Martel Sans follows in a neutral register, its curves opening generously under a high mean line.",
+  "fails": [
+   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-ethnocentric-gf-mozilla-text": {
+  "text": "Aggressive from the first glance, Ethnocentric spaces its letters apart, with big bowls under short ascenders. Mozilla Text, a sans with tall, flared-terminal lowercase, reads steadily line after line.",
+  "fails": [
+   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-ethnocentric-gf-nobile": {
+  "text": "Ethnocentric throws its letters wide and fast, with big bowls under short ascenders. Nobile does the quieter job, holding capitals close to the x-height with open mouths that read smoothly in sans-serif fashion.",
+  "fails": [
+   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "curated-gf-east-sea-dokdo-gf-jua": {
+  "text": "East Sea Dokdo has hand-drawn curves folded tightly inward, so its letters look small. Jua is a modern, approachable sans with a constant stroke width and tall stems.",
+  "fails": [
+   "fact:says Jua (body) has a tall lowercase, but it is measured as a low lowercase"
+  ]
+ },
+ "curated-dafont-black-jack-outfit": {
+  "text": "Black Jack is a calligraphic script with a short middle zone in every line. Outfit is the clean, approachable sans text, its curves finishing before they close.",
+  "fails": [
+   "fact:says Black Jack (heading) has a tall lowercase, but it is measured as a low lowercase"
+  ]
+ },
+ "curated-dafont-commodore-64-fs-bespoke-sans": {
+  "text": "Bespoke Sans is a refined plain sans with generous space between its curve ends and stems. Commodore 64 is the nostalgic monospace heading with a snug, shuttered look in its lowercase.",
+  "fails": [
+   "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ]
+ },
+ "gen-dafont-stentiga-gf-noto-traditional-nushu": {
+  "text": "Noto Traditional Nushu writes like a broad-nibbed pen, with bowls that fill the line. Stentiga is the heading, its letters bent from a single length of wire.",
+  "fails": [
+   "fact:says Noto Traditional Nushu (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ]
+ },
+ "gen-dafont-visitor-gf-sofia-sans": {
+  "text": "Nostalgic, Visitor is the heading, with gaping mouths on its e and short ascenders above big bowls. Sofia Sans is the modern text, with rounded letters that keep one open side.",
+  "fails": [
+   "fact:says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-visitor-gf-sofia-sans-semi-condensed": {
+  "text": "Nostalgic, Visitor pulls its strokes like solder, with short ascenders above big bowls. Sofia Sans Semi Condensed is clean text, its lowercase nearly matching the capitals in height.",
+  "fails": [
+   "fact:says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-dafont-visitor-gf-stack-sans-headline": {
+  "text": "Nostalgic, Visitor is the heading, with gaping mouths on its e and big bowls. Stack Sans Headline is the text, with wide gaps and a monoline skeleton.",
+  "fails": [
+   "fact:says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ]
+ },
+ "gen-fs-tanker-gf-cascadia-mono": {
+  "text": "Cascadia Mono keeps its curves as thick as its stems, so the text feels modern and professional. Tanker adds a heavy, commanding heading whose open curves turn inward.",
+  "fails": [
+   "fact:says Tanker (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
+  ]
+ }
+}
