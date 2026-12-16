@@ -1,7 +1,7 @@
 {
- "updated": "Dec 15, 6:00 PM",
+ "updated": "Dec 15, 7:33 PM",
  "total": 60000,
- "status": "Claude, Dec 15, 6:00 PM: WHERE THINGS STAND: rewrite test on 131 flagged texts done, nothing merged. Haiku returned 113 (8 fact flags), Sonnet 131 (5 fact flags). About 1 in 4 of a hand-read 25 still weak for both: strained images, 'shouts', contradictions kept. Next: allow dropping those, retest sm",
+ "status": "Claude, Dec 15, 7:33 PM: WHERE THINGS STAND: Dec 15 evening. Readability round 1 retested: tightened Haiku about 20 of 25, Sonnet about 21 or 22 of 25; pass mark 23, so not scaled. Remaining weak ones come from source texts with nothing concrete to say; next try should rewrite from the font measurem",
  "watch": [
   "musts"
  ],
@@ -267,6 +267,11 @@
  },
  "activity": [
   {
+   "t": "Dec 15, 7:33 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: Dec 15 evening. Readability round 1 retested: tightened Haiku about 20 of 25, Sonnet about 21 or 22 of 25; pass mark 23, so not scaled. Remaining weak ones come from source texts with nothing concrete to say; next try should rewrite from the font measurements. Test outputs in edit-pass/quality/round1b,c,d. Site file unchanged. Expiring credit is used up; no more batches without her yes."
+  },
+  {
    "t": "Dec 15, 6:00 PM",
    "who": "Claude",
    "what": "WHERE THINGS STAND: rewrite test on 131 flagged texts done, nothing merged. Haiku returned 113 (8 fact flags), Sonnet 131 (5 fact flags). About 1 in 4 of a hand-read 25 still weak for both: strained images, 'shouts', contradictions kept. Next: allow dropping those, retest small. Script batch-plan/rewrite_test.py."
@@ -460,11 +465,6 @@
    "t": "Dec 15, 3:46 PM",
    "who": "Claude",
    "what": "Rewrite batch Claude-1215-154425 (repeat): kept 0, 1 failed a rule and go back out, 0 unanswered. Kept so far 2151, set aside 50. Cost $0.00."
-  },
-  {
-   "t": "Dec 15, 3:44 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-154317 (repeat): kept 0, 1 failed a rule and go back out, 0 unanswered. Kept so far 2151, set aside 49. Cost $0.00."
   }
  ]
 }
