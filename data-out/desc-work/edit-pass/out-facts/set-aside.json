@@ -1,44 +1,26 @@
 {
- "gen-dafont-nasalization-fs-bespoke-slab": {
-  "text": "Friendly letters floating well apart. Nasalization leads the heading with short ascenders, while Bespoke Slab carries the text in tall serif lowercase that works best sized up a little.",
+ "curated-fs-chubbo-gf-bbh-hegarty": {
+  "text": "Casual, marker-drawn warmth fits a kids birthday invitation, say. Chubbo rounds each bend smoothly, while BBH Hegarty keeps a sparse, modern rhythm for a handful of lines.",
   "fails": [
-   "sentence-length-5"
+   "fact:says BBH Hegarty (body) has tightly spaced letters, but it is measured as generously spaced"
   ]
  },
- "curated-gf-borel-gf-noto-sans-old-south-arabian": {
-  "text": "Relaxed, hand-drawn letters with a polite little gap where each terminal meets the stem make up Borel. Noto Sans Old South Arabian takes the text, its curved strokes ending before they turn inward.",
-  "fails": [
-   "fact:says Borel (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
-  ]
- },
- "gen-dafont-stencilia-gf-noto-sans-ol-chiki": {
-  "text": "Stencilia leaves wide gaps where its curves end, which gives the heading a striking look. Noto Sans Ol Chiki holds its curve tails well back from the letters.",
+ "curated-gf-playwrite-is-gf-noto-sans-ol-chiki": {
+  "text": "Graceful handwriting meets a clean, contemporary partner, say for a vintage handwriting journal. Playwrite IS keeps flat, single-weight linework, while Noto Sans Ol Chiki holds curve tails well back.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
- "gen-fs-quilon-gf-noto-sans-ol-chiki": {
-  "text": "Words in this text form solid blocks because the curve tails stay well back. Noto Sans Ol Chiki handles that job, while Quilon swells gently in the heading.",
+ "gen-dafont-stencilia-gf-noto-sans-ol-chiki": {
+  "text": "Structural and striking up top, clean and calm underneath. Stencilia leaves spacious gaps at its curve ends, while Noto Sans Ol Chiki sets words that read as solid blocks.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
  "gen-fs-red-hat-display-gf-noto-sans-ol-chiki": {
-  "text": "Contemporary and bold, Red Hat Display draws heading lines at marker width with daylight inside every curve. Noto Sans Ol Chiki holds its curve tails back, so text forms solid blocks.",
+  "text": "Bold and contemporary, with a clean partner underneath. Red Hat Display draws a constant, marker-like line, while Noto Sans Ol Chiki holds its curve tails well back.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "curated-gf-playwrite-is-gf-noto-sans-ol-chiki": {
-  "text": "Flat, single-weight linework gives Playwrite IS a stunted x-height beside its capitals. Noto Sans Ol Chiki holds back its curve tails, making words read as solid blocks.",
-  "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "curated-fs-chubbo-gf-bbh-hegarty": {
-  "text": "Soft, marker-drawn curves with a friendly wobble. Chubbo handles the heading with open, rounded letters, while BBH Hegarty sets the body text in tight, closed shapes, handy for a kids birthday invitation.",
-  "fails": [
-   "sentence-length-7"
   ]
  }
 }

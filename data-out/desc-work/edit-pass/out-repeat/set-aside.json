@@ -1,303 +1,80 @@
 {
- "curated-fs-array-bitter": {
-  "text": "Dependable and grounded, Bitter is a slab-serif with a very large lowercase eye and a see-through gap in each s. Across a longer stretch of text it stays sturdy and open, while Array curves its heading letters with room to breathe.",
-  "fails": [
-   "words-41",
-   "repeat-opening"
-  ]
- },
- "curated-space-mono-gf-cambay": {
-  "text": "Quirky and technical, Space Mono draws every letter at the same width with one unbroken line in the heading. Cambay, the sans text, has rounds that gap open like a cracked bangle, so it loosens that rigid, code-style grid.",
-  "fails": [
-   "repeat-opening"
-  ]
- },
  "curated-gf-nothing-you-could-do-gf-belleza": {
   "text": "Strokes in Nothing You Could Do look hand-drawn and relaxed, with a short lowercase and tiny counters. Belleza sits in the text with slivers of space between its letters, yet its rounded curves thin gently and its terminals hang open.",
   "fails": [
    "repeat-word:could"
   ]
  },
- "curated-space-mono-gf-zalando-sans": {
-  "text": "Space Mono gives the heading a quirky stencil look, every letter the same width with wide bridges between them. Zalando Sans is a plain sans for the text, its curves open-ended, and the pair could front a vim colorscheme poster.",
+ "curated-dafont-feast-of-flesh-bb-fs-paquito": {
+  "text": "Paquito keeps capitals and lowercase nearly level, so the text feels confident. Feast of Flesh BB towers in the heading with hairline gaps, a wizard school crest maybe.",
   "fails": [
-   "repeat-word:could"
-  ]
- },
- "gen-fs-red-hat-display-gf-noto-sans-ol-chiki": {
-  "text": "In the heading, Red Hat Display holds one marker-like line width with daylight inside every curve. Noto Sans Ol Chiki pulls its curve tails back, so lines of text read as solid blocks.",
-  "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+   "fact:says Feast of Flesh BB (heading) has a short lowercase, but it is measured as a tall lowercase"
   ]
  },
  "curated-fs-britney-gf-almarai": {
-  "text": "Curves in Britney run in a calligraphic hand, tucked tightly together at the thickness of a drawn thread. Almarai, a sans-serif, draws its lines at constant width and keeps every letter open.",
+  "text": "Britney writes a relaxed calligraphic hand in the heading, tight around each letter and drawn like thread. Almarai keeps its lines constant and its letters open, clean for text.",
   "fails": [
    "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
-  ]
- },
- "gen-fs-britney-nunito-sans": {
-  "text": "Strokes in Britney keep a calligraphic hand, thread-thin and crowded close together in the heading. Nunito Sans sets soft, open-mouthed letters in the text, which works best for brief copy.",
-  "fails": [
-   "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
-  ]
- },
- "gen-fs-britney-outfit": {
-  "text": "Curves in Britney stay hair-thin like a drawn thread, with its calligraphic letters packed tightly together. Outfit takes the text, its sans lines bending like bent cable with no swelling or thinning.",
-  "fails": [
-   "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
-  ]
- },
- "gen-dafont-ethnocentric-gf-yaldevi": {
-  "text": "In the heading, Ethnocentric looks fast and aggressive, with short ascenders over big bowls and letters pushed far apart. Yaldevi handles the body text as a plain sans, with outsized lowercase and an e that opens clearly to the right.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-visitor-gf-noto-sans-ol-chiki": {
-  "text": "Strokes in Visitor look pulled like solder through a nozzle, with gaping mouths on the e and short ascenders above big bowls. Noto Sans Ol Chiki sets the sans text in tidy solid blocks of words.",
-  "fails": [
-   "fact:says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-commodore-64-sora": {
-  "text": "Curves in Commodore 64 carry a faint taffy-like swell, and its fixed-width, code-style letters sit snug with a shuttered, nostalgic look. Sora, the text, keeps its c and s widely parted.",
-  "fails": [
-   "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
-  ]
- },
- "curated-boska-gf-bbh-hegarty": {
-  "text": "BBH Hegarty sets sparse marks and wide gaps, a quiet partner for a video essay title in Boska. That heading has stems like carved stone and feathery joins, while the tight text beside it suits small doses.",
-  "fails": [
-   "fact:says BBH Hegarty (body) has tightly spaced letters, but it is measured as generously spaced"
-  ]
- },
- "gen-flavors-gf-basic": {
-  "text": "Basic keeps its lowercase low, with only a gentle bump up to the capitals. Flavors, the heading, draws its diagonals as thick as its stems, which gives it a whimsical, commanding swagger.",
-  "fails": [
-   "fact:says Basic (body) has a short lowercase, but it is measured as a tall lowercase"
   ]
  },
  "gen-dafont-blockletter-gf-noto-sans-ol-chiki": {
-  "text": "Spacing inside Blockletter feels precise and modern, with a tall middle and round letters whose rims match their stems. Noto Sans Ol Chiki, a plain sans, holds its curve tails back, so words form solid blocks.",
+  "text": "Noto Sans Ol Chiki holds back the tails of its curves, so words read as solid blocks. In the heading, Blockletter stays precise, with a tall midsection and round letters whose rims match the stems.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
- "curated-yellowtail-gf-sawarabi-gothic": {
-  "text": "In the heading, Yellowtail pens flowing, vintage letters in a compressed lowercase zone (maybe for a retro diner sign). Sawarabi Gothic supplies the plain sans text, with open jaws on every curve.",
-  "fails": [
-   "fact:says Yellowtail (heading) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "curated-gf-unlock-gf-play": {
-  "text": "Unlock opens its round letters with small entry points and spaces them in a measured beat, a fit for a school team banner. Play sits close in height between capitals and lowercase, which keeps the text compact but not meant for long paragraphs.",
-  "fails": [
-   "words-43"
-  ]
- },
- "gen-gf-libertinus-keyboard-fs-paquito": {
-  "text": "Capitals and lowercase in Paquito sit almost level, giving its serif text a confident, friendly stance. Libertinus Keyboard towers in the heading, its letters lined up like pylons across a plain, and its tight curls pinch shut.",
-  "fails": [
-   "repeat-opening"
-  ]
- },
- "curated-gf-edu-au-vic-wa-nt-arrows-gf-kotta-one": {
-  "text": "Relaxed and casual, Edu AU VIC WA NT Arrows keeps a short x-height with long extenders, a hand-drawn heading for, say, a scrapbook page. Kotta One answers with squat lowercase under tall ascenders, comfortable in small doses.",
-  "fails": [
-   "repeat-opening"
-  ]
- },
- "curated-gf-ephesis-gf-sanchez": {
-  "text": "In the heading, Ephesis crowds shallow letters together, its s shapes folding over themselves almost completely. Sanchez opens its c like calipers for a dignified, bookish feel, handy for a scrapbook page.",
-  "fails": [
-   "repeat-word:handy"
-  ]
- },
- "curated-gf-bahianita-gf-suez-one": {
-  "text": "Expressive and commanding, the heading Bahianita jams marker-thick curves tight together. Suez One answers with open, tall-bowled e and a shapes in the text, so each gives the other room.",
-  "fails": [
-   "repeat-opening"
-  ]
- },
- "gen-dafont-ethnocentric-fs-familjen-grotesk": {
-  "text": "In the heading, Ethnocentric pushes wide letters apart with short ascenders above big, smooth bowls. Familjen Grotesk keeps text lively over many lines, its tall lowercase leaving each bowl open on one side.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-anek-gujarati": {
-  "text": "Ethnocentric looks fast and aggressive, spreading its heading letters apart with big bowls under short ascenders. Anek Gujarati handles the text instead, its lowercase nearly matching the capitals and its c opening wide.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-anek-latin": {
-  "text": "Ethnocentric pushes its heading letters far apart, with short ascenders over big round bowls, giving it a fast, aggressive stride. Anek Latin, a sans-serif, lifts its lowercase nearly to capital height and keeps every curve open.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-gidole": {
-  "text": "Gidole carries the text in thin, uniform strokes, with terminals held apart like open scissor blades and a high midline. Ethnocentric stretches the heading out with big bowls under short ascenders, loud and fast against that quiet text.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-marcellus-sc": {
-  "text": "Ethnocentric pushes its wide-spaced capitals across the heading, with big round bowls under short ascenders. Marcellus SC, a classic serif, has gently varied strokes and terminals pulled back, its thin parts clearly thinner but never fragile.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-montserrat-alternates": {
-  "text": "Ethnocentric spreads its wide, round letters apart with short ascenders on top, fast and aggressive in the heading. Montserrat Alternates, a plain sans, adds round letters and a gaping c that give the text breathing room.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-noto-sans-elymaic": {
-  "text": "Ethnocentric pushes its letters far apart, short ascenders perched over big bowls that never clog. Noto Sans Elymaic follows in the text, its open curves and low ascenders keeping things calm.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-noto-sans-mono": {
-  "text": "Noto Sans Mono sets sturdy, tall lowercase with generous openings in every curve, so words look large and never bump together. Ethnocentric, the heading, pushes its letters apart around big bowls and short ascenders for a fast, aggressive look.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-gf-schibsted-grotesk": {
-  "text": "Letters in Ethnocentric race across the heading, spaced far apart, with short ascenders over big smooth bowls. Schibsted Grotesk handles the text instead, giving its e and a tall open bowls that stay easy to follow.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-dafont-ethnocentric-satoshi": {
-  "text": "Capitals in Ethnocentric sprint across the line, their letters pushed apart and their short ascenders perched on wide bowls. Satoshi's tall lowercase takes over for text, every stroke a ribbon of one width, its e opening wide.",
-  "fails": [
-   "fact:says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-gf-give-you-glory-fs-plein": {
-  "text": "In the heading, Give You Glory looks drawn by hand, leaving small gaps where its rounded letters close, which feels graceful and friendly. Plein offers a clear channel into each round letter, comfortable in small doses.",
-  "fails": [
-   "fact:says Give You Glory (heading) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "gen-gf-inder-fs-erode": {
-  "text": "Erode holds a dignified, tall middle band with shallow ascenders, its stroke gently swelling and thinning in editorial fashion. Inder works as the approachable heading, and a little extra size keeps its low ascenders from looking stubby.",
-  "fails": [
-   "fact:says Inder (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
- "gen-gf-revalia-gf-inter-tight": {
-  "text": "Bold letters stride across the heading in Revalia, set widely apart with an open lower curve on the g. Inter Tight, a sans, stays compact in the text, its ascenders barely rising and curve tails held back.",
-  "fails": [
-   "fact:says Inter Tight (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "curated-gf-mr-bedfort-gf-hubballi": {
-  "text": "In the heading, Mr Bedfort crams tall-stroked little letters together, a lively fit for a baby book. Hubballi, a plain sans, has fat crossbars and a contemporary feel, which makes the match feel quick and modern.",
-  "fails": [
-   "fact:says Mr Bedfort (heading) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "curated-gf-reem-kufi-gf-faustina": {
-  "text": "Curves in Faustina lighten gently toward their ends, and its open-jawed c keeps long paragraphs inviting. Reem Kufi, the heading, stays compact, with a short midsection between baseline and mean line.",
-  "fails": [
-   "fact:says Reem Kufi (heading) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "curated-gf-short-stack-baskervville": {
-  "text": "Baskervville sets thick downstrokes against hairline crossbars, a graceful partner for a baby book heading. Short Stack, the heading, draws friendly letters with one stroke width, while the serif text keeps small, low-set lowercase with ajar a's.",
-  "fails": [
-   "fact:says Baskervville (body) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "curated-gf-windsong-gf-asta-sans": {
-  "text": "Curves in WindSong feel friendly and personal, with a hooked lowercase c like casual pen strokes, say, on dad hat embroidery. Asta Sans gives the sans-serif text tubelike lines and clear, open e shapes.",
-  "fails": [
-   "fact:says WindSong (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
-  ]
- },
  "gen-dafont-bloody-gf-noto-sans-ol-chiki": {
-  "text": "In the heading, Bloody makes a commanding statement with big round lowercase bowls. Noto Sans Ol Chiki, a plain sans, holds its curve tails back, so each word of the text lands as a solid, even block.",
+  "text": "Commanding Bloody headings swell into big round lowercase bowls. Noto Sans Ol Chiki holds its curve tails back, so lines of text land as solid blocks.",
   "fails": [
    "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
   ]
  },
  "gen-dafont-capture-it-gf-chivo": {
-  "text": "Capitals in Capture It stand towering and tight, the openings so slight the heading feels nearly sealed. Chivo, the text face, lets daylight through every curve, its lowercase packed up toward the capitals.",
+  "text": "Capitals in Capture It tower over a nearly sealed set of letter openings. Chivo, the plain sans text, lets daylight through every curve, with lowercase packed up toward the caps.",
   "fails": [
    "fact:says Capture It (heading) has a short lowercase, but it is measured as a tall lowercase"
   ]
  },
+ "gen-dafont-commodore-64-sora": {
+  "text": "Curves in Commodore 64 carry a faint taffy-like swell, and its fixed-width letters sit snug with a shuttered, nostalgic look. Sora, a sans, keeps its c and s widely parted.",
+  "fails": [
+   "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ]
+ },
  "curated-dafont-commodore-64-fs-bespoke-serif": {
-  "text": "Commodore 64 sets the heading in blocky, fixed-width code letters with a snug, shuttered lowercase and sturdy thin strokes. Bespoke Serif carries the text with a dignified, steady rhythm.",
+  "text": "Old computer nostalgia meets dignified authority in this pairing. Commodore 64 sets every letter to one fixed width, while Bespoke Serif draws thin strokes about half as heavy as thick ones.",
   "fails": [
    "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
   ]
  },
  "curated-dafont-commodore-64-fs-literata": {
-  "text": "In the heading, Commodore 64 sets fixed-width, code-style letters, snug and shuttered, with thin strokes that stay sturdy. Literata, the text serif, opens its curves wide, so long lines read smoothly.",
+  "text": "Old computer nostalgia meets a bookish, sophisticated partner. Commodore 64 sets every letter to one fixed width, while Literata keeps sturdy thin lines and wide, unclosed curves.",
   "fails": [
    "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
   ]
  },
  "curated-dafont-commodore-64-gf-martian-mono": {
-  "text": "In the heading, Commodore 64 squeezes its lowercase into snug, shuttered shapes. Martian Mono, also a monospace, swings every curve open and spreads its letters wide, a pairing you might picture on a kubernetes dashboard.",
+  "text": "Retro screen nostalgia meets technical structure, for a kubernetes dashboard, say. Commodore 64 gives every letter one fixed width, while Martian Mono opens its curves generously and spaces letters loosely.",
   "fails": [
    "fact:says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
   ]
  },
- "curated-dafont-feast-of-flesh-bb-fs-paquito": {
-  "text": "Paquito keeps its capitals and lowercase nearly level, which gives the text a confident, approachable look. Feast of Flesh BB, the heading, goes the opposite way, with towering lowercase and hairline gaps between characters, fit for a wizard school crest.",
-  "fails": [
-   "fact:says Feast of Flesh BB (heading) has a short lowercase, but it is measured as a tall lowercase"
-  ]
- },
  "curated-fs-britney-gf-rokkitt": {
-  "text": "In the heading, Britney writes a narrow calligraphic hand with curves as fine as thread, a fit for a wedding invitation. Rokkitt follows with traditional serif letters whose open c keeps its lines inviting.",
+  "text": "Expressive script meets bookish tradition (a wedding invitation, for instance). Britney writes in a calligraphic hand with very little room around letters, while Rokkitt keeps a wide-open c.",
   "fails": [
    "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
   ]
  },
- "curated-gf-big-shoulders-gf-odor-mean-chey": {
-  "text": "Capitals from Big Shoulders stand tall and wound tight, like thread on a spool, over dignified Odor Mean Chey text, say, an evening gala program. Its rounded lowercase keeps a squeezed look that is comfortable in small doses.",
+ "gen-fs-britney-nunito-sans": {
+  "text": "Relaxed, expressive script with a soft companion, best kept brief. Britney moves in a calligraphic hand with thread-like curves, while Nunito Sans opens the mouths of its small letters.",
   "fails": [
-   "fact:says Big Shoulders (heading) has a short lowercase, but it is measured as a tall lowercase"
+   "fact:says Britney (heading) has sharp thick-and-thin contrast, but it is measured as no thick-thin contrast at all"
   ]
  },
- "curated-gf-devonshire-gf-wittgenstein": {
-  "text": "Letters in Devonshire look hand-drawn and squeezed together, sitting low beneath a high cap line. Wittgenstein sets hairline-fine strokes against heavy stems, a sharp thick-and-thin split that makes the pair memorable.",
+ "gen-gf-libertinus-keyboard-fs-paquito": {
+  "text": "Commanding key shapes meet approachable confidence in short copy. Libertinus Keyboard rises on a towering lowercase with tight curls, while Paquito keeps little gap between x-height and capitals.",
   "fails": [
-   "fact:says Devonshire (heading) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "curated-gf-edu-vic-wa-nt-hand-gf-anonymous-pro": {
-  "text": "Relaxed handwriting in Edu VIC WA NT Hand keeps small lowercase under tall capitals, its terminals cut open. Anonymous Pro, the monospace text, lines up typewriter-width letters with daylight through every curve.",
-  "fails": [
-   "fact:says Edu VIC WA NT Hand (heading) has a tall lowercase, but it is measured as a low lowercase"
-  ]
- },
- "gen-megrim-gf-noto-sans-ol-chiki": {
-  "text": "Strokes in Megrim all end at one measured thickness, and its c gapes open like a bent paperclip. Noto Sans Ol Chiki holds its curve tails well back, so each word forms a solid block in the text.",
-  "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "gen-press-start-2p-gf-noto-sans-ol-chiki": {
-  "text": "Press Start 2P brings a fun, retro heading, with chunky letters pinned far apart like paper cut-outs. Noto Sans Ol Chiki holds its curve tails back, so open-shaped words settle into solid, tidy blocks.",
-  "fails": [
-   "fact:says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
-  ]
- },
- "curated-dafont-caviar-dreams-fs-be-vietnam-pro": {
-  "text": "Strokes in Be Vietnam Pro bend like steel rod, ending well apart under a high mean line. Caviar Dreams heads the page, its tiny low counters tucked beneath tall pointed ascenders, handy for a support widget.",
-  "fails": [
-   "repeat-word:handy"
+   "fact:says Libertinus Keyboard (heading) has a short lowercase, but it is measured as a tall lowercase"
   ]
  }
 }

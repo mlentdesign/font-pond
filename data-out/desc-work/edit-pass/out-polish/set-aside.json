@@ -1,49 +1,20 @@
 {
  "curated-fs-red-hat-display-baskervville": {
-  "text": "Marker-bold meets old-world poise. Red Hat Display draws the heading in one steady line, while Baskervville sets thick downstrokes against hairline crossbars.",
+  "text": "Bold, modern forms meet a quiet, old kind of grace. Red Hat Display keeps an even, marker-like line, while Baskervville sets thick downstrokes beside hairline crossbars.",
   "fails": [
-   "words-22",
-   "sentence-length-4"
-  ]
- },
- "gen-indie-flower-fs-literata": {
-  "text": "Loose, hand-drawn and inviting. Indie Flower gives the heading rounded strokes, while Literata sets the text with thin lines paired against slightly heavier ones.",
-  "fails": [
-   "words-24",
-   "sentence-length-4"
-  ]
- },
- "gen-mystery-quest-gf-port-lligat-slab": {
-  "text": "Old paperback charm, straight off the shelf. Mystery Quest opens every curve in the heading, while Port Lligat Slab gives the text wide, porthole-like counters.",
-  "fails": [
-   "words-25",
-   "sentence-length-7"
-  ]
- },
- "curated-gf-elsie-instrument-sans": {
-  "text": "Fat ribbon stems, hairline joins. Elsie makes a big, short heading land hard, and Instrument Sans keeps the text plain, perhaps for an about us team page.",
-  "fails": [
-   "sentence-length-5",
-   "phrase:perhaps"
-  ]
- },
- "curated-fs-comico-gf-chivo-mono": {
-  "text": "Whimsical and heavy, spread wide. Comico makes the heading look like poured lead, while Chivo Mono sets fixed-width, code-style text with small letters nearly as tall as capitals.",
-  "fails": [
-   "sentence-length-5"
-  ]
- },
- "curated-fs-pencerio-gf-andada-pro": {
-  "text": "Calligraphy first, then a printed page. Pencerio gives the heading a formal, pen-written slant, and Andada Pro adds a bookish serif text whose arches thin gently where they leave the stem.",
-  "fails": [
-   "sentence-length-6"
+   "words-22"
   ]
  },
  "curated-gf-rancho-nunito-sans": {
-  "text": "Casual pen-and-paper lettering, packed tight with space above. Nunito Sans follows as the soft sans-serif text, with open curves in its small letters, fine for a reading chart sticker.",
+  "text": "Casual penwork meets soft, open shapes, friendly enough for a reading chart sticker. Nunito Sans keeps a calm and neutral tone right beside the tightly packed Rancho.",
   "fails": [
-   "missing-heading-name",
-   "each font name must appear exactly once"
+   "words-22"
+  ]
+ },
+ "gen-mystery-quest-gf-port-lligat-slab": {
+  "text": "Bookish and nostalgic, this pair keeps its curves wide open. Mystery Quest has tall lowercase letters, while Port Lligat Slab answers with wide, porthole-like lowercase counters.",
+  "fails": [
+   "words-22"
   ]
  }
 }

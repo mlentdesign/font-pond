@@ -1,7 +1,7 @@
 {
- "updated": "Dec 15, 3:46 PM",
+ "updated": "Dec 15, 4:17 PM",
  "total": 60000,
- "status": "Claude, Dec 15, 3:46 PM: Rewrite batch Claude-1215-154425 (repeat): kept 0, 1 failed a rule and go back out, 0 unanswered. Kept so far 2151, set aside 50. Cost $0.00.",
+ "status": "Claude, Dec 15, 4:17 PM: WHERE THINGS STAND: she asked for every set-aside text to be fixed with the Batch API. Running batch-plan/fix_all.sh (up to 3 rounds, drive10.log). Do not start a second copy.",
  "watch": [
   "musts"
  ],
@@ -267,6 +267,61 @@
  },
  "activity": [
   {
+   "t": "Dec 15, 4:17 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: she asked for every set-aside text to be fixed with the Batch API. Running batch-plan/fix_all.sh (up to 3 rounds, drive10.log). Do not start a second copy."
+  },
+  {
+   "t": "Dec 15, 4:15 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: last 3 rule breaks rewritten and fact checked. Open question to her: second fact check of the ~50,900 unchanged texts (about $25-31, past the $60 plan cap, send before Dec 16 10 AM PST). Merge and publish also need her yes."
+  },
+  {
+   "t": "Dec 15, 4:15 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 3 rewrites, 3 clean, 0 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 4:13 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 30 rewrites, 15 clean, 15 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 3:54 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: DONE. All phases finished; report in font-pond-desc-kit/batch-plan/REPORT.md. 9,102 pairs with checked new text, 10 keep old text. Waiting on her yes: merge into the site file, then publish. Credit $36.47."
+  },
+  {
+   "t": "Dec 15, 3:54 PM",
+   "who": "Claude",
+   "what": "Finished phase R (Report: write the merge-ready summary for her. Never merge or publish.). Report in batch-plan/REPORT.md. Merge and publish wait for her yes."
+  },
+  {
+   "t": "Dec 15, 3:54 PM",
+   "who": "Claude",
+   "what": "Took phase R: Report: write the merge-ready summary for her. Never merge or publish.."
+  },
+  {
+   "t": "Dec 15, 3:54 PM",
+   "who": "Claude",
+   "what": "Finished phase D (Optional, her go needed: rewrite the repeated-name texts left after the 100 already done). Repeated-name and repetition rewrites finished and checked."
+  },
+  {
+   "t": "Dec 15, 3:53 PM",
+   "who": "Claude",
+   "what": "Proof pass 1: re-read 56 rewrites, 32 clean, 24 flagged again (sent back for one more rewrite)."
+  },
+  {
+   "t": "Dec 15, 3:49 PM",
+   "who": "Claude",
+   "what": "WHERE THINGS STAND: all planned checks done. One last three-draft pass on 67 set-aside texts plus its fact check is running (batch-plan/last_pass.sh, drive8.log). Then the report. Credit about $36.60. Nothing merged or published."
+  },
+  {
+   "t": "Dec 15, 3:48 PM",
+   "who": "Claude",
+   "what": "Proof pass 2: re-read 2 rewrites, 2 clean, 0 flagged again (set aside)."
+  },
+  {
    "t": "Dec 15, 3:46 PM",
    "who": "Claude",
    "what": "Rewrite batch Claude-1215-154425 (repeat): kept 0, 1 failed a rule and go back out, 0 unanswered. Kept so far 2151, set aside 50. Cost $0.00."
@@ -410,61 +465,6 @@
    "t": "Dec 15, 3:02 PM",
    "who": "Claude",
    "what": "Rewrite batch Claude-1215-150049 (repeat): kept 74, 26 failed a rule and go back out, 0 unanswered. Kept so far 205, set aside 0. Cost $0.11."
-  },
-  {
-   "t": "Dec 15, 3:00 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145452 (polish): kept 28, 24 failed a rule and go back out, 0 unanswered. Kept so far 1455, set aside 0. Cost $0.05."
-  },
-  {
-   "t": "Dec 15, 3:00 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145540 (repeat): kept 67, 33 failed a rule and go back out, 0 unanswered. Kept so far 131, set aside 0. Cost $0.10."
-  },
-  {
-   "t": "Dec 15, 2:55 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145359 (repeat): kept 64, 34 failed a rule and go back out, 2 unanswered. Kept so far 64, set aside 0. Cost $0.10."
-  },
-  {
-   "t": "Dec 15, 2:54 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145232 (facts): kept 6, 11 failed a rule and go back out, 0 unanswered. Kept so far 2161, set aside 11. Cost $0.02."
-  },
-  {
-   "t": "Dec 15, 2:54 PM",
-   "who": "Claude",
-   "what": "WHERE THINGS STAND: she approved a repetition clean-up (overused words, samey openings). Testing 100 now (out-repeat). The last set-aside pass and its proof are still running (drive5.log). Nothing merged or published."
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "Rewrite batch Claude-1215-145100 (facts): kept 46, 17 failed a rule and go back out, 0 unanswered. Kept so far 2155, set aside 0. Cost $0.07."
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "WHERE THINGS STAND: 8,945 rewrites done and proofed. Running: last plain-wording pass on the set-aside texts, then its proof (batch-plan/drive5.log). Open: merge into the site file and publish (both need her yes), and a repetition clean-up (words like neutral/professional, repeated openers). Next-run fixes are in batch-plan/PLAN.md under 'Tighten before the next batch'."
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "Took phase D: Optional, her go needed: rewrite the repeated-name texts left after the 100 already done."
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "Finished phase C (Re-read every rewritten text through the fact check as the proof). finished Dec 15"
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "Took phase C: Re-read every rewritten text through the fact check as the proof."
-  },
-  {
-   "t": "Dec 15, 2:52 PM",
-   "who": "Claude",
-   "what": "Finished phase B2 (Retry rewrites that failed a rule once with the broken rule named, set aside the rest). finished Dec 15"
   }
  ]
 }
