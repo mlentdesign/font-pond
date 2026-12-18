@@ -1809,3 +1809,7 @@ th:nth-child(4), td:nth-child(4) {
   .favorite-heart.is-draining .heart-fill { opacity: 0; }
   .heart-float { transition-duration: 0.01s; }
 }
+
+/* No single-word last lines (her rule, 2026-12-17) */
+h1,h2,h3,h4,h5,h6{text-wrap:balance}
+p,li,dd,blockquote,figcaption{text-wrap:pretty}

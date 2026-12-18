@@ -1,0 +1,1811 @@
+@import "tailwindcss";
+@source not "../data";
+
+/* ══════════════════════════════════════════
+   TEAL THEME SYSTEM — Light & Dark modes
+   Text is fully desaturated (pure black/white/gray)
+   Backgrounds, shadows, and accents carry teal
+   ══════════════════════════════════════════ */
+
+/* ── Light mode (default) ── */
+:root {
+  --bg: #c8e6e3;
+  --bg-card: #d4edeb;
+  --bg-card-hover: #ddf3f1;
+  --bg-header: #b8ddd9;
+  --bg-footer: #b8ddd9;
+  --bg-chip: #bfe3df;
+  --bg-input: #e0f2f0;
+  --bg-action-bar: #cfe9e6;
+  --border: rgba(0, 77, 64, 0.15);
+  --border-card: rgba(0, 77, 64, 0.12);
+  --border-chip: rgba(0, 77, 64, 0.08);
+  --divider: rgba(0, 77, 64, 0.08);
+
+  --text-heading: #000000;
+  --text-body: #444444;
+  --text-muted: #606060;
+  --text-label: #555555;
+  --text-chip: #333333;
+  --text-placeholder: #5a5a5a;
+  --text-ransom: #0d4a44;
+  --text-link: #0d4a44;
+
+  --accent: #0d4a44;
+  --btn-bg: #0d4a44;
+  --btn-bg-disabled: #9ac5bf;
+  --btn-text: #ffffff;
+  --btn-text-disabled: #5e8a84;
+  --btn-hover: #1a5f57;
+  --btn-outline-border: #0d4a44;
+  --btn-outline-text: #0d4a44;
+  --btn-outline-hover: #0d4a44;
+  --btn-outline-hover-bg: #ddf3f1;
+  --toggle-active: #e0f2f0;
+  --toggle-active-text: #0d4a44;
+  --add-image-color: #0d4a44;
+  --add-image-hover-color: #2a7a72;
+
+  --generate-bg: #f0bb7a;
+  --generate-bg-hover: #f5cfa0;
+  --generate-bg-disabled: #e0c4a0;
+  --generate-text: #2a1a05;
+  --generate-text-disabled: #a08060;
+
+  --selection-bg: #80cbc4;
+  --selection-text: #000000;
+  --shadow: 0 2px 16px rgba(0, 77, 64, 0.12);
+  --shadow-hover: 0 4px 24px rgba(0, 77, 64, 0.22);
+  --shadow-card: 0 2px 12px rgba(0, 77, 64, 0.10);
+  --shadow-card-hover: 0 4px 24px rgba(0, 77, 64, 0.20);
+  --shadow-input: 0 2px 12px rgba(0, 77, 64, 0.10);
+  --shadow-input-focus: 0 2px 16px rgba(0, 77, 64, 0.16);
+  --shadow-edge: 0 2px 12px rgba(0, 77, 64, 0.10);
+  --shadow-edge-top: 0 -2px 12px rgba(0, 77, 64, 0.10);
+  --border-edge: 1px solid rgba(0, 77, 64, 0.06);
+
+  /* QR easter-egg colors — dark-on-light in both modes for scannability */
+  --qr-dark: #0d4a44;
+  --qr-light: #e0f2f0;
+}
+
+/* ── System dark preference — provides correct colors before JS runs ── */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d3b3f;
+    --bg-card: #11474c;
+    --bg-card-hover: #185459;
+    --bg-header: #0a2f32;
+    --bg-footer: #0a2f32;
+    --bg-chip: #0f4045;
+    --bg-input: #164f54;
+    --bg-action-bar: #134a4f;
+    --border: rgba(130, 200, 190, 0.15);
+    --border-card: rgba(130, 200, 190, 0.12);
+    --border-chip: rgba(130, 200, 190, 0.08);
+    --divider: rgba(130, 200, 190, 0.08);
+
+    --text-heading: #ffffff;
+    --text-body: #dcdcdc;
+    --text-muted: #b8b8b8;
+    --text-label: #ababab;
+    --text-chip: #d0d0d0;
+    --text-placeholder: #b8b8b8;
+    --text-ransom: #ffffff;
+    --text-link: #b0ccc8;
+
+    --accent: #4db6ac;
+    --btn-bg: #e0e0e0;
+    --btn-bg-disabled: #1e5558;
+    --btn-text: #111111;
+    --btn-text-disabled: #6a9995;
+    --btn-hover: #f0f0f0;
+    --btn-outline-border: #cccccc;
+    --btn-outline-text: #cccccc;
+    --btn-outline-hover: #ffffff;
+    --btn-outline-hover-bg: #164f54;
+    --toggle-active: rgba(255, 255, 255, 0.15);
+    --toggle-active-text: #ffffff;
+    --add-image-color: #cccccc;
+    --add-image-hover-color: #ffffff;
+
+    --generate-bg: #a06828;
+    --generate-bg-hover: #b87830;
+    --generate-bg-disabled: #7a5530;
+    --generate-text: #ffffff;
+    --generate-text-disabled: #c4a880;
+
+    --selection-bg: #4db6ac;
+    --selection-text: #000000;
+    --shadow: 0 2px 16px rgba(0, 30, 28, 0.30);
+    --shadow-hover: 0 4px 24px rgba(100, 200, 180, 0.22);
+    --shadow-card: 0 2px 12px rgba(0, 30, 28, 0.25);
+    --shadow-card-hover: 0 4px 24px rgba(100, 200, 180, 0.18);
+    --shadow-input: 0 2px 12px rgba(0, 30, 28, 0.25);
+    --shadow-input-focus: 0 2px 16px rgba(100, 200, 180, 0.14);
+    --shadow-edge: 0 2px 12px rgba(0, 30, 28, 0.25);
+    --shadow-edge-top: 0 -2px 12px rgba(0, 30, 28, 0.25);
+    --border-edge: 1px solid rgba(130, 200, 190, 0.06);
+
+    /* QR easter-egg — proper inverted variant for dark mode.
+       --qr-dark = the module color, --qr-light = the background color.
+       Modern phone cameras (iOS 11+, Android 8+) scan inverted QR codes. */
+    --qr-dark: #e0f2f0;
+    --qr-light: #0a2f32;
+  }
+}
+
+/* ── Dark mode (explicit toggle) ── */
+[data-theme="dark"] {
+  --bg: #0d3b3f;
+  --bg-card: #11474c;
+  --bg-card-hover: #185459;
+  --bg-header: #0a2f32;
+  --bg-footer: #0a2f32;
+  --bg-chip: #0f4045;
+  --bg-input: #164f54;
+  --bg-action-bar: #134a4f;
+  --border: rgba(130, 200, 190, 0.15);
+  --border-card: rgba(130, 200, 190, 0.12);
+  --border-chip: rgba(130, 200, 190, 0.08);
+  --divider: rgba(130, 200, 190, 0.08);
+
+  --text-heading: #ffffff;
+  --text-body: #dcdcdc;
+  --text-muted: #b8b8b8;
+  --text-label: #ababab;
+  --text-chip: #d0d0d0;
+  --text-placeholder: #b8b8b8;
+  --text-ransom: #ffffff;
+  --text-link: #b0ccc8;
+
+  --accent: #4db6ac;
+  --btn-bg: #e0e0e0;
+  --btn-bg-disabled: #1e5558;
+  --btn-text: #111111;
+  --btn-text-disabled: #6a9995;
+  --btn-hover: #f0f0f0;
+  --btn-outline-border: #cccccc;
+  --btn-outline-text: #cccccc;
+  --btn-outline-hover: #ffffff;
+  --btn-outline-hover-bg: #164f54;
+  --toggle-active: rgba(255, 255, 255, 0.15);
+  --toggle-active-text: #ffffff;
+  --add-image-color: #cccccc;
+  --add-image-hover-color: #ffffff;
+
+  --generate-bg: #a06828;
+  --generate-bg-hover: #b87830;
+  --generate-bg-disabled: #7a5530;
+  --generate-text: #ffffff;
+  --generate-text-disabled: #c4a880;
+
+  --selection-bg: #4db6ac;
+  --selection-text: #000000;
+  /* Dark mode: darker teal shadow at rest, lighter teal glow on hover */
+  --shadow: 0 2px 16px rgba(0, 30, 28, 0.30);
+  --shadow-hover: 0 4px 24px rgba(100, 200, 180, 0.22);
+  --shadow-card: 0 2px 12px rgba(0, 30, 28, 0.25);
+  --shadow-card-hover: 0 4px 24px rgba(100, 200, 180, 0.18);
+  --shadow-input: 0 2px 12px rgba(0, 30, 28, 0.25);
+  --shadow-input-focus: 0 2px 16px rgba(100, 200, 180, 0.14);
+  --shadow-edge: 0 2px 12px rgba(0, 30, 28, 0.25);
+  --shadow-edge-top: 0 -2px 12px rgba(0, 30, 28, 0.25);
+  --border-edge: 1px solid rgba(130, 200, 190, 0.06);
+
+  /* QR easter-egg — proper inverted variant for dark mode. */
+  --qr-dark: #e0f2f0;
+  --qr-light: #0a2f32;
+}
+
+/* ══════════════════════════════════════════
+   BASE STYLES
+   ══════════════════════════════════════════ */
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+  overflow-x: hidden;
+  background: var(--bg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-body);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+* {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Remove 300ms tap delay on mobile */
+a, button, input, textarea, select, [role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, a, div {
+  -webkit-text-fill-color: currentColor;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-text);
+}
+
+/* ── Theme toggle — active state driven by data-theme (works before JS) ── */
+.toggle-sun, .toggle-moon {
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  color: var(--text-ransom);
+}
+[data-theme="light"] .toggle-sun {
+  background: var(--toggle-active);
+  color: var(--toggle-active-text);
+}
+[data-theme="dark"] .toggle-moon,
+:root:not([data-theme="light"]) .toggle-moon {
+  background: var(--toggle-active);
+  color: var(--toggle-active-text);
+}
+
+/* Keyboard focus indicator — visible only on keyboard navigation */
+/* Focus ring for keyboard navigation on non-card elements */
+*:focus:not(:focus-visible) {
+  outline: none !important;
+}
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Cards never show focus outlines — they have their own hover/active feedback.
+   This covers all states, all breakpoints, all elements inside cards. */
+.card-hover, .card-hover *,
+a.card-hover, a.card-hover *,
+[role="link"].card-hover, [role="link"].card-hover * {
+  outline: none !important;
+  -moz-outline-radius: 0 !important;
+}
+.card-hover::-moz-focus-inner, .card-hover *::-moz-focus-inner {
+  border: 0 !important;
+}
+
+/* ══════════════════════════════════════════
+   Z-INDEX LAYERS — everything above the water canvas
+   ══════════════════════════════════════════ */
+header { z-index: 30; }
+footer { z-index: 20; position: relative; }
+.footer-left { gap: 16px; }
+main { z-index: 10; position: relative; }
+/* An open menu inside the page sits above the footer and the History button. */
+main:has([role="menu"], [role="listbox"], .db-filter-dropdown) { z-index: 25; }
+body:has(main :is([role="menu"], [role="listbox"], .db-filter-dropdown)) .history-chip-fixed { z-index: 20; }
+
+/* ── Footer layout ── */
+/* Compact bar first; extra page links sit below so further scroll reveals them. */
+/* Default matches the rendered extra links (24 margin + 3x20 links + 2x8 gaps + 56 padding)
+   so the first paint already has the room; Footer.tsx refines it after measuring. */
+body { --footer-extra: 156px; }
+@media (max-width: 767px) {
+  body { --footer-extra: calc(156px + env(safe-area-inset-bottom, 0px)); }
+}
+body.min-h-full {
+  min-height: calc(100dvh + var(--footer-extra));
+}
+.site-footer {
+  background: color-mix(in srgb, var(--bg-footer) 90%, transparent);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.footer-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.footer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 88px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  width: 100%;
+}
+.footer-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 24px;
+  padding-bottom: 56px;
+}
+.footer-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 20px;
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 200;
+  color: var(--text-ransom);
+  text-decoration: none;
+}
+.footer-page-link:hover .footer-page-text {
+  text-decoration: underline;
+}
+.footer-beta {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 400;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--bg);
+  -webkit-text-fill-color: var(--bg);
+}
+/* Desktop: left side is a row (tagline + copyright inline with gap) */
+.footer-left {
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+.footer-pause-label { display: inline; }
+.history-chip-fixed {
+  --history-float-bottom: 24px;
+  --history-nested-bottom: 0px;
+  bottom: max(var(--history-float-bottom), var(--history-nested-bottom));
+}
+.fixed { z-index: 40; }
+nav { position: relative; z-index: 10; }
+
+/* ══════════════════════════════════════════
+   THEME COLOR OVERRIDES
+   ══════════════════════════════════════════ */
+
+/* Disable opacity-based hover effects — use color changes instead */
+.hover\:opacity-70:hover { opacity: 1 !important; }
+.hover\:opacity-80:hover { opacity: 1 !important; }
+.hover\:opacity-90:hover { opacity: 1 !important; }
+
+/* Cards, table, and overlay panels are 90% opaque so the water canvas shows faintly through.
+   Blur stays off .db-table-body — overflow-x plus backdrop-filter paints a horizontal scrollbar. */
+.bg-white,
+.glass-panel,
+.db-table-wrap,
+.db-sticky-clip,
+.db-pagination-footer,
+.db-filter-dropdown {
+  background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.db-table-body {
+  background: color-mix(in srgb, var(--bg-card) 90%, transparent) !important;
+}
+.db-table-body,
+.db-table-header {
+  overflow-x: hidden;
+}
+.hover\:bg-neutral-50:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
+.card-hover:hover { background: color-mix(in srgb, var(--bg-card-hover) 90%, transparent) !important; }
+.btn-generate { background: var(--generate-bg); color: var(--generate-text); border: 2px solid transparent; }
+.btn-generate:hover { background: var(--generate-bg-hover) !important; }
+.bg-neutral-50 { background: var(--bg-chip) !important; }
+.bg-neutral-100 { background: var(--bg-chip) !important; }
+
+/* Card borders replaced with shadows — keep borders transparent */
+.border-neutral-200 { border-color: transparent !important; box-shadow: var(--shadow-card) !important; }
+.border-neutral-100 { border-color: var(--divider) !important; } /* dividers keep their lines */
+.border-neutral-300 { border-color: transparent !important; }
+
+.text-neutral-900 { color: var(--text-heading) !important; }
+.text-neutral-800 { color: var(--text-heading) !important; }
+.text-neutral-700 { color: var(--text-body) !important; }
+.text-neutral-600 { color: var(--text-body) !important; }
+.text-neutral-500 { color: var(--text-muted) !important; }
+.text-neutral-400 { color: var(--text-label) !important; }
+.text-neutral-300 { color: var(--text-label) !important; }
+
+.bg-neutral-900 { background: var(--btn-bg) !important; }
+.text-white { color: var(--btn-text) !important; }
+.hover\:bg-neutral-800:hover { background: var(--btn-hover) !important; }
+.hover\:bg-neutral-50:hover { background: var(--bg-chip) !important; }
+
+/* Breadcrumb and link text */
+.hover\:text-neutral-600:hover { color: var(--text-link) !important; }
+
+/* Outline button — 90% filled with the background color plus a 2px blur, matching the cards, so the water shows faintly through */
+.outline-btn {
+  color: var(--btn-outline-text);
+  border: 2px solid var(--btn-outline-border);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+/* When on a card, use card background */
+.bg-white .outline-btn,
+/* Menus and dropdowns float over moving water and text: always solid so they read clearly. */
+.glass-panel,
+.db-filter-dropdown {
+  background: var(--bg-card) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.glass-panel .outline-btn,
+.db-table-body .outline-btn,
+[style*="bg-card"] .outline-btn {
+  background: color-mix(in srgb, var(--bg-card) 90%, transparent);
+}
+.outline-btn:hover {
+  color: var(--btn-outline-hover) !important;
+  border-color: var(--btn-outline-hover) !important;
+  background: color-mix(in srgb, var(--btn-outline-hover-bg) 90%, transparent) !important;
+}
+
+/* Chips — very subtle border */
+span[class*="bg-neutral-50"][class*="rounded-md"] {
+  background: var(--bg-chip) !important;
+  color: var(--text-chip) !important;
+  border-color: rgba(0, 0, 0, 0.04) !important;
+}
+[data-theme="dark"] span[class*="bg-neutral-50"][class*="rounded-md"] {
+  border-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+textarea, input[type="text"], input[type="search"] {
+  background: var(--bg-input) !important;
+  color: var(--text-heading) !important;
+}
+textarea::placeholder, input::placeholder {
+  color: var(--text-placeholder) !important;
+}
+
+/* Shadows — replaced outlines with subtle diffused shadows/glow */
+.shadow-sm { box-shadow: var(--shadow-card) !important; }
+.shadow-lg { box-shadow: var(--shadow-hover) !important; }
+.hover\:shadow-md:hover { box-shadow: var(--shadow-card-hover) !important; }
+.hover\:shadow-sm:hover { box-shadow: var(--shadow-card-hover) !important; }
+
+/* Dark mode: faint outline on hoverable tiles only when hovered — helps the glow read better */
+[data-theme="dark"] [role="link"]:hover,
+[data-theme="dark"] a.block:hover,
+[data-theme="dark"] .hover\:shadow-sm:hover,
+[data-theme="dark"] .hover\:shadow-md:hover {
+  outline: 1px solid rgba(130, 210, 200, 0.12);
+  outline-offset: -1px;
+}
+
+.animate-pulse { background: var(--bg-chip) !important; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--text-label); border-radius: 3px; }
+
+/* Slider styling — filled teal to the left of thumb, gray to the right */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 4px;
+  outline: none;
+  border: none !important;
+  /* Gradient fill: accent color from left to thumb, border color from thumb to right */
+  background: linear-gradient(
+    to right,
+    var(--accent) 0%,
+    var(--accent) var(--slider-fill, 50%),
+    var(--border) var(--slider-fill, 50%),
+    var(--border) 100%
+  ) !important;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  border: none;
+  box-shadow: none;
+  margin-top: -6px;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  border: none;
+  box-shadow: none;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 4px;
+}
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 4px;
+}
+
+/* Font lab controls */
+/* Lab layout: stacked, three cards (fonts, sample, text settings); side by side, the two control parts share one card. */
+html:has(.lab-controls) { overflow-anchor: none; } /* the lab keeps the adjusted control still itself */
+.lab-controls { display: contents; }
+.lab-part { padding: 24px; border: 1px solid transparent; border-radius: 12px; box-shadow: var(--shadow-card); }
+.lab-part:first-child { order: -2; }
+.lab-sample { order: -1; }
+@media (min-width: 64rem) {
+  .lab-controls { display: flex; flex-direction: column; gap: 24px; padding: 24px; }
+  .lab-sample { order: 0; }
+  .lab-controls > .lab-part { order: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; background: transparent !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .lab-controls > .lab-part + .lab-part { border-top: 1px solid var(--border); padding-top: 24px; }
+}
+/* The blur traps a card's popups inside it, so a card with one open rises above its neighbors. */
+:is(.lab-controls, .lab-part):has([role="dialog"], [role="listbox"], [role="status"] > div) { position: relative; z-index: 2; }
+.lab-button { min-height: 44px; padding: 8px 16px; white-space: nowrap; cursor: pointer; font-size: 16px; font-weight: 500; }
+@media (min-width: 530px) { .lab-button { padding: 8px 24px; } }
+.lab-field { min-height: 40px; font-size: 16px; line-height: 24px; padding: 8px 16px; background: var(--bg-input); color: var(--text-heading); box-shadow: var(--shadow-input); }
+.lab-menu-item { cursor: pointer; background: transparent; border: none; text-align: left; font-size: 16px; color: var(--text-heading); }
+.lab-menu-item { color: var(--text-body); }
+.lab-menu-item:hover { opacity: 0.7; }
+.lab-menu-reset:disabled { opacity: 0.4; cursor: default; }
+.lab-icon { width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); transition: color 0.2s; }
+.lab-icon:hover, .lab-icon[aria-expanded="true"], .lab-lock[data-locked="true"] { color: var(--text-heading); }
+/* While new fonts load, a spinner stands in for the sample text. */
+.lab-sample [data-loading="true"] h2,
+.lab-sample [data-loading="true"] p { opacity: 0; }
+.lab-loader { position: absolute; top: 96px; left: 0; right: 0; display: flex; justify-content: center; pointer-events: none; }
+.lab-spinner { display: block; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--border); border-top-color: var(--accent); animation: lab-spin 0.8s linear infinite; }
+.lab-spinner-small { width: 16px; height: 16px; }
+@keyframes lab-spin { to { transform: rotate(360deg); } }
+.lab-title { position: relative; }
+.lab-title:has([role="dialog"]) { z-index: 3; }
+/* The dots end flush with the cards' right edge; the count sits before them. */
+.lab-corner { min-width: 32px; width: auto; height: 32px; gap: 4px; padding: 0 8px; margin-right: -8px; }
+.lab-count { display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); color: var(--bg); font-size: 12px; font-weight: 700; line-height: 16px; }
+.lab-edit { position: absolute; top: 0; right: 0; width: 40px; height: 40px; cursor: pointer; background: transparent; border: none; color: var(--text-muted); }
+.lab-edit:hover, .lab-edit:focus-visible { color: var(--text-heading); }
+.lab-size { width: 80px; height: 40px; gap: 4px; padding: 8px 12px; white-space: nowrap; }
+.lab-size input { flex: 1 1 0; width: 0; min-width: 0; border: none; padding: 0; text-align: right; font-size: 16px; }
+.lab-size span { flex-shrink: 0; }
+.lab-lock[data-animate="true"][data-locked="true"] svg { animation: lab-lock-snap 0.35s ease-out; }
+.lab-lock[data-animate="true"][data-locked="false"] svg { animation: lab-lock-wiggle 0.4s ease-out; }
+@keyframes lab-lock-snap { 40% { transform: translateY(2px) scale(0.88); } 70% { transform: scale(1.12); } }
+@keyframes lab-lock-wiggle { 30% { transform: rotate(-12deg); } 60% { transform: rotate(8deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .lab-lock svg { animation: none !important; }
+}
+
+/* ══════════════════════════════════════════
+   MINIMUM FONT SIZE
+   ══════════════════════════════════════════ */
+/* Font sizes: 12px for labels only, 16px for all body/help/CTA text */
+.text-xs { font-size: 16px !important; line-height: 1.4 !important; }
+.text-\[10px\] { font-size: 12px !important; }
+.text-\[11px\] { font-size: 12px !important; }
+.text-\[12px\] { font-size: 12px !important; }
+.text-\[13px\] { font-size: 16px !important; }
+.text-\[14px\] { font-size: 16px !important; }
+.text-sm { font-size: 16px !important; line-height: 1.5 !important; }
+
+/* ══════════════════════════════════════════
+   SPECIMEN FONT SIZE — bulletproof overrides
+   ══════════════════════════════════════════ */
+/* These guarantee the stated px size renders exactly, on every breakpoint */
+.specimen-48 { font-size: 48px !important; }
+.specimen-32 { font-size: 32px !important; }
+.specimen-18 { font-size: 18px !important; }
+.specimen-16 { font-size: 16px !important; }
+.specimen-14 { font-size: 14px !important; }
+/* Charted and pixel fonts only ship Regular. Fake bold fills in the stitches. */
+.specimen-48,
+.specimen-32,
+.specimen-18,
+.specimen-16,
+.specimen-14 {
+  font-synthesis: none;
+}
+
+/* ══════════════════════════════════════════
+   SMOOTH TRANSITIONS — only during theme toggle
+   ══════════════════════════════════════════ */
+/* Transitions are OFF by default to prevent flash on page load.
+   The ThemeToggle component adds .theme-transitioning to <html>
+   when the user clicks the toggle, enabling smooth animation. */
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
+html.theme-transitioning body {
+  transition-duration: 0.3s;
+}
+html.theme-transitioning textarea,
+html.theme-transitioning input,
+html.theme-transitioning button,
+html.theme-transitioning a,
+html.theme-transitioning [role="link"] {
+  transition-duration: 0.1s;
+}
+
+/* Water background handled by WaterBackground canvas component.
+   Old #water-bg CSS below is inert (element removed from DOM). */
+/* Wave drift animations */
+@keyframes waveDrift1 {
+  0%, 100% { transform: translate(0, 0) scale(1) rotate(0deg); }
+  25% { transform: translate(3%, 2%) scale(1.03) rotate(1deg); }
+  50% { transform: translate(-2%, 4%) scale(0.98) rotate(-0.5deg); }
+  75% { transform: translate(2%, -2%) scale(1.01) rotate(0.5deg); }
+}
+@keyframes waveDrift2 {
+  0%, 100% { transform: translate(0, 0) scale(1) rotate(0deg); }
+  25% { transform: translate(-3%, -2%) scale(0.97) rotate(-1deg); }
+  50% { transform: translate(2%, -3%) scale(1.02) rotate(0.5deg); }
+  75% { transform: translate(-2%, 2%) scale(1.03) rotate(-0.3deg); }
+}
+@keyframes waveDrift3 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(1%, 3%) rotate(0.8deg); }
+  66% { transform: translate(-2%, -1%) rotate(-0.5deg); }
+}
+
+/* Organic ripple animations — irregular expanding shapes */
+@keyframes rippleOrg1 {
+  0% { transform: scale(0.6) rotate(0deg); opacity: 0; border-radius: 43% 57% 51% 49% / 45% 55% 45% 55%; }
+  20% { opacity: 0.8; }
+  60% { border-radius: 55% 45% 48% 52% / 50% 42% 58% 50%; }
+  100% { transform: scale(4) rotate(15deg); opacity: 0; border-radius: 48% 52% 55% 45% / 52% 48% 44% 56%; }
+}
+@keyframes rippleOrg2 {
+  0% { transform: scale(0.5) rotate(0deg); opacity: 0; border-radius: 52% 48% 46% 54% / 48% 52% 50% 50%; }
+  25% { opacity: 0.7; }
+  65% { border-radius: 46% 54% 52% 48% / 55% 45% 48% 52%; }
+  100% { transform: scale(3.5) rotate(-10deg); opacity: 0; border-radius: 50% 50% 44% 56% / 47% 53% 52% 48%; }
+}
+@keyframes rippleOrg3 {
+  0% { transform: scale(0.4) rotate(5deg); opacity: 0; border-radius: 48% 52% 54% 46% / 52% 48% 46% 54%; }
+  15% { opacity: 0.6; }
+  100% { transform: scale(3) rotate(-8deg); opacity: 0; border-radius: 54% 46% 49% 51% / 46% 54% 51% 49%; }
+}
+
+/* Surface shimmer — horizontal light bands */
+@keyframes shimmer {
+  0% { transform: translateX(-100%) skewX(-15deg); }
+  100% { transform: translateX(200%) skewX(-15deg); }
+}
+
+/* Caustic light pattern — organic morphing */
+@keyframes caustic {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.04; border-radius: 40% 60% 55% 45% / 50% 40% 60% 50%; }
+  25% { transform: translate(5%, 3%) scale(1.1); opacity: 0.07; border-radius: 55% 45% 42% 58% / 45% 55% 48% 52%; }
+  50% { transform: translate(-3%, 5%) scale(0.95); opacity: 0.03; border-radius: 48% 52% 58% 42% / 55% 45% 52% 48%; }
+  75% { transform: translate(3%, -3%) scale(1.05); opacity: 0.06; border-radius: 42% 58% 45% 55% / 48% 52% 55% 45%; }
+}
+
+#water-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Large slow-moving organic wave blobs */
+#water-bg .wave1 {
+  position: absolute;
+  top: -20%;
+  left: -20%;
+  width: 140%;
+  height: 140%;
+  background: radial-gradient(ellipse at 25% 35%, rgba(0, 140, 120, 0.09) 0%, transparent 50%);
+  animation: waveDrift1 18s ease-in-out infinite;
+  border-radius: 43% 57% 52% 48% / 45% 55% 48% 52%;
+}
+#water-bg .wave2 {
+  position: absolute;
+  top: -15%;
+  left: -15%;
+  width: 130%;
+  height: 130%;
+  background: radial-gradient(ellipse at 70% 65%, rgba(0, 110, 95, 0.07) 0%, transparent 45%);
+  animation: waveDrift2 23s ease-in-out infinite;
+  border-radius: 55% 45% 48% 52% / 50% 42% 58% 50%;
+}
+#water-bg .wave3 {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
+  background: radial-gradient(ellipse at 50% 50%, rgba(0, 160, 140, 0.06) 0%, transparent 55%);
+  animation: waveDrift3 30s ease-in-out infinite;
+  border-radius: 48% 52% 55% 45% / 52% 48% 44% 56%;
+}
+
+/* Organic ripples — irregular water-like expanding shapes */
+#water-bg .ripple1 {
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  width: 60px;
+  height: 55px;
+  border: 1px solid rgba(0, 140, 120, 0.07);
+  animation: rippleOrg1 9s ease-out infinite;
+}
+#water-bg .ripple2 {
+  position: absolute;
+  top: 55%;
+  left: 72%;
+  width: 50px;
+  height: 45px;
+  border: 1px solid rgba(0, 120, 100, 0.06);
+  animation: rippleOrg2 12s ease-out infinite 3s;
+}
+#water-bg .ripple3 {
+  position: absolute;
+  top: 38%;
+  left: 42%;
+  width: 45px;
+  height: 40px;
+  border: 1px solid rgba(0, 130, 110, 0.05);
+  animation: rippleOrg3 10s ease-out infinite 6s;
+}
+#water-bg .ripple4 {
+  position: absolute;
+  top: 72%;
+  left: 28%;
+  width: 55px;
+  height: 50px;
+  border: 1px solid rgba(0, 140, 120, 0.06);
+  animation: rippleOrg1 13s ease-out infinite 1.5s;
+}
+#water-bg .ripple5 {
+  position: absolute;
+  top: 12%;
+  left: 78%;
+  width: 35px;
+  height: 32px;
+  border: 1px solid rgba(0, 130, 110, 0.05);
+  animation: rippleOrg2 11s ease-out infinite 4.5s;
+}
+
+/* Shimmer — light band crossing the surface */
+#water-bg .shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.02) 50%, transparent 100%);
+  animation: shimmer 15s ease-in-out infinite;
+}
+
+/* Caustic light pattern — the dappled light you see underwater */
+#water-bg .caustic {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  width: 80%;
+  height: 80%;
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(0, 180, 150, 0.05) 0%, transparent 30%),
+    radial-gradient(ellipse at 60% 70%, rgba(0, 160, 140, 0.04) 0%, transparent 25%),
+    radial-gradient(ellipse at 80% 20%, rgba(0, 140, 120, 0.04) 0%, transparent 20%),
+    radial-gradient(ellipse at 40% 80%, rgba(0, 170, 150, 0.03) 0%, transparent 30%);
+  animation: caustic 12s ease-in-out infinite;
+  border-radius: 30%;
+}
+
+/* Dark mode adjustments — lighter teal tints */
+[data-theme="dark"] #water-bg .wave1 {
+  background: radial-gradient(ellipse at 25% 35%, rgba(80, 210, 190, 0.07) 0%, transparent 50%);
+}
+[data-theme="dark"] #water-bg .wave2 {
+  background: radial-gradient(ellipse at 70% 65%, rgba(60, 190, 170, 0.06) 0%, transparent 45%);
+}
+[data-theme="dark"] #water-bg .wave3 {
+  background: radial-gradient(ellipse at 50% 50%, rgba(100, 220, 200, 0.05) 0%, transparent 55%);
+}
+[data-theme="dark"] #water-bg .ripple1,
+[data-theme="dark"] #water-bg .ripple2,
+[data-theme="dark"] #water-bg .ripple3,
+[data-theme="dark"] #water-bg .ripple4,
+[data-theme="dark"] #water-bg .ripple5 {
+  border-color: rgba(100, 220, 200, 0.05);
+}
+[data-theme="dark"] #water-bg .shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(150, 230, 220, 0.015) 50%, transparent 100%);
+}
+[data-theme="dark"] #water-bg .caustic {
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(80, 210, 190, 0.04) 0%, transparent 30%),
+    radial-gradient(ellipse at 60% 70%, rgba(60, 190, 170, 0.03) 0%, transparent 25%),
+    radial-gradient(ellipse at 80% 20%, rgba(100, 220, 200, 0.03) 0%, transparent 20%),
+    radial-gradient(ellipse at 40% 80%, rgba(80, 200, 180, 0.025) 0%, transparent 30%);
+}
+
+/* Pause all water animations */
+body.animations-paused #water-bg * {
+  animation-play-state: paused !important;
+}
+
+/* ══════════════════════════════════════════
+   TICKER FLIP ANIMATION
+   ══════════════════════════════════════════ */
+/* Ticker: old letter flips up and away, new letter flips in from below */
+@keyframes tickerFlipUp {
+  0% {
+    transform: perspective(200px) rotateX(90deg) translateY(20%);
+    opacity: 0;
+  }
+  30% {
+    transform: perspective(200px) rotateX(-8deg) translateY(-2%);
+    opacity: 1;
+  }
+  50% {
+    transform: perspective(200px) rotateX(4deg) translateY(1%);
+    opacity: 1;
+  }
+  100% {
+    transform: perspective(200px) rotateX(0deg) translateY(0);
+    opacity: 1;
+  }
+}
+.ticker-flip {
+  display: inline-block;
+  animation: tickerFlipUp var(--flip-speed, 0.2s) ease-out;
+  transform-origin: center bottom;
+  backface-visibility: hidden;
+}
+.ticker-container {
+  perspective: 600px;
+  overflow: hidden;
+}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE LAYOUT
+   ══════════════════════════════════════════ */
+
+/* Fixed-right positioning matching shell-padding mirror */
+.fixed-right {
+  right: 16px;
+}
+@media (min-width: 768px) {
+  .fixed-right { right: 24px; }
+}
+@media (min-width: 1024px) {
+  .fixed-right { right: 80px; }
+}
+
+/* Shell padding: 80px on desktop, 24px on tablet, 16px on mobile */
+.shell-padding {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+/* Content areas get extra side padding on mobile for card breathing room */
+.content-padding {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+@media (min-width: 768px) {
+  .shell-padding {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .content-padding {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+@media (min-width: 1024px) {
+  .shell-padding {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+  .content-padding {
+    padding-left: 96px;
+    padding-right: 96px;
+  }
+}
+
+/* Sticky breadcrumb — responsive margins to extend background full-width */
+.breadcrumb-sticky {
+  margin-left: -24px !important;
+  margin-right: -24px !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  padding-top: 0 !important;
+  padding-bottom: 24px !important;
+  box-shadow: 0 -40px 0 40px var(--bg);
+  clip-path: inset(-80px -80px 0 -80px);
+}
+@media (min-width: 768px) {
+  .breadcrumb-sticky {
+    margin-left: -48px !important;
+    margin-right: -48px !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+    padding-bottom: 24px !important;
+    box-shadow: 0 -56px 0 56px var(--bg);
+    clip-path: inset(-112px -112px 0 -112px);
+  }
+}
+@media (min-width: 1024px) {
+  .breadcrumb-sticky {
+    margin-left: -96px !important;
+    margin-right: -96px !important;
+    padding-left: 96px !important;
+    padding-right: 96px !important;
+    padding-bottom: 24px !important;
+    box-shadow: 0 -80px 0 80px var(--bg);
+    clip-path: inset(-160px -160px 0 -160px);
+  }
+}
+
+/* Pair-page type scale: keep display glyphs from wrapping into a solid bar on resize */
+.suggested-scale {
+  overflow: hidden;
+}
+.suggested-scale .scale-line {
+  white-space: nowrap;
+  overflow: hidden;
+  word-break: normal;
+  overflow-wrap: normal;
+  max-width: 100%;
+}
+
+/* Pair card enter animation */
+/* Blur stays off until the fade ends: Chrome paints a blurred card at partial opacity
+   as a square grey slab, which read as one big rectangle across a row of loading tiles. */
+@keyframes pair-card-enter {
+  from   { opacity: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  99.9%  { opacity: 1; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  to     { opacity: 1; -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+}
+
+/* Equal-height CSS grid for PairPreviewGrid (Other interesting pairings, Pairs using font) */
+.pair-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .pair-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .pair-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Skeleton grid only — real cards use explicit masonry columns in JSX */
+.pair-grid-skeleton {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .pair-grid-skeleton {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .pair-grid-skeleton {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Four-column grid for related pairings: 1 mobile, 2 tablet, 4 desktop */
+.related-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .related-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Two-column layout that stacks on portrait tablet / mobile */
+.two-col-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) and (orientation: landscape) {
+  .two-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .two-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+
+/* Three-column layout that stacks on mobile */
+.three-col-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .three-col-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+/* Font detail page grid: 1 col mobile, 2 col tablet, 3 col desktop */
+.font-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .font-detail-grid {
+    gap: 16px;
+  }
+}
+/* Mobile + tablet: show combined card, hide individual cards 1 & 2 */
+.font-detail-card1,
+.font-detail-card2 {
+  display: none !important;
+}
+.font-detail-combined {
+  display: block !important;
+}
+@media (min-width: 768px) {
+  .font-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .font-detail-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* Desktop: show individual cards, hide combined */
+  .font-detail-card1,
+  .font-detail-card2 {
+    display: block !important;
+  }
+  .font-detail-combined {
+    display: none !important;
+  }
+  /* Compact: when chips heavily outweigh info rows, use 2-card layout on desktop too */
+  .font-detail-grid.font-detail-compact {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .font-detail-compact .font-detail-card1,
+  .font-detail-compact .font-detail-card2 {
+    display: none !important;
+  }
+  .font-detail-compact .font-detail-combined {
+    display: block !important;
+  }
+}
+
+/* Database sticky header — cover only the page above the bar when it sticks.
+   A spread box-shadow followed the 12px radius and showed as a shadow corner
+   behind the rounding; an upward square mask leaves the corners clean. */
+.db-sticky-clip.is-stuck::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 500px;
+  background: var(--bg);
+  pointer-events: none;
+}
+
+/* Database search — matches main text entry focus behavior */
+.db-search-input:focus,
+.db-search-input:focus-visible {
+  border-color: var(--accent) !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+
+/* Responsive ransom header font size.
+   line-height 1 keeps every child box exactly 1em tall — the cap-centring
+   translateY in specimen-sizing.ts assumes it, and the fallback/loading
+   spans must match so the header doesn't jump when the real font lands. */
+.ransom-title {
+  font-size: 20px;
+  line-height: 1;
+}
+@media (min-width: 768px) {
+  .ransom-title {
+    font-size: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .ransom-title {
+    font-size: 28px;
+  }
+}
+
+/* Settings grid: stacks on mobile */
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 640px) {
+  .settings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Settings quad grid: mobile = headline text, headline slider, body text, body slider
+   Desktop = 2 cols: text fields row, sliders row */
+.settings-quad-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+/* Mobile order is natural DOM order: headline text, headline slider, body text, body slider */
+@media (min-width: 640px) {
+  .settings-quad-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 32px;
+  }
+  /* Desktop: row 1 = text fields, row 2 = sliders */
+  .settings-item-headline-text { order: 1; }
+  .settings-item-body-text { order: 2; }
+  .settings-item-headline-slider { order: 3; }
+  .settings-item-body-slider { order: 4; }
+}
+
+/* ══════════════════════════════════════════
+   INPUT CONTAINER FOCUS — outline wraps only the text field
+   ══════════════════════════════════════════ */
+/* Focus: outline wraps only the textarea area, not the action bar.
+   Rounded corners on top to match the container, square on bottom
+   where it meets the action bar divider. */
+/* The resting border is an overlay (not a real border) so the focus ring
+   below sits on the same outer edge instead of 2px inside it. */
+.prompt-container {
+  position: relative;
+  overflow: hidden !important;
+  border-radius: 12px !important;
+}
+.prompt-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  pointer-events: none;
+  z-index: 9;
+}
+.prompt-textarea-wrap {
+  position: relative;
+}
+.prompt-textarea-wrap:focus-within::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 2px solid var(--accent);
+  border-radius: 12px 12px 0 0;
+  pointer-events: none;
+  z-index: 10;
+}
+/* Block, not inline-block — an inline textarea leaves a ~6px descender
+   strip under it, which pushed the focus ring's bottom edge below the field. */
+.prompt-textarea-wrap textarea {
+  display: block;
+}
+/* Suppress the global focus-visible outline on the prompt textarea */
+.prompt-textarea-wrap textarea:focus,
+.prompt-textarea-wrap textarea:focus-visible {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Prevent CTA text from wrapping inside buttons */
+.prompt-container button {
+  white-space: nowrap;
+}
+
+/* Subheading spacing above — more space after cards on detail pages */
+.detail-subheading {
+  margin-top: 40px;
+}
+@media (min-width: 768px) {
+  .detail-subheading {
+    margin-top: 48px;
+  }
+}
+@media (min-width: 1024px) {
+  .detail-subheading {
+    margin-top: 56px;
+  }
+}
+
+/* Preview settings embedded in a section card (pair page) — zero out margins */
+.mt-6 > .preview-settings-spacing {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Similar fonts grid: stacks on mobile, expands on wider screens */
+.similar-fonts-grid, .similar-fonts-grid-2 {
+  grid-template-columns: 1fr !important;
+  gap: 24px !important;
+}
+@media (min-width: 768px) {
+  .similar-fonts-grid, .similar-fonts-grid-2 {
+    gap: 16px !important;
+  }
+}
+@media (min-width: 768px) {
+  .similar-fonts-grid, .similar-fonts-grid-2 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (min-width: 1024px) {
+  .similar-fonts-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  /* 2-col stays at 2 even on desktop when there are only 1-2 items */
+  .similar-fonts-grid-2 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Designer page font grid */
+.designer-font-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+@media (min-width: 768px) {
+  .designer-font-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Specimen sizes must never be overridden by responsive rules */
+.exact-size {
+  font-size: inherit !important;
+}
+
+.spec-section {
+  min-height: 0;
+}
+@media (min-width: 768px) {
+  .spec-section {
+    min-height: 120px;
+  }
+}
+@media (min-width: 1024px) {
+  .spec-section {
+    min-height: 160px;
+  }
+}
+
+/* Footer extra page links and compact bar — see .footer-bar / .footer-pages above */
+
+
+/* Mobile "Add image" — hidden by default, shown on mobile via media query */
+.mobile-add-image {
+  display: none !important;
+}
+
+/* Database filter checkboxes — custom styled for consistent theming */
+.db-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-input);
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+.db-checkbox:checked {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.db-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 6px;
+  height: 10px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Database specimen line break — hidden on desktop, shown on mobile + tablet */
+.db-specimen-break {
+  display: none;
+}
+/* Center-align pairs column on desktop */
+th:nth-child(4), td:nth-child(4) {
+  text-align: center !important;
+}
+@media (max-width: 1023px) {
+  .db-specimen {
+    white-space: normal !important;
+  }
+  .db-specimen-break {
+    display: block !important;
+  }
+  .db-pairs-col {
+    display: none !important;
+  }
+  .db-table-body table {
+    table-layout: auto !important;
+  }
+  .db-table-body colgroup {
+    display: none !important;
+  }
+  .db-table-header table {
+    table-layout: auto !important;
+  }
+  .db-table-header colgroup {
+    display: none !important;
+  }
+  .db-table-body,
+  .db-table-header {
+    overflow-x: auto;
+  }
+}
+
+.breadcrumb-inner {
+  align-items: center;
+}
+
+/* ══════════════════════════════════════════
+   SHORT HEIGHT ADJUSTMENTS (any width >= 768px, height <= 900px)
+   ══════════════════════════════════════════ */
+@media (min-width: 768px) and (max-height: 900px) {
+  .results-top-padding {
+    padding-top: 40px !important;
+  }
+  .results-bottom-padding {
+    padding-bottom: 40px !important;
+  }
+  .preview-settings-spacing {
+    margin-bottom: 40px !important;
+  }
+  .breadcrumb-sticky {
+    padding-top: 8px !important;
+    padding-bottom: 24px !important;
+  }
+  .breadcrumb-inner {
+    align-items: center !important;
+  }
+}
+
+/* ══════════════════════════════════════════
+   TABLET ADJUSTMENTS (768px – 1023px)
+   ══════════════════════════════════════════ */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .results-top-padding {
+    padding-top: 56px !important;
+  }
+  .results-bottom-padding {
+    padding-bottom: 56px !important;
+  }
+  /* Match preview-settings → results gap to header → describe gap (56px on tablet) */
+  .preview-settings-spacing {
+    margin-bottom: 56px !important;
+  }
+}
+
+/* ══════════════════════════════════════════
+   MOBILE STICKY DOWNLOAD CTA (< 768px)
+   ══════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .mobile-sticky-download {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 35;
+    background: var(--bg);
+    padding: 14px 16px 18px;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    box-shadow: var(--shadow-edge-top);
+    transition: transform 0.4s cubic-bezier(0.34, 1.4, 0.64, 1), opacity 0.2s ease;
+    display: flex;
+    align-items: center;
+  }
+  .mobile-sticky-download.is-hidden {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    transform: translateY(100%);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .breadcrumb-sticky {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    box-shadow: 0 -24px 0 24px var(--bg) !important;
+  }
+}
+
+/* ══════════════════════════════════════════
+   MOBILE ADJUSTMENTS (< 640px)
+   ══════════════════════════════════════════ */
+@media (max-width: 639px) {
+  /* "Describe your project" heading — smaller to prevent wrapping */
+  .describe-heading {
+    font-size: 20px !important;
+  }
+
+  /* Textarea — tall enough for 3-line suggestions without feeling cramped */
+  .prompt-textarea-wrap textarea {
+    min-height: 120px !important;
+  }
+
+  /* Action bar — stack CTAs vertically */
+  .action-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+  .action-bar-inner {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+  .action-bar-ctas {
+    flex-direction: column !important;
+    gap: 16px !important;
+    width: 100% !important;
+  }
+  .action-bar-ctas button {
+    width: 100% !important;
+  }
+  /* Hide "Add image" from action bar on mobile — it moves into the text field area */
+  .action-bar .action-bar-image {
+    display: none !important;
+  }
+  /* Hide action bar image previews on mobile — they show above Add image instead */
+  .action-bar-previews {
+    display: none !important;
+  }
+  /* Show the mobile "Add image" inside the text field area */
+  .mobile-add-image {
+    display: flex !important;
+  }
+  /* Add image hover — color-based since opacity hover is globally disabled */
+  .add-image-hover:hover {
+    color: var(--add-image-hover-color) !important;
+  }
+  /* Focus border: move from outer wrap to inner textarea-only div on mobile */
+  .prompt-textarea-wrap:focus-within::before {
+    display: none;
+  }
+  .prompt-textarea-inner:focus-within::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid var(--accent);
+    border-radius: 11px 11px 0 0;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  /* Reduce top/bottom padding on results page */
+  .results-top-padding {
+    padding-top: 40px !important;
+  }
+  .results-bottom-padding {
+    padding-bottom: 40px !important;
+  }
+
+  /* Match preview-settings → results gap to header → describe gap (40px on mobile) */
+  .preview-settings-spacing {
+    margin-bottom: 40px !important;
+  }
+
+  /* History chip — floats 18px + safe-area, then rides .footer-bar via --history-nested-bottom. */
+  .history-chip-fixed {
+    --history-float-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    right: 16px !important;
+  }
+
+  /* Footer mobile — compact bar keeps 16px padding; extra links and safe-area sit below */
+  .site-footer {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    min-height: auto !important;
+  }
+  .footer-bar {
+    min-height: auto !important;
+  }
+  .footer-pages {
+    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+  }
+  .footer-tagline,
+  .footer-left p {
+    font-size: 14px !important;
+  }
+  .footer-page-link {
+    font-size: 12px !important;
+  }
+
+  /* Footer mobile: compact bar stays a row; extra links stack under it */
+  .footer-wrap {
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+  }
+  .footer-left {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0 !important;
+  }
+
+  .footer-pause-label { display: none !important; }
+
+  /* Spacer matches mobile history chip (icon only, 40px tall) */
+  .footer-spacer {
+    width: 46px !important;
+    height: 40px !important;
+  }
+
+  /* Database: specimen text wraps to two lines (mobile + tablet — see below) */
+
+  /* Database: search row fills width, stays in place on focus */
+  .db-search-row {
+    flex: 1 1 100% !important;
+    margin-left: 0 !important;
+  }
+
+  /* Database: filter dropdown — keep fully on-screen on mobile */
+  .db-filter-dropdown {
+    right: auto !important;
+    left: 0 !important;
+    width: min(240px, calc(100vw - 48px)) !important;
+  }
+
+  /* Database: pagination footer — always two lines on mobile */
+  .db-pagination-footer {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  /* Database: pagination — single line, no wrap, compact */
+  .db-pagination {
+    flex-wrap: nowrap !important;
+  }
+  .db-pagination button,
+  .db-pagination span {
+    min-width: 28px !important;
+    padding: 4px 4px !important;
+    font-size: 14px !important;
+  }
+
+  /* Breadcrumb: flow as inline text so words fill available space on each line */
+  .breadcrumb-sticky ol {
+    display: inline !important;
+  }
+  .breadcrumb-sticky ol li {
+    display: inline !important;
+    word-break: break-all !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+/* ══════════════════════════════════════════
+   MOBILE CARD GLOW — viewport-based instead of hover
+   ══════════════════════════════════════════ */
+@media (max-width: 767px) and (max-height: 932px) and (hover: none) {
+  /* Neutralize hover-based glow on actual touch devices (not narrow desktop windows) */
+  .card-hover:hover { background: var(--bg-card) !important; }
+  .hover\:shadow-md:hover,
+  .hover\:shadow-sm:hover { box-shadow: var(--shadow-card) !important; }
+  .hover\:border-neutral-300:hover { border-color: transparent !important; }
+  .group:hover .group-hover\:opacity-100 { opacity: 0 !important; }
+
+  /* Dark mode: no outline on hover for mobile */
+  [data-theme="dark"] [role="link"]:hover,
+  [data-theme="dark"] a.block:hover,
+  [data-theme="dark"] a.group:hover,
+  [data-theme="dark"] .hover\:shadow-sm:hover,
+  [data-theme="dark"] .hover\:shadow-md:hover {
+    outline: none !important;
+  }
+
+  /* Viewport-active card glow — only on touch devices, not narrow desktop windows */
+  .card-hover.card-viewport-active,
+  div.card-viewport-active,
+  a.card-viewport-active {
+    background: var(--bg-card-hover) !important;
+    box-shadow: var(--shadow-card-hover) !important;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease !important;
+  }
+  .card-viewport-active .opacity-0 {
+    opacity: 1 !important;
+    transition: opacity 0.3s ease !important;
+  }
+  [data-theme="dark"] .card-hover.card-viewport-active,
+  [data-theme="dark"] div.card-viewport-active,
+  [data-theme="dark"] a.card-viewport-active {
+    outline: 1px solid rgba(130, 210, 200, 0.12);
+    outline-offset: -1px;
+  }
+
+}
+
+/* Search by feel */
+.feel-input { background: transparent !important; border: none !important; box-shadow: none !important; }
+.feel-input::placeholder { color: var(--text-placeholder); opacity: 1; }
+.feel-input:focus, .feel-input:focus-visible { outline: none; }
+.prompt-container:has(.feel-input):focus-within { box-shadow: var(--shadow-input-focus); }
+.prompt-container:has(.feel-input):focus-within::after { border-color: var(--accent); }
+.feel-chip {
+  background: var(--bg-chip);
+  color: var(--text-chip);
+  border: 1px solid var(--border-chip);
+  cursor: pointer;
+  text-align: left;
+}
+.feel-chip:hover { background: var(--bg-card-hover); border-color: var(--border); }
+
+/* Floating download button: a soft lift when it pins into the bar, settling back when it returns to the page */
+.dl-float { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease; }
+.dl-float.is-stuck { transform: scale(1.04); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+@media (prefers-reduced-motion: reduce) {
+  .dl-float { transition-duration: 0.01s; }
+  .mobile-sticky-download { transition-duration: 0.01s; }
+}
+
+/* History chip: button squishes on press, clock tips over, menu pops up from the chip and shrinks back */
+.history-chip-btn { transition: transform 0.15s ease; }
+.history-chip-btn:active { transform: scale(0.95); }
+.history-clock { transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.history-clock.is-open { transform: rotate(-30deg); }
+.history-menu-in, .history-menu-out { transform-origin: bottom right; }
+.history-menu-in { animation: history-menu-in 0.3s cubic-bezier(0.34, 1.4, 0.64, 1) both; }
+.history-menu-out { animation: history-menu-out 0.15s ease-in both; pointer-events: none; }
+@keyframes history-menu-in {
+  0% { opacity: 0; transform: translateY(8px) scale(0.92); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes history-menu-out {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(8px) scale(0.95); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .history-menu-in, .history-menu-out { animation-duration: 0.01s; }
+  .history-clock, .history-chip-btn { transition-duration: 0.01s; }
+}
+
+/* Pair-page favorite heart — outline until saved, then fill with a short spark burst */
+.favorite-heart {
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--text-heading);
+}
+.favorite-heart.is-saved {
+  color: var(--generate-bg);
+}
+.favorite-heart .heart-icon {
+  display: block;
+  overflow: visible;
+}
+.favorite-heart .heart-outline {
+  stroke: var(--text-heading);
+}
+.favorite-heart.is-saved:not(.is-draining) .heart-fill {
+  filter:
+    drop-shadow(0 0 3px var(--generate-bg))
+    drop-shadow(0 0 10px var(--generate-bg));
+}
+.heart-float {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.heart-float.is-stuck {
+  transform: scale(1.12);
+}
+.heart-fill {
+  opacity: 0;
+}
+.favorite-heart.is-saved .heart-fill {
+  opacity: 1;
+}
+.favorite-heart.is-draining .heart-fill {
+  opacity: 1;
+  animation: heart-drain 680ms cubic-bezier(0.45, 0, 0.2, 1) forwards;
+}
+@keyframes heart-drain {
+  0% { clip-path: inset(0% 0 0 0); }
+  18% { clip-path: inset(10% 0 0 0); }
+  100% { clip-path: inset(100% 0 0 0); }
+}
+.favorite-spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  opacity: 0;
+  pointer-events: none;
+  background: currentColor;
+  clip-path: polygon(50% 0, 65% 35%, 100% 50%, 65% 65%, 50% 100%, 35% 65%, 0 50%, 35% 35%);
+}
+.favorite-heart.is-bursting .heart-icon {
+  animation: heart-pop 420ms ease-out;
+}
+.favorite-heart.is-bursting .favorite-spark {
+  animation: heart-spark 560ms ease-out forwards;
+}
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.28); }
+  70% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+@keyframes heart-spark {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.3) rotate(0deg); }
+  30% { opacity: 1; transform: translate(var(--sx), var(--sy)) scale(1) rotate(20deg); }
+  100% { opacity: 0; transform: translate(calc(var(--sx) * 1.4), calc(var(--sy) * 1.4)) scale(0.2) rotate(40deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .favorite-heart.is-bursting .heart-icon,
+  .favorite-heart.is-bursting .favorite-spark,
+  .favorite-heart.is-draining .heart-fill {
+    animation: none;
+  }
+  .favorite-heart.is-draining .heart-fill { opacity: 0; }
+  .heart-float { transition-duration: 0.01s; }
+}
