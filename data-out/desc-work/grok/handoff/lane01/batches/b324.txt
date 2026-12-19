@@ -1,0 +1,89 @@
+[gen-dafont-blockletter-gf-noto-sans-elymaic]
+Heading: Blockletter (display). Feel: precise, modern. Build: a tall midsection like a squat brush-pen belly; letters sketched with a pencil that never presses harder
+Body: Noto Sans Elymaic (sans-serif). Feel: clean, modern. Build: open apertures throughout; ascenders that barely clear the x-height
+Difference between them: heading has no vertical emphasis, no horizontal thinning vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-electroharmonix-gf-noto-sans-mono]
+Heading: Electroharmonix (display). Feel: striking, commanding. Build: open gaps that break each word into single letters; open-handed curves in every round character; a sizable x-height for screen reading
+Body: Noto Sans Mono (sans-serif). Feel: contemporary, professional. Build: generously spaced letters that never bump together; tall lowercase that makes words look sturdy and large; generous openings in every curve
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-ethnocentric-gf-noto-sans-hebrew]
+Heading: Ethnocentric (display). Feel: fast, aggressive. Build: short ascenders above big bowls; positive tracking that pushes letters apart; a smooth read with no clogged curves
+Body: Noto Sans Hebrew (sans-serif). Feel: professional, modern. Build: a dominant midsection that swallows the line's height; wide gaps between curve ends and stems
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-bruno-ace-fs-be-vietnam-pro]
+Heading: Bruno Ace (display). Feel: distinctive, expressive. Build: counters that stay connected to the outside; a lingering rhythm, one character per beat; a ruler-drawn, constant-width line
+Body: Be Vietnam Pro (sans-serif). Feel: neutral, clean. Build: curve endings that never get near each other; strokes like a bent steel rod; a mean line set high
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-bruno-ace-mulish]
+Heading: Bruno Ace (display). Feel: distinctive, expressive. Build: counters that stay connected to the outside; a lingering rhythm, one character per beat; a ruler-drawn, constant-width line
+Body: Mulish (sans-serif). Feel: modern, approachable. Build: no thick-and-thin modulation at all; apertures like the open end of a horseshoe magnet; a large x-height with short ascenders
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-gugi-gf-aldrich]
+Heading: Gugi (display). Feel: distinctive, bold. Build: tall lowercase letters that nearly reach the capitals; terminals cut open so the counters flow outward; curves that match the stems exactly
+Body: Aldrich (sans-serif). Feel: professional, modern. Build: x-height close to the cap height; round letters that look cupped, not clenched; a sensation of tracing a single thick thread
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-autour-one-gf-noto-sans-gujarati]
+Heading: Autour One (display). Feel: expressive, bold. Build: a clear channel leading into each round letter; no hairline-to-stem shift; a minimal cap-to-lowercase step
+Body: Noto Sans Gujarati (sans-serif). Feel: clean, modern. Build: curved strokes that end before they turn inward; large open counters in tall a, e and s
+Difference between them: a display heading with a sans-serif body; heading has sign-shop vinyl cut to a single line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-joystix-gf-noto-sans-modi]
+Heading: Joystix (display). Feel: bold, arcade. Build: stems only a shade heavier than their connecting arms; a compact gap between x-height and ascender line; widely tracked lettering
+Body: Noto Sans Modi (sans-serif). Feel: clean, modern. Build: visible daylight inside every curve; a low contrast between capital height and body height
+Difference between them: heading has a faint difference in weight between upstrokes and downstrokes vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-fs-oswald-gf-habibi]
+Heading: Oswald (display). Feel: confident, strong. Build: tightly knit rows of text
+Body: Habibi (serif). Feel: traditional, editorial. Build: a clear channel leading into each round letter
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-cherry-swash-ibm-plex-sans]
+Heading: Cherry Swash (display). Feel: commanding, distinctive. Build: a c-shape opened wide like a horseshoe; diagonals as heavy as the verticals
+Body: IBM Plex Sans (sans-serif). Feel: technical, approachable. Build: a wide channel into every bowl
+Difference between them: a display heading with a sans-serif body; heading has a drawn-with-a-ruler-and-compass feel to the line vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

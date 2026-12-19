@@ -1,0 +1,77 @@
+{
+ "updated": "2026-11-22 04:14:21",
+ "hours_running": 3.57,
+ "note": "time or session cap reached",
+ "lanes": {
+  "lane01": {
+   "done": 97,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 19,
+   "state": "waiting"
+  },
+  "lane02": {
+   "done": 82,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 16,
+   "state": "waiting"
+  },
+  "lane03": {
+   "done": 82,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 16,
+   "state": "waiting"
+  },
+  "lane04": {
+   "done": 71,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 14,
+   "state": "waiting"
+  },
+  "lane05": {
+   "done": 76,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 15,
+   "state": "waiting"
+  },
+  "lane06": {
+   "done": 51,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 10,
+   "state": "paused: no progress"
+  },
+  "lane07": {
+   "done": 82,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 16,
+   "state": "waiting"
+  },
+  "lane08": {
+   "done": 92,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 18,
+   "state": "waiting"
+  },
+  "lane09": {
+   "done": 86,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 17,
+   "state": "waiting"
+  },
+  "lane10": {
+   "done": 96,
+   "of": 333,
+   "set_aside": 0,
+   "sessions": 19,
+   "state": "waiting"
+  }
+ }
+}

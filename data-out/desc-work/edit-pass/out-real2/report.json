@@ -1,0 +1,55 @@
+{
+ "finished": "2026-11-25 18:22:14",
+ "tier": "real2",
+ "stopped_because": "list finished",
+ "on_list": 25,
+ "edited": 25,
+ "set_aside": 0,
+ "not_reached": 0,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-instrument-serif-gf-marcellus": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-special-elite-gf-imbue": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-over-the-rainbow-fs-asap": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-gf-mingzat": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  }
+ },
+ "overused_count": 4,
+ "calls": 4,
+ "tokens": {
+  "in": 8,
+  "cache_read": 10644,
+  "cache_write": 15083,
+  "out": 18576
+ },
+ "minutes": 1.2,
+ "meter_start": {
+  "session": 81,
+  "weekly_all": 24
+ },
+ "meter_end": {
+  "session": 83,
+  "weekly_all": 24
+ },
+ "fail_reasons": []
+}

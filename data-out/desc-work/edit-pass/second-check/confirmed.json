@@ -1,0 +1,886 @@
+{
+ "gen-gf-tilt-warp-fs-paquito": {
+  "why": [
+   "says Paquito (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Bold, tightly curled letters give Tilt Warp a ballpoint-pen line that never changes width. Paquito brings the same confidence but sits lower and friendlier, a good fit for a few lines of text."
+ },
+ "gen-gf-wallpoet-gf-geist": {
+  "why": [
+   "says Wallpoet (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Commanding is the heading in Wallpoet, where the paper shows through thin gaps between letters. Geist, a plain sans, lays down text as solid, even blocks."
+ },
+ "gen-luckiest-guy-gf-alexandria": {
+  "why": [
+   "says Alexandria (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Cheerful and loud, Luckiest Guy sits high and poured-looking, while Alexandria stays low with open c terminals beneath it. Round-tipped pen strokes up top, quiet restraint down below."
+ },
+ "gen-dafont-conthrax-gf-khula": {
+  "why": [
+   "says Khula (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Machined and wide: Conthrax keeps both edges of every curve running parallel. And Khula, with its squat, brush-pen belly and curves that hold their mouths open, feels hand-warmed beside it."
+ },
+ "gen-dafont-dogica-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "The text serif reads literary and traditional, with a big, roomy lowercase and letters that breathe. Port Lligat Slab answers Dogica's heavy, commanding display voice with a calm, old-fashioned murmur, like a shout followed by a story."
+ },
+ "gen-dafont-dogica-gf-sarpanch": {
+  "why": [
+   "says Sarpanch (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Heavy, wide and blunt, Dogica shouts the heading in no uncertain terms. Sarpanch does the friendlier work beneath, its open-mouthed e and compact lowercase height keeping lines tidy and approachable."
+ },
+ "gen-dafont-edo-sz-gf-cascadia-mono": {
+  "why": [
+   "says Cascadia Mono (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Cascadia Mono reads like pins standing in a wide board. Beneath the cast-iron stature of Edo SZ, this sans keeps a compact skyline and curves as sturdy as its stems, so text moves along steadily."
+ },
+ "gen-dafont-edo-sz-gf-krub": {
+  "why": [
+   "says Krub (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "One constant stroke gives Edo SZ a cast-iron lowercase that rises like capitals. And Krub brings the body text unfinished loops and a lower profile, easing the heading's weight."
+ },
+ "curated-gf-linefont-gf-slabo-27px": {
+  "why": [
+   "says Slabo 27px (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Linefont draws every stroke at one weight, with tight, tucked-in letter openings. Slabo 27px answers with a dignified serif whose open, airy letters give it room, say, on a tear-off tab flyer."
+ },
+ "curated-gf-love-light-gf-science-gothic": {
+  "why": [
+   "says Love Light (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Love Light has the loose, friendly feel of real handwriting, with open letters and soft modulation throughout. Science Gothic follows in a roomier, plain sans, so the pair reads personal yet professional, made for short stretches of reading."
+ },
+ "curated-gf-luxurious-roman-gf-sometype-mono": {
+  "why": [
+   "says Luxurious Roman (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Sometype Mono is a monospace with airy c and e shapes and every line drawn at one even weight. Luxurious Roman sits above it, bold and wide-open, with strokes that swell and thin."
+ },
+ "curated-gf-macondo-swash-caps-gf-lxgw-wenkai-mono-tc": {
+  "why": [
+   "says Macondo Swash Caps (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "LXGW WenKai Mono TC keeps a fixed-width monospace rhythm with open, even strokes, ideal for a code snippet image. Macondo Swash Caps adds a flourished display voice above it, varied in stroke where the body stays uniform."
+ },
+ "curated-gf-medievalsharp-gf-funnel-sans": {
+  "why": [
+   "says MedievalSharp (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "MedievalSharp opens with a bold, commanding display voice, its strokes swelling and thinning (a youth soccer team logo might borrow it). And Funnel Sans keeps a longer read easy, its sans-serif letters open inside and even in weight."
+ },
+ "curated-gf-miltonian-gf-parastoo": {
+  "why": [
+   "says Parastoo (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Parastoo reads as a serif with open, airy letter shapes and a faint stroke variation, while Miltonian answers with compact, closed, dramatic forms. Try a handful of lines, say, a metal band logo."
+ },
+ "curated-gf-montecarlo-gf-sedan": {
+  "why": [
+   "says MonteCarlo (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Relaxed and casual, MonteCarlo sets a heading in small, hand-drawn letters with plenty of room. And Sedan answers as a bookish text serif, taller in the lowercase, with softly modulated strokes."
+ },
+ "curated-gf-mountains-of-christmas-gf-barlow-semi-condensed": {
+  "why": [
+   "says Mountains of Christmas (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Mountains of Christmas opens with a bold, expressive display voice, its strokes shifting from thick to thin. Barlow Semi Condensed answers in tight, even-weight letters that stay clear and professional, though best for brief copy."
+ },
+ "curated-gf-ole-gf-wellfleet": {
+  "why": [
+   "says Ole (heading) has loosely spaced, airy letters, but it is measured as tightly spaced",
+   "says Wellfleet (body) has a tall lowercase, but it is measured as a low lowercase"
+  ],
+  "text": "Wellfleet sets a refined, traditional serif body of low-slung letters, all in one weight, under Ole's loose, wide-open handwriting. Over a long stretch the page would tire, so brief copy suits it."
+ },
+ "gen-gf-aboreto-gf-domine": {
+  "why": [
+   "says Domine (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Aboreto stretches its letters wide with open bowls and a high x-height that makes its lowercase look big. Domine keeps a text serif's tall lowercase and compact ascenders, reading with a slight pinch and a refined, dignified hush."
+ },
+ "gen-gf-aboreto-gf-fauna-one": {
+  "why": [
+   "says Fauna One (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Expressive and commanding, Aboreto, the heading, spaces its letters wide apart. Fauna One, the serif body, sits low and literary, taking the quiet reading while the heading's hairlines and heavy stems announce."
+ },
+ "gen-gf-abyssinica-sil-archivo": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Archivo reads with a commanding x-height and curves that open outward, so lines feel confident and approachable. And Abyssinica SIL above it, with short ascenders over big bowls, carries over a refined, dignified quality into longer text."
+ },
+ "gen-gf-abyssinica-sil-gf-cascadia-code": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Soft curves, short ascenders and big bowls give Abyssinica SIL a gentle, dignified lead over the wire-thin Cascadia Code. The sans keeps its neighbors well apart, so the page feels spacious."
+ },
+ "gen-gf-abyssinica-sil-gf-cascadia-mono": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Mild thick-thin shifts and short ascenders over big bowls make Abyssinica SIL feel smooth and unhurried. Cascadia Mono, a sans-serif with pin-like letters in a wide board, keeps a long passage moving at a plain, pressure-free pace."
+ },
+ "gen-gf-abyssinica-sil-gf-julius-sans-one": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Abyssinica SIL tucks short ascenders above big bowls, its verticals heavier, like a gently tilted nib. Julius Sans One counters with sign-shop vinyl lines of a single width, spaced wide apart."
+ },
+ "gen-gf-abyssinica-sil-gf-lexend-exa": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Short ascenders over big bowls give Abyssinica SIL its look, with moderate thick-thin transitions. Lexend Exa draws wide-open curves with no calligraphic swelling and stubby ascenders, so swell above meets flat lines below."
+ },
+ "gen-gf-abyssinica-sil-gf-lexend-tera": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Abyssinica SIL gives short ascenders and big bowls a refined, dignified tone, with curves that gently swell and thin. Give Lexend Tera a modest size; its plotter-pen letters already stand far apart."
+ },
+ "gen-gf-abyssinica-sil-manrope": {
+  "why": [
+   "says Abyssinica SIL (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Abyssinica SIL gives the heading a dignified serif look, with short ascenders sitting above big, round bowls. The body text, Manrope, moves smoothly through paragraphs on bright, open curves."
+ },
+ "gen-dafont-visitor-gf-sofia-sans": {
+  "why": [
+   "says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Nostalgic is the first word that fits Visitor, whose strokes look pulled like solder and whose short ascenders perch above generous bowls. And Sofia Sans, a sans with no thick-thin modulation, stands tall like cut acrylic stencil pieces."
+ },
+ "gen-dafont-visitor-gf-sofia-sans-semi-condensed": {
+  "why": [
+   "says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Nostalgic and digital, Visitor pulls its strokes like solder, with short ascenders above big bowls. Sofia Sans Semi Condensed feels clean and contemporary beside that retro screen glow, its lowercase nearly matching the capitals."
+ },
+ "gen-dafont-visitor-gf-stack-sans-headline": {
+  "why": [
+   "says Visitor (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Approachable but sharp, the body carries wide gaps that keep tiny sizes crisp over a monoline skeleton. Stack Sans Headline has a deep middle band that reads sturdily under Visitor's nostalgic, digital e mouths and short ascenders."
+ },
+ "gen-dafont-yeasty-flavors-fs-public-sans": {
+  "why": [
+   "says Yeasty Flavors (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Yeasty Flavors nearly encloses each counter on a compact skyline with a slight swell. And Public Sans does the hefty open-countered reading, so closed curls shout while the sans reads."
+ },
+ "gen-dafont-yeasty-flavors-fs-supreme": {
+  "why": [
+   "says Yeasty Flavors (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Yeasty Flavors nearly encloses each counter on a compact skyline. Supreme then leaves letters open on a heavy middle strip, so closed curls versus open letters is the quality."
+ },
+ "gen-eater-gf-noto-serif-ethiopic": {
+  "why": [
+   "says Eater (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Serif Ethiopic reads bookish and classic, its words forming solid blocks rather than jagged skylines. Eater earns its keep big and short, where its dark, aggressive, widely spaced letters can bite."
+ },
+ "gen-fs-bevellier-gf-biryani": {
+  "why": [
+   "says Bevellier (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Graceful, Bevellier, the heading, packs stencil-cut one-weight letters tight, with squat extenders. Biryani, a plain sans, does a large open e best in the body text, while the heading does that tight stencil line."
+ },
+ "curated-gf-passion-one-gf-port-lligat-sans": {
+  "why": [
+   "says Port Lligat Sans (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "The body reads open and roomy, with a big lowercase that lets each letter breathe. Port Lligat Sans sits quietly under Passion One, whose tight, closed-in heading shapes feel commanding."
+ },
+ "gen-gf-playpen-sans-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Relaxed and personal, Playpen Sans draws welcoming curves with no stress or shading, a hand-drawn look that feels warm. Bespoke Sans handles the sharp, refined part, leaving generous room at curve ends."
+ },
+ "gen-gf-playpen-sans-hebrew-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Graceful letters from Playpen Sans Hebrew open outward, never curling in. Bespoke Sans sharpens things with refined curves that keep generous space from the stem, while the heading's line never swells."
+ },
+ "gen-gf-quintessential-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Graceful and personal, Quintessential jams its handwritten letters together like stamped metal slugs. Bespoke Sans handles the sharp, refined detail, while the heading carries the personality, best taken in small portions."
+ },
+ "gen-gf-ramaraja-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Heavy trunks with whisper-thin branches, tightly spaced, give Ramaraja its authority. And Bespoke Sans, sharp and generous around its curves, lets a long passage move with ease beside that density."
+ },
+ "gen-gf-rasa-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Dignified and compact, Rasa pulls gently between heavy verticals and lighter horizontals above the sharp Bespoke Sans. Over lengthy text, the sans stays sharp, leaving space around each curve."
+ },
+ "curated-fs-bonny-gf-seymour-one": {
+  "why": [
+   "says Seymour One (body) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Bonny opens with airy, wide-mouthed letters in c and e, and its spacing stays close-knit. And Seymour One answers with compact, nearly closed curves, so a longer stretch of reading would feel tight and a little dense."
+ },
+ "curated-fs-kalam-gf-lekton": {
+  "why": [
+   "says Kalam (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Cozy and hand-drawn, Kalam could easily headline a jazz night poster with its loose, inviting scrawl. Lekton follows in uniform monoline strokes, so its fixed-width body stays crisp, uncrowded, and better for brief copy."
+ },
+ "curated-fs-kalam-gf-parastoo": {
+  "why": [
+   "says Kalam (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Kalam opens with a loose, hand-drawn warmth that feels inviting and cozy. Parastoo follows as a serif with wide-open letters and gentle stroke variation, which suits brief copy more than long reading."
+ },
+ "curated-fs-new-title-gf-noto-sans-sc": {
+  "why": [
+   "says Noto Sans SC (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "New Title opens bold and modern, with big lowercase letters packed tightly together so every headline lands like a stamp. Noto Sans SC answers in a neutral, wide-open sans, and its roomy lowercase can run slightly smaller."
+ },
+ "curated-fs-new-title-gf-secular-one": {
+  "why": [
+   "says New Title (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Secular One reads tall and even, every line drawn at the same weight. New Title answers with a bold, tightly spaced display face whose strokes swing from thin to thick, so the sans body stays calm underneath."
+ },
+ "curated-gf-pompiere-gf-m-plus-1-code": {
+  "why": [
+   "says Pompiere (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Commanding is the word for Pompiere, a display face with petite lowercase letters and room to breathe. M PLUS 1 Code is a monospace made for short stretches of reading (a status bar and tabs, say)."
+ },
+ "curated-gf-protest-revolution-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Commanding and a little ragged, Protest Revolution speaks up with tall lowercase letters. Port Lligat Slab answers as a text serif with roomy letters, so a longer stretch of it reads comfortably in small doses."
+ },
+ "curated-gf-redacted-gf-saira-semi-condensed": {
+  "why": [
+   "says Redacted (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Redacted packs its heavy letters almost touching, with stubby ascenders and descenders. The heading grabs attention while the sans-serif Saira Semi Condensed body keeps short bursts steady, say, in a product launch deck."
+ },
+ "curated-gf-ribeye-gf-gowun-batang": {
+  "why": [
+   "says Ribeye (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Commanding Ribeye tucks its compact curves in tight, letters nearly sealed shut. Gowun Batang opens right up beside it, airy and literary, and the pair is best left to short bursts of text."
+ },
+ "curated-gf-ribeye-marrow-gf-labrada": {
+  "why": [
+   "says Ribeye Marrow (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Labrada opens things up with a dignified, bookish classic serif, spacious and easy. Ribeye Marrow answers with commanding display letters, snug inside their closed counters, though if you shrink it, that tight enclosed shape gets hard to read."
+ },
+ "curated-gf-caesar-dressing-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Caesar Dressing sets a big, loud lowercase that announces itself and carries plenty of personality. Port Lligat Slab answers with a roomy, literary text serif, quieter and happier in a handful of lines."
+ },
+ "curated-gf-east-sea-dokdo-gf-jua": {
+  "why": [
+   "says Jua (body) has a tall lowercase, but it is measured as a low lowercase"
+  ],
+  "text": "East Sea Dokdo scrawls its curves tightly inward, so the letters look small. Jua, the sans body, keeps a constant stroke with tall stems, and the heading does best when set big and short."
+ },
+ "gen-luckiest-guy-gf-noto-sans-tai-viet": {
+  "why": [
+   "says Noto Sans Tai Viet (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Cheerful from the first letter, Luckiest Guy keeps its line width constant through every turn. Noto Sans Tai Viet then reads easily across a stretch, with short ascenders and terminals pulled back from each curve."
+ },
+ "gen-megrim-gf-noto-sans-devanagari": {
+  "why": [
+   "says Noto Sans Devanagari (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Sans Devanagari is a modern sans with an open lower curve on its g and a compact skyline. But Megrim's neon-tube strokes belong up top, leaving this body to read smoothly down a full page."
+ },
+ "gen-megrim-gf-noto-sans-imperial-aramaic": {
+  "why": [
+   "says Noto Sans Imperial Aramaic (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Sans Imperial Aramaic spreads its c ends apart like pincers, with lowercase a short step below the capitals. But beneath Megrim, with its contrast-free angles, running text feels approachable and easy to settle into."
+ },
+ "gen-mystery-quest-fs-erode": {
+  "why": [
+   "says Erode (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Curved strokes with open jaws define Mystery Quest across the bookish display. And Erode carries open round letters with short stalks, so nostalgic display over a swelling serif is the difference that shows."
+ },
+ "gen-mystery-quest-gf-mitr": {
+  "why": [
+   "says Mystery Quest (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Nostalgic from the first line, Mystery Quest curves with open jaws and compact ascenders. And Mitr, a contemporary sans whose lowercase nearly matches its capitals, keeps long reading smooth and friendly."
+ },
+ "gen-mystery-quest-gf-montserrat-alternates": {
+  "why": [
+   "says Mystery Quest (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Open jaws on every curve give Mystery Quest a bookish, nostalgic look with compact ascenders. Montserrat Alternates follows with round letters whose rims match their stems, so the old-fashioned heading gets a contemporary, chalk-board-tall partner below."
+ },
+ "gen-mystery-quest-gf-mukta-malar": {
+  "why": [
+   "says Mystery Quest (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Wistful, bookish curves with open jaws: that is Mystery Quest, with ascenders kept compact above its lowercase. And Mukta Malar, its ascender length compressed, sits beneath as a modern, approachable counterpart."
+ },
+ "gen-mystery-quest-gf-narnoor": {
+  "why": [
+   "says Mystery Quest (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Nostalgic and bookish, Mystery Quest opens every curve wide. Its compact ascenders do their best work large and brief, while Narnoor settles in beneath with short ascenders above big bowls."
+ },
+ "gen-gf-metamorphous-gf-noto-serif-todhri": {
+  "why": [
+   "the writing is broken or does not make sense"
+  ],
+  "text": "Raised midline on loosely tracked display letters defines Metamorphous over Noto Serif Todhri across this literary heading now below. Curves whose thinnest points still carry weight sit under that spaced display."
+ },
+ "gen-gf-narnoor-fs-erode": {
+  "why": [
+   "the writing is broken or does not make sense"
+  ],
+  "text": "Narnoor bunches a large-eyed lowercase up top still on the line now too. Erode then leaves weight that eases along each stroke, and that mix stands out."
+ },
+ "gen-dafont-eight-bit-dragon-gf-noto-sans-palmyrene": {
+  "why": [
+   "says Noto Sans Palmyrene (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Noto Sans Palmyrene is clean, modern and a bit compressed. Eight Bit Dragon does the striding, bold and widely spaced with a tempered shading, while the body's curves stop short and keep quiet."
+ },
+ "gen-dafont-electroharmonix-gf-noto-sans-ol-chiki": {
+  "why": [
+   "says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Chopped-up and commanding, Electroharmonix leaves gaps that split each word into letters, while Noto Sans Ol Chiki holds its curve tails back. Together on the page, loud meets tidy, each word a solid block."
+ },
+ "gen-fs-expose-gf-piazzolla": {
+  "why": [
+   "says Piazzolla (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Compressed, almost cap-high letters pack Expose into a striking, refined line with very little pause. Piazzolla holds a column as a text serif, e like a pried clasp."
+ },
+ "gen-fs-quilon-gf-cascadia-mono": {
+  "why": [
+   "says Cascadia Mono (body) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Commanding and editorial, Quilon leads with a noticeable yet modest thick-thin difference. Cascadia Mono then reads in compact, pin-straight rows where capitals blend into lowercase, its curves matching its stems in weight."
+ },
+ "gen-fs-red-hat-display-gf-noto-sans-carian": {
+  "why": [
+   "says Noto Sans Carian (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Sans Carian, the body text, has tidy letters whose ends stay apart like open scissor blades. It sits low and quiet, which lets the thick, thread-like strokes of Red Hat Display, the heading, stand out."
+ },
+ "gen-fs-styro-gf-noto-sans-ol-chiki": {
+  "why": [
+   "says Noto Sans Ol Chiki (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Styro is a retro thump, its crowded, commanding letters pressed nearly shut with barely any gap showing. Noto Sans Ol Chiki pulls its curve tails back, forming solid blocks."
+ },
+ "gen-fs-tanker-gf-cascadia-mono": {
+  "why": [
+   "says Cascadia Mono (body) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Cascadia Mono reads compact, its sans letters standing like pins in a wide board. Tanker above it is heavy and closed in, so the two look dense against open."
+ },
+ "curated-bubblegum-sans-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Bubblegum Sans draws every stroke at one even weight, bubbly and wide open. Port Lligat Slab answers with a roomy, traditional serif, its lowercase breathing easily, so the pair reads well across a handful of lines."
+ },
+ "curated-cormorant-fs-azeret-mono": {
+  "why": [
+   "says Cormorant (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Graceful Cormorant sits compact and airy, its lively thick and thin strokes lending the heading a bookish voice. Azeret Mono stands taller and wider beneath it, roomy and precise, good for a handful of lines (a yoga logo, say)."
+ },
+ "curated-dafont-bebas-kai-fs-alpino": {
+  "why": [
+   "says Alpino (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Crisp and modern, Bebas Kai draws its lines evenly, say, for a kids birthday t-shirt. Alpino loosens things up beside it, cozy and casual, with tall lowercase letters that breathe and a good handful of lines."
+ },
+ "curated-dafont-black-jack-fs-tabular": {
+  "why": [
+   "says Black Jack (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Tabular sets its fixed-width monospace letters in a tidy, technical row, with no thick-thin variation at all. Black Jack's calligraphic hand loops above it, graceful and loose, like a signature over a ledger."
+ },
+ "curated-dafont-black-jack-outfit": {
+  "why": [
+   "says Black Jack (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Black Jack opens with a calligraphic hand, its modest lowercase giving every graceful letter room to breathe. And Outfit's open, even strokes read lightly across a longer stretch, though they suit brief copy best."
+ },
+ "curated-dafont-blackout-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Port Lligat Slab reads roomy and traditional, with big lowercase letters that breathe and feel literary. And Blackout's tight, evenly drawn letters sit above it, striking where the text serif stays relaxed."
+ },
+ "curated-dafont-blade-runner-movie-font-gf-nova-mono": {
+  "why": [
+   "says Blade Runner Movie Font (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Blade Runner Movie Font opens in dramatic thick-to-thin swings, its enclosed letters tight and moody (a game jam page might borrow it). Nova Mono answers with open, evenly stroked letters, a precise monospace that stays too sparse for long paragraphs."
+ },
+ "curated-dafont-commodore-64-fs-bespoke-sans": {
+  "why": [
+   "says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Bespoke Sans leaves generous gaps where its curves meet the stems, giving the body text a sharp, refined look. And over a paragraph those open curves stay crisp, a clear change from the tight Commodore 64 heading."
+ },
+ "curated-dafont-commodore-64-manrope": {
+  "why": [
+   "says Commodore 64 (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Commodore 64 sets fixed-width, tightly closed letters with a faintly retro, nostalgic air. Manrope answers with open counters and a tall, roomy lowercase, so the two feel like opposites that get along."
+ },
+ "curated-dafont-kiona-gf-slabo-27px": {
+  "why": [
+   "says Slabo 27px (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Slabo 27px reads as a dignified, editorial serif with open, roomy letters. Kiona's commanding monoline strokes sit above it, while across a longer stretch Slabo stays calm, steady, and easy to follow."
+ },
+ "curated-dafont-saddlebag-gf-rokkitt": {
+  "why": [
+   "says Saddlebag (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Saddlebag opens with a rugged, vintage look, its snug, enclosed counters giving the heading a tight, weathered grip. Rokkitt follows in wide-open letters that feel bookish, though a classic serif this roomy tires out across long paragraphs."
+ },
+ "gen-dafont-blockletter-gf-noto-sans-newa": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Squat and pencil-plain, Blockletter keeps a constant line thickness; Noto Sans Newa, the sans-serif below, opens its lowercase e wide. Paragraph after paragraph, those tall bowls stay open and easy on the eye."
+ },
+ "gen-dafont-blockletter-gf-noto-sans-pau-cin-hau": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "A squat brush-pen midsection on one-pressure strokes marks Blockletter, the heading, as precise display type. And Noto Sans Pau Cin Hau, a sans-serif, keeps open-ended curves in the body text, fine if that text sits a bit larger."
+ },
+ "gen-dafont-blockletter-gf-noto-sans-runic": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Precise, Blockletter, the heading, keeps a squat midsection on one pencil line. Noto Sans Runic, a sans-serif, keeps unclosed curves and a big lowercase in the body text, while the heading does one-weight display."
+ },
+ "gen-dafont-blockletter-gf-noto-sans-vithkuqi": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Precise and squat, the heading font Blockletter draws vertical and horizontal strokes with identical weight, as if a pencil never pressed harder. Noto Sans Vithkuqi, the body text, stays light and open in comparison."
+ },
+ "gen-dafont-blockletter-gf-ovo": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Squat, pencil-drawn and precise: that is Blockletter, every stroke cut like a router bit. Ovo follows with softly varied strokes and a tall middle band, so paragraphs would move along in an authoritative, easy way."
+ },
+ "gen-dafont-blockletter-inter": {
+  "why": [
+   "says Blockletter (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Inter brings smooth, tube-like lines and counters that breathe, all in a tall lowercase. And Blockletter's squat, pencil-sketched display forms give it something blunt and precise to lean against."
+ },
+ "gen-dafont-cargo-satoshi": {
+  "why": [
+   "says Cargo (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Cargo spaces letters apart with a barely open c, working large and short on the display. Satoshi then soars in lowercase with an e that never looks squeezed shut."
+ },
+ "gen-dafont-joystix-gf-chivo": {
+  "why": [
+   "says Joystix (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Arcade and punchy, Joystix, the heading, tracks letters wide, with stems only a shade heavier and a compact lowercase. Chivo packs the body text high, with daylight in every curve, and spaced-versus-packed is the standout."
+ },
+ "gen-dafont-joystix-gf-noto-sans-tagalog": {
+  "why": [
+   "says Joystix (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Joystix draws a measured swell from hairline to stem, set in wide-tracked arcade capitals with a compact gap above the x-height. And Noto Sans Tagalog settles into a texture where the middle zone dominates, its curves staying generously open."
+ },
+ "gen-dafont-kg-happy-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Bubbly and bright, KG Happy writes in even monoline strokes with a big, roomy lowercase. Bespoke Sans answers with sharp, refined letters and open space inside, and that gap in temperament is the pair's strongest quality."
+ },
+ "gen-dafont-nasalization-gf-noto-sans-devanagari": {
+  "why": [
+   "says Noto Sans Devanagari (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Nasalization bends its s curves like wire, never thinning at the spine, and the letters float well apart. But Noto Sans Devanagari, plain sans with an open-curved g, keeps a compact skyline in contrast."
+ },
+ "gen-dafont-redux-gf-noto-sans-takri": {
+  "why": [
+   "says Redux (heading) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Wide, brash and punchy, Redux makes a loud heading. Noto Sans Takri, the body text, leaves every small round letter generously open, so shrinking the heading would flatten the pinch where its curves meet stems."
+ },
+ "gen-dafont-stentiga-gf-noto-traditional-nushu": {
+  "why": [
+   "says Noto Traditional Nushu (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Noto Traditional Nushu writes like a broad-nibbed pen, its bowls filling the line and never curling shut. Beside it, Stentiga looks bent from a single length of wire, so the two feel like pen and wire."
+ },
+ "gen-dafont-alien-encounters-roboto-slab": {
+  "why": [
+   "says Alien Encounters (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Wide-set, otherworldly display letters meet a precise, structured slab-serif body. Alien Encounters earns its keep big and short, while Roboto Slab holds the line with open throats and a dominant middle zone."
+ },
+ "gen-dafont-azonix-gf-noto-sans-buginese": {
+  "why": [
+   "says Noto Sans Buginese (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Modern and a touch austere, Azonix lays down strokes like fine rope in wide, crisp capitals. And Noto Sans Buginese settles beneath it with open letter mouths like unjoined chalk arcs and short ascenders, giving the headline room to dominate."
+ },
+ "gen-gf-buenard-fs-bespoke-sans": {
+  "why": [
+   "says Bespoke Sans (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Buenard carries a traditional look, its curves swelling gently and its thick and thin strokes differing modestly but noticeably. Bespoke Sans below is sharper, with generous space around its curves."
+ },
+ "gen-press-start-2p-gf-noto-sans-devanagari": {
+  "why": [
+   "says Noto Sans Devanagari (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Sans Devanagari reads as a sans-serif with an open lower curve on its g and a compact skyline. Its strongest quality is how smoothly it sits under Press Start 2P's retro heading."
+ },
+ "gen-righteous-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Commanding and a little playful, Righteous stands tall in lowercase, every stroke the same weight. Port Lligat Slab answers as a roomy, traditional serif, and that gap between loud display and literary body is the pair's strongest quality."
+ },
+ "curated-gf-amarante-gf-slabo-27px": {
+  "why": [
+   "says Slabo 27px (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Slabo 27px reads dignified and editorial, its roomy open letters easy on the eye (handy for an email newsletter). Amarante above it is commanding, tight and closed-in, with a gentle thick-to-thin rhythm."
+ },
+ "curated-gf-angkor-gf-noto-serif-makasar": {
+  "why": [
+   "says Angkor (heading) has open letter mouths and roomy counters, but it is measured as closed letter openings"
+  ],
+  "text": "Commanding and bold, Angkor opens wide and enclosed, a fine fit for a tap list heading. Noto Serif Makasar follows as a dignified text serif whose lowercase letters read big and stay brief-friendly."
+ },
+ "curated-gf-annie-use-your-telescope-gf-niramit": {
+  "why": [
+   "says Annie Use Your Telescope (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Inviting and personal, Annie Use Your Telescope writes its heading like quick pen on paper, open and roomy. But Niramit answers with a tidier sans body, its c and e opening wide."
+ },
+ "curated-gf-arizonia-gf-varela-round": {
+  "why": [
+   "says Arizonia (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Loose and breezy, Arizonia swings hard between thick and thin strokes over Varela Round's evenly drawn lines, maybe for a juice bar. It stays best in small doses, since it's not meant for long paragraphs."
+ },
+ "curated-gf-bellota-text-gf-new-tegomin": {
+  "why": [
+   "says New Tegomin (body) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Commanding Bellota Text draws every stroke at one even weight, while New Tegomin's serif letters have more contrast between thick and thin. Reading a long page of it feels dignified, traditional, and easy to settle into."
+ },
+ "curated-gf-bokor-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Bokor makes bold, expressive headings with tall lowercase, maybe for a cleaning product bottle. Port Lligat Slab answers with a roomy, literary serif body whose letters breathe, so it reads best in small doses, with the heading much larger."
+ },
+ "curated-gf-farsan-gf-iosevka-charon": {
+  "why": [
+   "says Farsan (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Iosevka Charon reads as structured and technical, every letter drawn at one weight. Farsan above it is bold and commanding, its roomy letters carrying no thick-thin shifts, so the monospace text feels comfortable in small doses."
+ },
+ "curated-gf-hina-mincho-gf-sometype-mono": {
+  "why": [
+   "says Hina Mincho (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Bookish and literary, Hina Mincho lets its small lowercase letters breathe, with strokes that swell and thin sharply. Sometype Mono answers with uniform monoline strokes and fixed-width letters, which suit brief copy best."
+ },
+ "curated-gf-kristi-dm-sans": {
+  "why": [
+   "says Kristi (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Kristi writes like a quick note on paper, loose and open, with just a hint of pen pressure. DM Sans follows in clear, uncrowded shapes that feel friendly and easy to take in small doses."
+ },
+ "curated-gf-kumar-one-outline-gf-fanwood-text": {
+  "why": [
+   "says Fanwood Text (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Fanwood Text reads as a classic serif with a big, roomy lowercase and a literary, bookish air. Kumar One Outline commands attention with tucked-in letter openings, which feels bold enough for a fundraiser event poster."
+ },
+ "curated-gf-lavishly-yours-gf-prata": {
+  "why": [
+   "says Lavishly Yours (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Lavishly Yours writes low, loose lowercase with wide open counters, all friendly and inviting. Prata sits beneath it with dramatic swells and thin strokes, and that traditional serif tone reads best in a handful of lines."
+ },
+ "gen-dafont-nordic-gf-fauna-one": {
+  "why": [
+   "says Nordic (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Nordic cuts every stroke to one width, closed up tight and sparingly spaced. Fauna One, with a tall middle band and a generous entry into the e, stays open where the heading stays shut."
+ },
+ "gen-dafont-nordic-gf-noto-sans-lao-looped": {
+  "why": [
+   "says Nordic (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Noto Sans Lao Looped makes words read as solid blocks rather than skylines, with bowls left unfinished on one side. Nordic's pen-like line of constant weight sits above it, tight and ancient, while the body moves along."
+ },
+ "gen-dafont-nordic-gf-noto-sans-medefaidrin": {
+  "why": [
+   "says Nordic (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Ancient and powerful, Nordic closes its letters up tight like a pressed leaf fold. Noto Sans Medefaidrin lifts its lowercase high and lets every curve turn without pooling, and that open, contemporary clarity is what this pairing does best."
+ },
+ "gen-dafont-nordic-gf-preahvihear": {
+  "why": [
+   "says Nordic (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "A single constant-width line, traced tight and closed, gives Nordic its weathered, powerful look. Preahvihear sits opposite in open-mouthed sans-serif letters with a lofty x-height, so the page moves from cramped to breathing."
+ },
+ "gen-dafont-nulshock-gf-cascadia-mono": {
+  "why": [
+   "says Cascadia Mono (body) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Cascadia Mono reads compact and modern, its capitals blending into lowercase. Nulshock, technical and bold with stretched tracking and a steady outline, looks best given extra size over it."
+ },
+ "gen-dafont-outrun-future-gf-khula": {
+  "why": [
+   "says Khula (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "A squat, open-mouthed middle band reads modern against Outrun Future, the heading, with letters kept far apart. Khula, a sans, carries that open belly in the body text, and the spaced-versus-squat contrast stands out."
+ },
+ "gen-dafont-outrun-future-gf-numans": {
+  "why": [
+   "says Numans (body) has a short lowercase, but it is measured as a tall lowercase",
+   "says Numans (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Outrun Future draws a constant-width outline you could trace with a finger, letters set well apart. Numans follows with a modern sans, its tight-coiled lowercase and widely tracked letters giving the heading room to lead."
+ },
+ "curated-gf-smythe-gf-lato": {
+  "why": [
+   "says Smythe (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Lato keeps its sans-serif letters wide open and professional beneath the heading. Smythe is the bold, commanding one, best kept big and brief, where its breathing letters get room to work."
+ },
+ "curated-gf-smythe-nunito-sans": {
+  "why": [
+   "says Smythe (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Nunito Sans stays soft and neutral with airy letter openings, and it carries a kids cooking class flyer without fuss. Smythe hits harder above it, a commanding display voice that breathes while the sans-serif quietly follows."
+ },
+ "curated-gf-sue-ellen-francisco-gf-inria-sans": {
+  "why": [
+   "says Sue Ellen Francisco (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Sue Ellen Francisco writes small, petite lowercase letters that stay graceful and clear without ever crowding. Inria Sans follows with uniform monoline strokes, its airy c and e giving that handwriting some calm."
+ },
+ "curated-gf-vampiro-one-gf-port-lligat-slab": {
+  "why": [
+   "says Port Lligat Slab (body) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Commanding is the first word for Vampiro One, with generous lowercase height and strokes that have a little life in them. Port Lligat Slab answers with open, roomy letters in a text serif, quiet by comparison."
+ },
+ "curated-gf-zeyada-zilla-slab": {
+  "why": [
+   "says Zeyada (heading) has loosely spaced, airy letters, but it is measured as tightly spaced"
+  ],
+  "text": "Sturdy and technical, Zilla Slab gives its curves a broad opening, set against the loose handwriting of Zeyada up top. The slab-serif text holds steady across many lines, while the heading's tiny letters and soaring ascenders stay playful."
+ },
+ "curated-jetbrains-mono-gf-timmana": {
+  "why": [
+   "says Timmana (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Typewriter-straight and airy, JetBrains Mono spreads its open, evenly drawn letters across the heading with room to spare. Timmana's tight, closed-in sans-serif letters sit low beneath, better for brief copy."
+ },
+ "curated-space-mono-gf-alan-sans": {
+  "why": [
+   "the writing is broken or does not make sense"
+  ],
+  "text": "Space Mono has uninterrupted line width on every letter. Alan Sans holds tails of curves held well back from the body and a stencil sheet with wide bridges between letters."
+ },
+ "gen-zen-dots-gf-kay-pho-du": {
+  "why": [
+   "says Zen Dots (heading) has sharp thick-and-thin contrast, but it is measured as low thick-thin contrast"
+  ],
+  "text": "Zen Dots brings a techy, friendly display heading, while its letters vary in line width from thick to thin. Kay Pho Du, a serif, trails a single-width line like a rolling-ball pen, so long reading feels unhurried and traditional."
+ },
+ "gen-dafont-ethnocentric-gf-lisu-bosa": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Lisu Bosa reads classic and editorial, its words looking sturdy and large. Against Ethnocentric, fast and aggressive with short ascenders above big bowls, the counters spilling into surrounding space become the pairing's best trick."
+ },
+ "gen-dafont-ethnocentric-gf-martel-sans": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Aggressive and quick, Ethnocentric pushes its letters apart over big bowls and short ascenders. And Martel Sans follows in a neutral register, its curves opening generously under a high mean line."
+ },
+ "gen-dafont-ethnocentric-gf-maven-pro": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Ethnocentric arrives fast and aggressive, with short ascenders over big bowls and letters pushed well apart from each other. Maven Pro, a modern sans with a gentle monotone line, would read smoothly over a long passage."
+ },
+ "gen-dafont-ethnocentric-gf-michroma": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Professional and modern, Michroma gives each letter a wide berth, so Ethnocentric's aggressive spacing finds an echo below it. Both stay loose and open, with the sans-serif body's tall lowercase and stubby ascender tips set against the heading's short ascenders."
+ },
+ "gen-dafont-ethnocentric-gf-mochiy-pop-one": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Ethnocentric is fast and aggressive, all short ascenders and spread-out letters. It excels at speed and attitude, while Mochiy Pop One, the neutral sans-serif, does its best work with a very large lowercase eye."
+ },
+ "gen-dafont-ethnocentric-gf-montserrat-underline": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Montserrat Underline has round bowls drawn like bent wire. Ethnocentric, wide-tracked and low-slung, brings the speed, and that sharp split between the two is what makes the pairing stick."
+ },
+ "gen-dafont-ethnocentric-gf-mozilla-text": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Aggressive from the first glance, Ethnocentric spaces its letters apart, with big bowls under short ascenders. Mozilla Text, a sans with tall, flared-terminal lowercase, reads steadily line after line."
+ },
+ "gen-dafont-ethnocentric-gf-nata-sans": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Ethnocentric's big bowls and short ascenders look built for speed. Nata Sans answers with a marker-like constant line and wide, unclosed curves, and that steadiness against the heading's aggression is the pair's best trick."
+ },
+ "gen-dafont-ethnocentric-gf-nobile": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Ethnocentric throws its letters wide and fast, with big bowls under short ascenders. Nobile does the quieter job, holding capitals close to the x-height with open mouths that read smoothly in sans-serif fashion."
+ },
+ "gen-dafont-ethnocentric-gf-noto-sans-samaritan": {
+  "why": [
+   "says Ethnocentric (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Ethnocentric pushes its letters apart with a fast, aggressive stride, big bowls sitting under low ascenders. Noto Sans Samaritan follows with hefty lowercase and curves full of daylight, which is where it feels approachable."
+ },
+ "gen-dafont-helsinki-fs-asap": {
+  "why": [
+   "says Asap (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Calm and stretched sideways, Helsinki looks drawn with a marker. It carries a single thread of reading best, whereas Asap, with open arcs and a low body height, handles the steady running text."
+ },
+ "gen-dafont-jelly-crazies-gf-anek-bangla": {
+  "why": [
+   "says Anek Bangla (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Playful is the first word for Jelly Crazies, with its wobbly marker-like line and nearly closed bowls. Anek Bangla sits quietly alongside with wide, barely curled s curves and a short stretch from midline to ascender."
+ },
+ "gen-dafont-jelly-crazies-gf-noto-sans-devanagari": {
+  "why": [
+   "says Noto Sans Devanagari (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Noto Sans Devanagari brings a lowercase g with an open lower curve and a compact skyline where capitals blend in. Jelly Crazies sits over it with nearly sealed bowls, so closed and open shapes trade places."
+ },
+ "gen-gf-fira-code-gf-montserrat-alternates": {
+  "why": [
+   "says Montserrat Alternates (body) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Chalkboard-crisp with a bent-paperclip c, Montserrat Alternates sits tight under Fira Code's typewriter-spaced letters. And what ties them is that horizontals never run thinner than verticals in either font."
+ },
+ "gen-gf-gabarito-fs-public-sans": {
+  "why": [
+   "says Public Sans (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Public Sans reads hefty and trustworthy, with broad open counters on its c and s. But Gabarito's stroke ends look cut from one ribbon, so the heading feels playful while the lowercase below stays low and sturdy."
+ },
+ "gen-gf-give-you-glory-outfit": {
+  "why": [
+   "says Outfit (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Stopped-short curves fill the body text against Give You Glory, the heading. Outfit, a sans, carries the page while the heading keeps spacious rounded gaps, meant for a short burst."
+ },
+ "gen-gf-goldman-gf-noto-sans-lepcha": {
+  "why": [
+   "says Noto Sans Lepcha (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Goldman's lowercase stands unusually tall next to its capitals, with generous clearance between every letter. Noto Sans Lepcha follows in sans-serif form, its curves wide open and its small letters stout as cast iron, so paragraphs feel sturdy yet approachable."
+ },
+ "gen-gf-gugi-gf-sarpanch": {
+  "why": [
+   "says Sarpanch (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Gugi is tall in the lowercase and cut open at the terminals. Its curves match its stems exactly, while Sarpanch stays compact between x-height and ascender line, with a clearly open mouth on the e."
+ },
+ "gen-gf-happy-monkey-gf-fenix": {
+  "why": [
+   "says Fenix (body) has closed, pinched letter openings, but it is measured as open letter openings"
+  ],
+  "text": "Curves that stop before turning inward make the body feel editorial under Happy Monkey's ruler-straight heading. And Fenix stands out as the classic serif against that unvarying line."
+ },
+ "gen-gf-jaini-purva-fs-paquito": {
+  "why": [
+   "says Jaini Purva (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Expressive and bold, Jaini Purva locks glyphs together like keyed puzzle pieces, with a tiny step to lowercase. And Paquito, a confident serif whose caps hug its lowercase, is better when text stays short."
+ },
+ "gen-gf-lemonada-general-sans": {
+  "why": [
+   "says Lemonada (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "General Sans carries a steady stroke and tall lowercase on a smooth unshaded path. Comb-spaced, short-ascender Lemonada over that unshaded, steady body is the split here."
+ },
+ "gen-gf-lemonada-switzer": {
+  "why": [
+   "says Lemonada (heading) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Switzer carries c tips far apart on a tubular line with a tall waist. And comb-spaced, short-ascender Lemonada over that tubular sans is the split here."
+ },
+ "curated-space-mono-gf-zalando-sans-semiexpanded": {
+  "why": [
+   "says Space Mono (heading) has tightly spaced letters, but it is measured as generously spaced"
+  ],
+  "text": "Quirky and typewriter-tight, Space Mono could head a log viewer, with every letter locked to the same width. Zalando Sans SemiExpanded answers with open, roomy letterforms that feel modern and professional."
+ },
+ "gen-audiowide-gf-winky-sans": {
+  "why": [
+   "says Winky Sans (body) has a short lowercase, but it is measured as a tall lowercase"
+  ],
+  "text": "Audiowide draws each glyph with one monoweight stroke, like futuristic tiles separated by wide grout lines and tall lowercase.\n\nWinky Sans then reads as a modern plain sans, low and smooth over a long passage."
+ }
+}

@@ -1,0 +1,53 @@
+[gen-dafont-nulshock-fs-technor]
+Heading: Nulshock (display). Feel: technical, bold. Build: stretched, spacious tracking; capitals only slightly above lowercase; a steady, unshaded outline
+Body: Technor (sans-serif). Feel: cool, geometric. Build: neon-tube letters glowing with one steady line thickness; little height difference between cases; a wide channel into every bowl
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-over-there-gf-graduate]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Graduate (serif). Feel: dignified, bookish. Build: a generous amount of white between letters; minimal difference between capital height and lowercase height; no contrast between stems and joins
+Difference between them: moderate vs high lowercase height; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-pixel-operator-gf-cascadia-mono]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: heading has low vs body crossbars as thick as stems; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-pixel-operator-gf-julius-sans-one]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body no pinched joints or flared ends
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-pixel-operator-gf-lexend-exa]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Exa (sans-serif). Feel: professional, clean. Build: a thickness that does not change with direction; wide-open curves that stay distinct; stubby ascenders and descenders next to a big x-height
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body a pipe-cleaner look to the strokes
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: say where the heading font earns its keep (big and short) and leave the body font's size unmentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-pixel-operator-gf-lexend-mega]
+Heading: Pixel Operator (monospace). Feel: digital, retro. Build: fixed-width code-style letters; terminals that never close in; words that read as solid blocks rather than skylines
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: a monospace heading with a sans-serif body; heading has low vs body an o whose sides and top are equally thick
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

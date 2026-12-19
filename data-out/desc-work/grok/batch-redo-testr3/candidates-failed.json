@@ -1,0 +1,80 @@
+{
+ "gen-cinzel-decorative-fs-merriweather-sans": {
+  "text": "Merriweather Sans is sturdy and clean, with tall lowercase letters and an e that opens clearly to the right. And Cinzel Decorative adds widely spaced capitals with a faint shimmer of thick and thin, giving the pair a refined, commanding edge.",
+  "fails": [
+   "words-41"
+  ]
+ },
+ "gen-cinzel-decorative-general-sans": {
+  "text": "Stately capitals, generously spaced: Cinzel Decorative lets its stroke weights shimmer lightly across each word. General Sans, a plain sans, lays down a steady line of ink with a tall x-height that fills the line and carries a long page smoothly.",
+  "fails": [
+   "words-41",
+   "sentence-length-25"
+  ]
+ },
+ "gen-cinzel-decorative-gf-lexend-exa": {
+  "text": "Cinzel Decorative brings commanding, widely spaced capitals with a faint shimmer of weight across each word. And Lexend Exa, a sans-serif, answers with strokes of unchanging thickness and a big x-height, keeping the text clear and professional.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-comfortaa-gf-noticia-text": {
+  "text": "Thin neon-tube circles, spaced loose as a spring. Noticia Text answers in a classic serif with big lowercase bodies and a visible swing into each curve, so the two feel like a doodle beside a printed page.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-28"
+  ]
+ },
+ "gen-comfortaa-gf-pridi": {
+  "text": null,
+  "fails": [
+   "missing"
+  ]
+ },
+ "gen-dafont-aaargh-gf-taviraj": {
+  "text": "Aaargh looks as if it was bent from one gauge of tubing, its e opening wide and every stem and curve matching. Taviraj adds text serif contrast, a gentler gap between stem and connecting stroke, and a bookish tone beside that blunt strength.",
+  "fails": [
+   "words-43"
+  ]
+ },
+ "gen-dafont-ahellya-outfit": {
+  "text": "Delicate pen-cut script with blunt stems and hairline tails. Outfit takes over with sans strokes bent like cable, curves ending early, and a tidy modern calm that makes longer reading far easier than the script could.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-27"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-anek-telugu": {
+  "text": "Otherworldly, with wide gaps between letters and a lofty x-height. Anek Telugu supplies the grounding: its sans-serif bowls are tall and wide, and its curves stay unlatched like open hooks, which gives the text an easy rhythm.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-26"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-gafata": {
+  "text": "Spaced-out, tall-lowercase lettering with a sci-fi streak. Gafata keeps the text readable in plain sans, a tall band of letters with short stalks above and a wide-eyed e that holds up line after line.",
+  "fails": [
+   "missing-heading-name",
+   "sentence-length-7"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-kufam": {
+  "text": "Kufam draws every stroke at the width of a neon tube, with generous curves in the e and bodies that crowd the line while ascenders barely rise. Over a long stretch of text it feels smooth and steady, set against the gappy, spaced-out Alien Encounters above.",
+  "fails": [
+   "words-46",
+   "sentence-length-27"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-gujarati": {
+  "text": "Strange, spaced-out lettering up top. Alien Encounters stretches its letters apart, while Noto Sans Gujarati keeps its curved strokes open and its tall a, e and s roomy enough to see straight through.",
+  "fails": [
+   "sentence-length-5"
+  ]
+ },
+ "gen-dafont-alien-encounters-gf-noto-sans-meroitic": {
+  "text": "Noto Sans Meroitic brings openings you can see through and lowercase that fills the line like capitals. Alien Encounters feels sci-fi and technological beside it, and the two sit together like a signal and its static.",
+  "fails": [
+   "and-chain"
+  ]
+ }
+}

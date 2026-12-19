@@ -1,0 +1,199 @@
+{
+ "finished": "2026-11-25 18:28:25",
+ "tier": "real3",
+ "stopped_because": "list finished",
+ "on_list": 75,
+ "edited": 74,
+ "set_aside": 1,
+ "not_reached": 0,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-henny-penny-gf-fustat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-college-gf-ovo": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-dafont-espresso-dolce-fs-plein": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-neon-fs-quicksand": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-dafont-neuropolitical-gf-noto-sans-mandaic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-fs-karma-instrument-sans": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "gen-fs-new-title-fs-pally": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-funnel-display-gf-noto-sans-hebrew": {
+   "phrases": [
+    "big and short",
+    "best big and short"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-gf-noto-sans-tai-viet": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-funnel-display-gf-noto-sans-zanabazar-square": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-jost-fs-literata": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "gen-gf-love-ya-like-a-sister-gf-changa": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-manuale-switzer": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-phudu-fs-supreme": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-fs-roundo": {
+   "phrases": [
+    "the sans body text"
+   ],
+   "words": []
+  },
+  "gen-gf-shantell-sans-gf-telex": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-tektur-gf-sulphur-point": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "gen-gf-walter-turncoat-fs-asap": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "gen-righteous-gf-asimovian": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "curated-dafont-pricedown-switzer": {
+   "phrases": [
+    "big and short",
+    "the body text reads",
+    "best big and short"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-fs-excon-gf-major-mono-display": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "gen-gf-tilt-neon-gf-cossette-titre": {
+   "phrases": [
+    "letters with a"
+   ],
+   "words": []
+  },
+  "gen-megrim-gf-sintony": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  }
+ },
+ "overused_count": 23,
+ "calls": 11,
+ "tokens": {
+  "in": 22,
+  "cache_read": 29271,
+  "cache_write": 46635,
+  "out": 66667
+ },
+ "minutes": 4.1,
+ "meter_start": {
+  "session": 84,
+  "weekly_all": 24
+ },
+ "meter_end": {
+  "session": 88,
+  "weekly_all": 25
+ },
+ "fail_reasons": [
+  [
+   "person:brand",
+   1
+  ]
+ ]
+}

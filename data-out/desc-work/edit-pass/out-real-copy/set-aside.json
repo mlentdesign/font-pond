@@ -1,0 +1,158 @@
+{
+ "curated-boska-gf-beiruti": {
+  "text": "Boska has stems like carved stone and very steep thick-thin strokes. Beiruti, the plain sans body, keeps one tube-like line weight so paragraphs glide, even under a jewelry brand logo.",
+  "fails": [
+   "phrase:plain sans body",
+   "person:brand"
+  ]
+ },
+ "curated-fs-array-gf-noto-serif-old-uyghur": {
+  "text": "Noto Serif Old Uyghur gives the body text tall, rounded lowercase letters. Array, the heading, looks futuristic and precise against a literary body made for brief reading, say, furniture branding.",
+  "fails": [
+   "person:brand"
+  ]
+ },
+ "curated-fs-chubbo-gf-tajawal": {
+  "text": "Soft marker-pen curves open the page: Chubbo sets a friendly heading, the kind a kids party store might use. Tajawal handles the plain sans body text, its c a broad open hook.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-fs-new-title-gf-saira-semi-condensed": {
+  "text": "New Title is the heading, its tall lowercase letters linked like a fine chain (think a press conference slide deck). Saira Semi Condensed, the plain sans body, can be sized up a notch.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-fs-panchang-author": {
+  "text": "Author, the serif body, has gently swollen bowls and suits a few lines. Panchang, the heading, draws open, confident lines like a fineliner, while the body text does the careful, measured work of reading.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-fs-red-hat-display-gf-voltaire": {
+  "text": "Marker-like lines of one width make Red Hat Display bold and open (say, for a fitness wordmark). And Voltaire, the plain sans body, packs its letters snugly, which suits short lines more than long paragraphs.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-gf-fredericka-the-great-gf-bytesized": {
+  "text": "Fredericka the Great has heavy curves that taper into hairline ends. It is at its best in big, short headings, while Bytesized, a sans, carries the body in thin, rope-like lines.",
+  "fails": [
+   "no-comma-soup"
+  ]
+ },
+ "curated-gf-fuzzy-bubbles-gf-arimo": {
+  "text": "Hand-drawn and hollow-looking, like glass tubing. Fuzzy Bubbles makes friendly headings with rounded, open letters, while Arimo, a plain sans, gives the body text tall, clear letters with generous gaps.",
+  "fails": [
+   "sentence-length-6",
+   "no-comma-soup"
+  ]
+ },
+ "curated-gf-galindo-gf-new-tegomin": {
+  "text": "New Tegomin, a classic serif with a wide, ring-shaped c, would fit a brand guidelines deck body text. Galindo takes the heading, and the pair works best in brief text.",
+  "fails": [
+   "phrase:works best in",
+   "phrase:best in brief",
+   "person:brand"
+  ]
+ },
+ "curated-gf-goblin-one-noto-serif": {
+  "text": "Noto Serif reads like a printed page, say, a film festival laurel. Under Goblin One's fat stems and hairlines, its mild thick-and-thin strokes and tall lowercase stay comfortable for a handful of lines.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "curated-gf-playwrite-in-gf-mallanna": {
+  "text": "Mallanna, the plain sans body text, packs its characters tightly together. Playwrite IN, the heading, writes casual pen letters of uniform stroke, friendly for a guest book but tiring over many pages.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-gf-tilt-prism-gf-glegoo": {
+  "text": "Bold Tilt Prism looks drawn with a single tip, with a tiny gap between lowercase and caps. Yet Glegoo, the classic serif body, opens its curves wide, so longer text unfolds smoothly.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "curated-instrument-serif-gf-marcellus": {
+  "text": "Marcellus, the serif body text, has rounded letters that thicken slightly at the sides, beneath an Instrument Serif heading of heavy stems. Longer text would read quietly, as for a yacht charter brand.",
+  "fails": [
+   "person:brand"
+  ]
+ },
+ "curated-jetbrains-mono-gf-roboto-condensed": {
+  "text": "Code-terminal cool: the JetBrains Mono heading, say, for a scrum master resume, has loosely strung, fixed-width letters. Roboto Condensed, a plain sans body, packs narrow lines against that spacious heading.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-jolly-lodger-gf-secular-one": {
+  "text": "Jolly Lodger is theatrical, with tight spacing and a nearly clamped s. Secular One, a plain sans body, has big, uniform lines, better for, say, a pun greeting card than long paragraphs.",
+  "fails": [
+   "phrase:plain sans body",
+   "no-comma-soup"
+  ]
+ },
+ "curated-orbitron-gf-noto-serif-ottoman-siyaq": {
+  "text": "Noto Serif Ottoman Siyaq reads dignified, with gently swelling bowls. Orbitron, the heading, spreads wide, minimal, round-tipped letters along the line, giving the body's quieter strokes a crisp counterpoint.",
+  "fails": [
+   "sentence-length-7",
+   "no-comma-soup"
+  ]
+ },
+ "curated-special-elite-gf-chivo": {
+  "text": "Chivo, a plain sans body, packs lowercase up toward the capitals, so longer text stays clear. And the distressed Special Elite heading, with its wide-mouthed a, gives, say, brewery merch some grit.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-special-elite-gf-imbue": {
+  "text": "Dignified Imbue, the classic serif body, has a very large lowercase, fitting a marching band banner. But the Special Elite heading is rough and distressed, while the body's snug letters read smoothly across longer text.",
+  "fails": [
+   "phrase:classic serif body"
+  ]
+ },
+ "curated-special-elite-gf-nokora": {
+  "text": "Clean and approachable, Nokora is a plain sans body with an s that never tightens and dark, dense lowercase. And the Special Elite heading brings distressed grit, while the body carries longer text in a dark, dense band.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-special-elite-gf-noto-sans-inscriptional-parthian": {
+  "text": "Distressed and rough-edged, Special Elite takes charge of the heading. The heading grabs attention, while Noto Sans Inscriptional Parthian, the plain sans body, gives big open eyes in every e.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "curated-special-elite-gf-noto-sans-phagspa": {
+  "text": "Special Elite brings a distressed, worn texture to the heading, with a lowercase a that opens wide. Noto Sans PhagsPa, the plain sans body, steps gently up to capitals.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-fs-expose-instrument-sans": {
+  "text": "Tight and striking, Expose packs the heading into compressed letters where lowercase barely sits shorter than the capitals. Instrument Sans, the plain sans body, never thins or thickens any stroke.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-love-ya-like-a-sister-gf-noto-sans-meroitic": {
+  "text": "Loud, level and low: Love Ya Like A Sister is the heading, with short ascenders and outward-pointing tips. And Noto Sans Meroitic, the plain sans body text, fills each line with capital-sized lowercase, so paragraphs stay open.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-over-the-rainbow-fs-asap": {
+  "text": "Thin steel rod bent into casual letters is the look of the Over the Rainbow heading. Asap, the plain sans body text, has open c shapes and lowercase nearly as tall as its capitals, so paragraphs read smoothly.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ },
+ "gen-gf-shantell-sans-gf-mingzat": {
+  "text": "Expressive Shantell Sans heading letters look drawn with a single, constant-width pen nib. Mingzat, the plain sans body text, has curvy, relaxed letters, and that loose friendliness is what makes this pairing special.",
+  "fails": [
+   "phrase:plain sans body"
+  ]
+ }
+}

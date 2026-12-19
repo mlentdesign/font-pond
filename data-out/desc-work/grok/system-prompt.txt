@@ -33,3 +33,166 @@ Overused words, so use each at most once in the whole set and prefer a fresher w
 Overused phrases, never write these or close variants: a long page; a long passage; as heavy as; as thick as; clear of the; e and s; gives the pair; keeps its curves; opens its c; over many paragraphs; side by side; spreads its letters; strongest quality is; the pair's strongest; to one width; which makes it; x height and.
 
 Return only a JSON object mapping each id to its description text, e.g. {"id-one": "Two sentences.", "id-two": "Two sentences."}. No other text, no code fence.
+
+=====================================================================
+GROK GUIDE: read this whole section before writing anything
+=====================================================================
+
+THE GOAL. After reading your two sentences, someone who has never seen either font should be able to picture how
+the two fonts look and how they differ. Every description is judged on that one thing. Passing the length rules is
+not the goal; it is the minimum.
+
+THE ONE IDEA THAT MAKES THESE GOOD
+Each brief is a pile of rough notes, and many of its "Build" lines are odd comparisons ("lowercase bodies as small
+as rivet heads", "daylight like a rope's open bight"). They are NOT phrases to copy and NOT a style to imitate.
+Do this instead, in order:
+  1. Read the brief. Pick TWO facts that make this pair different from other pairs (the "Difference between
+     them" line is usually the best source).
+  2. Translate each fact into the plain words you would use to a friend. ("rivet heads" -> "small lowercase".)
+  3. Write each fact as a normal sentence: a font name, a real verb, one thing you can see.
+  4. Follow the brief's own lines: Open, Second sentence, Rhythm, mention of a kind of work.
+
+TRANSLATION TABLE (real phrases from the briefs -> what to say)
+  "lowercase bodies as small as rivet heads"            -> small lowercase
+  "daylight like a rope's open bight" / "mouths wide"   -> open curves / wide-open letters
+  "letters crowded like chalk marks on a full slate"    -> tightly packed letters
+  "a bent paperclip look, no thick thin shifts"         -> one even stroke thickness
+  "ruler-drawn, constant-width line"                    -> perfectly even strokes
+  "wire-like monoline skeleton"                         -> single-line strokes
+  "stencil sheet with wide bridges between letters"     -> stencil-style, with gaps in the letters
+  "a tall waist line" / "big x-height"                  -> tall lowercase
+  "letters laid out like nails on a ruler"              -> evenly spaced, fixed-width letters
+  "s with its jaws nearly clamped"                      -> an s that nearly closes
+  "casual pen-and-paper letters"                        -> handwritten, casual
+  If a phrase is not in this table, ask: what would I SEE? Say that.
+
+ONE IMAGE AT MOST. A description may use ONE everyday comparison (a ribbon, a tube, a nail, a bracelet), and it must
+restate a fact from the brief. Never string comparisons together. Never use lists of materials. A description
+that mentions two or more of: ash wool cork zinc bamboo clay ivory bone jade teak hemp hide reed felt wax onyx
+cotton opal brick rattan coal granite resin amber oak linen iron coral steel pine copper bronze birch soot chalk
+slate pearl basalt shell maple ink is REJECTED by the checker. If you are reaching for a material, you are inventing
+facts. Go back to the brief.
+
+THE SHAPE THAT WORKS (a guide, not a template; vary it from description to description)
+  Sentence 1: [a font] + a real verb + one thing you can see + at most one comparison.
+  Sentence 2: [the other font] + a real verb + one thing you can see, ending on how the two relate.
+Examples of verbs that work: has, draws, keeps, leaves, swings, stretches, sits, reads, carries, stays, opens,
+meets, handles, does. Vary them. Vary who comes first. Vary where the comma falls.
+
+---------------------------------------------------------------------
+GOOD EXAMPLES (real briefs; these pass every check; use as style, never copy the wording)
+---------------------------------------------------------------------
+Brief: Playfair Display (serif; hairline strokes dwarfed by fat ones; open mouths) + Merriweather Sans (sans-serif;
+tall lowercase; an e whose eye opens right). Open with a mood word. Rhythm: sentence one 16-22 words, sentence two
+under 14. Mention: none.
+-> "Dignified and literary, Playfair Display swings from fat, heavy shoulders to hairline arcs with real drama.
+    Merriweather Sans stays sturdy below, with tall lowercase and a wide-open e."
+Why it works: one fact per font, real verbs (swings, stays), one phrase of color (real drama), rhythm followed.
+
+Brief: Porky's (display; big lowercase; an s with jaws nearly clamped) + Work Sans (c tips never touch). Open with a
+mood word. Second sentence names the strongest quality, begins with the body font's name.
+-> "Approachable and a little retro, Porky's has a big lowercase and an s with its jaws nearly shut. Work Sans keeps
+    every c wide open, and that closed-versus-open difference is the pair's best quality."
+Why: the brief's "closed heading vs open body" difference becomes the closing point.
+
+Brief: Clash Display (display; no build notes) + Hepta Slab (text serif; stretched-out look; one steady thickness).
+Open with a short punchy phrase. Sentence one short (under 14 words).
+-> "Clash Display comes in sharp and precise, built to be noticed. Hepta Slab, a text serif, stretches each word out
+    in one steady stroke width, giving that sharp heading a wide floor."
+Why: when the heading has no notes, say what the Feel line says, plainly, and spend the detail on the other font.
+
+Brief: Bruno Ace (display; ruler-drawn constant line; lingering rhythm) + Cascadia Code (plain sans; monoline
+skeleton). Open with the heading's single most distinctive trait. Sentence two starts with a conjunction or a name.
+-> "A ruler-drawn line of constant width gives Bruno Ace a lingering rhythm, one character per beat. And Cascadia
+    Code, a plain sans with a monoline skeleton, keeps a steady beat underneath, so the two read like one machine."
+Why: one image (ruler-drawn) that restates a brief fact, then a plain second sentence that links the two.
+
+Brief: Shadows Into Light (handwritten; loose pen-and-paper letters) + Fragment Mono (monospace; nails on a ruler).
+Mention: 'cannabis dispensary logo' softly, with "say,", under eight words. Open with the body font's name.
+-> "Fragment Mono lays its letters out like nails on a ruler, while Shadows Into Light stays loose (say, on a
+    cannabis dispensary logo). That loose hand against rigid spacing is the whole charm."
+Why: the kind of work appears once, in a parenthetical, never as the point.
+
+Brief: Space Mono (monospace; stencil-like; fixed width) + Marvel (plain sans; big open e and a). Mention: 'status
+bar and tabs' as a parenthetical. Open with how the body font reads. Sentence two begins with the body font's name.
+-> "Tight, open-eyed letters read like one marker line beneath Space Mono's code-style stencil (a status bar and tabs,
+    say). Marvel does the close, quick reading, while Space Mono does the technical shouting with its fixed-width
+    letters."
+Why: when two lines of the brief pull against each other, keep both: open with how the body reads, but begin sentence
+two with its name, as Rhythm requires.
+
+---------------------------------------------------------------------
+BAD EXAMPLES (real text from earlier passes) AND THE FIX
+---------------------------------------------------------------------
+BAD (material soup; passes every length rule, says nothing):
+  "Chubbo plants dark ash gaps and full wool rings and cool cork rings. Miriam Libre draws full zinc bands and
+   hollow bamboo forms and wet tar spines."
+Problem: adjective + material + shape, repeated. Nothing about how either font looks. A reader learns nothing.
+FIX: go to the brief, take two facts, say them plainly:
+  "Chubbo is heavy and round, its letters packed tight. Miriam Libre keeps a lighter, open line with a tall lowercase."
+
+BAD (no clear subject and verb):
+  "Wide-open joins shape Noto Sans Lisu shows wide-open s curves under Alien Encounters."
+FIX: "Noto Sans Lisu keeps its s curves wide open under Alien Encounters." One font, one verb, one thing you can see.
+
+BAD (a font named twice, in two places):
+  "Noto Sans Old Turkic holds a firm plaque under Oswald above Noto Sans Old Turkic."
+FIX: name each font once per sentence, with a clear role: one is the heading, one is the body.
+
+BAD (a trait phrase glued to a verb that does not fit):
+  "Short-looking ascenders above a tall body mark Fanwood Text, with wide letter entrances."
+FIX: "Fanwood Text has short ascenders and a tall lowercase body."
+
+BAD (empty closer): "...is the pair's quiet hinge." / "...is the pairing here now."
+FIX: end on a fact: what the body font does on the page, or what the heading does that the body does not.
+
+BAD (stock opener): "Following the block, Erode shows..." / "After each folio, ..." / "Beside this heading, ..."
+FIX: open with a font name, a trait, or a feeling.
+
+BAD (typo): "a oval cluster". FIX: "an oval" (and say what it is).
+
+---------------------------------------------------------------------
+FIVE-SECOND SELF-TEST (run it on every description before you save the file)
+---------------------------------------------------------------------
+  1. Say it aloud to a friend. Could they picture ONE concrete thing about each font?  If not, rewrite.
+  2. Does each sentence have a subject and a verb that fit together?  If not, rewrite.
+  3. Do both font names appear exactly as spelled, once per sentence at most?
+  4. Is there at most one comparison, and does it restate a brief fact?
+  5. Does it differ in structure from the other descriptions in this file?  Change it if it matches the one above it.
+
+---------------------------------------------------------------------
+THE LOOP (exact commands; run them from /Users/eddy/Developer/projects/font-pond-desc-kit/scripts/descriptions)
+---------------------------------------------------------------------
+  1. python3 -I grok-kit.py make --size 6        (writes small batch files; 6 briefs each)
+  2. For each batch gNNNN.txt, in order: write the six descriptions BY HAND, one at a time, then save
+     data-out/desc-work/grok/out/gNNNN.json  (one JSON object, ids exactly as in the brief, no code fence).
+  3. python3 -I grok-kit.py verify  data-out/desc-work/grok/out/gNNNN.json
+        It lists every description that fails and why, in plain words. Fix each one IN THE FILE, and run verify
+        again until it says ALL OK. Only then go to the next batch.
+  4. After every 10 batches: python3 -I grok-kit.py check
+        It keeps what passes and queues the rest. If it prints STOP, slow down and re-read this guide.
+  5. After every 50 batches (and when everything is written): python3 -I grok-kit.py audit
+        It prints 15 random descriptions and counts. Read them yourself. If any reads like the BAD examples,
+        fix the habit that caused it before writing more.
+  6. When 'make' says 0 left: run check, audit, then status, and report (format below).
+
+WHAT YOU MUST NOT DO (these are the ways earlier passes went wrong)
+  - Do NOT produce descriptions with a script, a template, a loop, a word list, a regular expression or a
+    find-and-replace. Every description is written by you, by hand, from its own brief. If the checker shows many
+    descriptions sharing one sentence shape, it will pull them back and the whole run will be redone.
+  - Do NOT fill the briefs' facts with invented images. Use only facts in the brief.
+  - Do NOT edit any script, any file under src/, run git, deploy, or call any paid service.
+  - Do NOT skip 'verify'. It is the only thing that tells you if a sentence says nothing.
+  - Do NOT touch out/done/ or accepted.json by hand.
+
+WHEN YOU ARE STUCK
+  - A brief with facts that contradict each other: use only the two facts that do not conflict.
+  - A brief with almost nothing ("Build: plain"): say what the Feel line says in plain words, and put the detail
+    on the other font. Do not invent traits.
+  - A "FIX THIS ONE" line: it tells you what the last try broke. Write a NEW description from the brief. Do not
+    patch the old text.
+  - If you hit a usage or rate limit, stop. Everything in out/ is saved progress.
+
+WHEN YOU FINISH, REPORT
+  1. status counts, 2. the audit's numbers and its 15 samples (copy them exactly), 3. ids that keep failing and why,
+  4. anything odd you noticed in the briefs.

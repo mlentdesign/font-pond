@@ -1,0 +1,53 @@
+[gen-gf-ubuntu-sans-mono-archivo]
+Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a monospace heading with a sans-serif body; heading has sign-shop vinyl cut to a single line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-ubuntu-sans-mono-fs-merriweather-sans]
+Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
+Body: Merriweather Sans (sans-serif). Feel: neutral, clean. Build: tall lowercase that makes words look sturdy and large; an e whose eye opens clearly to the right
+Difference between them: heading has letters that look bent from a single wire vs body low; a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-ubuntu-sans-mono-fs-supreme]
+Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
+Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
+Difference between them: a monospace heading with a sans-serif body; heading has wire-bent s curves that never thin at the spine vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-ubuntu-sans-mono-manrope]
+Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
+Body: Manrope (sans-serif). Feel: approachable, clean. Build: a bright open gap at every curved letter's mouth; a minimal cap-to-lowercase step; a pen line that holds one width throughout
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-ubuntu-sans-mono-satoshi]
+Heading: Ubuntu Sans Mono (monospace). Feel: precise, technical. Build: a minimal cap-to-lowercase step; distinct gaps in c, e and s; a steady pen pressure from first letter to last
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how a longer stretch of the body reads.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-underdog-bitter]
+Heading: Underdog (display). Feel: expressive, commanding. Build: no shift in weight along any curve; a c-shape opened wide like a horseshoe
+Body: Bitter (slab-serif). Feel: dependable, grounded. Build: a very large lowercase eye; a gap you can see through in each s
+Difference between them: heading has a signage-like plainness in every line weight vs body low; a display heading with a slab-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'slab-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence two begins with the body font's name.

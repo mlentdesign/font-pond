@@ -1,0 +1,3 @@
+verify: START-HERE asks to cd into font-pond-desc-kit/scripts/descriptions; always-on rules say never cd. Absolute path to grok-kit.py works, so I used that.
+gen-dafont-minecraftia-gf-noto-serif-ottoman-siyaq: Difference says heading has strong thick-thin tension; Heading Build does not. Trusted Heading/Body Build.
+b082 gen-gf-vibes-fs-karma: first verify failed on comma-soup (5 commas); rewritten with fewer commas, then ALL OK.

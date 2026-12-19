@@ -1,0 +1,11 @@
+{
+ "updated": "2026-11-22 15:57:49",
+ "left_before": 2378,
+ "done_this_run": 101,
+ "failed_this_run": 0,
+ "input_tokens": 3685160,
+ "output_tokens": 221423,
+ "weekly_pct_at_start": 15.0,
+ "weekly_pct_now": 25.0,
+ "stop_reason": "STOP-LEAN file"
+}

@@ -1,0 +1,56 @@
+19:06 in_progress {'processing': 55, 'succeeded': 0, 'errored': 0, 'canceled': 0, 'expired': 0}
+19:08 in_progress {'processing': 55, 'succeeded': 0, 'errored': 0, 'canceled': 0, 'expired': 0}
+19:10 ended {'processing': 0, 'succeeded': 55, 'errored': 0, 'canceled': 0, 'expired': 0}
+{
+ "asked": 544,
+ "passed": 245,
+ "failed": 299,
+ "usage": {
+  "in": 319448,
+  "out": 55590,
+  "errors": 0
+ },
+ "fail_reasons": [
+  [
+   "sentence",
+   188
+  ],
+  [
+   "missing-heading-name",
+   69
+  ],
+  [
+   "words",
+   69
+  ],
+  [
+   "and-chain",
+   22
+  ],
+  [
+   "phrase:a longer passage",
+   16
+  ],
+  [
+   "no-comma-soup",
+   7
+  ],
+  [
+   "phrase:the page a",
+   6
+  ],
+  [
+   "jargon",
+   5
+  ],
+  [
+   "sentences-3",
+   4
+  ],
+  [
+   "person:reader",
+   3
+  ]
+ ],
+ "est_cost_usd": 0.6
+}

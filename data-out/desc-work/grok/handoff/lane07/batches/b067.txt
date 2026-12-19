@@ -1,0 +1,89 @@
+[gen-fs-oswald-gf-cascadia-mono]
+Heading: Oswald (display). Feel: confident, strong. Build: tightly knit rows of text
+Body: Cascadia Mono (sans-serif). Feel: modern, professional. Build: curves as thick as the straight stems; a compact skyline where capitals blend into lowercase; letters standing like pins in a wide board
+Difference between them: heading has low vs body a plain, unshaded line that never swells; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-dafont-dogica-gf-mozilla-headline]
+Heading: Dogica (display). Feel: heavy, commanding. Build: lowercase rising close to capitals; a distinctly wide tracking value; a clear opening at the end of every curve
+Body: Mozilla Headline (sans-serif). Feel: approachable, contemporary. Build: big-bodied lowercase letters; a splayed c terminal
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-metamorphous-gf-noto-serif-ethiopic]
+Heading: Metamorphous (display). Feel: commanding, distinctive. Build: large sidebearings all around; a high-set midline; a soft difference between fat and slim strokes
+Body: Noto Serif Ethiopic (serif). Feel: bookish, classic. Build: words that read as solid blocks rather than skylines; modest stroke modulation
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-vast-shadow-gf-noto-sans-nandinagari]
+Heading: Vast Shadow (display). Feel: vintage, eye-catching. Build: every stroke cut to one width; a tall mean line; letters with plenty of space on either side
+Body: Noto Sans Nandinagari (sans-serif). Feel: approachable, neutral. Build: openings that stay generous at every weight; short ascenders and a big lowercase body
+Difference between them: heading has strokes like fine rope laid in letter shapes vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-groovy-gf-noto-sans-sc]
+Heading: Groovy (display). Feel: friendly, funky. Build: a narrow slit where the c almost closes; loosely tracked lowercase; constant-width arms and legs
+Body: Noto Sans SC (sans-serif). Feel: neutral, modern. Build: chalk curves that stop well before closing; ascenders that barely clear the x-height
+Difference between them: a display heading with a sans-serif body; closed heading letters vs open body letters
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-offside-gf-noto-sans-gunjala-gondi]
+Heading: Offside (display). Feel: expressive, commanding. Build: curves that refuse to close; widely tracked type; a quiet, level beat with no accents of weight
+Body: Noto Sans Gunjala Gondi (sans-serif). Feel: contemporary, modern. Build: lowercase strokes as tall as a thick crayon mark; terminals cut back to leave a big gap
+Difference between them: heading has a smooth drawn-wire feel across the whole sentence vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-fs-bevellier-gf-noto-sans-rejang]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Noto Sans Rejang (sans-serif). Feel: professional, contemporary. Build: lowercase counters like wide glass portholes; distinct open gaps in c, e, s, and a
+Difference between them: heading has neon tubing bent into letters of constant thickness vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-bellota-text-gf-im-fell-english-sc]
+Heading: Bellota Text (display). Feel: commanding, distinctive. Build: open c, e, and s shapes; no calligraphic shading to guide the eye
+Body: IM Fell English SC (serif). Feel: editorial, bookish. Build: a middle path between monoline strokes and razor-thin hairlines; a, c, e, and s with open throats
+Difference between them: a display heading with a serif body; heading has a marker-like constant line vs body a soft modulation like hand-drawn ink lines
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with the heading font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-dogica-gf-julius-sans-one]
+Heading: Dogica (display). Feel: heavy, commanding. Build: lowercase rising close to capitals; a distinctly wide tracking value; a clear opening at the end of every curve
+Body: Julius Sans One (sans-serif). Feel: clean, approachable. Build: minimal difference between capital height and lowercase height; big stretches of blank space between letters; an open-ended look on every curved letter
+Difference between them: heading has low vs body no tapering like a quill's pressure would make; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-balsamiq-sans-gf-barlow]
+Heading: Balsamiq Sans (display). Feel: bold, expressive. Build: the constant weight of a stencil-cut channel; a line without any tight, pinched curves
+Body: Barlow (sans-serif). Feel: approachable, contemporary. Build: c shapes with tips pulled well apart; neon-tube style constant strokes
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).

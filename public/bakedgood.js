@@ -206,6 +206,13 @@
     const extra = visitDetails();
     const mark = ownerMark();
     if (mark) extra.visitor_id = mark;
+    // Landing or signed in: a Firebase sign-in saves itself in this browser, so its presence says the
+    // visitor is signed in. Only the words "yes" or "no" are sent, never who they are.
+    try {
+      let si = "no";
+      for (let i = 0; i < localStorage.length; i++) if ((localStorage.key(i) || "").indexOf("firebase:authUser:") === 0) { si = "yes"; break; }
+      extra.signed_in = si;
+    } catch {}
     const base = window.gtag;
     window.gtag = function () {
       const a = Array.prototype.slice.call(arguments);
@@ -218,10 +225,18 @@
       window.gtag("js", new Date());
       window.gtag("config", id, { allow_google_signals: ads, allow_ad_personalization_signals: ads });
     }
-    const s = document.createElement("script");
-    s.async = true;
-    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
-    document.head.appendChild(s);
+    // Google's script (and the second one it pulls in for the umbrella property) is ~360 KB. Everything above
+    // is already queued on dataLayer, so fetching it after the page has loaded and gone idle loses no
+    // visits or events, and stops it competing with the page's own first paint on slow connections.
+    const fetchGtag = () => {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+      document.head.appendChild(s);
+    };
+    const whenIdle = () => (window.requestIdleCallback ? window.requestIdleCallback(fetchGtag, { timeout: 3000 }) : setTimeout(fetchGtag, 1500));
+    if (document.readyState === "complete") whenIdle();
+    else window.addEventListener("load", whenIdle, { once: true });
   }
 
   function stopGA() {

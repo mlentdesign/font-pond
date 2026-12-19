@@ -1,0 +1,151 @@
+{
+ "updated": "Nov 26, 9:35 AM ET",
+ "total": 60000,
+ "status": "Least-edits cleanup done and merged locally. Not published",
+ "watch": [
+  "musts"
+ ],
+ "watch_names": {
+  "musts": "least-edits cleanup, 793 on the list"
+ },
+ "stats": [
+  {
+   "n": "60,000",
+   "l": "Pairs with a description in the local site file (0 blank)"
+  },
+  {
+   "n": "52,818",
+   "l": "Pass every written rule"
+  },
+  {
+   "n": "7,182",
+   "l": "Small leftovers: name said twice or a word or two long"
+  },
+  {
+   "n": "0",
+   "l": "Published from this round so far"
+  }
+ ],
+ "stand_note": "Merged into the local site file on Nov 26 at 7:54 AM ET, after a backup. The live site is unchanged: nothing is built or published until you say yes.",
+ "groups": [
+  {
+   "name": "Pass every rule",
+   "count": 49218,
+   "what": "Meet every written rule. A 277-text spot check suggests about 3 in 100 still hold a small factual slip and about 2 in 100 read garbled; which ones is unknown without reading all of them.",
+   "plan": "Keep. Only the most thorough plan reads them all."
+  },
+  {
+   "name": "Known problem, now rewritten",
+   "count": 793,
+   "what": "434 mention a material or object the font's facts never give, 305 say both font names twice, 68 were flagged by the spot check as wrong or garbled.",
+   "plan": "Done. All 793 rewritten with Sonnet and passing; none set aside."
+  },
+  {
+   "name": "Font name said twice",
+   "count": 5660,
+   "what": "Correct, but one font's name appears twice, which can read clumsy. In a blind test the rewrite was preferred 72 times, the original 13.",
+   "plan": "Middle plan rewrites all of them."
+  },
+  {
+   "name": "One or two words over length",
+   "count": 1522,
+   "what": "41 or 42 words where the rule says 40. You said leave these.",
+   "plan": "Keep as is (the middle plan can tidy them)."
+  },
+  {
+   "name": "Rewritten earlier, all pass",
+   "count": 2807,
+   "what": "The texts with real rule failures (2,707) and 100 over-length ones, already rewritten and passing.",
+   "plan": "Done."
+  }
+ ],
+ "meter_note": "Shared across all your Macs and chats. Measured cost on Sonnet: 100 rewrites use about 3 points of the five-hour window; 100 quality checks use about 1.4. Ten points of the five-hour window are about 1 point of the weekly limit. The weekly limit resets tonight, so what is unused this week does not carry over.",
+ "plans": [
+  {
+   "name": "1. Least edits",
+   "pick": "Done",
+   "what": "Merge the 3,515 ready texts and the 2,052 fixes, and rewrite only the 793 texts with a known problem.",
+   "rows": [
+    [
+     "Texts rewritten",
+     "793"
+    ],
+    [
+     "Five-hour window",
+     "about 24%"
+    ],
+    [
+     "Weekly limit",
+     "about 2.5%"
+    ],
+    [
+     "Running time",
+     "23 minutes (measured)"
+    ]
+   ],
+   "leaves": "Leaves 5,660 texts with a repeated name, 1,522 slightly long, and the unknown 3-in-100 factual slips among texts nobody has read."
+  },
+  {
+   "name": "2. Middle",
+   "what": "Plan 1, plus rewrite every repeated-name text and every over-length text.",
+   "rows": [
+    [
+     "Texts rewritten",
+     "about 7,980"
+    ],
+    [
+     "Five-hour window",
+     "about 240% (2.5 windows)"
+    ],
+    [
+     "Weekly limit",
+     "about 24%"
+    ],
+    [
+     "Running time",
+     "about 5.5 hours, spread over 10 to 15"
+    ]
+   ],
+   "leaves": "Every text passes every written rule. Still leaves the unknown factual slips among texts nobody has read."
+  },
+  {
+   "name": "3. Most thorough",
+   "what": "Plan 2, plus a fact and quality check of all 60,000, a second opinion on everything flagged, and a rewrite of each confirmed problem.",
+   "rows": [
+    [
+     "Texts checked",
+     "60,000"
+    ],
+    [
+     "Texts rewritten",
+     "about 11,000"
+    ],
+    [
+     "Five-hour window",
+     "about 1,330% (13 to 14 windows)"
+    ],
+    [
+     "Weekly limit",
+     "about 133%, so it spans two weeks"
+    ],
+    [
+     "Running time",
+     "about 3 days around the clock"
+    ]
+   ],
+   "leaves": "The only plan that finds factual slips in texts that pass the rules. The checker is noisy: about 5 of every 6 things it flags turn out fine, which is why it needs the second opinion."
+  }
+ ],
+ "findings": [
+  "New instructions: 86 of 100 first drafts pass, up from 69 of 100 on the same pairs.",
+  "Final merge: all 60,000 pairs have a text, 0 blank, 0 unexpected rule failures. 52,818 pass every rule.",
+  "Spot check of 277 rule-passing texts: the checker flagged 51 as contradicting the facts. Reading the flags by hand, about 1 in 6 is real (for example 'uncrowded' for a font whose facts say tightly packed). That is roughly 3 in 100 texts.",
+  "5 of the 277 (about 2 in 100) were flagged as garbled, such as a sentence that stops making sense.",
+  "The 'clumsy' grade is unreliable: the same text got the same grade only 51 of 98 times."
+ ],
+ "next": [
+  "Done: 793 known-problem texts rewritten, and all 60,000 merged into the local site file.",
+  "Your call: stop at plan 1, or go on to plan 2 or 3.",
+  "Your yes is needed before anything is built or published."
+ ]
+}

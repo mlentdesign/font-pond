@@ -1,0 +1,66 @@
+{
+ "gen-almendra-display-gf-odor-mean-chey": {
+  "text": "Almendra Display carries an ornate, bookish air, its letters staying wide open. Odor Mean Chey squeezes the mouths of its a, e and s nearly shut, and that tight, tall-lowercase text serif lends the pairing a dignified, editorial seriousness beside the headline's more open flourish.",
+  "fails": [
+   "words-45",
+   "sentence-length-31"
+  ]
+ },
+ "gen-amatic-sc-fs-technor": {
+  "text": "Technor reads like glowing neon tubing, every stroke the same thickness, with wide, welcoming bowls. Amatic SC sits above it in quirky, rustic pen-and-paper lettering, and a longer stretch of Technor stays crisp and easy to follow.",
+  "fails": [
+   "and-chain"
+  ]
+ },
+ "gen-amatic-sc-gf-noto-sans-newa": {
+  "text": "Amatic SC looks squeezed out of a tube in one steady line, rustic and quirky. Noto Sans Newa is a plain sans with a clearly open e and tall counters, so a longer passage reads smoothly beneath the handwritten headline.",
+  "fails": [
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-amatic-sc-gf-noto-sans-tai-le": {
+  "text": "Noto Sans Tai Le has strokes that taper off before touching and barely any step from capitals to lowercase, which gives the body text a soft, even texture. Amatic SC adds a rustic, hand-drawn headline, and a long read stays relaxed and unfussy.",
+  "fails": [
+   "words-43",
+   "sentence-length-25"
+  ]
+ },
+ "gen-amatic-sc-gf-noto-traditional-nushu": {
+  "text": "Quirky, hand-drawn, and rustic all at once. Noto Traditional Nushu takes over with broad-nibbed strokes and bowls that fill the line, while Amatic SC handles the personality up top and the sans handles the steady reading below.",
+  "fails": [
+   "sentence-length-7"
+  ]
+ },
+ "gen-audiowide-fs-technor": {
+  "text": "Futuristic and tile-like, Audiowide spaces its glyphs with wide grout lines and tall lowercase. Technor, a sans-serif, follows in glowing neon-tube strokes that stay open and legible, so the headline supplies the attitude and the body supplies the clarity.",
+  "fails": [
+   "sentence-length-25"
+  ]
+ },
+ "gen-audiowide-gf-esteban": {
+  "text": "Futuristic, tile-like letters up top. Esteban settles into a refined text serif with a wide-open e and gently slimmer thin parts, so a longer passage reads comfortably beneath Audiowide's single, unchanging line weight.",
+  "fails": [
+   "sentence-length-5",
+   "phrase:a longer passage"
+  ]
+ },
+ "gen-bebas-neue-gf-halant": {
+  "text": "Tight, stacked and commanding, Bebas Neue draws every stroke at one fixed thickness. Bebas Neue does best at forceful, compact headings, while Halant, a text serif with faint thick-thin shading and a tall x-height, does best at traditional, authoritative paragraphs.",
+  "fails": [
+   "sentence-length-26",
+   "no-comma-soup"
+  ]
+ },
+ "gen-boska-fs-chillax": {
+  "text": "Chillax reads relaxed and casual, like spaghetti laid out in letters, a sans-serif with pen-lifted curves left open. Boska counters with bold verticals and whisper-thin horizontals, giving the page a stage-like drama over that easy line.",
+  "fails": [
+   "phrase:the page a"
+  ]
+ },
+ "gen-boska-fs-epilogue": {
+  "text": "Epilogue reads contemporary and approachable, a wire-like sans-serif with tall-bodied lowercase and stubby ascender tips that look unclamped. Its strongest quality is contrast: Boska's bulging, tapering curves against that constant line.",
+  "fails": [
+   "jargon"
+  ]
+ }
+}

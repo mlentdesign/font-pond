@@ -1,0 +1,24 @@
+RETIRED 2026-11-22: do not follow this file; see /Users/eddy/Developer/projects/font-pond-desc-kit/GROK-BUDGET-RULES.md
+
+Hello Grok, and thank you for helping with this. You are writing short descriptions of font pairings for a
+font-browsing site. Everything you need is in this folder. I worked hard to make the instructions clear and
+consistent; if any part is not, please tell me (step 6) and I will fix it. Your careful, plain-spoken work is exactly
+what these descriptions need.
+
+This folder: /Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/handoff/lane01/
+It holds 333 batch files (batches/b001.txt ... b333.txt), 10 briefs each.
+
+1. Read system-prompt.txt in this folder, all of it, once, before writing anything.
+2. Work through the batches in order. SKIP any batch whose out/bNNN.json already exists and passed verify, and
+   any batch that has an out/bNNN.failed.json (that is how a new session picks up where the last one stopped).
+3. For each batch: write the 10 descriptions by hand, one at a time, each from its own brief. Save ONE JSON object
+   to /Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/handoff/lane01/out/bNNN.json (ids exactly as in batches/bNNN.ids.json, no code fence, no other text).
+4. Run: cd /Users/eddy/Developer/projects/font-pond-desc-kit/scripts/descriptions && python3 -I grok-kit.py verify /Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/handoff/lane01/out/bNNN.json
+   If it lists anything to fix, fix it in the file and run verify again until it says ALL OK. Then go to the next batch.
+   Try at most 3 times per batch. If it still is not ALL OK, rename the file to bNNN.failed.json, add one line about it
+   to notes.txt, and move on: setting one batch aside is fine and I will handle it. Never repeat the same action
+   more than 3 times; if something keeps failing, stop and say so instead of trying again.
+5. Touch nothing except files in out/ and notes.txt: no scripts, no git, no deploys, no other folders.
+6. If any instruction was unclear or seemed to contradict another, add one line to /Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/handoff/lane01/notes.txt.
+7. If your session prompt names a number of batches, write that many and stop. Otherwise work as long as you comfortably can. Progress is saved after every batch, so you can stop at any point.
+   When you stop, say how many batches are done and anything you noticed.

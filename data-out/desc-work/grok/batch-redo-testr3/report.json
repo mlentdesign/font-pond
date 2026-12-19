@@ -1,0 +1,33 @@
+{
+ "asked": 30,
+ "passed": 18,
+ "failed": 12,
+ "usage": {
+  "in": 17577,
+  "out": 3006,
+  "errors": 0
+ },
+ "fail_reasons": [
+  [
+   "sentence",
+   7
+  ],
+  [
+   "words",
+   4
+  ],
+  [
+   "missing-heading-name",
+   4
+  ],
+  [
+   "and-chain",
+   2
+  ],
+  [
+   "missing",
+   1
+  ]
+ ],
+ "est_cost_usd": 0.03
+}

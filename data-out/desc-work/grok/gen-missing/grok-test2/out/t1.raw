@@ -1,0 +1,13 @@
+I'll read the onboarding notes and the verify script first so the ten descriptions match the checker, then write and save them.
+
+I'll inspect the verifier and a few passing examples so the wording, length, and names match what it actually checks.
+
+I'll check the previous test failures and the exact briefs so this batch doesn't repeat those mistakes.
+
+I'll check whether verify's batch-id lookup could collide, then write the file.
+
+Writing the ten descriptions into the JSON file, then running verify.
+
+Word counts look good. Running verify with an absolute path, and logging the Tend task correctly.
+
+Saved `grok-test2/out/t1.json` (10 ids). Verify: **ALL OK, save and move on.**

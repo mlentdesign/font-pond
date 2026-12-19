@@ -1,0 +1,33 @@
+I'll start by reading the lane handoff and the Grok onboarding doc so I follow the right process.
+
+Next I’ll load the system prompt and see which batches are already done so I can pick up in order.
+
+The out folder listing was truncated; I’ll find the last completed batch and any failed files so I can start at the right place.
+
+Next batch is b078. I’ll read those briefs and write the first set of ten.
+
+I’ll glance at a recent passing batch so this set stays in the same register, then write b078.
+
+Writing b078 now, then I’ll run verify.
+
+b078 passed. Reading b079 next.
+
+b078 is good. Drafting b079 with more varied openings, then verifying.
+
+b079 passed. Reading b080.
+
+Finished **5 batches** this session: **b078–b082**. All five verified ALL OK. No failures.
+
+| Batch | Status |
+|---|---|
+| b078 | ALL OK (1 comma-soup fix, then passed) |
+| b079 | ALL OK first try |
+| b080 | ALL OK first try |
+| b081 | ALL OK first try |
+| b082 | ALL OK first try |
+
+Next session should start at **b083**. Out folder now has b001–b082; no `.failed.json` files.
+
+**Noticed:** the same incomplete Difference pattern (`vs body low`) is still in these briefs (already logged in `notes.txt`). A few fonts repeat across batches (Capture Smallz, Tourney, Starborn, Fuzzy Bubbles); worded each pairing from its own brief. Reading notes in b081/b082 were rephrased without the banned “small doses / handful of lines / long passage” closers.
+
+Hollow claim logged. Five batches (b078–b082) are done and verified.

@@ -1,0 +1,21 @@
+11-25 00:54:51 start: 20 pairs to write (656 on the list, 0 already written here, 0 set aside), call budget 26, meter {'session': 20, 'weekly_all': 3}
+11-25 00:56:47 wave 1: {"written": 20, "set_aside": 0, "calls": 4, "minutes": 1.9, "meter": {"session": 22, "weekly_all": 3}}
+11-25 00:56:52 end: {"stopped_because": "list finished", "written": 20, "set_aside": 0, "not_reached": 636, "accepted_failing_recheck": 0, "overused_count": 0, "calls": 4, "tokens": {"in": 8, "cache_read": 5322, "cache_write": 15640, "out": 19603}, "minutes": 2.0, "meter_end": {"session": 22, "weekly_all": 3}}
+11-25 00:57:27 start (thinking off): 20 pairs to write (656 on the list, 20 already written here, 0 set aside), call budget 26, meter {'session': 27, 'weekly_all': 4}
+11-25 00:59:37 wave 1: {"written": 40, "set_aside": 0, "calls": 4, "minutes": 2.2, "meter": {"session": 29, "weekly_all": 4}}
+11-25 00:59:39 end: {"stopped_because": "list finished", "written": 40, "set_aside": 0, "not_reached": 616, "accepted_failing_recheck": 0, "overused_count": 6, "calls": 4, "tokens": {"in": 8, "cache_read": 10644, "cache_write": 9158, "out": 11473}, "minutes": 2.2, "meter_end": {"session": 29, "weekly_all": 4}}
+11-25 01:00:08 start (thinking off): 616 pairs to write (656 on the list, 40 already written here, 0 set aside), call budget 206, meter {'session': 29, 'weekly_all': 4}
+11-25 01:04:35 wave 1: {"written": 139, "set_aside": 1, "calls": 14, "minutes": 4.5, "meter": {"session": 34, "weekly_all": 5}}
+11-25 01:10:10 wave 2: {"written": 238, "set_aside": 2, "calls": 27, "minutes": 10.0, "meter": {"session": 40, "weekly_all": 5}}
+11-25 01:14:38 wave 3: {"written": 338, "set_aside": 2, "calls": 42, "minutes": 14.5, "meter": {"session": 43, "weekly_all": 6}}
+11-25 01:18:18 wave 4: {"written": 431, "set_aside": 9, "calls": 56, "minutes": 18.2, "meter": {"session": 45, "weekly_all": 6}}
+11-25 01:22:39 wave 5: {"written": 531, "set_aside": 9, "calls": 68, "minutes": 22.5, "meter": {"session": 51, "weekly_all": 7}}
+11-25 01:26:30 wave 6: {"written": 631, "set_aside": 9, "calls": 81, "minutes": 26.4, "meter": {"session": 53, "weekly_all": 7}}
+11-25 01:27:17 wave 7: {"written": 647, "set_aside": 9, "calls": 84, "minutes": 27.2, "meter": {"session": 53, "weekly_all": 7}}
+11-25 01:27:21 end: {"stopped_because": "list finished", "written": 647, "set_aside": 9, "not_reached": 0, "accepted_failing_recheck": 0, "overused_count": 256, "calls": 84, "tokens": {"in": 168, "cache_read": 223524, "cache_write": 278954, "out": 356749}, "minutes": 27.2, "meter_end": {"session": 53, "weekly_all": 7}}
+11-25 01:27:55 start (thinking off): 9 pairs to write (656 on the list, 647 already written here, 0 set aside), call budget 23, meter {'session': 53, 'weekly_all': 7}
+11-25 01:28:25 wave 1: {"written": 655, "set_aside": 1, "calls": 3, "minutes": 0.5, "meter": {"session": 55, "weekly_all": 7}}
+11-25 01:28:27 end: {"stopped_because": "list finished", "written": 655, "set_aside": 1, "not_reached": 0, "accepted_failing_recheck": 0, "overused_count": 262, "calls": 3, "tokens": {"in": 6, "cache_read": 7983, "cache_write": 6295, "out": 1460}, "minutes": 0.5, "meter_end": {"session": 55, "weekly_all": 7}}
+11-25 01:28:53 start (thinking off): 1 pairs to write (656 on the list, 655 already written here, 0 set aside), call budget 23, meter {'session': 55, 'weekly_all': 7}
+11-25 01:29:12 wave 1: {"written": 656, "set_aside": 0, "calls": 2, "minutes": 0.3, "meter": {"session": 55, "weekly_all": 7}}
+11-25 01:29:19 end: {"stopped_because": "list finished", "written": 656, "set_aside": 0, "not_reached": 0, "accepted_failing_recheck": 0, "overused_count": 262, "calls": 2, "tokens": {"in": 4, "cache_read": 5322, "cache_write": 1669, "out": 1030}, "minutes": 0.4, "meter_end": {"session": 55, "weekly_all": 7}}

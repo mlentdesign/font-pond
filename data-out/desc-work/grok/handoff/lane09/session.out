@@ -1,0 +1,19 @@
+I'll read the lane handoff and onboarding docs first so I follow the exact session limits.
+
+Next I’ll load the system prompt and see which lane09 batches are already done so I start at the first unfinished one.
+
+I’ll find the first unfinished batch and log the Tend task before writing.
+
+I’ll check how verify counts words after name-replacement so the first batch stays inside the limits.
+
+I’ll count masked vs unmasked word lengths for the b082 drafts, then write the file.
+
+Counts look good. Writing b082 and running verify.
+
+b082 passed. Reading b083 next.
+
+Finished **5 batches** this session: **b082–b086** (50 descriptions). Each passed `verify` with ALL OK. None failed.
+
+Pickup for the next session: **b087**. Out now goes through **b086** (86 json files, no `.failed.json`).
+
+One fix along the way: b084’s Press Start 2P line used the jargon `hairline-free`; rewrote to `single-weight` and re-verified.

@@ -1,0 +1,89 @@
+[gen-fs-bevellier-gf-gafata]
+Heading: Bevellier (display). Feel: sophisticated, graceful. Build: a flat, stencil-cut feel from strokes of single weight; very close sidebearings on every glyph; a high, wide-looking lowercase with squat ascenders
+Body: Gafata (sans-serif). Feel: contemporary, professional. Build: a tall band of letters with short stalks above; a wide-eyed look to each lowercase e
+Difference between them: heading has a drawn-with-a-ruler-and-compass feel to the line vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-neon-gf-noto-sans-meetei-mayek]
+Heading: Neon (display). Feel: glowing, vibrant. Build: uninterrupted line width on every letter; tall lowercase forms like stamped metal type; open spacing between all glyph pairs
+Body: Noto Sans Meetei Mayek (sans-serif). Feel: contemporary, modern. Build: rounds that gap like a cracked bangle; large lowercase eyes
+Difference between them: a display heading with a sans-serif body; heading has a sense of one constant pen width throughout vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-over-there-gf-labrada]
+Heading: Over There (display). Feel: vintage-military, commanding. Build: the look of letters drawn by a fixed-width nib; plenty of white space between neighboring glyphs
+Body: Labrada (serif). Feel: dignified, bookish. Build: wide openings on small letters
+Difference between them: a display heading with a serif body; heading has a consistently thick-only outline vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-capture-smallz-gf-krub]
+Heading: Capture Smallz (display). Feel: raw, tactical. Build: big-bodied lowercase letters
+Body: Krub (sans-serif). Feel: contemporary, neutral. Build: a pronounced x-height; pen-lifted curves that leave the loop unfinished
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence two begins with a link word such as 'And' or 'While', or with 'that' plus a plain description of the body font (for example 'That serif').
+
+[gen-gf-tilt-neon-gf-heebo]
+Heading: Tilt Neon (display). Feel: bold, commanding. Build: a splayed c terminal; a tube-like, constant-width stroke; a large x-height with short ascenders
+Body: Heebo (sans-serif). Feel: neutral, professional. Build: a tall central band of text; curves that stop short instead of closing in
+Difference between them: a display heading with a sans-serif body; heading has no calligraphic swell on any downstroke vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-cherry-swash-gf-lunasima]
+Heading: Cherry Swash (display). Feel: commanding, distinctive. Build: a c-shape opened wide like a horseshoe; diagonals as heavy as the verticals
+Body: Lunasima (sans-serif). Feel: clean, contemporary. Build: c tips that never creep toward touching
+Difference between them: heading has a w with no thick or thin strokes vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: Only if it fits: frame the sizing hint as what happens if the heading is made small, or the body large.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-tektur-gf-noto-sans-tagbanwa]
+Heading: Tektur (display). Feel: expressive, distinctive. Build: generous terminal openings on every curve; a pipe-cleaner look to the strokes; lowercase with outsized proportions
+Body: Noto Sans Tagbanwa (sans-serif). Feel: clean, modern. Build: open curves with clear gaps; lowercase filling most of the height
+Difference between them: heading has a pen-plotter smoothness under the gaze vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-funnel-display-gf-noto-sans-psalter-pahlavi]
+Heading: Funnel Display (display). Feel: expressive, commanding. Build: spaghetti-like, same-width strokes; c tips that never creep toward touching; a low contrast between capital height and body height
+Body: Noto Sans Psalter Pahlavi (sans-serif). Feel: professional, approachable. Build: gaping mouths on the e; barely rising capitals
+Difference between them: a display heading with a sans-serif body; heading has no tapering like a quill's pressure would make vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-megrim-gf-lexend-mega]
+Heading: Megrim (display). Feel: angular, futuristic. Build: every stroke ending at the same measured thickness; a c as open as a bent paperclip; a skyward x-height line
+Body: Lexend Mega (sans-serif). Feel: approachable, modern. Build: a drawn-with-one-nib look; a body height that nearly matches the capitals; a visible gap between the ends of every c
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-nixie-one-fs-asap]
+Heading: Nixie One (display). Feel: nostalgic, retro-tech. Build: open curves with clear gaps; a constant stroke from top to baseline
+Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the heading font's name. Second sentence: Only if it fits: say what to do with the body font's size, and not the heading's.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

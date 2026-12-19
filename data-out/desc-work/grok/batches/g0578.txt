@@ -1,0 +1,53 @@
+[gen-silkscreen-poppins]
+Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
+Body: Poppins (sans-serif). Feel: modern, clean. Build: no thick-thin flicker catching the eye; rope-loose curves that never knot at the ends; lowercase letters with a tall, sturdy body
+Difference between them: a display heading with a sans-serif body; moderate vs high lowercase height
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-silkscreen-rubik]
+Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
+Body: Rubik (sans-serif). Feel: clean, soft. Build: lowercase letters that look big next to capitals; open round letters that read clearly at small sizes
+Difference between them: moderate vs high lowercase height; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-space-mono-fs-chillax]
+Heading: Space Mono (monospace). Feel: technical, quirky. Build: uninterrupted line width on every letter; a stencil sheet with wide bridges between letters; fixed-width code-style letters
+Body: Chillax (sans-serif). Feel: casual, relaxed. Build: a line like spaghetti laid out in letters; pen-lifted curves that leave the loop unfinished
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-space-mono-fs-erode]
+Heading: Space Mono (monospace). Feel: technical, quirky. Build: uninterrupted line width on every letter; a stencil sheet with wide bridges between letters; fixed-width code-style letters
+Body: Erode (serif). Feel: editorial, dignified. Build: a tall middle band with shallow ascenders and descenders; a broad aperture on the g and a; a gentle ebb and flow of stroke weight
+Difference between them: a monospace heading with a serif body; heading has bowls with no thinning at the sides vs body a modest thick and thin rhythm across each word
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with how the body font reads. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-space-mono-fs-recia]
+Heading: Space Mono (monospace). Feel: technical, quirky. Build: uninterrupted line width on every letter; a stencil sheet with wide bridges between letters; fixed-width code-style letters
+Body: Recia (serif). Feel: authoritative, sharp. Build: a light modulation visible mainly when you look closely; openings that stay generous at every weight
+Difference between them: heading has lines like a bent straw in letter form vs body stencil-cut letters with mildly varied bar widths; a monospace heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-space-mono-fs-supreme]
+Heading: Space Mono (monospace). Feel: technical, quirky. Build: uninterrupted line width on every letter; a stencil sheet with wide bridges between letters; fixed-width code-style letters
+Body: Supreme (sans-serif). Feel: crisp, neutral. Build: a thick, heavy-looking strip of text through the middle; a sense of letters held open, not curled shut
+Difference between them: a monospace heading with a sans-serif body; heading has a ribbon of constant width forming each glyph vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.

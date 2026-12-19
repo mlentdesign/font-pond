@@ -1,0 +1,208 @@
+{
+ "finished": "2026-11-25 15:11:07",
+ "tier": "name",
+ "stopped_because": "STOP file",
+ "on_list": 5980,
+ "edited": 100,
+ "set_aside": 0,
+ "not_reached": 5880,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-alfa-slab-one-gf-cabin-condensed": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-biryani": {
+   "phrases": [
+    "a plain sans with",
+    "a plain sans with"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-cagliostro": {
+   "phrases": [
+    "the body text is"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-encode-sans-sc": {
+   "phrases": [
+    "a sans serif",
+    "sans serif with"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-exo-2": {
+   "phrases": [
+    "a plain sans",
+    "a plain sans with",
+    "a plain sans with"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-faculty-glyphic": {
+   "phrases": [
+    "a plain sans",
+    "a plain sans with",
+    "is a plain sans with",
+    "the body text is",
+    "a plain sans with",
+    "is a plain sans",
+    "the body text is a",
+    "body text is a"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-gantari": {
+   "phrases": [
+    "a plain sans",
+    "a plain sans with",
+    "is a plain sans with",
+    "the body text is",
+    "a plain sans with",
+    "is a plain sans",
+    "the body text is a",
+    "body text is a"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-noto-sans": {
+   "phrases": [
+    "sans serif with"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-noto-sans-malayalam": {
+   "phrases": [
+    "the heading its drama"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-snippet": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-stick": {
+   "phrases": [
+    "say for a"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-suse": {
+   "phrases": [
+    "a sans serif",
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-tomorrow": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-viga": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-yusei-magic": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "curated-boska-roboto-slab": {
+   "phrases": [
+    "the heading a"
+   ],
+   "words": []
+  },
+  "curated-bubblegum-sans-gf-asimovian": {
+   "phrases": [
+    "a sans serif"
+   ],
+   "words": []
+  },
+  "curated-almendra-display-gf-stack-sans-notch": {
+   "phrases": [
+    "while the body text",
+    "the body text stays"
+   ],
+   "words": []
+  },
+  "curated-archivo-black-fs-hoover": {
+   "phrases": [
+    "while the body text",
+    "the body text stays"
+   ],
+   "words": []
+  },
+  "curated-bangers-gf-ubuntu": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-ibm-plex-sans-jp": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-jost": {
+   "phrases": [
+    "the body text keeps"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-libre-franklin": {
+   "phrases": [
+    "the heading its drama"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-niramit": {
+   "phrases": [
+    "gives the body text"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-quantico": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-ancizar-sans": {
+   "phrases": [
+    "a plain sans"
+   ],
+   "words": []
+  }
+ },
+ "overused_count": 26,
+ "calls": 13,
+ "tokens": {
+  "in": 26,
+  "cache_read": 34593,
+  "cache_write": 58018,
+  "out": 82174
+ },
+ "minutes": 7.5,
+ "meter_start": {
+  "session": 42,
+  "weekly_all": 14
+ },
+ "meter_end": {
+  "session": 46,
+  "weekly_all": 15
+ },
+ "fail_reasons": []
+}

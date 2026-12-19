@@ -1,0 +1,53 @@
+[gen-gf-major-mono-display-satoshi]
+Heading: Major Mono Display (monospace). Feel: precise, structured. Build: zero stroke contrast throughout; a body height that nearly matches the capitals; terminals pulled back from the curve's closing point
+Body: Satoshi (sans-serif). Feel: approachable, neutral. Build: a soaring x-height; a wide-open e that never looks squeezed shut; every stroke cut to one width
+Difference between them: a monospace heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: the reading feel, how a longer passage would go.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-manuale-archivo]
+Heading: Manuale (serif). Feel: traditional, literary. Build: lowercase nearly matching the capitals; the gentle thick-thin shift of a soft pencil
+Body: Archivo (sans-serif). Feel: editorial, approachable. Build: curves that open outward instead of curling in; a commanding x-height
+Difference between them: a serif heading with a sans-serif body; heading has modest contrast you notice on close look vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: name the pair's strongest single quality, with no project or use named unless the mention line says so.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-manuale-fs-asap]
+Heading: Manuale (serif). Feel: traditional, literary. Build: lowercase nearly matching the capitals; the gentle thick-thin shift of a soft pencil
+Body: Asap (sans-serif). Feel: readable, professional. Build: c forms that read as open arcs; a body height that nearly matches the capitals
+Difference between them: heading has a modest thick and thin rhythm across each word vs body low; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the body font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-manuale-fs-epilogue]
+Heading: Manuale (serif). Feel: traditional, literary. Build: lowercase nearly matching the capitals; the gentle thick-thin shift of a soft pencil
+Body: Epilogue (sans-serif). Feel: approachable, contemporary. Build: curvy letters that feel unclamped; a tall-bodied lowercase with stubby ascender tips; a wire-like monoline skeleton
+Difference between them: a serif heading with a sans-serif body; heading has medium contrast in the strokes vs body each stroke carrying the same visual weight
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Sentence two begins with the body font's name.
+
+[gen-gf-manuale-fs-fira-sans]
+Heading: Manuale (serif). Feel: traditional, literary. Build: lowercase nearly matching the capitals; the gentle thick-thin shift of a soft pencil
+Body: Fira Sans (sans-serif). Feel: professional, clean. Build: s curves that open wide at both ends; zero thick and thin contrast; a larger-than-usual x-height
+Difference between them: a serif heading with a sans-serif body; heading has modest contrast you notice on close look vs body letter parts that carry the same visual mass
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-gf-manuale-fs-public-sans]
+Heading: Manuale (serif). Feel: traditional, literary. Build: lowercase nearly matching the capitals; the gentle thick-thin shift of a soft pencil
+Body: Public Sans (sans-serif). Feel: professional, trustworthy. Build: a hefty lowercase body; broad open counters on c and s
+Difference between them: heading has modest stress in the curves vs body low; a serif heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the body font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.

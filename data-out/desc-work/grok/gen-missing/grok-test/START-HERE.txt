@@ -1,0 +1,6 @@
+Grok: this is a 30-pair test, nothing else.
+1. Read system-prompt.txt in this folder, all of it, before writing anything.
+2. For each of batches/t1.txt, t2.txt, t3.txt (10 pairs each): write the descriptions by hand, one at a time,
+   counting the words of every sentence. Save one JSON file per batch in out/ named t1.json, t2.json, t3.json
+   (ids exactly as in the matching batches/tN.ids.json, no code fence).
+3. Do not touch any other folder or file. Tell me when the three files are saved.

@@ -1,0 +1,15 @@
+I'll write the ten pairing descriptions by hand from the briefs, save them to the specified JSON, then verify and fix until the checker says ALL OK. First I'm reading the onboarding notes and confirming the output path.
+
+I'll look at prior passing descriptions and the verify script so the wording matches what the checker actually enforces.
+
+I'll read the checker, a prior passing batch, and the test3 notes so I can match what actually passed.
+
+I have the constraints and a varied draft for each pair. Next I’ll save the JSON, run the checker, and fix whatever it flags.
+
+Verified 10 descriptions: **ALL OK**.
+
+Saved:
+- `/Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/gen-missing/grok-test4/out/t1.json`
+- `/Users/eddy/Developer/projects/font-pond/data-out/desc-work/grok/gen-missing/grok-test4/out/notes-t1.txt` — four Noto Sans body opens collide with the 3+ same-first-two-words rule; “name the pair’s strongest quality” collides with the banned phrases.
+
+Hollow claim logged. The t1 batch is done and verified ALL OK.

@@ -1,0 +1,179 @@
+{
+ "curated-gf-gravitas-one-gf-grenze": {
+  "old": "Gravitas One opens wide between letters, with tight curves and dramatic thick-to-thin strokes, say, for a metal band logo. And Grenze answers with tall lowercase and close-knit spacing, better suited to short stretches than long paragraphs.",
+  "new": "Gravitas One has wide letter spacing, tight curves, and dramatic thick-to-thin strokes. Grenze has tall lowercase and close-knit spacing, so it suits short stretches better than long paragraphs.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dafont-minecraftia-gf-hind-vadodara": {
+  "old": "Hairline arms on stout stems up top, then big open-looking e and a with tall bowls below. Hind Vadodara does a fixed nib width best, while Minecraftia does the dramatic heavy-to-hairline jump best.",
+  "new": "Minecraftia has a dramatic heavy-to-hairline jump in stroke weight. Hind Vadodara has a fixed nib width throughout, so it suits body text with even strokes.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-gf-pixelify-sans-zilla-slab": {
+  "old": "Bold blocky Pixelify Sans runs its identical bars across the heading line, each c gaping like a bent paperclip. Zilla Slab then settles underneath with sturdy slab-serif curves.",
+  "new": "Pixelify Sans is bold and blocky, with identical bars across the heading line. Zilla Slab has sturdy slab-serif curves, so it suits the text beneath the heading.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-tourney-gf-vend-sans": {
+  "old": "Bulky tracked lowercase on a single-width stroke marks Tourney. Vend Sans, a sans, sits as ruler-drawn unclosed terminals under that bulky shout, and that bulky-versus-ruler split stands out.",
+  "new": "Tourney has bulky tracked lowercase set on a single-width stroke. Vend Sans is a sans with unclosed terminals, so it suits body text beside a bulky heading.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-gf-goldman-rubik": {
+  "old": "Wide-set letters and open round forms mark Goldman, the heading, with a big lowercase. Rubik, a sans-serif, handles open rounds in the body text; that heading spaces letters wide.",
+  "new": "Goldman has wide-set letters, open round forms, and a big lowercase. Rubik is a sans-serif with open rounds, so it suits the body text.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-jetbrains-mono-gf-antonio": {
+  "old": "Crisp, typewriter-steady letters in JetBrains Mono, roomy and open, with strokes that never vary in thickness. Antonio sits tight beside it, packing tall lowercase into narrow, close-set lines, say, for a code snippet image.",
+  "new": "JetBrains Mono has roomy and open letters with strokes of one even thickness. Antonio has tall lowercase set tight in narrow, close-set lines, so it suits code snippet images.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dm-serif-text-general-sans": {
+  "old": "General Sans reads open and even, with a large lowercase and roomy counters, while DM Serif Text above it swings from bold to fine strokes. Long stretches of it read easily and stay friendly.",
+  "new": "General Sans has open, even strokes, a large lowercase, and roomy counters. DM Serif Text has strokes that run from bold to fine, so it suits headings.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-gf-mynerve-gf-rhodium-libre": {
+  "old": "Rhodium Libre reads open and traditional, a classic serif for, say, a pet memorial book. Mynerve answers above with a relaxed, hand-drawn line of even weight, though neither font is meant for long paragraphs.",
+  "new": "Rhodium Libre is open and traditional, a classic serif for a pet memorial book. Mynerve has a relaxed, hand-drawn line of even weight, and neither font suits long paragraphs.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dafont-stentiga-gf-faustina": {
+  "old": "Luxurious spacing opens up the Stentiga heading, each letter standing apart with wide gaps between them. Faustina, a serif with slightly slimmer horizontal strokes, grounds the reading text.",
+  "new": "Stentiga has luxurious spacing with wide gaps between its letters. Faustina is a serif with slightly slimmer horizontal strokes, so it suits the reading text.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-fs-new-title-source-serif-4": {
+  "old": "New Title arrives bold and modern, its large lowercase packed tight with close spacing. Source Serif 4 answers in a dignified, professional voice with open counters, so a long read would feel calm and unhurried, never cramped.",
+  "new": "New Title is bold and modern, with a large lowercase set tight. Source Serif 4 has open counters, so long reads feel calm, unhurried, and never cramped.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-gf-jacquarda-bastarda-9-charted-gf-murecho": {
+  "old": "Expressive and tight, Jacquarda Bastarda 9 Charted packs its letters closed and close. Murecho opens everything back up in a plain sans, so give its size a little extra room to breathe.",
+  "new": "Expressive and tight, Jacquarda Bastarda 9 Charted sets its letters tight against one another. Murecho opens everything back up in a plain sans, so give its size a little extra room.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-fs-gambarino-gf-montserrat-alternates": {
+  "old": "Heavy stems with hairline whiskers define Gambarino on the dramatic, authoritative serif. And Montserrat Alternates still opens every c if that heading is made small on the page.",
+  "new": "Gambarino is a serif with heavy stems and hairline strokes. Montserrat Alternates still opens every c when the heading is set small on the page.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-fs-nippo-gf-sintony": {
+  "old": "Chunky high lowercase and smooth curves read against Nippo, the heading. Sintony, the body text, does that smooth chunky read best, while the heading does almost cap-high letters on a wire outline.",
+  "new": "Nippo, the heading, sets almost cap-high letters in a wire outline. Sintony, the body text, suits smooth curves and chunky, high lowercase letters in running text.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-gf-playwrite-de-grund-guides-gf-cutive": {
+  "old": "Playwrite DE Grund Guides writes the heading in casual pen-and-paper letters (think a woodworking shop sign) without any thick and thin shifts. And Cutive, a refined text serif with wide tracking, brings a literary tone, though not for long paragraphs.",
+  "new": "Playwrite DE Grund Guides writes the heading in casual pen-and-paper letters without any thick and thin shifts. Cutive, a refined text serif with wide tracking, brings a literary tone, though not for long paragraphs.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-boska-gf-wdxl-lubrifont-sc": {
+  "old": "Dramatic and bookish, Boska swings from heavy strokes to hairlines, like a poster for a western. But WDXL Lubrifont SC draws every line at one even weight, tight and modern, made for short stretches.",
+  "new": "Dramatic and bookish, Boska moves from heavy strokes to hairlines. WDXL Lubrifont SC draws every line at one even weight, tight and modern, made for short stretches.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-dafont-college-gf-noticia-text": {
+  "old": "Dynamic and commanding, College draws every line at one even weight with a large lowercase, like a real estate agent logo. Noticia Text answers with wide-open letters and tall lowercase, a dignified text serif that settles things.",
+  "new": "Dynamic and commanding, College draws every line at one even weight with a large lowercase. Noticia Text has wide-open letters and tall lowercase, a dignified text serif.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dafont-dogica-gf-noto-sans-khmer": {
+  "old": "Proud, almost capital-sized letters fill the body text while Dogica, the heading, tracks wide. Noto Sans Khmer, a plain sans, keeps generous openings in the body text, and that shared high lowercase is the standout.",
+  "new": "Dogica, the heading, tracks wide and also has a high lowercase. Noto Sans Khmer, a plain sans, keeps generous openings in the body text.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-gf-cherry-swash-gf-julius-sans-one": {
+  "old": "A horseshoe-wide c with diagonals matching the verticals marks Cherry Swash on the commanding display heading here. Julius Sans One then spaces letters widely down a column of reading.",
+  "new": "Cherry Swash, a display face, has a c with diagonals matching the verticals. Julius Sans One then spaces letters widely down a column of reading.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dafont-minecraftia-gf-noto-sans-tc": {
+  "old": "Approachable is the word for Noto Sans TC, whose curves open outward instead of curling in, under Minecraftia's carved-stone stems. And whole paragraphs would flow without snagging, large counters keeping each line open.",
+  "new": "Noto Sans TC, the body text, has curves that open outward instead of curling in. Minecraftia, the heading, pairs with those open curves in one layout.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-fs-bonny-gf-sansation": {
+  "old": "Sansation stays plain and uncrowded underneath, with clear letter shapes that never fuss. Bonny leads with a literary hush, its airy c and e giving a hang tag, say, some quiet polish.",
+  "new": "Sansation stays plain and uncrowded underneath, with clear, plain letter shapes. Bonny leads with a literary tone, and its airy c and e letters suit a refined look.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-gf-edu-au-vic-wa-nt-arrows-gf-inconsolata": {
+  "old": "Inconsolata sets fixed-width monospace letters, with a c like a wide-open ring. The heading, Edu AU VIC WA NT Arrows, is a loose hand-drawn voice that might suit a lo-fi playlist cover, while the text stays orderly.",
+  "new": "Inconsolata sets its letters at one width, and its c is wide-open. Edu AU VIC WA NT Arrows is a loose hand-drawn heading that suits a lo-fi playlist cover, while the body text stays orderly.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-gf-playwrite-ar-gf-gayathri": {
+  "old": "Playwrite AR opens things up with a loose, handwritten hand, its low lowercase and roomy letters feeling relaxed. And Gayathri follows with uncrowded sans shapes and a gentle thick-to-thin rhythm, a good fit for short stretches of reading.",
+  "new": "Playwrite AR has low lowercase and roomy letters that look relaxed. Gayathri has uncrowded sans shapes and a gentle thick-to-thin rhythm, suiting short stretches of reading.",
+  "fact": [
+   "says Playwrite AR (heading) has a tall lowercase, but it is measured as a low lowercase"
+  ],
+  "rules": [],
+  "checked": true
+ },
+ "gen-gf-headland-one-montserrat": {
+  "old": "Refined and classic, Headland One leads as the heading, with measured weight changes. Montserrat is the body text, plain sans with wire-like lines that glide past generously large, open letter shapes.",
+  "new": "Headland One is the heading, with measured weight changes and a refined, classic look. Montserrat is the body text, a plain sans with large, open letter shapes.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "curated-dafont-mexcellent-fs-asap": {
+  "old": "Asap reads open and easy, its wide shapes and big lowercase feeling professional. Mexcellent stands above it in tall, single-weight letters with tight little counters, a retro voice that keeps its nostalgic edge.",
+  "new": "Asap has open, easy reading with wide shapes and big lowercase that look professional. Mexcellent is the heading, in tall, single-weight letters with tight little counters, suiting a retro, nostalgic look.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ },
+ "gen-dafont-nasalization-gf-montserrat-alternates": {
+  "old": "Nasalization floats its big lowercase letters well apart, each c opened like a pair of calipers, which makes headings feel friendly. And Montserrat Alternates, the body text, spaces its chalk-board lowercase generously too, so lines read smoothly and without crowding.",
+  "new": "Nasalization has big lowercase letters set well apart, which makes headings feel friendly. Montserrat Alternates is the body text, spacing its lowercase generously, so lines read smoothly without crowding.",
+  "fact": [],
+  "rules": [],
+  "checked": true
+ }
+}

@@ -1,0 +1,11 @@
+b004 gen-dafont-bushcraft-gf-maven-pro: Difference line says closed heading letters vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.
+START-HERE verify command uses cd; ran grok-kit.py via absolute path instead.
+b026 gen-dafont-bushcraft-gf-suwannaphum: Difference says closed heading vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.
+b026 gen-gf-arbutus-satoshi: Difference says closed heading vs open body, but heading Build is big counters and letters set far apart; trusted Build.
+b026 gen-dafont-minecraftia-gf-matangi: Difference says heavy strokes meeting wispy ones, but heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b048 gen-dafont-minecraftia-gf-mochiy-pop-p-one: Difference says bold verticals with razor-thin horizontals vs vinyl single line; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b053 gen-dafont-minecraftia-gf-noto-sans-samaritan: Difference says hairlines that squint out of sight vs body low; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b060 gen-dafont-minecraftia-gf-noto-sans-imperial-aramaic: Difference says bold downstrokes, hairline upstrokes vs body low; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b065: hyphenated "stem-and-bar" counts as an extra "and" for the and-chain guard; avoid "and" inside hyphenated compounds.
+b071 gen-dafont-minecraftia-lora: Difference says fat stems like cut ribbon beside hairlines like thread vs body midpoint; heading Build is one-beat rhythm, towering lowercase, wide curve-end gaps; trusted Build.
+b077 gen-dafont-bushcraft-gf-chocolate-classical-sans: Difference says closed heading vs open body, but heading Build is extra-wide spacing and no weight shift; trusted Build.

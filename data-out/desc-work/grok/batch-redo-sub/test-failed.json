@@ -1,0 +1,27 @@
+{
+ "gen-flavors-gf-fanwood-text": {
+  "fails": [
+   "words-25",
+   "sentence-length-5"
+  ],
+  "text": "Chunky, playful, a little bossy. Flavors hits hard with sturdy diagonals and tall letters, while Fanwood Text settles into soft, bookish curves with large-eyed lowercase."
+ },
+ "gen-fs-chubbo-gf-noto-sans-myanmar": {
+  "fails": [
+   "sentence-length-6"
+  ],
+  "text": "Marker-drawn and friendly, with smooth curves. Chubbo sits above Noto Sans Myanmar, whose heavy-looking, low-slung lines and broad open c make a long stretch of text feel dense yet clean."
+ },
+ "gen-fs-chubbo-gf-noto-sans-nabataean": {
+  "fails": [
+   "sentence-length-5"
+  ],
+  "text": "Loose, marker-tip charm up top. Chubbo hands off to Noto Sans Nabataean, whose near cap-tall lowercase and wide s curves keep paragraphs of sans-serif text feeling modern and easy to follow."
+ },
+ "gen-fs-oswald-gf-noto-sans-palmyrene": {
+  "fails": [
+   "sentence-length-5"
+  ],
+  "text": "Tight, confident rows up top. Oswald is best at packing a strong line together, while Noto Sans Palmyrene is best at curves that stop short and ascenders kept compact for a plain sans feel."
+ }
+}

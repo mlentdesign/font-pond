@@ -1,0 +1,10309 @@
+{
+"gen-dafont-stencilia-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-zodiak-gf-momo-trust-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-paquito-montserrat": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"dm-serif-dm-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-meddon-gf-noto-serif-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-amatic-sc-gf-prompt": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-au-qld-guides-gf-cairo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-pramukh-rounded-gf-funnel-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-kola-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-noto-sans-display-fs-karma": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-baumans-gf-mate": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-au-qld-guides-gf-arvo": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-arbutus-general-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-revalia-gf-open-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-graduate-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-edo-sz-gf-savate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-grandstander-instrument-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-eraser-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-stardom-gf-fira-code": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-lacheyard-script-sora": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-chrome-fs-supreme": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-permanent-marker-archivo": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-cu-gf-dongle": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-bonheur-royale-gf-actor": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-eater-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-birthstone-gf-dm-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-italianno-gf-rosarivo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-charm-fs-literata": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-fs-excon-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-patua-one-fs-erode": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-styro-fs-technor": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-damion-gf-alyamama": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-coming-soon-gf-prompt": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-grinched-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-styro-gf-prompt": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-edu-sa-hand-gf-titillium-web": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-karma-rubik": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-styro-montserrat": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-protest-strike-gf-arbutus": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-kg-happy-fs-hoover": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-montserrat-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-syne-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-starborn-gf-headland-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-saddlebag-gf-dm-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-news-cycle": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-boska-gf-lexend-tera": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-bonny-gf-pt-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-zodiak-gf-lexend-zetta": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-tourney-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-noto-sans-new-tai-lue": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-quantum-bitter": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-rumble-brave-outfit": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-orbitron-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-new-title-gf-arsenal-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-kalam-gf-gupter": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-cinzel-decorative-fs-supreme": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-alumni-sans-pinstripe": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-special-elite-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-suranna-gf-cascadia-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-plakkaat-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-edu-vic-wa-nt-beginner-gf-labrada": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-gugi-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-syne-gf-noto-serif-old-uyghur": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-fira-code-montserrat": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-bricolage-grotesque-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-bevellier-noto-serif": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-titan-one-rubik": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kalam-gf-cabin-condensed": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-excon-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-ultra-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-lugrasimo-gf-oxygen-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-funnel-display-gf-noto-sans-newa": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-space-mono-gf-tajawal": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-grinched-gf-laila": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-bruno-ace-sc-gf-google-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-permanent-marker-fs-erode": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-hi-melody-gf-stick": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-elsie-gf-esteban": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-oswald-gf-almarai": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-gf-unica-one-gf-noto-sans-buginese": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dancing-script-fs-gambetta": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-special-elite-gf-noto-sans-pahawh-hmong": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-cowboys-fs-roundo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-boska-gf-abel": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-offside-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-vic-guides-gf-biorhyme": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-gf-yeon-sung-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-noto-rashi-hebrew": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-dafont-wanted-m54-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-dafont-adine-kirnberg-general-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-truculenta": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-red-hat-display-outfit": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-cheri-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-fs-pencerio-fs-chillax": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-selima-fs-tabular": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-venera-newsreader": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-grechen-fuemen-gf-inconsolata": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"caveat-satoshi": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-space-mono-gf-news-cycle": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-macondo-swash-caps-gf-kotta-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-lily-script-one-gf-maiden-orange": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-zina-clash-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-quicksand-gf-graduate": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-zodiak-gf-lexend-tera": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-bellota-text-gf-cardo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-telma-gf-fjalla-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-disorder-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-capture-smallz-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-6",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-quark-switzer": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-neuropolitical-gf-prompt": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-luckiest-guy-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-londrina-solid-gf-sanchez": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-stentiga-gf-nova-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-silkscreen-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-acme-fs-erode": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-gf-sniglet-gf-special-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-lobster-gf-red-hat-text": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-prime-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-comfortaa-fs-hind": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-fredericka-the-great-gf-ibm-plex-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-elsie-instrument-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-baumans-gf-cantarell": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-angst-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-pre-gf-league-spartan": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-simonetta-gf-share-tech-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-edu-nsw-act-foundation-gf-dm-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-dafont-joystix-satoshi": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-rajdhani-source-serif-4": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-funnel-display-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-racing-sans-one-fs-sentient": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-space-mono-gf-denk-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-woodgod-gf-headland-one": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-offside-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-cinzel-decorative-gf-yaldevi": {
+"from": "site",
+"fails": [
+"sentence-length-7",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-segment-gf-noto-serif-sinhala": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-bad-script-gf-cairo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-gb-j-gf-source-code-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-bruno-ace-gf-pontano-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-new-title-gf-biorhyme": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-caveat-brush-gf-kanchenjunga": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-new-title-fs-erode": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-starborn-gf-libertinus-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-flavors-gf-savate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-dk-uloopet-guides-gf-special-gothic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-bellota-gf-nata-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-zen-maru-gothic-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-telma-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-odibee-sans-gf-gentium-plus": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-zen-loop-gf-source-code-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-jetbrains-mono-gf-momo-trust-display": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-fs-britney-gf-source-sans-3": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-league-script-gf-alkalami": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-bakbak-one-gf-noto-serif-old-uyghur": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-neon-fs-nunito": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-impact-label-rubik": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-noto-serif-khitan-small-script-gf-julius-sans-one": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fs-panchang-montserrat": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-fs-boxing-fs-roundo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-karma-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-coptic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-shantell-sans-gf-special-gothic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-milkshake-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-piedra-gf-roboto-flex": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-paquito-fs-asap": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-boska-gf-wix-madefor-text": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-oranienbaum-gf-fragment-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-cherry-swash-gf-graduate": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-chubbo-gf-noto-sans-buginese": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-cubic-gf-grandiflora-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-capture-it-space-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-keshia-space-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-boska-gf-barlow-condensed": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-shizuru-gf-datatype": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-monomaniac-one-gf-noto-serif-hentaigana": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-edu-vic-wa-nt-beginner-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-monsieur-la-doulaise-gf-mina": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-offside-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-cherish-gf-sarabun": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-offside-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-akaya-telivigala-gf-noto-sans-linear-a": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-yeon-sung-gf-kosugi": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-red-hat-display-gf-gloock": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-ravi-prakash-gf-kdam-thmor-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bellota-author": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-coda-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-langar-gf-iosevka-charon": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-gambarino-archivo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-impact-label-fs-nunito": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dm-serif-display-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-nixie-one-dm-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-autour-one-gf-montserrat-alternates": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-yeseva-one-fs-synonym": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-dafont-alien-encounters-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-pompiere-author": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-fira-mono-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-karantina-gf-reddit-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-upheaval-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-black-and-white-picture-gf-gowun-batang": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-ugaritic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-poetsen-one-gf-noto-sans-psalter-pahlavi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-anton-sc-mulish": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-roboto-slab-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-excon-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-cousine-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-yuji-mai-gf-chakra-petch": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-fs-expose-poppins": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-dafont-aaargh-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-tz-gf-antic-didone": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-guttural-gf-holtwood-one-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-nippo-rubik": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-bilbo-swash-caps-gf-sometype-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-mukta-mahee": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-bellota-text-gf-actor": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-fs-new-title-gf-ubuntu-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-pencerio-gf-mate": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-red-hat-display-baskervville": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-dafont-early-gameboy-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-kola-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-bruno-ace-sc-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-no-gf-oxygen-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-neon-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-expose-mulish": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-britney-nunito-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-comfortaa-gf-mate": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-space-grotesk-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-instrument-serif-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-titan-one-inter": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-bellota-text-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-ponnala-gf-hind-siliguri": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-styro-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-walter-turncoat-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-gf-ramabhadra": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-liter": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-be-vlg-guides-gf-red-hat-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-londrina-sketch-gf-poly": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-avestan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-gallow-tree-fs-amulya": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-pre-gf-tasa-orbiter": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-clash-display-gf-maname": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-jelly-crazies-gf-sono": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-goldman-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-zodiak-gf-lexend-giga": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-nulshock-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-telma-gf-miriam-libre": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-iansui-gf-m-plus-1-code": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-bricolage-grotesque-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-pencerio-gf-lustria": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-neuropolitical-gf-julius-sans-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-array-bitter": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-handjet-gf-rhodium-libre": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-lxgw-wenkai-tc-gf-kosugi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-early-gameboy-fs-roundo": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-dafont-vogue-poppins": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-grantha": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-patrick-hand-sc-zilla-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-londrina-outline-gf-ojuju": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-anton-fs-karma": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-mystery-quest-gf-port-lligat-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-dafont-scriptina-gf-cutive-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-space-mono-gf-cuprum": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-dogica-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-nova-round-gf-yuji-syuku": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-feast-of-flesh-bb-gf-almendra": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-redux-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-croissant-one-gf-alike-angular": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-devonshire-gf-chakra-petch": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fredoka-gf-im-fell-french-canon-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-sedgwick-ave-display-gf-commissioner": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-oswald-gf-noto-sans-newa": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-fs-supreme-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-audiowide-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-boska-gf-red-hat-text": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-boxing-sora": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-yuji-mai-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-kalam-gf-kanit": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-cargo-work-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-telma-gf-noto-sans-avestan": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-shadows-into-light-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-supermercado-one-gf-bree-serif": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-woodgod-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-pricedown-poppins": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-jetbrains-mono-gf-lexend": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-neucha-gf-almarai": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-gochi-hand-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-frijole-gf-montserrat-alternates": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-conthrax-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-kg-happy-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-arkhip-sora": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-ultra-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-geostar-gf-stint-ultra-expanded": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-oldtimer-fs-paquito": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-oldenburg-gf-marko-one": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-amadeus-fs-asap": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-hammerhead-gf-fenix": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-red-hat-display-gf-domine": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-special-elite-gf-noto-sans-meetei-mayek": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-patua-one-gf-ubuntu-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-combo-gf-noto-sans-chakma": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-au-sa-gf-wittgenstein": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-arimo": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-cormorant-upright-gf-geist-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-red-hat-display-nunito-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-qld-gf-reddit-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-kirang-haerang-gf-wellfleet": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-space-mono-gf-marmelad": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-zodiak-gf-orbit": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-sansita-swashed-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-berkshire-swash-gf-noto-sans-egyptian-hieroglyphs": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-modak-gf-piazzolla": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-boska-gf-winky-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-bricolage-grotesque-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-clash-display-gf-charis-sil": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-coming-soon-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-dafont-stentiga-fs-gambetta": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-abyssinica-sil-general-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-dafont-cowboys-gf-sanchez": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-ubuntu-mono-fs-erode": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-libertinus-serif-display-gf-lekton": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-zen-dots-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-unifrakturcook-gf-el-messiri": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-alien-encounters-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-petemoss-gf-antic-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-aktura-gf-yuji-boku": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-jetbrains-mono-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-space-mono-montserrat": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-sarabun": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-silkscreen-gf-special-gothic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bruno-ace-gf-cardo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-pencerio-gf-noto-serif-jp": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-expose-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-pencerio-gf-noto-serif-hk": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-special-elite-gf-yrsa": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-maiden-orange-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-aaargh-gf-mate-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-archivo-black-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-disorder-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-bebas-neue-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-be-vlg-gf-anonymous-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-new-title-gf-noto-sans-syriac-eastern": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-boska-gf-noto-sans-armenian": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-stentiga-gf-armata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-silkscreen-gf-kiwi-maru": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-ewert-gf-noto-serif-todhri": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-amadeus-fs-chillax": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-de-la-guides-gf-sansation": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-mclaren-author": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-junegull-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-khand-gf-abhaya-libre": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-unifrakturmaguntia-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-boska-gf-mona-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-caffeen-manrope": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-cormorant-gf-noto-sans-sora-sompeng": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-fuggles-gf-grandiflora-one": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-pangolin-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-cz-guides-gf-shippori-antique-b1": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-true-north-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-guides-gf-zen-kurenaido": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-special-elite-gf-narnoor": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-junegull-outfit": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-swanky-and-moo-moo-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-flow-block-fs-rowan": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-flavors-gf-atkinson-hyperlegible-next": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-buhid": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-autour-one-fs-alpino": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-chubbo-roboto-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-red-hat-display-gf-abel": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-special-elite-gf-noto-sans-anatolian-hieroglyphs": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-red-hat-display-gf-castoro": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-autour-one-gf-noto-sans-ogham": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-noto-sans-myanmar": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-battambang-gf-noticia-text": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-gf-noto-sans-display": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-eater-gf-noto-sans-lepcha": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-oswald-fs-spline-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-erode-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-playfair-display-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-es-deco-guides-ibm-plex-serif": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-capture-smallz-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-nothing-you-could-do-gf-belleza": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-luckiest-guy-fs-spline-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fs-be-vietnam-pro-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-dafont-punkboy-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-playfair-display-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-edu-au-vic-wa-nt-hand-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-bespoke-stencil-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-sf-wonder-comic-roboto-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-risque-gf-inria-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-halogen-gf-geist-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-vujahday-script-gf-mona-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-ramaraja-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-plakkaat-fs-chillax": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-fira-code-gf-cascadia-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-7"
+]
+},
+"curated-jetbrains-mono-gf-league-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-oswald-gf-harmattan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-boska-fs-asap": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-britney-gf-commissioner": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-baloo-chettan-2-instrument-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-oswald-gf-quando": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-merriweather-sans-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-radio-canada": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-kristi-newsreader": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fraunces-space-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-teko-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-blackpine-zilla-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-biko-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-bonny-gf-commissioner": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-dafont-quark-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-meie-script-gf-bai-jamjuree": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-delius-unicase-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-telma-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-qwitcher-grypen-gf-spectral-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-neuropol-fs-hoover": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fredoka-gf-martel": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-rampart-one-gf-david-libre": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-outrun-future-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-dafont-bloody-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-betania-patmos-gf-ysabeau-office": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-noto-serif-vithkuqi": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-pe-gf-kotta-one": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-comforter-gf-trocchi": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-special-elite-gf-saira": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-langar-gf-actor": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-freckle-face-gf-vesper-libre": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-suravaram": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-nippo-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-alfa-slab-one-gf-im-fell-dw-pica": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-moirai-one-gf-bpmf-zihi-kai-std": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-plakkaat-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-ramsina-gf-atkinson-hyperlegible-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-rosaline-nunito-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-hr-lijeva-guides-gf-tajawal": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-borg-fs-rowan": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-western-gf-cutive-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-bushcraft-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-special-elite-gf-nata-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-zen-dots-fs-alpino": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-gf-bellota-fs-karma": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-quilon-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-cheri-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-upheaval-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-pramukh-rounded-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-bebas-neue-gf-vollkorn": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-zag-montserrat": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-bonny-gf-noto-sans-cypriot": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-syne-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-oswald-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-grenze-gotisch-gf-victor-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-luckiest-guy-gf-aclonica": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-gf-bellota-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-red-hat-display-fs-literata": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-patua-one-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-nasalization-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-lemon-gf-bree-serif": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-oswald-gf-chakra-petch": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-love-ya-like-a-sister-fs-amulya": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-azonix-sora": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-joti-one-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-cherry-cream-soda-gf-m-plus-1-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-ethnocentric-bitter": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-aston-script-space-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-gf-offside-fs-hind": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-press-start-2p-rubik": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-oswald-gf-alef": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-quark-general-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-fs-expose-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-redux-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-poller-one-fs-gambetta": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-metamorphous-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-sail-gf-zalando-sans-semiexpanded": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-fredoka-gf-im-fell-dw-pica": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-pt-serif-caption-gf-lexend-zetta": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-gf-balsamiq-sans-fs-karma": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-space-mono-gf-biz-udpgothic": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-atomic-age-gf-copse": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-stardos-stencil-gf-signika": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-gf-noto-sans-rejang": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-cz-guides-gf-xanh-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-erode-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-sigmar-gf-noto-serif-malayalam": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-ruthie-clash-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-flow-block-gf-biz-udmincho": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-architects-daughter-gf-ibarra-real-nova": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-offside-gf-noto-sans-tamil": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-amiri-quran-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-britney-gf-ancizar-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-zag-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-upheaval-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"jetbrains-mono-inter": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-noto-sans-tamil": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-boska-gf-paytone-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-neucha-gf-trirong": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-vogue-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-reggae-one-gf-source-code-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-vcr-osd-mono-switzer": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-in-guides-gf-labrada": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-bonny-gf-noto-sans-nko-unjoined": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-noto-sans-elymaic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dm-serif-text-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-dots-gf-andada-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-mate-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-autour-one-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-aktura-gf-red-hat-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-warnes-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-karma-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fraunces-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-college-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-fs-rajdhani-newsreader": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-sniglet-gf-m-plus-code-latin": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-bonny-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-metamorphous-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-short-stack-roboto-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-dots-gf-datatype": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-victor-mono-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-5"
+]
+},
+"curated-fs-telma-gf-carrois-gothic-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-poppins-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-mogra-gf-noto-serif-bengali": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-archivo-black-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-jaini-gf-noto-serif-gujarati": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-comic-relief-gf-kulim-park": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kola-gf-noto-sans-old-south-arabian": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-ar-guides-gf-alegreya-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-nunito-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-comic-relief-gf-special-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-fleur-de-leah-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-styro-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-gugi-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-battambang-gf-odor-mean-chey": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-crushed-gf-pt-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-visitor-switzer": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-good-times-fs-alpino": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-bushcraft-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-comfortaa-gf-mandali": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-nova-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-metamorphous-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-forza-fs-neco": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-special-elite-gf-noto-sans-kharoshthi": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-amadeus-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-cause-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-dafont-diploma-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-de-grund-guides-gf-cutive": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-itim-gf-noto-sans-kr": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-nova-square-gf-almendra-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-be-wal-guides-gf-sawarabi-gothic": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-gf-anek-tamil": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-gobold-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-twinkle-star-gf-playfair-display-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-telma-gf-farro": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-bonny-gf-mohave": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-zen-dots-gf-faculty-glyphic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-arapey-gf-noto-sans-khojki": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-comic-relief-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-bruno-ace-gf-sura": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-mclaren-gf-xanh-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"raleway-source-serif": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-splash-gf-ibm-plex-sans-thai-looped": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-germania-one-fs-supreme": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-zodiak-cabin": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-western-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-engagement-zilla-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-cowboys-gf-biorhyme": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-goldman-gf-montserrat-alternates": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-dogica-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-carter-one-gf-encode-sans-expanded": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-boska-gf-noto-sans-elbasan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-telma-fs-alpino": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-warnes-gf-do-hyeon": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-cabin-sketch-gf-noto-sans-tai-tham": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-bonny-gf-monda": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-rx-100-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-sigmar-one-manrope": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-aston-script-gf-red-hat-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-tourney-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-love-ya-like-a-sister-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-karantina-gf-cutive-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-baloo-2-gf-ubuntu-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-bebas-neue-gf-platypi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-trench-slab-rubik": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-chubbo-gf-danfo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-caprasimo-gf-yuji-boku": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-barrio-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-joti-one-gf-syne-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-akaya-kanadaka-space-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-space-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-rancho-gf-della-respira": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-galindo-gf-ysabeau": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kalam-gf-zcool-kuaile": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-cowboys-gf-orbit": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-fasthand-gf-lexend-peta": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-averia-libre-gf-arvo": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-abberancy-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-excon-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-vn-guides-gf-parastoo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-carter-one-gf-lekton": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-sharpie-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-aaargh-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-woodgod-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-brownhill-script-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-potta-one-gf-varela-round": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-special-elite-gf-jaldi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-nulshock-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-erica-one-gf-noto-serif-thai": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-cherry-swash-gf-stint-ultra-expanded": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-averia-libre-gf-gowun-batang": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-alien-encounters-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-nova-round-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-lemon-milk-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-syne-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-major-mono-display": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-zilla-slab-highlight-gf-brygada-1918": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-sancreek-gf-suwannaphum": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-excon-gf-noto-sans-vithkuqi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-domine-general-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-fontdiner-swanky-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-gugi-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-edo-sz-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-titan-one-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-adrenaline-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-gochi-hand-roboto-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-eight-bit-dragon-gf-headland-one": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-upheaval-fs-karma": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fraunces-work-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-special-elite-gf-six-caps": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-sniglet-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-ruthie-crimson-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-unbounded-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-bowlby-one-gf-ubuntu-sans-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-gamja-flower-gf-kaisei-harunoumi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-unkempt-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-libertinus-mono-work-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-ubuntu-sans-mono-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-hachi-maru-pop-gf-gilda-display": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-de-sas-gf-gilda-display": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-chivo-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-bushcraft-fs-epilogue": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-bonny-gf-cascadia-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-baloo-paaji-2-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-share-tech-gf-bona-nova-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-nixie-one-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-calistoga-gf-noto-sans-takri": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-flavors-gf-noto-sans-meroitic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-silkscreen-gf-actor": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-stencil-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-telma-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-ethnocentric-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-boska-gf-madimi-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-funnel-display-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-new-title-gf-anuphan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-shrikhand-fs-literata": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-pencerio-gf-andada-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-concert-one-gf-eczar": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-familjen-grotesk-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-azonix-fs-epilogue": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-pl-gf-teachers": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-sf-wonder-comic-fs-hind": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-pt-guides-gf-gothic-a1": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-erode-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-alfa-slab-one-gf-yrsa": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-britney-cabin": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-flow-block-gf-aoboshi-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-pl-gf-grandiflora-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-dogica-fs-hind": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-patua-one-gf-judson": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-dafont-impact-label-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-grand-hotel-gf-noto-serif-tc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-oswald-gf-ar-one-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-arrows-gf-ibm-plex-sans-jp": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-pramukh-rounded-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-the-girl-next-door-fs-trench-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-blockletter-gf-noto-sans-lisu": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-alkatra-gf-biorhyme-expanded": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-electroharmonix-gf-headland-one": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-fs-kalam-gf-afacad": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-cubic-sora": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-dogica-mulish": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-metal-mania-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-bevellier-roboto-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-goblin-one-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fascinate-inline-lora": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-excon-gf-readex-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-nz-guides-gf-tenor-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-freehand-gf-noto-serif-dives-akuru": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-another-danger-gf-datatype": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-ca-gf-antic-didone": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-space-mono-gf-noto-sans-linear-a": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-zodiak-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-almendra-display-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-quantum-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-delius-unicase-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-monsieur-la-doulaise-gf-uchen": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-winky-rough": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-oldtimer-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-woodgod-gf-khula": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-electroharmonix-switzer": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-zen-dots-sora": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-edo-sz-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-space-mono-gf-ibm-plex-sans-arabic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-yellowtail-gf-sawarabi-gothic": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-rajdhani-gf-libertinus-serif": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"cabinet-grotesk-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-electroharmonix-fs-nunito": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-galaxy-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-new-title-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-red-hat-display-gf-alegreya-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-comfortaa-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-britney-gf-m-plus-code-latin": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-galaxy-gf-fauna-one": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-sf-wonder-comic-fs-trench-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-amadeus-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-vcr-osd-mono-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-edu-sa-hand-gf-source-code-pro": {
+"from": "site",
+"fails": [
+"sentence-length-7",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-kingthings-exeter-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-flavors-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-oswald-fs-gambetta": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-bonny-fs-synonym": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-bungee-inline-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-azeret-mono-instrument-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-bebas-kai-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-vcr-osd-mono-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-red-hat-display-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-sirin-stencil-gf-fira-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-chubbo-gf-kodchasan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-libertinus-mono-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-alien-encounters-gf-fira-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-blade-runner-movie-font-gf-noto-serif-vithkuqi": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-khand-gf-sura": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-edu-qld-beginner-gf-biorhyme": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-boska-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-bokor-gf-hind-vadodara": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-biko-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-fira-code-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-blockletter-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-new-title-gf-domine": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-britney-gf-economica": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-edu-vic-wa-nt-hand-gf-trispace": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-wallpoet-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-aguafina-script-gf-red-hat-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-br-guides-gf-oxygen-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-inspiration-gf-kode-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-norican-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-bespoke-stencil-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-devonshire-gf-wittgenstein": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-mx-guides-gf-gudea": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-aktura-gf-nuosu-sil": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-nushu": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-red-hat-display-gf-zen-antique": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-conthrax-switzer": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-ie-gf-antic-didone": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-zen-antique-soft-gf-anek-malayalam": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-erode-general-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-gf-romanesco-gf-ysabeau-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-no-guides-gf-solway": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-press-start-2p-gf-headland-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-neonderthaw-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-rye-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-kola-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-hand-gf-oxygen-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-bayon": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-rosaline-gf-roboto-serif": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-edu-sa-hand-gf-encode-sans-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-nippo-gf-stack-sans-headline": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-7"
+]
+},
+"gen-syne-fs-hoover": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-gf-sofia-sans-condensed": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-bilbo-swash-caps-gf-bytesized": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-hammersmith-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-azeret-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-halant-general-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-electroharmonix-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-fs-quilon-gf-lisu-bosa": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-is-gf-josefin-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-the-girl-next-door-roboto-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-excon-gf-carlito": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-chubbo-gf-port-lligat-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-cherish-gf-andika": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-seaweed-script-gf-prociono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-fenwick-fs-nunito": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-new-title-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-gf-mukta-malar": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-island-moments-gf-share-tech-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-stentiga-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-alfa-slab-one-gf-ancizar-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-dafont-aaargh-fs-tabular": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-norican-fs-plein": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-unifrakturcook-gf-im-fell-english-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-mystery-quest-gf-atkinson-hyperlegible-next": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-calistoga-gf-kadwa": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-almendra-display-sora": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-nixie-one-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-forza-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-galaxy-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-zcool-kuaile": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-vujahday-script-gf-share-tech-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-oleo-script-swash-caps-gf-aoboshi-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-caffeen-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-excon-inter": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-guides-fs-plein": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-sigmar-one-gf-courier-prime": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-khand-gf-gupter": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-birds-of-paradise-fs-tabular": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-amatic-sc-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-poetsen-one-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-7",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-lemon-milk-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-gabarito-gf-cardo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-aaargh-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-synonym-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-almendra-display-gf-noto-sans-carian": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-ranade-gf-graduate": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-limelight-gf-noto-sans-malayalam": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-cousine-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-cowboys-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-kingthings-petrock-author": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-luckiest-guy-gf-cossette-texte": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-minecraftia-fs-technor": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-rounded-elegance-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-pinyon-script-gf-noto-sans-nko": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-oswald-fs-hind": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-fs-oswald-gf-rationale": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-send-flowers-gf-koho": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-red-hat-display-gf-wdxl-lubrifont-tc": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-dafont-magnum-gf-kadwa": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-indie-flower-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-junegull-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-cowboys-fs-sentient": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-huninn": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-alien-encounters-gf-prompt": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-red-hat-display-instrument-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-khand-gf-ibarra-real-nova": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-manufacturing-consent-gf-enriqueta": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-oswald-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-panchang-bitter": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-gobold-fs-nunito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-telma-gf-anek-latin": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-woodgod-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-anton-sc-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-give-you-glory-cabin": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-sa-guides-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-dk-loopet-guides-gf-gentium-plus": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-bigshot-one-gf-sawarabi-mincho": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-caffeen-gf-fauna-one": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-offside-general-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-hanuman-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-fr-moderne-guides-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-rosaline-gf-libre-caslon-text": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-syne-gf-noto-serif-telugu": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-roboto-slab-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-groovy-fs-ranade": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-nordic-gf-lexend-giga": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-paprika-gf-noto-sans-zanabazar-square": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-kingthings-petrock-crimson-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-vogue-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-metal-mania-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-rajdhani-gf-bacasime-antique": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-jersey-15-charted-gf-noto-sans-hatran": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-yuji-hentaigana-akebono-work-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-aaargh-fs-nunito": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-prosto-one-gf-suez-one": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-oxanium-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-slackside-one-gf-new-tegomin": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-barriecito-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-mansalva-newsreader": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-poor-story-gf-reddit-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-offside-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-press-start-2p-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-noto-serif-toto-archivo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-boska-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-trench-slab-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-cinzel-decorative-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-waiting-for-the-sunrise-archivo": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-galaxy-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-tilt-neon-gf-strait": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-odor-mean-chey": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-cinzel-decorative-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-delius-gf-hanken-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-zen-old-mincho-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-tanker-fs-karma": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-telma-gf-huninn": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-newa": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-angeline-vintage-fs-synonym": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-gf-abeezee": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-bevellier-gf-graduate": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-kola-archivo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-nordic-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-spinnaker": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-tagbanwa": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-junegull-fs-asap": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-red-hat-display-newsreader": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-libre-caslon-display-pt-serif": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-righteous-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-joti-one-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-punkboy-fs-supreme": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-over-there-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-ie-guides-gf-podkova": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-bungee-gf-hepta-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-gf-bellota-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-nag-mundari": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-baloo-thambi-2-gf-syne-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-balsamiq-sans-gf-spectral": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-special-elite-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-dited-fs-chillax": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-kingthings-exeter-fs-tabular": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-sancreek-gf-victor-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-lumanosimo-gf-wittgenstein": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-spicy-rice-gf-tiny5": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-handjet-gf-labrada": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-playfair-display-gf-courier-prime": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-raleway-dots-gf-besley": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-fanwood-text-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-alpino-fs-erode": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-stentiga-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-gf-chivo-mono-fs-erode": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-special-elite-gf-peddana": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-oswald-nunito-sans": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fredoka-gf-tiro-bangla": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-hanalei-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-fenwick-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-chubbo-gf-alan-sans": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-comico-gf-chivo-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-tropical-asian-crimson-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-roboto-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-starborn-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-mexcellent-fs-supreme": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-cu-guides-gf-copse": {
+"from": "site",
+"fails": [
+"sentence-length-6",
+"each font name must appear exactly once"
+]
+},
+"curated-alex-brush-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-tourney-sora": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-libertinus-serif-display-gf-maname": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fugaz-one-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-revalia-instrument-sans": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-stardom-fs-asap": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-give-you-glory-gf-gentium-book-plus": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-unifrakturcook-gf-noto-sans-manichaean": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-noto-serif-toto-gf-lexend-exa": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-noto-sans-mandaic": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-rochester-gf-biz-udpmincho": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-neuropolitical-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-lemonada-gf-fira-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-co-guides-gf-reddit-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pramukh-rounded-gf-noto-sans-lisu": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-ozone-gf-ubuntu-sans-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-noto-serif-lao": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-kohinoor-zerone-gf-kaisei-harunoumi": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-long-cang-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-cabinet-grotesk-gf-inconsolata": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-ramabhadra": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-flavors-gf-piazzolla": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-gajraj-one-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-7",
+"each font name must appear exactly once"
+]
+},
+"curated-silkscreen-gf-noto-sans-linear-a": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-dafont-lemon-milk-fs-hoover": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-diplomata-gf-noto-sans-elbasan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-kalam-gf-playfair": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-arrows-gf-inconsolata": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fs-panchang-archivo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-kohinoor-zerone-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-big-shoulders-gf-spline-sans-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"bebas-neue-work-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-joystix-gf-sono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-redux-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-syne-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-rancho-gf-varta": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-zodiak-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-styro-fs-nunito": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-miltonian-gf-pt-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-happy-monkey-gf-special-gothic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-luckiest-guy-gf-anuphan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-style-script-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-neogrey-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-oswald-gf-andada-pro": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-cookies-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-sniglet-gf-encode-sans-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-expose-gf-noto-sans-lisu": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bellota-text-gf-brawler": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-delius-unicase-fs-trench-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-bahianita-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-libre-barcode-128-text-gf-share-tech-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-chubbo-gf-m-plus-2": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-panchang-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-bonny-gf-elms-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-college-sora": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-jacquarda-bastarda-9-charted-gf-signika-negative": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-betania-patmos-in-gf-rosarivo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-new-title-gf-geo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-benne-gf-victor-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-early-gameboy-gf-noto-sans-lepcha": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-new-title-gf-savate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-sassy-frass-gf-ibm-plex-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-flow-rounded-gf-kay-pho-du": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-britney-gf-monda": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-courgette-gf-shanti": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"syne-general-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kalam-gf-alatsi": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-beyond-wonderland-gf-copse": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-gambarino-gf-lexend-peta": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bellota-text-gf-sour-gummy": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-delicious-handrawn-gf-gudea": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-paprika-gf-noto-sans-newa": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-rock-3d-gf-sanchez": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-styro-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-telma-gf-noto-serif-khojki": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-cz-guides-fs-recia": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-capture-it-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-audiowide-outfit": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-yeasty-flavors-work-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-noto-sans-lao-looped": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-nosifer-gf-hanuman": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-stencilia-sora": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-junegull-gf-graduate": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-quantum-fs-hoover": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-pilcrow-rounded-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-young-serif-fs-roundo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-special-elite-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-mukta-mahee-gf-marcellus-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-national-park": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-redux-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-joystix-fs-trench-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-caveat-brush-gf-ibm-plex-sans-thai": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-redux-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-praise-gf-spectral-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-radikal-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"crimson-pro-ibm-plex-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-mr-bedfort-gf-hubballi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-unbounded-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-fs-telma-gf-fira-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-yeseva-one-gf-alegreya": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-noto-sans-limbu": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-cabin-sketch-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-cinzel-decorative-gf-magra": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-space-mono-gf-cambay": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-gravitas-one-general-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-quark-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-audiowide-gf-noto-sans-carian": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-spline-sans-fs-literata": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bruno-ace-gf-chakra-petch": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-quantum-fs-trench-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-quark-gf-courier-prime": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-splash-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-delius-swash-caps-gf-harmattan": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-sofadi-one-gf-noto-sans-tifinagh": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-delius-unicase-gf-prompt": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-metal-mania-gf-atkinson-hyperlegible": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-jetbrains-mono-gf-domine": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-chonburi-fs-azeret-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-moul-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-protest-guerrilla-gf-noto-serif-grantha": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-kalam-instrument-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-kolker-brush-fs-synonym": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-edu-qld-beginner-gf-libre-franklin": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-joystix-gf-noto-sans-deseret": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-finger-paint-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-megrim-gf-saira-condensed": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-vn-gf-ibarra-real-nova": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-romanesco-gf-trocchi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-vogue-fs-epilogue": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-yeasty-flavors-gf-suez-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-freeman-gf-syne-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-sail-gf-andada-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-expose-gf-savate": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-romanesco-gf-jura": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-overlock-sc-gf-heebo": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-khand-gf-charis-sil": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-whitin-lora": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-red-hat-display-fs-roundo": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-special-elite-gf-lexend": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-pixel-operator-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-punkboy-gf-suwannaphum": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-new-title-poppins": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-engagement-sora": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-ballet-gf-biz-udmincho": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-zina-gf-crimson-text": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-libertinus-mono-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-new-title-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-unlock-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-lobster-two-gf-coustard": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-jacques-francois-gf-anonymous-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-general-sans-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-space-mono-gf-zalando-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-zag-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-pixel-operator-inter": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-victor-mono-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-rosaline-gf-im-fell-english-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-fleur-de-leah-gf-kosugi": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-wanted-m54-manrope": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-indie-flower-fs-amulya": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-katibeh-gf-m-plus-2": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-poiret-one-gf-gentium-book-plus": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-cabinet-grotesk-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-new-title-gf-oxygen": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-walter-turncoat-gf-major-mono-display": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-vast-shadow-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-jp": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-special-elite-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-noto-serif-sinhala": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-baumans-gf-cardo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-tagesschrift-gf-crete-round": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-cairo-play": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-fs-chubbo-gf-average-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-amadeus-fs-alpino": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-chubbo-gf-red-hat-text": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-hand-gf-antic-didone": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-panchang-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-borel-gf-xanh-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-jetbrains-mono-gf-braah-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-mea-culpa-newsreader": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-libre-barcode-39-extended-text-gf-podkova": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-burnstown-dam-work-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-luckiest-guy-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-bespoke-stencil-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-jetbrains-mono-gf-alumni-sans-pinstripe": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-sk-gf-jura": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pencerio-gf-petrona": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-ephesis-gf-sanchez": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-special-elite-fs-trench-slab": {
+"from": "site",
+"fails": [
+"sentence-length-6",
+"each font name must appear exactly once"
+]
+},
+"gen-flavors-gf-noto-sans-ol-chiki": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-passero-one-gf-geist-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-paprika-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-red-hat-display-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-5"
+]
+},
+"curated-dafont-plakkaat-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-fs-styro-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-forza-fs-sentient": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-pixelify-sans-gf-mirza": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kohinoor-zerone-gf-frank-ruhl-libre": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-gf-cabin-sketch-rubik": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-eight-bit-dragon-instrument-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-es-deco-gf-josefin-slab": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-visitor-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-cowboys-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-khand-gf-gentium-book-plus": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-vast-shadow-mulish": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pencerio-gf-maname": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-akira-expanded-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-edu-sa-beginner-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-nickainley-fs-chillax": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-salsa-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-hiruko-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-minecraftia-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-redux-fs-hind": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-elymaic": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-fs-chubbo-gf-gantari": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-chubbo-gf-niramit": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-neuropol-fs-neco": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-dafont-kawaii-gf-montaga": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-caviar-dreams-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-raleway-ibm-plex-serif": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-excon-gf-michroma": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pencerio-gf-gulzar": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-vogue-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-cinzel-decorative-space-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-keshia-gf-noto-serif-hk": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-libertinus-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-special-elite-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-khand-gf-noto-serif-hk": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-minecraftia-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-fleur-de-leah-gf-noto-serif-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-libre-barcode-39-gf-almendra-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-libertinus-keyboard-gf-jaldi": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-dafont-fenwick-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-dangrek-gf-victor-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-irish-grover-gf-noto-sans-syriac-eastern": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-dafont-sophia-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-bellota-text-gf-kulim-park": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-pencerio-gf-poly": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-cl-guides-gf-pt-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-blessed-day-sora": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-redux-fs-plein": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-stentiga-gf-almendra": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-almendra-display-gf-epunda-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-telma-gf-mukta-vaani": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-space-mono-gf-zen-kaku-gothic-new": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-zen-old-mincho-gf-lusitana": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-bespoke-slab-montserrat": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-chubbo-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-red-hat-display-gf-pt-sans-narrow": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-vast-shadow-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-miltonian-gf-gfs-neohellenic": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-cherry-swash-gf-cardo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-boska-gf-rethink-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-joystix-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-meow-script-fs-amulya": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-im-fell-french-canon-sc-gf-noto-sans-khojki": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-gambarino-cabin": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-berylium-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-impact-label-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-red-hat-display-fs-recia": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-battambang-gf-gidole": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-allan-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-gabarito-gf-sura": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-dafont-prime-fs-alpino": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-babylonica-gf-noto-sans-indic-siyaq-numbers": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-de-sas-guides-gf-carme": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-dafont-adam-fs-sentient": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-baloo-thambi-2-gf-suwannaphum": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-ga-maamli-gf-arvo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-junegull-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-jaini-purva-gf-changa": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-oswald-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-au-nsw-gf-playfair-display-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-agu-display-gf-science-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-londrina-sketch-gf-antic": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-expose-rubik": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-espresso-dolce-fs-erode": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-gabarito-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-early-gameboy-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-bungee-inline-gf-lxgw-wenkai-mono-tc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-ravi-prakash-gf-roboto-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-iansui-clash-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-explora-gf-kantumruy-pro": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-moul-gf-noto-serif-dives-akuru": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-autour-one-gf-noto-serif-grantha": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-rakkas-gf-wix-madefor-text": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-dafont-true-north-fs-nunito": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-dafont-joystix-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-excon-gf-noto-sans-syloti-nagri": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-teko-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-staatliches-gf-gruppo": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-festive-gf-aoboshi-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-is-guides-gf-podkova": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-delius-swash-caps-baskervville": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-expose-gf-bayon": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-khand-gf-mate": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-keshia-fs-synonym": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-special-elite-gf-noticia-text": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-carme-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-dafont-hiruko-gf-alyamama": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-zina-gf-noto-serif-khitan-small-script": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-a-damn-mess-fs-rowan": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-nl-gf-asul": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-nulshock-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"fredoka-dm-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-cause-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-bruno-ace-gf-graduate": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-ruda": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-herr-von-muellerhoff-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-syloti-nagri": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-noto-sans-mandaic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-offside-gf-cascadia-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-pricedown-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-caesar-dressing-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-noto-serif-vithkuqi-gf-lexend-giga": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-old-turkic": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-gf-rum-raisin": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-rumble-brave-gf-biorhyme": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-cinzel-decorative-montserrat": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-kalam-gf-reddit-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-cheri-fs-ranade": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-bonny-roboto-slab": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-patrick-hand-sc-fs-rowan": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bellota-text-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"josefin-cabin": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-grey-qo-gf-gentium-plus": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-telma-gf-stack-sans-headline": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-quark-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-griffy-gf-mooli": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-stentiga-gf-noto-sans-tai-tham": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-happy-monkey-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-dafont-caffeen-gf-piazzolla": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-baumans-sora": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-redressed-fs-synonym": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-bellota-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-ozone-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-pramukh-rounded-gf-vend-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-pramukh-rounded-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-ar-gf-noto-sans-jp": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-oswald-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-jacquard-24-gf-sanchez": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-jersey-10-charted-gf-noto-nastaliq-urdu": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-new-title-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-luckiest-guy-fs-karma": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-comfortaa-gf-line-seed-jp": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-knewave-gf-cutive-mono": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-comfortaa-clash-grotesk": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-baloo-chettan-2-switzer": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-red-hat-display-gf-belleza": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-fanwood-text-general-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pencerio-gf-noto-serif-tangut": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-neuropol-archivo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-aaargh-sora": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-boska-poppins": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-clash-display-gf-caladea": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-sniglet-fs-amulya": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-konkhmer-sleokchher-gf-julius-sans-one": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-courier-prime-archivo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-love-ya-like-a-sister-gf-cossette-titre": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-stack-sans-headline-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-orelega-one-gf-piazzolla": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-bayon-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-oswald-gf-kosugi-maru": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-yeseva-one-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-boska-gf-harmattan": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-stencilia-poppins": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-it-trad-gf-kotta-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-eater-gf-noto-sans-meetei-mayek": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-arkhip-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-azeret-mono-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-space-mono-gf-suse": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-gaegu-gf-chiron-sung-hk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-alumni-sans-inline-one-noto-serif": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-prosto-one-gf-kadwa": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"special-elite-dm-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-srisakdi-gf-noto-sans-warang-citi": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-righteous-gf-savate": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-nulshock-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-comico-gf-bree-serif": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-sinhala": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-telma-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-bonny-manrope": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"ibm-plex-serif-ibm-plex-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-averia-gruesa-libre-gf-noto-sans-new-tai-lue": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"boska-ibm-plex-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-noto-sans-tai-viet": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-bushcraft-fs-hind": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-red-hat-display-gf-b612": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-lalezar-gf-inria-serif": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-balsamiq-sans-gf-sour-gummy": {
+"from": "site",
+"fails": [
+"sentence-length-4"
+]
+},
+"curated-dafont-blessed-day-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-schoolbell-gf-podkova": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-griffy-gf-podkova": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-rosaline-gf-inria-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-sa-guides-gf-labrada": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-concert-one-author": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-modak-fs-erode": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-woodgod-roboto-slab": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-cl-baskervville": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-stentiga-gf-headland-one": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-boska-gf-inter-tight": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-dafont-alien-encounters-fs-fira-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-palanquin-dark-fs-literata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-jetbrains-mono-switzer": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-vast-shadow-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-us-modern-guides-gf-biorhyme": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-elsie-swash-caps-gf-ovo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playpen-sans-thai-gf-kaisei-harunoumi": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-gveret-levin-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-lemonada-gf-piazzolla": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fredoka-gf-im-fell-english-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-bassa-vah": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-pl-gf-datatype": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-sassy-frass-gf-zalando-sans-semiexpanded": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-sf-wonder-comic-gf-noto-serif-hentaigana": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-creepster-fs-pilcrow-rounded": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-alumni-sans-inline-one-gf-noto-serif-balinese": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-libre-barcode-128-text-gf-tuffy": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-nixie-one-zilla-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-kola-fs-neco": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-cinzel-decorative-gf-golos-text": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-flow-circular-gf-sansation": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-gabarito-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-smooch-gf-ar-one-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-ubuntu-mono-work-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-paquito-fs-public-sans": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-franchise-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"boska-satoshi": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-grandstander-gf-strait": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"archivo-cabin": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-bruno-ace-gf-sour-gummy": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-euphoria-script-gf-fira-code": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-life-savers-gf-darker-grotesque": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-arkhip-montserrat": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-edu-sa-beginner-gf-podkova": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-ethnocentric-gf-noto-sans-lepcha": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-karma-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-gambarino-fs-roundo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-noto-sans-chakma-fs-erode": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-alfa-slab-one-gf-pt-sans-narrow": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-bushcraft-instrument-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-chewy-gf-noto-sans-thaana": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-playwrite-es-gf-grandiflora-one": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-gf-victor-mono-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-exoplanet-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-yeseva-one-fs-roundo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-disorder-space-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-minecraftia-fs-asap": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-early-gameboy-fs-alpino": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-kadwa-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-new-title-gf-anaheim": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-nixie-one-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-ro-guides-gf-im-fell-great-primer-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-akira-expanded-gf-oxygen-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-sansumi-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-zag-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-eraser-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-major-mono-display-fs-erode": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-zen-dots-clash-grotesk": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-redux-gf-open-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-fs-tanker-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-judson-gf-noto-sans-glagolitic": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-cinzel-decorative-gf-noto-sans-syriac": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-archivo-black-gf-noto-serif-grantha": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-baumans-plus-jakarta-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-autour-one-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-grey-qo-gf-lato": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-segment-gf-alumni-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-red-hat-display-gf-tiro-devanagari-hindi": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-red-hat-display-gf-asul": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-angeline-vintage-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-siddham": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-vic-gf-xanh-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-dafont-satisfaction-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-press-start-2p-fs-rowan": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-audiowide-gf-noto-serif-grantha": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"gen-fs-red-hat-display-gf-judson": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-nippo-gf-atkinson-hyperlegible-next": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-conthrax-gf-graduate": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-love-light-gf-andika": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-cousine-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-grandstander-gf-lexend-tera": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-train-one-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-neuropol-outfit": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-luckiest-guy-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-chubbo-gf-rationale": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-chubbo-gf-graduate": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-courier-prime-work-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-dogica-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-oxanium-gf-noto-sans-thaana": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-syne-mono-work-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-londrina-shadow-gf-padyakke-expanded-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-rosaline-gf-marcellus": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-seaweed-script-gf-solway": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-bubblegum-sans-gf-fira-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-festive-gf-della-respira": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-au-sa-guides-gf-overpass-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-sarina-gf-yuji-boku": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-jetbrains-mono-fs-hind": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-bruno-ace-cabin": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-archivo-black-gf-markazi-text": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-tilt-prism-gf-maiden-orange": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-hammerhead-gf-solway": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-gf-seaweed-script-gf-zen-kaku-gothic-antique": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-luckiest-guy-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-gf-bellota-sora": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-tourney-fs-alpino": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-id-gf-datatype": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-new-title-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-ahellya-fs-sentient": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"curated-special-elite-gf-noto-sans-bassa-vah": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-id-gf-gilda-display": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-chicle-gf-wellfleet": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-gambarino-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-rancho-nunito-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-caveat-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-expose-gf-armata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-feast-of-flesh-bb-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-bevellier-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-licorice-gf-noto-sans-miao": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-rosaline-gf-noto-serif-jp": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-yellowtail-gf-copse": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-lemon-milk-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-snowburst-one-gf-hind-mysuru": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-goldman-fs-alpino": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-edu-au-vic-wa-nt-dots-gf-inria-serif": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-do-hyeon-fs-erode": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-sofia-sans-extra-condensed-gf-ovo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-jetbrains-mono-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"cabinet-grotesk-satoshi": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-autour-one-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-fs-teko-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fascinate-gf-trocchi": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-maxwell-fs-tabular": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-au-sa-gf-grandiflora-one": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-archivo-fs-karma": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"young-serif-inter": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-baumans-gf-spectral-sc": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-hoover-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-comfortaa-gf-graduate": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-adam-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-dafont-nordic-fs-ranade": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-styro-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-gf-long-cang-gf-montserrat-alternates": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-roboto-slab-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-uncial-antiqua-gf-im-fell-english-sc": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-fs-pencerio-outfit": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-hanalei-fill-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-sf-wonder-comic-noto-serif": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-fs-new-title-gf-holtwood-one-sc": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-bangers-gf-fira-code": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-gabarito-gf-actor": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-fs-kalam-gf-palanquin-dark": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-cinzel-decorative-gf-arimo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-candal": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-flavors-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-pencerio-gf-nanum-myeongjo": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-esteban-general-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-mystery-quest-fs-karma": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-dafont-stencil-gf-google-sans-code": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-sofia-fs-literata": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-vast-shadow-roboto-slab": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-blade-runner-movie-font-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-jetbrains-mono-fs-paquito": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"gen-gf-balsamiq-sans-gf-actor": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-es-guides-gf-spinnaker": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-stentiga-gf-golos-text": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-fuzzy-bubbles-gf-noto-sans-gothic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-parisienne-gf-radley": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-stardom-gf-noto-serif-grantha": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-au-nsw-gf-nuosu-sil": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-comico-gf-montserrat-alternates": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-special-elite-gf-noto-sans-lisu": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-cabinet-grotesk-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-gf-keania-one-gf-ibm-plex-mono": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-funnel-display-fs-quicksand": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-autour-one-gf-noto-sans-old-hungarian": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-stencilia-fs-quicksand": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-gabarito-gf-chakra-petch": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-comic-relief-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-telma-montserrat": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-source-code-pro-fs-bespoke-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-true-north-fs-alpino": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-winky-rough-gf-faustina": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dm-serif-text-space-grotesk": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-underdog-fs-roundo": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-amarante-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-libre-barcode-128-text-gf-laila": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-comfortaa-cabin": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-ballet-zilla-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-fs-trench-slab-fs-be-vietnam-pro": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-special-elite-satoshi": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-gf-paprika-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-existence-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-sail-gf-cactus-classical-serif": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-tourney-gf-cascadia-code": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-mountains-of-christmas-gf-spectral-sc": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-revalia-gf-savate": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-aaargh-crimson-pro": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-passion-one-gf-noto-serif-ethiopic": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-chubbo-gf-hanken-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-delius-unicase-gf-noto-serif-display": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-londrina-solid-gf-noto-sans-new-tai-lue": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-jomolhari-gf-sawarabi-mincho": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-metal-mania-rubik": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-junegull-space-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-gabarito-gf-special-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-borg-gf-new-tegomin": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-cormorant-unicase-gf-noto-sans-cherokee": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-chango-gf-aleo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-space-mono-gf-manjari": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-nickname-gf-fira-mono": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-fs-zina-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-visitor-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-bebas-neue-fs-paquito": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-azonix-fs-alpino": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"curated-gf-lavishly-yours-gf-science-gothic": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-26"
+]
+},
+"gen-press-start-2p-work-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-kalam-gf-vollkorn": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-dafont-london-gf-victor-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-dafont-gobold-fs-bespoke-slab": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-eight-bit-dragon-gf-roboto": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-be-wal-guides-gf-rethink-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-dafont-disorder-gf-graduate": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-jacquarda-bastarda-9-gf-tenali-ramakrishna": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-gf-playwrite-vn-guides-gf-im-fell-french-canon": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"curated-dafont-sansumi-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-covered-by-your-grace-fs-neco": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-junegull-gf-domine": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-noto-serif-grantha-fs-asap": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"space-grotesk-inter": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"curated-gf-julee-gf-biryani": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-au-vic-gf-gudea": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-de-grund-gf-kaisei-decol": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-red-hat-display-fs-merriweather-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-dafont-respective-gf-red-hat-mono": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-bungee-gf-scada": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-ro-guides-gf-amiri": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-dafont-zombie-holocaust-gf-ibm-plex-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-playwrite-dk-loopet-gf-glory": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-playwrite-de-va-baskervville": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-25"
+]
+},
+"gen-dafont-eight-bit-dragon-fs-chillax": {
+"from": "site",
+"fails": [
+"sentence-length-7",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-styro-gf-alexandria": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-bruno-ace-gf-noto-sans-arabic": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-boxing-fs-synonym": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-styro-instrument-sans": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-beth-ellen-gf-kite-one": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"anton-work-sans": {
+"from": "site",
+"fails": [
+"sentence-length-6",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-khand-gf-cardo": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-excon-gf-noto-sans-carian": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-excon-gf-secular-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-coming-soon-bitter": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-junegull-fs-fira-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-junegull-fs-spline-sans": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-festive-gf-m-plus-code-latin": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-betania-patmos-in-gdl-gf-sahitya": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-dafont-azonix-fs-ranade": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-syne-tactile-gf-liter": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-dangrek-gf-noto-sans-cuneiform": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-fs-quilon-bitter": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gloria-hallelujah-fs-neco": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-fs-telma-gf-armata": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-fs-khand-fs-gambetta": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-jetbrains-mono-gf-noto-sans-sunuwar": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"curated-space-mono-gf-noto-sans-javanese": {
+"from": "site",
+"fails": [
+"sentence-length-6"
+]
+},
+"curated-gf-playwrite-au-qld-gf-gotu": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-shizuru-gf-amarna": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-gf-noto-sans-old-persian-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-oxanium-fs-karma": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-dawning-of-a-new-day-gf-iosevka-charon-mono": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-gabarito-gf-bhutuka-expanded-one": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-akronim-gf-inconsolata": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"curated-gf-im-fell-double-pica-gf-sorts-mill-goudy": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-disorder-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-true-north-fs-public-sans": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"curated-jetbrains-mono-gf-secular-one": {
+"from": "site",
+"fails": [
+"sentence-length-25"
+]
+},
+"gen-megrim-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-dafont-azonix-gf-prompt": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-dafont-klaudia-fs-rowan": {
+"from": "site",
+"fails": [
+"sentence-length-26",
+"each font name must appear exactly once"
+]
+},
+"gen-dafont-redux-fs-familjen-grotesk": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-fs-kalam-gf-gabriela": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-flavors-gf-abyssinica-sil": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-finger-paint-gf-mochiy-pop-one": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-gf-underdog-gf-noto-znamenny-musical-notation": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-bangers-gf-quando": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"gen-fs-gambarino-montserrat": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-dafont-stencilia-fs-hoover": {
+"from": "site",
+"fails": [
+"sentence-length-26"
+]
+},
+"gen-gf-love-ya-like-a-sister-gf-noto-sans-newa": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-luckiest-guy-fs-hoover": {
+"from": "site",
+"fails": [
+"words-41",
+"each font name must appear exactly once"
+]
+},
+"curated-dafont-feast-of-flesh-bb-gf-noto-serif-kannada": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-oswald-gf-cardo": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-pramukh-rounded-archivo": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"gen-gf-crafty-girls-fs-rowan": {
+"from": "site",
+"fails": [
+"words-42",
+"sentence-length-26"
+]
+},
+"curated-gf-playwrite-fr-moderne-guides-fs-bespoke-serif": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"curated-gf-princess-sofia-gf-noto-sans-sharada": {
+"from": "site",
+"fails": [
+"words-41",
+"sentence-length-25"
+]
+},
+"gen-syne-fs-ranade": {
+"from": "site",
+"fails": [
+"words-41"
+]
+},
+"gen-fs-segment-fs-alpino": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-fs-array-gf-league-gothic": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-galada-gf-gentium-plus": {
+"from": "site",
+"fails": [
+"sentence-length-7"
+]
+},
+"gen-fs-nippo-montserrat": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+},
+"curated-gf-kelly-slab-cabin": {
+"from": "site",
+"fails": [
+"words-42"
+]
+},
+"curated-gf-shojumaru-gf-nova-mono": {
+"from": "site",
+"fails": [
+"words-42",
+"each font name must appear exactly once"
+]
+},
+"gen-gf-revalia-gf-atkinson-hyperlegible-next": {
+"from": "site",
+"fails": [
+"sentence-length-25",
+"each font name must appear exactly once"
+]
+}
+}

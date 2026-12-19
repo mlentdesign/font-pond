@@ -1,0 +1,30 @@
+I'll start by reading the lane handoff and the Grok onboarding doc so I follow the shared system.
+
+Next I’ll read the system prompt and check which batches are already done so I can pick up in order.
+
+Out already has b001–b087. I’ll confirm the last finished batch and any failures, then start the next five.
+
+Next batch is b088. I’ll read its briefs and write the ten descriptions by hand.
+
+Checking a passing batch for tone, then writing b088.
+
+Writing b088 from the briefs, varying openings and keeping each pair to two concrete facts.
+
+b088 passed. Logging Tend, then writing b089.
+
+b089 passed. Next is b090.
+
+Writing b091 next, with different Funnel Display wording and Noto Sans openings that start on a trait.
+
+Fixing the two verify failures: dropping the and-chain on Angkor/Paquito and the comma soup on Edo SZ/Mulish.
+
+Finished **5 batches** this session: **b088–b092**. All five verified ALL OK. No failures.
+
+Lane08 `out/` now runs through **b092**. Next session should start at **b093**.
+
+Noticed:
+- Several briefs still ask to open with a `Noto Sans …` name *and* start sentence two with that same name; I named the font once and used “That sans” in sentence two, per the priority rules.
+- `Funnel Display` showed up twice in b091; wording was split (spaghetti-like vs sign-painter brush) so they didn’t clone each other.
+- b092 needed one verify pass: an `and`-chain on Angkor/Paquito and comma-soup on Edo SZ/Mulish. Both fixed on the second run.
+
+Hollow claim logged for the five batches.

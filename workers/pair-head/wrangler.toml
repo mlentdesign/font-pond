@@ -7,3 +7,11 @@ workers_dev = false
 routes = [
   { pattern = "fontpond.melware.art/pair/*", zone_name = "melware.art" }
 ]
+
+# Logs so a traffic spike names its callers (Cloudflare playbook rule 5). Sampled: busy crawler days stay under the free 200k events.
+[observability]
+enabled = true
+head_sampling_rate = 0.2
+
+# Route is set to FAIL OPEN in Cloudflare (Dec 11 2026): past the daily free limit, pages skip this Worker and load from GitHub Pages.
+# wrangler cannot set this; after a deploy, re-check it (playbook README, "Fail open").

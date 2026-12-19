@@ -1,0 +1,31 @@
+I'll start by reading the onboarding note and the lane START-HERE file so I follow the exact session limits.
+
+Next I’ll load the system prompt and see which batches are already done so I can pick up at the first unfinished one.
+
+The out folder is already well along — I’ll find the last completed batch and start from the next one.
+
+Last finished file is `b092.json`, so I’ll start at `b093` and write five batches.
+
+I’ll glance at a passing JSON for format, then write batch b093 by hand.
+
+Writing batch b093 from the briefs, then I’ll run verify.
+
+b093 passed. Reading b094 next.
+
+b094 passed. Reading b095 and noting the Minecraftia build mismatch.
+
+b095 passed. Reading b096.
+
+b096 passed. Reading the fifth batch, b097.
+
+All five batches verified. I’ll add the Minecraftia build notes and close the Tend task.
+
+Finished **5 batches**: `b093`–`b097`. All five verified **ALL OK**. No failures.
+
+Next up for a later session: **`b098`**.
+
+Noted in `notes.txt` (Difference vs Heading Build; trusted Build):
+- `gen-dafont-minecraftia-gf-anek-malayalam`
+- `gen-dafont-minecraftia-gf-questrial`
+
+Hollow claim logged for the five verified batches. Work stands as reported.

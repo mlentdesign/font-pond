@@ -1,0 +1,89 @@
+[gen-gf-grandstander-gf-ubuntu]
+Heading: Grandstander (display). Feel: bold, expressive. Build: plain constant-width lines; a sense of letters held open, not curled shut; short ascenders, tall x-height
+Body: Ubuntu (sans-serif). Feel: modern, professional. Build: a lofty lowercase band
+Difference between them: heading has a soft, featureless hum across the paragraph vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-nordic-gf-noto-sans-lisu]
+Heading: Nordic (display). Feel: powerful, ancient. Build: spacing like brush dabs placed far apart on paper; a cramped opening like a pressed leaf fold; a monoweight stroke throughout
+Body: Noto Sans Lisu (sans-serif). Feel: professional, neutral. Build: tiny gaps between ascender tops and the x-height line; wide-open s curves
+Difference between them: heading has the steady line of a technical drafting pen vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with how the body font reads. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-silkscreen-gf-google-sans]
+Heading: Silkscreen (display). Feel: lo-fi, retro. Build: space around every letter that you can almost feel; a line like spaghetti laid out in letters
+Body: Google Sans (sans-serif). Feel: contemporary, approachable. Build: no thick-thin shift between downstrokes and the connecting curves; terminals pulled well back
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the single most distinctive trait of the heading font. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-iceland-gf-padyakke-expanded-one]
+Heading: Iceland (display). Feel: commanding, expressive. Build: narrow gaps that make words feel like solid blocks; an engraver's single-depth cut, no deeper in places; a breathing space inside every curved glyph
+Body: Padyakke Expanded One (serif). Feel: literary, authoritative. Build: the wide mouth of a pitcher in each c; glyphs spread like knots on a long slack rope; round bowls whose walls never swell or taper anywhere
+Difference between them: a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-minecraftia-gf-noto-serif-thai]
+Heading: Minecraftia (display). Feel: familiar, fun. Build: a lingering rhythm, one character per beat; a towering lowercase body; wide gaps between curve ends and stems
+Body: Noto Serif Thai (serif). Feel: bookish, authoritative. Build: bodies that dominate the line while ascenders hardly show; a mellow range of stroke weights
+Difference between them: heading has heavy bowls with razor-fine tops vs body a mild shift from heavy stems to lighter curves; a display heading with a serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with the heading font's name. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-galaxy-gf-lexend-tera]
+Heading: Galaxy (display). Feel: cosmic, commanding. Build: uninterrupted line width on every letter; a dense, tall lowercase band; loose letterfit with lots of breathing space
+Body: Lexend Tera (sans-serif). Feel: contemporary, clean. Build: a single-weight line like a plotter pen draws; open-faced curves on every rounded letter; letters standing as far apart as stepping stones
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-cherry-swash-gf-alegreya-sans-sc]
+Heading: Cherry Swash (display). Feel: commanding, distinctive. Build: a c-shape opened wide like a horseshoe; diagonals as heavy as the verticals
+Body: Alegreya Sans SC (sans-serif). Feel: contemporary, modern. Build: an open, welcoming gap in the c
+Difference between them: heading has plain constant-width lines vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-gobold-gf-noticia-text]
+Heading: Gobold (display). Feel: commanding, geometric. Build: curves that refuse to close; short ascenders and a big lowercase body; letters spread far apart along the line
+Body: Noticia Text (serif). Feel: literary, dignified. Build: a big visible entrance into each curved letter; lowercase bodies taking up most of the letter height
+Difference between them: a display heading with a serif body; heading has a flat, stencil-cut feel from strokes of single weight vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'serif' if you name its class at all.
+Open with how the body font reads. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-dafont-neon-gf-anek-gujarati]
+Heading: Neon (display). Feel: glowing, vibrant. Build: uninterrupted line width on every letter; tall lowercase forms like stamped metal type; open spacing between all glyph pairs
+Body: Anek Gujarati (sans-serif). Feel: clean, approachable. Build: lowercase that rivals the capitals; a gaping c opening
+Difference between them: heading has stroke thickness without variation vs body low; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with the body font's name. Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-fs-nippo-gf-pathway-extreme]
+Heading: Nippo (display). Feel: contemporary, technical. Build: small letters standing proud and almost capital-sized; letter strokes that look cut from wire
+Body: Pathway Extreme (sans-serif). Feel: modern, clean. Build: clear openings in rounded letters; stubby ascenders and descenders next to a big x-height
+Difference between them: a display heading with a sans-serif body; heading has thickness that stays put around curves vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a short punchy phrase about the look, then continue. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).

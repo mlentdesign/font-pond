@@ -1,0 +1,89 @@
+[gen-dafont-walkway-fs-gambetta]
+Heading: Walkway (sans-serif). Feel: airy, clean. Build: a c shaped like a broad open hook; a compact string of letters with no slack
+Body: Gambetta (serif). Feel: bookish, graceful. Build: wide channels leading into each counter; stroke weight that shifts noticeably but never dramatically
+Difference between them: a sans-serif heading with a serif body; heading has low vs body crossbars a touch thinner than stems
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'text serif' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-origami-gf-noto-sans-ogham]
+Heading: Origami (display). Feel: unique, contemporary. Build: a sign-painter's single-stroke brush look at constant width; a lowercase mass like poured lead type
+Body: Noto Sans Ogham (sans-serif). Feel: clean, contemporary. Build: wide gaps in the e; bold-looking lowercase because the bodies are so tall
+Difference between them: a display heading with a sans-serif body; heading has tubelike, constant-weight lines vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-ethnocentric-gf-noto-sans-osmanya]
+Heading: Ethnocentric (display). Feel: fast, aggressive. Build: short ascenders above big bowls; positive tracking that pushes letters apart; a smooth read with no clogged curves
+Body: Noto Sans Osmanya (sans-serif). Feel: clean, professional. Build: s shapes with wide, easy turns; lowercase that looks oversized beside its own capitals
+Difference between them: a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans-serif' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-unica-one-gf-noto-sans-gothic]
+Heading: Unica One (display). Feel: commanding, distinctive. Build: a very large lowercase eye; visible daylight inside every curve; every stroke drawn at one thickness
+Body: Noto Sans Gothic (sans-serif). Feel: modern, professional. Build: lowercase counters as big as drilled glass beads; round forms that read like open parentheses
+Difference between them: a display heading with a sans-serif body; heading has strokes that never swell or thin as you read vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with how the body font reads. Second sentence: Skip any sizing advice; spend the sentence on how the two feel next to each other.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.
+
+[gen-gf-grandstander-gf-noto-sans-vithkuqi]
+Heading: Grandstander (display). Feel: bold, expressive. Build: plain constant-width lines; a sense of letters held open, not curled shut; short ascenders, tall x-height
+Body: Noto Sans Vithkuqi (sans-serif). Feel: clean, modern. Build: a, c, e, and s with open throats; a minimal cap-to-lowercase step
+Difference between them: a display heading with a sans-serif body; heading has sign-shop vinyl cut to a single line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-gf-bellota-gf-ysabeau-office]
+Heading: Bellota (display). Feel: distinctive, commanding. Build: an s whose ends hang far from the spine; every stroke traced at the width of one stylus
+Body: Ysabeau Office (sans-serif). Feel: contemporary, modern. Build: an open-ended look on every curved letter
+Difference between them: a display heading with a sans-serif body; heading has true monoline drawing vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a mood word (one of the traits). Second sentence: how the two work together on the page, no project mentioned.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-jetbrains-mono-gf-glegoo]
+Heading: JetBrains Mono (monospace). Feel: developer, contemporary. Build: terminals that stay apart like open scissor blades; loosely strung characters that never feel tight; fixed-width code-style letters
+Body: Glegoo (serif). Feel: refined, editorial. Build: big counters in a tall lowercase; curved letters with wide, unclosed mouths
+Difference between them: a monospace heading with a serif body; heading has sign-shop vinyl cut to a single line width vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'classic serif' if you name its class at all.
+Open with how the body font reads. Second sentence: what the heading font does best versus what the body font does best, without naming any person or use.
+Rhythm: Sentence one short (under 14 words), sentence two longer.
+
+[gen-dafont-plakkaat-gf-georama]
+Heading: Plakkaat (display). Feel: bold, heavy. Build: lines like a bent straw in letter form; a low contrast between capital height and body height; terminals that sweep around to nearly touch the stem
+Body: Georama (sans-serif). Feel: approachable, neutral. Build: a wide-open c like a bracelet pulled apart; barely rising capitals
+Difference between them: closed heading letters vs open body letters; a display heading with a sans-serif body
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'sans' if you name its class at all.
+Open with the heading font's name. Second sentence: name the one quality of this pair that stands out most, with no project or use named unless the mention line says so.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-dafont-nasalization-gf-noto-sans-sharada]
+Heading: Nasalization (display). Feel: approachable, friendly. Build: short ascenders and a big lowercase body; letters floating well apart; a c opened like a pair of calipers
+Body: Noto Sans Sharada (sans-serif). Feel: clean, professional. Build: open c forms that never read as closed rings; bulky lowercase proportions
+Difference between them: a display heading with a sans-serif body; heading has a thickness like neon glass tubing vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with the heading font's name. Second sentence: the reading feel, how the body text reads on the page.
+Rhythm: Sentence one longer (16-22 words), sentence two short (under 14 words).
+
+[gen-vast-shadow-gf-noto-sans-wancho]
+Heading: Vast Shadow (display). Feel: vintage, eye-catching. Build: every stroke cut to one width; a tall mean line; letters with plenty of space on either side
+Body: Noto Sans Wancho (sans-serif). Feel: clean, contemporary. Build: a hulking lowercase like thick chalk pressed hard; an e with a wide gap at its terminal
+Difference between them: a display heading with a sans-serif body; heading has constant-width arms and legs vs body low
+Mention of a kind of work: none. Name no project or use.
+Call the body type 'plain sans' if you name its class at all.
+Open with a trait of the body font, then name it (its name starts with 'Noto Sans', which many descriptions would otherwise open with). Second sentence: Only if it fits: give a sizing hint, worded as a plain suggestion that does not start with 'Set', 'Run' or 'Keep'.
+Rhythm: Both sentences medium length; sentence two starts with a conjunction or a name.

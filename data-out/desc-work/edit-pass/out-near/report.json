@@ -1,0 +1,174 @@
+{
+ "finished": "2026-11-25 15:12:24",
+ "tier": "near",
+ "stopped_because": "STOP file",
+ "on_list": 1626,
+ "edited": 100,
+ "set_aside": 0,
+ "not_reached": 1526,
+ "unchanged_from_old": 0,
+ "accepted_failing_recheck": 0,
+ "overused_wording": {
+  "curated-boska-gf-abel": {
+   "phrases": [
+    "the body text is"
+   ],
+   "words": []
+  },
+  "curated-boska-gf-wix-madefor-text": {
+   "phrases": [
+    "the sans serif"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-gf-major-mono-display": {
+   "phrases": [
+    "widely spaced capitals and"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-gf-noto-sans-avestan": {
+   "phrases": [
+    "is the heading with"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-gf-noto-sans-nushu": {
+   "phrases": [
+    "widely spaced capitals and"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-gf-noto-sans-old-turkic": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-montserrat": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-dafont-alien-encounters-gf-fira-mono": {
+   "phrases": [],
+   "words": [
+    "tall"
+   ]
+  },
+  "curated-dafont-berylium-fs-ranade": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-dafont-biko-fs-chillax": {
+   "phrases": [
+    "is the heading with"
+   ],
+   "words": []
+  },
+  "curated-dafont-birds-of-paradise-fs-tabular": {
+   "phrases": [
+    "fixed width letters"
+   ],
+   "words": []
+  },
+  "curated-dafont-blade-runner-movie-font-fs-familjen-grotesk": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": []
+  },
+  "curated-dafont-blade-runner-movie-font-gf-noto-serif-vithkuqi": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-dafont-blessed-day-fs-spline-sans": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  },
+  "curated-bungee-gf-scada": {
+   "phrases": [
+    "the body text is"
+   ],
+   "words": []
+  },
+  "curated-cinzel-decorative-gf-noto-sans-bassa-vah": {
+   "phrases": [
+    "the body text reads"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "curated-clash-display-gf-charis-sil": {
+   "phrases": [
+    "the body text is",
+    "while the body text"
+   ],
+   "words": []
+  },
+  "curated-clash-display-gf-maname": {
+   "phrases": [
+    "while the body text"
+   ],
+   "words": []
+  },
+  "curated-creepster-fs-pilcrow-rounded": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": [
+    "tall"
+   ]
+  },
+  "curated-dafont-akira-expanded-fs-gambetta": {
+   "phrases": [
+    "the body text has"
+   ],
+   "words": []
+  },
+  "curated-dafont-aston-script-space-grotesk": {
+   "phrases": [
+    "sans serif body",
+    "the sans serif",
+    "the sans serif body"
+   ],
+   "words": []
+  }
+ },
+ "overused_count": 21,
+ "calls": 12,
+ "tokens": {
+  "in": 24,
+  "cache_read": 31932,
+  "cache_write": 60120,
+  "out": 89630
+ },
+ "minutes": 8.8,
+ "meter_start": {
+  "session": 42,
+  "weekly_all": 14
+ },
+ "meter_end": {
+  "session": 49,
+  "weekly_all": 15
+ },
+ "fail_reasons": []
+}

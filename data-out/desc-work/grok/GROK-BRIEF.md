@@ -12,7 +12,7 @@ Work only inside `/Users/eddy/Developer/projects/font-pond`. Do not edit anythin
 
 ## The loop
 
-All commands run from `/Users/eddy/Developer/projects/font-pond/scripts/descriptions`.
+All commands run from `/Users/eddy/Developer/projects/font-pond-desc-kit/scripts/descriptions`.
 
 1. Run `python3 -I grok-kit.py make --size 15`. This prints how many descriptions are left and writes the batch files. It also writes `data-out/desc-work/grok/system-prompt.txt`.
 2. Read `data-out/desc-work/grok/system-prompt.txt` once, carefully. It holds every writing rule. Follow it exactly. Then, for each file `data-out/desc-work/grok/batches/gNNNN.txt` (start at g0001, go in order):

@@ -1,0 +1,485 @@
+{
+ "old": {
+  "texts": {
+   "gen-dafont-impact-label-fs-alpino": "Impact Label spaces its heavy letters apart, each one standing alone like a bead on a rod. Alpino is the cozy body text, tall and casual, with curve endings kept well apart.",
+   "gen-comfortaa-fs-karma": "Karma is the body text, a classic serif with finer crossbars and a low-key rhythm. Comfortaa, the heading, draws a wide ring-shaped c and smooth, tube-like strokes, so a larger heading size lets those round shapes show.",
+   "curated-gf-neuton-gf-lexend-exa": "Neuton's heading letters sit close together, like spoons in a drawer. Lexend Exa gives the body text a big x-height and open curves, which would work nicely in an education ebook.",
+   "curated-gf-bruno-ace-gf-sanchez": "Bruno Ace draws its heading with a ruler-straight line, so every stroke looks the same whether it runs up or sideways. And Sanchez, the serif body, opens its c like a pair of calipers, giving paragraphs a bookish, dignified pace.",
+   "gen-dafont-joystix-gf-noto-sans-coptic": "Noto Sans Coptic sets the body text in a clean sans, with open, uncrowded mouths on its s and c. Joystix gives the heading its arcade punch, widely spaced and bold.",
+   "gen-gf-offside-gf-matemasie": "Matemasie reads as a plain sans, with broad gaps between letters and small entry points into its round shapes. Offside, the heading, is the opposite, with curves that refuse to close and wide tracking, and that openness is what makes the pair memorable.",
+   "curated-gf-skranji-gf-noto-rashi-hebrew": "Noto Rashi Hebrew is a bookish serif, lightly engraved in feel. Skranji, the heading, hugs the baseline with barely rising capitals, and the two feel commanding next to something quiet.",
+   "gen-gf-goldman-gf-ubuntu-sans": "Goldman spaces its heading letters widely, with round forms like open parentheses and a big lowercase next to the capitals. Ubuntu Sans takes the body text, a plain sans with tubular strokes like bent copper pipe, and if the heading shrinks, that wide spacing starts to fade.",
+   "curated-gf-saira-stencil-one-gf-nova-mono": "Heavy black columns broken by pale slivers define Saira Stencil One in the heading. Nova Mono, a monospace body, answers with a flat, steady line like a technical drawing pen, and its open c is the sharpest contrast.",
+   "gen-dafont-impact-label-instrument-sans": "Commanding and heavy, Impact Label stands each heading letter apart like a bead on a rod. Instrument Sans, the body text, is a plain sans whose strokes keep one steady weight, so it reads smoothly in paragraphs.",
+   "gen-gf-offside-gf-bhutuka-expanded-one": "BhuTuka Expanded One is the text serif here, with curvy, loose-limbed letters and joins as thick as its stems. Offside, the heading, stretches its tall display letters wide apart and leaves its curves open.",
+   "curated-bungee-inline-gf-eczar": "Eczar reads like a classic serif made for short stretches of reading, handy for a 1980s neon party flyer. Bungee Inline, the heading, spaces its glyphs far apart like beads on a long cord.",
+   "curated-gf-playwrite-de-sas-gf-kaisei-opti": "Loose and handwritten, Playwrite DE SAS has casual pen-and-paper letters (fine for a jewelry brand card) that sit low on the line. Kaisei Opti, the body text, is a text serif with heavy stems and hairlines thin as thread, best in small doses.",
+   "sentient-satoshi": "Sharp, tight-lipped serif letters up top. Sentient, the heading, has round shapes that barely let light in, while Satoshi, the body text, has a tall x-height and an open e.",
+   "curated-comfortaa-fs-supreme": "Supreme sets its body text in sturdy sans-serif letters with a heavy band through the middle and openings that stay wide. Comfortaa, the heading, is drawn with one thin line like a neon tube.",
+   "gen-dafont-stentiga-gf-cossette-texte": "Luxurious spacing defines Stentiga, the heading, with crossbars as thick as its stems and wide letter openings. Cossette Texte, the body text, is a plain sans with wide-eyed e shapes and a tall x-height, so paragraphs read smoothly.",
+   "curated-gf-baloo-bhaina-2-gf-michroma": "Michroma, the body text, spaces wide plain sans letters with tall bodies. Baloo Bhaina 2 brings a bold, chunky punch to the heading, while the body gives each letter a wide berth.",
+   "curated-gf-anybody-fs-fira-sans": "Bold from the first glance, Anybody sets its heading with gently flared curve ends and a lowercase packed close to the capitals. Fira Sans, the body text, has s curves open at both ends.",
+   "curated-special-elite-gf-noto-sans-phagspa": "Special Elite, the heading, has a distressed typewriter look, with lowercase letters that fill the line and a wide mouth on the a. Noto Sans PhagsPa, the body text, is a plain sans whose see-through c shapes make the roughness stand out.",
+   "curated-gf-playwrite-it-trad-gf-kaisei-opti": "The serif body text reads dignified, with chunky downstrokes and threadlike crossbars, and suits brief reading. Kaisei Opti carries the text, while Playwrite IT Trad, the handwritten heading, scatters inviting letters across the line with wide gaps.",
+   "gen-young-serif-fs-literata": "Young Serif makes a friendly, refined heading, with plain letters and low stroke contrast. And Literata, the serif body, has wide-mouthed curves and sturdy bowls that keep paragraphs feeling bookish and unhurried.",
+   "gen-jetbrains-mono-fs-karma": "The serif body text feels trustworthy and classic, with a gentle modulation. JetBrains Mono gives big, short headings fixed-width, code-style letters with open terminals, while Karma carries the text.",
+   "gen-gf-paprika-gf-noto-sans-tai-viet": "Lowercase letters that fill the line like capitals give Paprika its commanding, expressive heading look. And Noto Sans Tai Viet supplies approachable body text with short ascenders and a tall x-height.",
+   "curated-dafont-raustila-fs-recia": "Artistic and expressive, Raustila is a calligraphic script whose close-set letters crowd together, so give it a big size. Recia, a serif with light modulation and generous openings, suits brief lines rather than lengthy paragraphs.",
+   "curated-fs-new-title-gf-noto-sans-grantha": "Letters locked together like links in a fine chain define New Title. That bold, modern display face works big and short, while Noto Sans Grantha supplies the sans body text with tall, flattened bowls.",
+   "gen-gf-play-fs-karma": "Play is the sans heading, with soft contrast and shallow ascenders. Karma takes over as the serif body, its terminals ending well away from the stems, which gives the soft heading a traditional partner.",
+   "curated-dafont-cowboys-fs-plein": "Cowboys has rustic, widely spaced letters and a constant-width line, the sort you might see on a cabin rental sign. Plein, the sans body, adds reliable round letters with clear entrances.",
+   "gen-dafont-sansumi-fs-trench-slab": "The serif body text feels dignified, with small letters close to capital height. Sansumi, the heading, adds flat, uniform strokes and wide spacing, while Trench Slab brings slight stroke variation to the text.",
+   "curated-gf-shojumaru-gf-mukta": "Shojumaru is the display heading, each letter wrapped in generous space. Mukta supplies the sans body text, with tall small letters that keep a brief read smooth and uncluttered.",
+   "curated-gf-libre-barcode-39-gf-cousine": "Distinctive Libre Barcode 39 headings keep their letters closed, with a squinting e. Cousine, the monospace body, stands taller with sweeping open curves, and feels pleasant in modest helpings next to it.",
+   "curated-freckle-face-gf-orbit": "Chunky and playful, Freckle Face makes a heading with fat crossbars, say, thank you note cute. Orbit, the sans-serif body, draws each character apart from its neighbors in rope-like strokes, so line after line goes down smoothly.",
+   "gen-dafont-dogica-gf-mada": "Wide and heavy: Dogica spaces its heading letters far apart, with lowercase rising nearly to capital height. Mada, the sans-serif body, stays friendly across paragraphs, tall letters with open curves.",
+   "gen-fs-chubbo-newsreader": "Chubbo draws its heading letters like a marker tip, with stems and crossbars sharing one thickness. Newsreader, the serif body, varies its strokes only slightly beside that marker-like heading.",
+   "curated-fs-oswald-gf-share-tech-mono": "Typewriter-like letters read crisply in the body, under a tightly knit Oswald heading (a yoga studio logo, maybe). Share Tech Mono, a monospace with uniform tubing-like strokes, is better kept to brief lines than whole chapters.",
+   "gen-gf-grandstander-gf-bhutuka-expanded-one": "BhuTuka Expanded One reads at a slow, leisurely walk as the body. Grandstander, the heading, is best at plain constant-width lines, while the body is best at curvy, loose letters.",
+   "curated-fs-oswald-gf-anta": "Tight and strong: Oswald packs its heading lines close, while the sans-serif body Anta looks bent from wire. Their shared confidence is the big draw, one dense, one flat.",
+   "curated-fs-chubbo-gf-signika": "Signika keeps the body text plain and modern, with very little fuss. Next to it, Chubbo's marker-drawn heading, with one smooth stroke width, feels friendlier and looser, which makes the body seem tidier.",
+   "curated-fs-telma-gf-sansita": "Sansita, the sans body, has tight word texture and curves that thicken slightly like a reed pen. Telma's understated, pen-written script heading flows gracefully, good for brief bursts.",
+   "curated-gf-courgette-gf-cairo": "Casual and personal, Courgette handwriting leads the heading, its round bowls nearly closing (soap and bath products, maybe). And Cairo, the sans body, opens a wide channel into every bowl, better for brief lines.",
+   "curated-dafont-nordic-gf-glegoo": "Glegoo, the body text, has big counters and curves with wide, unclosed mouths, while the Nordic heading looks tightly shut. Long paragraphs would feel spacious and unhurried against that heavy, ancient-looking title.",
+   "curated-gf-puppies-play-gf-della-respira": "Della Respira, the body text, has capitals that tower over its lowercase. What stands out is the tension with Puppies Play, a huddled handwritten heading that is pleasant for brief reading.",
+   "curated-special-elite-gf-noto-sans-bhaiksuki": "Noto Sans Bhaiksuki, the body text, has tightly coiled lowercase and open endings. Special Elite, a distressed heading with a wide-mouthed a, might suit a classical recital poster, though made small it loses its roughness.",
+   "curated-gf-modern-antiqua-gf-shippori-mincho": "Modern Antiqua, the heading, has curves that look half unwrapped and thick strokes that stay fairly mild. But Shippori Mincho, the body text, has gentle contrast and wide curve openings, better for brief text.",
+   "gen-irish-grover-gf-noto-sans-tirhuta": "Fun and organic, the Irish Grover heading makes words look sturdy, with softly varied strokes. And Noto Sans Tirhuta, the body text, has a dominant x-height and cut-back endings, so paragraphs read cleanly.",
+   "curated-dafont-blade-runner-movie-font-fs-trench-slab": "Cinematic and moody: the Blade Runner Movie Font heading mixes thick downstrokes with threadlike connectors, then Trench Slab takes over the body. The heading brings drama; the text serif body handles brief reading.",
+   "gen-gf-underdog-gf-telex": "Expressive and commanding, Underdog draws the heading in wire-like lines with a wide horseshoe-shaped c, and no change in weight. The heading carries attitude while Telex, with its curvy letters, carries the sentences.",
+   "gen-gf-offside-gf-kiwi-maru": "Offside spaces its heading letters wide apart, with curves that refuse to close. But Kiwi Maru, the serif body text, feels more traditional, with round o shapes and endings stopping far from the stem.",
+   "curated-gf-east-sea-dokdo-gf-kulim-park": "East Sea Dokdo gives the heading a friendly hand-drawn look, with curves folded tightly inward and small-looking letters. Kulim Park, a sans body with wide gaps in the e, keeps brief text clear.",
+   "gen-dafont-starborn-gf-schibsted-grotesk": "Dreamy and ethereal, the Starborn heading leaves big stretches of blank space between letters, with a thick dark stripe of lowercase. Schibsted Grotesk, the body text, has big open e and a shapes.",
+   "curated-dafont-prime-fs-ranade": "Ranade spreads its body text out wide, with stroke ends set far apart. Prime, the heading, has bulky lowercase and closed letters (say, for a login and signup form), snugger by comparison.",
+   "curated-jetbrains-mono-gf-aldrich": "Aldrich, the body font, has lowercase almost as tall as its capitals. JetBrains Mono heads it with loose, fixed-width code letters, while long runs of the body feel like tracing one thick thread.",
+   "gen-dafont-nasalization-gf-noto-sans-chakma": "Floating, well-spaced letters with a c opened like calipers set Nasalization apart as the heading. And Noto Sans Chakma, the body text, packs lowercase close to the capital height with open, uncrowded s and c.",
+   "curated-gf-aboreto-gf-imbue": "Aboreto sets wide gaps between its letters, with thick stems and hairline crossbars. Imbue, the serif body, has a very large lowercase and snug, moderate-contrast strokes, so brief text feels dignified.",
+   "curated-fs-excon-gf-nova-mono": "Nova Mono, the body, writes lowercase almost as tall as its capitals. Excon, the heading, crowds towering lowercase like chalk on a full slate, against the monospace body's fine technical-pen lines.",
+   "curated-fs-chubbo-gf-jost": "Casual and inviting, Chubbo draws its heading letters as if with a marker tip, with smooth curves all the way around. Jost, the sans-serif body, adds broad open terminals and one uniform stroke.",
+   "gen-dafont-neuropolitical-gf-noto-sans-mandaic": "Noto Sans Mandaic reads with curvy letters and lowercase rising close to capitals. Neuropolitical, the heading, glows like neon tube at one steady line thickness, pulled apart letter by letter, beside that rounder body.",
+   "curated-dafont-ahellya-lora": "Sharp hairlines, blunt stems: Ahellya flows like pen-written script in the heading. Lora, the body, thins only modestly at the curves, so it stays comfortable at a modest size for brief reading.",
+   "gen-zen-dots-gf-red-hat-text": "Zen Dots, the heading, gives every letter generous room and keeps its openings wide at every weight. Red Hat Text, the body, adds curvy letters drawn with technical-pen lines.",
+   "gen-fs-oswald-roboto-slab": "Oswald, the heading, packs its rows of text tightly, with a confident, strong look. Roboto Slab, the body, stands tall in the lowercase and keeps its letters open, so long paragraphs feel structured.",
+   "gen-dafont-minecraftia-fs-hind": "Minecraftia, the heading, gives every character its own beat, with wide gaps between curve ends and stems. Hind, the plain sans body text, keeps curves and stems in lockstep, its lowercase nearly as tall as its capitals.",
+   "curated-gf-neonderthaw-nunito-sans": "Quick and casual: Neonderthaw, the heading, tucks tiny round letters beneath tall stems, like a note scribbled fast. And Nunito Sans, the body text, opens its small-letter curves wide, pleasant in modest helpings.",
+   "curated-fs-britney-gf-carme": "Relaxed and expressive, Britney writes in a narrow, calligraphic hand. Give the heading generous size; Carme, the plain sans body, has open, spaghetti-like lines and is not built for lengthy paragraphs.",
+   "curated-fs-rx-100-gf-alumni-sans-pinstripe": "Alumni Sans Pinstripe reads tight and tall, even beside an indie game logo. RX100, the heading, packs crowded, uniform-weight letters, while the body, suited to a few lines, sets small capitals beside oversized lowercase.",
+   "curated-fs-bevellier-gf-amiko": "Amiko, the plain sans body, reads modern, with a low lowercase and terminals pointing outward like a pair of tongs. Bevellier, the heading, cuts wide, stencil-like letters in a single weight.",
+   "gen-eater-gf-radio-canada": "Radio Canada, the plain sans body, reads steady and open, its lowercase c, s and z standing tall and full. Eater, the heading, draws thin and weighty strokes with wide gaps between letters.",
+   "gen-dafont-neon-fs-trench-slab": "Trench Slab, the serif body, reads dignified and refined. Neon, the heading, draws tall letters as one unbroken, glowing glass tube, a bright, lively counterpoint to that quiet text.",
+   "gen-dafont-quantum-gf-noto-sans-mandaic": "Quantum, the heading, draws thin wire-like lines with loose spacing, and works at big sizes for short words. Noto Sans Mandaic, the body, rises with lowercase close to its capitals and loose, rounded curves.",
+   "gen-gf-bruno-ace-sc-gf-graduate": "Bruno Ace SC, the heading, strings out open letters like beads on a long thread. And Graduate, the serif body, turns spacious and bookish when enlarged, with no contrast between stems and joins.",
+   "curated-gf-send-flowers-gf-ibm-plex-sans-devanagari": "IBM Plex Sans Devanagari, the body, keeps its curves loose and unknotted. Send Flowers, the heading, writes relaxed handwriting with long upright strokes, good for a few lines on a streamer merch tag.",
+   "gen-gf-coming-soon-gf-noto-sans-lao": "Noto Sans Lao stands tall with large lowercase letters and open mouths, while the Coming Soon heading looks pen-written and casual. Over a full page, that sans body would keep reading smoothly.",
+   "curated-dafont-brownhill-script-fs-synonym": "Soft calligraphy meets a steady line. Brownhill Script thickens and thins in gentle steps for the heading, while Synonym keeps every stroke the same width, so the two feel like a handwritten note beside a typed one.",
+   "curated-cinzel-decorative-gf-noto-sans-ogham": "Noto Sans Ogham sets bold-looking, tall lowercase with gaps in its e, giving the body a modern sans-serif footing. And Cinzel Decorative, the heading, adds widely spaced capitals with a soft shimmer of thick and thin strokes.",
+   "gen-zen-dots-fs-asap": "Zen Dots gives the heading plenty of space around each letter. Asap sets the body in sans-serif lines whose lowercase nearly reaches the capitals, so the headline feels playful and the text beneath it stays easy to follow.",
+   "gen-fredoka-gf-graduate": "Rounded and friendly, Fredoka draws the heading with one steady line and an open e, while Graduate sets the serif body with generous space between letters. Bookish text sits under a cheerful title.",
+   "curated-unbounded-gf-noto-serif-grantha": "Unbounded spreads its heading letters wide, with a broad open c and oversized lowercase, while Noto Serif Grantha sets the body with a faint swell in every curve. That gentle shift in stroke keeps the classic serif text lively.",
+   "curated-gf-cormorant-garamond-gf-dai-banna-sil": "Dai Banna SIL packs its serif lines tightly, with a g and s that curl wide open. And Cormorant Garamond, the heading, rises with tall capitals over short lowercase and hairline-fine arms, so long paragraphs would feel crowded.",
+   "curated-fs-telma-gf-carlito": "Telma writes the heading in flowing pen letters with a wide-mouthed a. Carlito, the sans-serif body, sets tight, round lowercase beside small capitals, which suits a welcome drink card but would tire the eye over many paragraphs.",
+   "curated-dafont-tomatoes-outfit": "Tomatoes writes the heading in flowing pen letters that sit low and feel closed in. Outfit, the sans-serif body, bends its smooth curves open and leaves them unjoined, so a full paragraph would read lighter and easier.",
+   "curated-dafont-foglihten-gf-datatype": "Understated and bookish, Foglihten draws the heading with heavy blunt stems and razor-thin hairline crossbars, while Datatype sets the body in typewriter-style monospace. The heading carries the drama; the body keeps every letter at the same width.",
+   "curated-fs-kalam-gf-im-fell-french-canon": "IM Fell French Canon, a text serif, mixes heavy ink-bar stems with hairline-thin curves. And Kalam, the handwritten heading, looks tightly bundled and pen-drawn, so a long page of the body would feel dense and tiring.",
+   "merriweather-poppins": "Sturdy, bookish heading letters meet a rounder, simpler body. Merriweather shows a gentle thick-and-thin variation in its curves, while Poppins keeps every stroke the same width and the lowercase stands tall.",
+   "curated-fs-pramukh-rounded-gf-atkinson-hyperlegible-mono": "Pramukh Rounded packs its large lowercase shapes together with barely any gap between them. Atkinson Hyperlegible Mono, the sans body, spaces its letters far apart, so a long stretch of it reads slowly and openly.",
+   "gen-dafont-nulshock-mulish": "Mulish gives the body text round, friendly letters with a large x-height and strokes of uniform width. Then Nulshock, the display heading, stretches its outlined capitals wide, so the two sit together like a loud sign above a quiet note.",
+   "gen-zen-dots-fs-be-vietnam-pro": "Zen Dots, the heading, leaves lots of space around each rounded letter. Be Vietnam Pro, the sans body, draws thin, bent-rod strokes with open curves, so long paragraphs would read lightly and smoothly.",
+   "curated-fs-boxing-gf-sura": "Energetic Boxing sets the heading in sturdy letters whose curves have no thick or thin shift. Sura, the serif body, adds slightly thinner hairlines at the tops of rounded letters, so give it a bit more size than you might expect.",
+   "gen-gf-unica-one-gf-hedvig-letters-sans": "Ruler-straight lines and huge, open lowercase letters define the heading, Unica One. And Hedvig Letters Sans, the body, keeps its small letters almost as tall as its capitals, which makes the whole pair feel compact and bold.",
+   "gen-gf-bruno-ace-gf-actor": "Bruno Ace draws the heading with a constant-width line and counters that stay open to the outside. Its strongest quality is the slow one-letter-per-beat rhythm, which Actor, the sans-serif body, answers with wide, barely curled s shapes.",
+   "gen-dafont-outrun-future-gf-noto-sans-old-north-arabian": "Outrun Future sets the heading in widely spaced letters with outlines of constant thickness. But Noto Sans Old North Arabian, the sans body, packs a dense, tall lowercase band, so long text would feel tight and upright.",
+   "gen-gf-tektur-gf-noto-sans-batak": "Expressive Tektur bends each heading letter like a single length of tubing, with open curve endings. Noto Sans Batak, the sans-serif body, stands tall with a wide-open e, so the two feel snug.",
+   "curated-fs-chubbo-gf-stick": "Chubbo draws its heading letters like a marker tip, with smooth, rounded bends. Stick takes over as the sans-serif body text with tube-like lines of constant weight, and it would suit a bigger heading (an animal alphabet poster, perhaps).",
+   "curated-gf-playball-gf-actor": "Bold and expressive, Playball curls its heading letters into rolled ends and keeps its lowercase low and shallow. Actor then makes the body text a plain sans with wide, barely curled s shapes, handy for a swim team banner, say, and comfortable in small doses.",
+   "curated-gf-maname-gf-duru-sans": "Duru Sans reads wide and open, with small letters that fill the line.  Maname supplies the serif heading with thin strokes beside moderately weighty stems, and the body text holds a longer stretch smoothly (dyslexia friendly materials, maybe).",
+   "gen-dafont-stencilia-gf-schibsted-grotesk": "Stencilia leaves spacious gaps where its heading curves end, giving it a striking, structural look. Schibsted Grotesk follows as a sans-serif body, and a long passage in it feels approachable, with tall rounded bowls on the e and a that never close in.",
+   "gen-dafont-early-gameboy-gf-noto-sans-lydian": "Noto Sans Lydian reads approachably, with capitals barely taller than its lowercase and wide, open shapes. Early GameBoy works best as a big, short heading, where its stretched spacing and tall lowercase stand out.",
+   "gen-flavors-fs-hoover": "Hoover reads as a refined, sturdy serif body, with generous openings in the e and short ascenders that stay compact on the line. Flavors is the whimsical heading, and its diagonals match the weight of its stems, so big, short words show it off.",
+   "gen-dafont-nulshock-fs-familjen-grotesk": "Nulshock stretches its heading letters wide, with spacious tracking and a steady, unshaded outline. Familjen Grotesk is the body text, and its tall lowercase and bowls left open on one side let you make it a little larger.",
+   "gen-dafont-woodgod-gf-noto-sans-khmer": "Woodgod looks bold and vintage, with wide channels into every bowl and tall lowercase nearly as high as the capitals. And Noto Sans Khmer carries the body in a plain sans, its generous openings and proud small letters keeping a long stretch of text easy to follow.",
+   "curated-fs-bonny-gf-proza-libre": "Proza Libre is a plain, approachable sans-serif body with low stroke contrast and a modern look. And Bonny sets up the heading in a serif with middling contrast and gaping curves, so the pair gives text a literary lead that eases into simple lines.",
+   "curated-gf-rufina-gf-lexend-tera": "Fine hairlines on chunky stems give Rufina a lively, literary heading. And Lexend Tera sets the body in a plain sans with single-weight strokes and widely spaced letters, so a long passage reads openly, like in a phonics and early reading book."
+  },
+  "fails": {
+   "gen-dafont-joystix-gf-noto-sans-coptic": [
+    "phrase:a clean sans"
+   ],
+   "gen-gf-offside-gf-matemasie": [
+    "words-43"
+   ],
+   "gen-gf-goldman-gf-ubuntu-sans": [
+    "words-47",
+    "sentence-length-26"
+   ],
+   "curated-gf-playwrite-de-sas-gf-kaisei-opti": [
+    "words-43",
+    "person:brand"
+   ],
+   "sentient-satoshi": [
+    "sentence-length-6",
+    "no-comma-soup"
+   ],
+   "curated-special-elite-gf-noto-sans-phagspa": [
+    "words-42"
+   ],
+   "curated-gf-butterfly-kids-fs-recia": [
+    "no answer"
+   ],
+   "gen-young-serif-fs-literata": [
+    "and-chain"
+   ],
+   "curated-fs-oswald-gf-share-tech-mono": [
+    "person:studio"
+   ],
+   "gen-dafont-minecraftia-fs-hind": [
+    "phrase:plain sans body"
+   ],
+   "curated-fs-britney-gf-carme": [
+    "phrase:plain sans body"
+   ],
+   "curated-fs-rx-100-gf-alumni-sans-pinstripe": [
+    "no-comma-soup"
+   ],
+   "curated-fs-bevellier-gf-amiko": [
+    "phrase:plain sans body"
+   ],
+   "gen-eater-gf-radio-canada": [
+    "phrase:plain sans body",
+    "and-chain"
+   ],
+   "gen-dafont-neon-fs-trench-slab": [
+    "no-comma-soup"
+   ],
+   "gen-gf-bruno-ace-sc-gf-graduate": [
+    "and-chain"
+   ],
+   "curated-dafont-brownhill-script-fs-synonym": [
+    "sentence-length-6"
+   ],
+   "gen-zen-dots-fs-asap": [
+    "sentence-length-27"
+   ],
+   "gen-fredoka-gf-graduate": [
+    "sentence-length-26"
+   ],
+   "curated-unbounded-gf-noto-serif-grantha": [
+    "sentence-length-26"
+   ],
+   "curated-fs-telma-gf-carlito": [
+    "sentence-length-25"
+   ],
+   "curated-fs-kalam-gf-im-fell-french-canon": [
+    "and-chain"
+   ],
+   "curated-fs-boxing-gf-sura": [
+    "words-41",
+    "sentence-length-25"
+   ],
+   "curated-fs-chubbo-gf-stick": [
+    "sentence-length-26",
+    "phrase:perhaps"
+   ],
+   "curated-gf-playball-gf-actor": [
+    "words-45",
+    "sentence-length-27",
+    "and-chain"
+   ],
+   "curated-gf-maname-gf-duru-sans": [
+    "sentence-length-25"
+   ],
+   "gen-dafont-stencilia-gf-schibsted-grotesk": [
+    "words-43",
+    "sentence-length-27"
+   ],
+   "gen-flavors-fs-hoover": [
+    "words-44"
+   ],
+   "gen-dafont-woodgod-gf-noto-sans-khmer": [
+    "words-47",
+    "sentence-length-25"
+   ],
+   "curated-fs-bonny-gf-proza-libre": [
+    "words-44",
+    "sentence-length-28"
+   ],
+   "curated-gf-rufina-gf-lexend-tera": [
+    "words-42",
+    "sentence-length-30",
+    "and-chain"
+   ]
+  },
+  "passed": 69,
+  "reasons": [
+   [
+    "phrase",
+    6
+   ],
+   [
+    "and-chain",
+    6
+   ],
+   [
+    "sentence-length-26",
+    4
+   ],
+   [
+    "sentence-length-25",
+    4
+   ],
+   [
+    "words-43",
+    3
+   ],
+   [
+    "no-comma-soup",
+    3
+   ],
+   [
+    "sentence-length-27",
+    3
+   ],
+   [
+    "words-47",
+    2
+   ],
+   [
+    "person",
+    2
+   ],
+   [
+    "sentence-length-6",
+    2
+   ],
+   [
+    "words-42",
+    2
+   ],
+   [
+    "words-44",
+    2
+   ],
+   [
+    "no answer",
+    1
+   ],
+   [
+    "words-41",
+    1
+   ],
+   [
+    "words-45",
+    1
+   ],
+   [
+    "sentence-length-28",
+    1
+   ],
+   [
+    "sentence-length-30",
+    1
+   ]
+  ],
+  "meter": {
+   "session": 13,
+   "weekly_all": 38
+  }
+ },
+ "new": {
+  "texts": {
+   "gen-dafont-impact-label-fs-alpino": "Impact Label spaces its heavy letters apart like beads on a rod, each one standing alone. Alpino takes over for the body text, tall and casual in the sans style, with its curve endings kept well apart.",
+   "gen-comfortaa-fs-karma": "Karma sets the body text in a classic serif with tidy proportions and finer crossbars. Comfortaa, the heading, draws round, friendly letters with a wide ring for its c, so a slightly larger heading would sit nicely over it.",
+   "curated-gf-neuton-gf-lexend-exa": "Neuton's letters sit close together, nestled like spoons in a drawer. The heading carries a dignified, editorial tone, while Lexend Exa gives the body text wide, distinct curves, handy for an education ebook.",
+   "curated-gf-bruno-ace-gf-sanchez": "Bruno Ace draws its heading with a ruler-straight line of constant width, one character per beat. Then Sanchez sets the body in a bookish serif whose c opens like a pair of calipers, dignified and easy to settle into.",
+   "gen-dafont-joystix-gf-noto-sans-coptic": "Noto Sans Coptic forms the body text in a sans with open, uncrowded mouths on its s and c. Joystix, the heading, spreads its bold arcade letters far apart.",
+   "gen-gf-offside-gf-matemasie": "Matemasie reads as a body text with broad gaps between its glyphs and small entry points into the round letters. Offside, the heading, is the pair's boldest trait, with widely spaced curves that refuse to close.",
+   "curated-gf-skranji-gf-noto-rashi-hebrew": "Noto Rashi Hebrew handles the body text in a bookish serif with modest contrast. Skranji, the heading, stays low and commanding with barely rising capitals, so the two feel like a stern title over a gentle page.",
+   "gen-gf-goldman-gf-ubuntu-sans": "Goldman's heading spaces its bold letters widely, with round forms that read like open parentheses. Ubuntu Sans follows in the body, drawing a plain sans line of constant width with large, open lowercase eyes.",
+   "curated-gf-saira-stencil-one-gf-nova-mono": "Saira Stencil One makes the heading from heavy, closed letters, black columns broken by pale slivers. Nova Mono, the body, offers a flat, open monospace line in a fine technical pen weight.",
+   "gen-dafont-impact-label-instrument-sans": "Commanding and heavy, Impact Label stands as the heading with each letter alone like a bead on a rod. Instrument Sans handles the body text, drawing a plain sans line whose stroke weight never changes.",
+   "gen-gf-offside-gf-bhutuka-expanded-one": "BhuTuka Expanded One gives the body text a curvy, unhurried walk, with thin joins as sturdy as its stems. Offside, the heading, has tall, widely spaced letters whose curves never quite close.",
+   "curated-bungee-inline-gf-eczar": "Eczar reads like a traditional book page, ideal for a 1980s neon party flyer or two. The heading, Bungee Inline, spaces its glyphs far apart like beads on a cord, which gives the pair its retro grin.",
+   "curated-gf-playwrite-de-sas-gf-kaisei-opti": "Loose, casual handwriting up top, then dignified print underneath. Kaisei Opti's body letters pair dense stems with hairlines, while Playwrite DE SAS, the heading, keeps its curves and stems as thick as each other.",
+   "sentient-satoshi": "Crisp, round letters in the heading barely let any light in. Satoshi, the body text, answers with a soaring x-height and an e that stays wide open, every stroke one width.",
+   "curated-comfortaa-fs-supreme": "Supreme, the body text, looks thick and heavy through the middle of each line, with letters held open rather than curled shut. Comfortaa's heading is the opposite: a thin ring-like stroke from start to finish.",
+   "gen-dafont-stentiga-gf-cossette-texte": "Luxurious spacing defines the heading, where Stentiga spreads its letters out and keeps crossbars as thick as the stems. Cossette Texte, the body text, has a wide-eyed lowercase e and a prominent x-height that make longer reading feel easy.",
+   "curated-gf-baloo-bhaina-2-gf-michroma": "Michroma, the body text, gives each letter wide space on both sides. Baloo Bhaina 2 handles the heading, with bold, wide-set s terminals and a high-set lowercase that grabs attention.",
+   "curated-gf-anybody-fs-fira-sans": "Bold and distinctive, the heading Anybody has gently flared curve ends and lowercase packed up toward the capitals. Fira Sans, as body text, opens its s curves wide and draws every stroke the same thickness.",
+   "curated-special-elite-gf-noto-sans-phagspa": "Special Elite fills the line with a tall, distressed lowercase and a wide mouth on its a, which makes the heading look typed and worn. Noto Sans PhagsPa, the body text, stays open and approachable, and that gentler texture is the pair's strongest quality.",
+   "curated-gf-butterfly-kids-fs-recia": "Recia, the body text, has a light modulation you notice only up close and openings that stay generous (handy for a dear diary). Butterfly Kids, the heading, is hand-drawn and relaxed, with a low band of small letters between long stems.",
+   "curated-gf-playwrite-it-trad-gf-kaisei-opti": "Kaisei Opti, the serif body, has chunky downstrokes and threadlike crossbars. Playwrite IT Trad, the handwritten heading, keeps bold and light strokes apart and spreads its letters wide, like seeds on a tray.",
+   "gen-young-serif-fs-literata": "Young Serif takes the heading with a plain, friendly serif shape. Literata follows for the body text, its curved letters opening wide and its thin lines sturdy enough to carry many paragraphs.",
+   "gen-jetbrains-mono-fs-karma": "Karma, the serif body text, finishes its terminals well clear of the stem and sits quietly on the page. JetBrains Mono works best as a big, short heading, where its fixed-width code-style letters stay loosely apart.",
+   "gen-gf-paprika-gf-noto-sans-tai-viet": "Paprika's lowercase letters fill the line the way capitals do, scattered at a distance from each other. Noto Sans Tai Viet then supplies the body text, with short ascenders, a tall x-height and a plain sans friendliness.",
+   "curated-dafont-raustila-fs-recia": "Expressive and calligraphic, the heading hand packs its letters close with terminals pulled in tight. Recia, the classic serif body, shows only light modulation and keeps its openings generous, though it was not meant for long paragraphs.",
+   "curated-fs-new-title-gf-noto-sans-grantha": "The heading's lowercase stands tall against its capitals, with letters locked like chain links. Noto Sans Grantha supplies the body, a sans with tall little letters, and New Title is best used big and short.",
+   "gen-gf-play-fs-karma": "Play leads as the heading, a sans with soft contrast in every curve. Karma follows as a text serif body, its terminals ending well clear of the stem, so the two sit comfortably together on the page.",
+   "curated-dafont-cowboys-fs-plein": "Cowboys sets big gaps between neighboring stems, with a thin, constant line that would look fitting on a cabin rental sign. Plein, the sans body, opens a clear channel into each round letter.",
+   "gen-dafont-sansumi-fs-trench-slab": "Trench Slab, the serif body, keeps a small gap between its lowercase and capitals and reads with dignity. Sansumi, the heading, draws flat, unmodulated strokes with wide tracking, so the two feel crisp and tidy together.",
+   "curated-gf-shojumaru-gf-mukta": "Shojumaru gives every heading letter a generous cushion of space. Mukta, the sans body text, has tall-bodied small letters that read smoothly, and the whole pair feels made for short stretches of reading.",
+   "curated-gf-libre-barcode-39-gf-cousine": "Distinctive Libre Barcode 39 squints its e almost shut in the heading. Cousine, the monospace body text, sweeps its curves open and stands taller, a fixed-width counterweight that is best taken in sips.",
+   "curated-freckle-face-gf-orbit": "Crossbars as fat as the stems give Freckle Face an organic look, say, thank you note cute. Orbit, the sans-serif body, floats each letter apart with curves that stop short, so paragraphs read steadily without crowding.",
+   "gen-dafont-dogica-gf-mada": "Heavy and widely spaced, Dogica lets its lowercase climb almost to capital height, with every curve left open at the end. Mada, the sans-serif body text, reads friendly and modern across long stretches.",
+   "gen-fs-chubbo-newsreader": "Chubbo draws every letter as if with a marker tip, so its stems and crossbars match in weight. Newsreader, the serif body, adds refined authority with slight stroke variation.",
+   "curated-fs-oswald-gf-share-tech-mono": "Each body letter takes the same width, like a typewriter, while Oswald packs the heading into tight rows. Share Tech Mono is a monospace with no stroke contrast, so it fits quick bursts better than long reading.",
+   "gen-gf-grandstander-gf-bhutuka-expanded-one": "BhuTuka Expanded One slows reading to a stroll with loose, curvy letters. Up in the heading, Grandstander pairs short ascenders and a tall x-height with bold, plain constant-width lines.",
+   "curated-fs-oswald-gf-anta": "Tightly knit rows in Oswald headings meet Anta body text, with gaping e mouths and flat, wire-bent letters. The standout quality is a strong heading meeting a body that stays approachable.",
+   "curated-fs-chubbo-gf-signika": "Signika reads modern and plain, with very little change in stroke weight. Chubbo draws the heading in one smooth marker stroke, which feels casual and inviting beside the body text.",
+   "curated-fs-telma-gf-sansita": "Sansita sets the body with slight reed-pen thickening, while the Telma heading flows in a wide-mouthed, pen-written script. Its tight word texture is good for a few lines, not pages.",
+   "curated-gf-courgette-gf-cairo": "Casual handwriting in Courgette wraps its bowls nearly shut (soap and bath products, say). And Cairo, the sans body, opens a wide channel into every bowl, so it suits quick lines.",
+   "curated-dafont-nordic-gf-glegoo": "Glegoo, the body text, has big counters and curves with wide mouths, so its lowercase looks tall and generous. Against closed, cramped Nordic, the open body feels relaxed across a page.",
+   "curated-gf-puppies-play-gf-della-respira": "Della Respira sets the body in capitals that tower over its lowercase. Best of all, the handwritten Puppies Play heading hugs its letters close while the body stays open, pleasant for brief reading.",
+   "curated-special-elite-gf-noto-sans-bhaiksuki": "Noto Sans Bhaiksuki, the body text, has swollen lowercase letters coiled tight. Special Elite, the distressed heading, fills the line, but made small it loses punch, even on a classical recital poster.",
+   "curated-gf-modern-antiqua-gf-shippori-mincho": "Modern Antiqua, the heading, has curves that look half unwrapped, with mild thick strokes. But Shippori Mincho, the body text, has modest contrast and generous curve openings, better suited to brief reading.",
+   "gen-irish-grover-gf-noto-sans-tirhuta": "Fun and organic, the Irish Grover heading makes words look sturdy, its strokes softly varied in thickness. And Noto Sans Tirhuta, the body text, cuts its stroke ends back, leaving big gaps that keep paragraphs moving.",
+   "curated-dafont-blade-runner-movie-font-fs-trench-slab": "Cinematic and threadlike: the Blade Runner Movie Font heading has hairlines that nearly vanish beside thick downstrokes. The heading draws the eye; Trench Slab adds dignity to brief body text.",
+   "gen-gf-underdog-gf-telex": "Expressive and commanding, the Underdog heading keeps a wire-like line, with a c opened wide like a horseshoe. The heading makes a statement, while Telex keeps curvy body letters loose.",
+   "gen-gf-offside-gf-kiwi-maru": "Offside runs its heading wide, with curves that refuse to close and no accents of weight. And Kiwi Maru, the serif body, rounds its o into a ring, so the two feel open and traditional together.",
+   "curated-gf-east-sea-dokdo-gf-kulim-park": "East Sea Dokdo is the hand-drawn heading, with curves folded tightly inward and small-looking letters at any size. Kulim Park, the sans body, has wide gaps in its e and suits brief text best.",
+   "gen-dafont-starborn-gf-schibsted-grotesk": "Dreamy and ethereal, the Starborn heading leaves big stretches of blank space between letters, with a dark stripe of lowercase. Made small, the heading loses its gaps, but Schibsted Grotesk body stays open.",
+   "curated-dafont-prime-fs-ranade": "Ranade sets its sans letters far apart, with widely spaced, open stroke ends. The heading, Prime, has bulky, closed letters that contrast with that open body (handy for a login and signup form).",
+   "curated-jetbrains-mono-gf-aldrich": "Aldrich keeps its lowercase nearly as tall as its capitals. Its round letters look cupped rather than clenched, so paragraphs feel open next to the code-style heading JetBrains Mono.",
+   "gen-dafont-nasalization-gf-noto-sans-chakma": "Nasalization floats its letters well apart, with a c opened like a pair of calipers. And the body text, Noto Sans Chakma, packs its lowercase close to the capitals but keeps open, uncrowded curves.",
+   "curated-gf-aboreto-gf-imbue": "Aboreto leaves wide gaps between letters, their bowls open like tipped ladles. Imbue, the serif body, sets snug characters at moderate contrast, so extended text turns dense and works for just a few lines.",
+   "curated-fs-excon-gf-nova-mono": "Nova Mono keeps its lowercase nearly as tall as its capitals. Excon, the heading, crowds towering letters like chalk on a full slate, while the body keeps a fine drawing-pen line.",
+   "curated-fs-chubbo-gf-jost": "Casual and inviting, Chubbo draws its heading letters as if with a marker tip, with smooth paths around every bend. Jost, the body, keeps a uniform stroke with broad gaps at the terminals.",
+   "gen-dafont-neuropolitical-gf-noto-sans-mandaic": "Noto Sans Mandaic has curvy, relaxed letters with lowercase near capital height. Neuropolitical, the heading, pulls its words apart like glowing neon tubes, with big open counters that echo the body's curves.",
+   "curated-dafont-ahellya-lora": "Pen-written flow: the Ahellya heading sets sharp hairlines against heavy blunt stems. Lora, the body, softens that with modest thinning at the curves and a welcoming c, made for brief sittings.",
+   "gen-zen-dots-gf-red-hat-text": "Zen Dots gives each heading letter plenty of room, and its generous openings stay that way at every weight. Red Hat Text, the body, draws curvy letters with a drawing-pen line.",
+   "gen-fs-oswald-roboto-slab": "Oswald, the heading, packs its text into tightly knit rows with a confident, strong feel. Roboto Slab, the body, keeps open throats in its rounded letters, so extended reading feels structured.",
+   "gen-dafont-minecraftia-fs-hind": "Minecraftia spells each heading in chunky, lingering steps, one character per beat. Hind, the body text, is a plain sans whose lowercase nearly matches its capitals in height.",
+   "curated-gf-neonderthaw-nunito-sans": "Loose, casual handwriting leads, with tiny round letters crowded under tall stems. Nunito Sans, the body text, is a soft sans with open-mouthed curves that rest the eye.",
+   "curated-fs-britney-gf-carme": "Relaxed and expressive, the heading is a narrow calligraphic hand with thin, thread-like curves. Carme is the plain sans body text, and it works best at a modest size.",
+   "curated-fs-rx-100-gf-alumni-sans-pinstripe": "Alumni Sans Pinstripe reads tight and approachable, fine for an indie game logo. The heading, RX100, is a crowded, modern display face whose strokes never vary in thickness, so the two feel compact together.",
+   "curated-fs-bevellier-gf-amiko": "Amiko reads as a plain sans with outward-pointing ends and low, modest lowercase letters in the body text. Bevellier, the heading, has a stencil-cut look, with tight spacing and tall, wide-looking lowercase.",
+   "gen-eater-gf-radio-canada": "Radio Canada reads as a plain sans with tall, full c, s and z, and a clear opening at every curve. Eater, the heading, goes dark and aggressive.",
+   "gen-dafont-neon-fs-trench-slab": "Trench Slab reads dignified and refined, a classic serif body where capitals and lowercase sit close in height. The heading, Neon, draws tube-like strokes of glowing glass, so the two feel like old signage beside stamped type.",
+   "gen-dafont-quantum-gf-noto-sans-mandaic": "A thin, wire-like line runs through every heading, with loose spacing between the letters. Noto Sans Mandaic, the body text, is a sans with curvy letters and lowercase rising close to capital height.",
+   "gen-gf-bruno-ace-sc-gf-graduate": "Bruno Ace SC spreads its letters out like beads on a long thread, with wide-open curves. Graduate, the body text, is a bookish classic serif, so a small heading or large body would soften that contrast.",
+   "curated-gf-send-flowers-gf-ibm-plex-sans-devanagari": "IBM Plex Sans Devanagari, the body text, is a loose, modern sans, handy for an occasional streamer merch label. Send Flowers, the heading, writes with relaxed, casual strokes that never thicken or thin.",
+   "gen-gf-coming-soon-gf-noto-sans-lao": "Noto Sans Lao reads big and open, with small letters pushed unusually tall and wide mouths on its round shapes. Across a full page, it stays open under the casual Coming Soon heading.",
+   "curated-dafont-brownhill-script-fs-synonym": "Slow calligraphic curls lead, with Brownhill Script thickening and thinning gently. Synonym, a plain sans, keeps its strokes uniform with open curves, which makes the script feel more personal by comparison.",
+   "curated-cinzel-decorative-gf-noto-sans-ogham": "Noto Sans Ogham sets bold-looking lowercase with wide gaps in the e, a sans-serif body that feels clean. And Cinzel Decorative spreads its capitals wide, with a mild shimmer of weight that sets the heading apart.",
+   "gen-zen-dots-fs-asap": "Zen Dots gives every letter lots of room, with a techy, friendly feel. Asap, a sans-serif body, has open c shapes and lowercase nearly as tall as its capitals, so paragraphs look solid.",
+   "gen-fredoka-gf-graduate": "Round and friendly at a glance, Fredoka holds a constant pen line with a clear gap in its e. Graduate, a serif body, adds a bookish, dignified counterpoint with generous space.",
+   "curated-unbounded-gf-noto-serif-grantha": "Unbounded spreads its lettering wide, with a broad, welcoming c and oversized lowercase that feels friendly and contemporary. Noto Serif Grantha, the body text, adds a faint swell to each curve.",
+   "curated-gf-cormorant-garamond-gf-dai-banna-sil": "Dai Banna SIL packs its lines tightly, with open curls on the g and s. But a long run of that body tires quickly, while the Cormorant Garamond heading keeps its short lowercase under tall capitals.",
+   "curated-fs-telma-gf-carlito": "Telma writes flowing, pen-made letters with a wide mouth on the a. Carlito, the sans-serif body, is clear but tightly spaced, so a long paragraph gets heavy going (say, a welcome drink card).",
+   "curated-dafont-tomatoes-outfit": "Tomatoes writes low, shut-in pen letters, good for a line or two. Outfit, the sans-serif body, keeps its strokes plain with curves that stay open, so paragraphs read far more freely.",
+   "curated-dafont-foglihten-gf-datatype": "Understated and bookish, Foglihten pairs sharp pen-cut hairlines with heavy blunt stems and open arcs on its c. The heading brings drama; Datatype, a monospace, sets typewriter-like lines for short reading.",
+   "curated-fs-kalam-gf-im-fell-french-canon": "IM Fell French Canon reads as a text serif, with heavy stems sitting beside fragile, whisper-thin curves. Kalam, the handwritten heading, feels cozy and hand-drawn, though the body text is not meant for long paragraphs.",
+   "merriweather-poppins": "Sturdy and dignified, the heading has a g with lightly thinned links. Merriweather handles weight and authority, while Poppins keeps the body text smooth, with tall lowercase letters cut from strips of equal width.",
+   "curated-fs-pramukh-rounded-gf-atkinson-hyperlegible-mono": "Pramukh Rounded packs its glyphs tight, with hardly any gap between them. Over a longer stretch, the Atkinson Hyperlegible Mono body text lets its open counters breathe into the white space, though its capitals feel clipped.",
+   "gen-dafont-nulshock-mulish": "Mulish makes the body text, with no thick and thin strokes and openings like a horseshoe magnet. Nulshock, the heading, stretches wide with spacious tracking and a steady outline, so the two sit together with a technical edge over friendly text.",
+   "gen-zen-dots-fs-be-vietnam-pro": "Zen Dots, the heading, leaves lots of room around every letter shape. Be Vietnam Pro carries the body text, where its curves keep a thin, uniform line and the ends of each curve stay well apart.",
+   "curated-fs-boxing-gf-sura": "Energetic and bold, the Boxing heading draws bowls and stems at one weight with wide channels into every bowl. Sura, the serif body text, has slightly thinner hairlines, so sizing it a touch larger helps its open terminals.",
+   "gen-gf-unica-one-gf-hedvig-letters-sans": "Ruler-straight and commanding, the Unica One heading draws every stroke at one thickness with a very large lowercase. Hedvig Letters Sans follows for the body text, its small letters standing almost as tall as capitals.",
+   "gen-gf-bruno-ace-gf-actor": "Bruno Ace, the heading, draws a ruler-straight line with counters that stay open to the outside. Actor, the body text, brings wide s curves barely curled in, which gives the pair its clean, modern difference.",
+   "gen-dafont-outrun-future-gf-noto-sans-old-north-arabian": "Outrun Future, the heading, keeps wide spacing and an outline you could trace with a finger. Yet Noto Sans Old North Arabian sets a dense, tall lowercase band for body text, with terminals pointing outward.",
+   "gen-gf-tektur-gf-noto-sans-batak": "Expressive and distinctive, the Tektur heading bends each letter as if from one length of tubing, with generous openings on every curve. Noto Sans Batak, the body text, stands tall with a wide-open e.",
+   "curated-fs-chubbo-gf-stick": "Chubbo draws round, marker-tip letters that glide smoothly around every bend. The body text in Stick is sans-serif with tube-like lines and wide exits (think animal alphabet poster), so try making it a bit larger.",
+   "curated-gf-playball-gf-actor": "Bold, expressive curls give Playball its flair, with closed letters and a very shallow lowercase. Actor takes over as the body text, a plain sans with wide, barely curled s shapes that make a friendly counterweight.",
+   "curated-gf-maname-gf-duru-sans": "Duru Sans reads wide open, with big small letters and ascenders that barely rise. Over a longer stretch the body text feels steady and easy on the eyes, while the Maname heading adds a thin-stroked, literary serif voice (dyslexia friendly materials, say).",
+   "gen-dafont-stencilia-gf-schibsted-grotesk": "Stencilia leaves spacious gaps where its curves end, which gives the heading a striking, constructed look. Schibsted Grotesk, the sans-serif body text, has big open e and a shapes with tall bowls, so a longer passage feels approachable and unhurried.",
+   "gen-dafont-early-gameboy-gf-noto-sans-lydian": "Capitals barely taller than lowercase give Noto Sans Lydian a low, approachable look in the sans-serif body text. Early GameBoy belongs up in big, short headings, where its widely spaced letters and tall lowercase look playful.",
+   "gen-flavors-fs-hoover": "Hoover reads as sturdy and refined body text, with a generous opening into the e and short ascenders. Flavors belongs in big, short headings, where its towering lowercase and diagonals as heavy as the stems stand out.",
+   "gen-dafont-nulshock-fs-familjen-grotesk": "Nulshock stretches its heading letters wide, with an unshaded outline and capitals barely above lowercase. Familjen Grotesk follows as lively body text with tall lowercase, so try sizing it up a touch for comfort.",
+   "gen-dafont-woodgod-gf-noto-sans-khmer": "Rugged and vintage, Woodgod has wide channels into every bowl and lowercase nearly as tall as its capitals. And Noto Sans Khmer, a plain sans body, has generous openings and proud small letters that keep long paragraphs clear.",
+   "curated-fs-bonny-gf-proza-libre": "Proza Libre is a plain sans-serif body font with an approachable, modern feel. And Bonny, the serif heading, has moderate stroke contrast and gaping curves, which adds a literary note above the simple text.",
+   "curated-gf-rufina-gf-lexend-tera": "Fine hairlines meet chunky stems in Rufina, a literary serif heading with plenty of sparkle. And Lexend Tera, a plain sans body, spaces its single-weight letters far apart, so a longer passage reads openly (a phonics primer, perhaps)."
+  },
+  "fails": {
+   "sentient-satoshi": [
+    "missing-heading-name",
+    "each font name must appear exactly once"
+   ],
+   "curated-special-elite-gf-noto-sans-phagspa": [
+    "words-44"
+   ],
+   "curated-gf-butterfly-kids-fs-recia": [
+    "words-41"
+   ],
+   "curated-dafont-raustila-fs-recia": [
+    "missing-heading-name",
+    "phrase:classic serif body",
+    "each font name must appear exactly once"
+   ],
+   "curated-gf-neonderthaw-nunito-sans": [
+    "missing-heading-name",
+    "each font name must appear exactly once"
+   ],
+   "curated-fs-britney-gf-carme": [
+    "missing-heading-name",
+    "phrase:plain sans body",
+    "each font name must appear exactly once"
+   ],
+   "gen-eater-gf-radio-canada": [
+    "sentence-length-7"
+   ],
+   "gen-dafont-neon-fs-trench-slab": [
+    "phrase:classic serif body"
+   ],
+   "gen-dafont-quantum-gf-noto-sans-mandaic": [
+    "missing-heading-name",
+    "each font name must appear exactly once"
+   ],
+   "gen-dafont-nulshock-mulish": [
+    "words-41"
+   ],
+   "curated-gf-maname-gf-duru-sans": [
+    "words-42",
+    "sentence-length-28"
+   ],
+   "gen-dafont-stencilia-gf-schibsted-grotesk": [
+    "phrase:a longer passage"
+   ],
+   "gen-dafont-woodgod-gf-noto-sans-khmer": [
+    "phrase:plain sans body"
+   ],
+   "curated-gf-rufina-gf-lexend-tera": [
+    "phrase:a longer passage",
+    "phrase:plain sans body",
+    "phrase:perhaps"
+   ]
+  },
+  "passed": 86,
+  "reasons": [
+   [
+    "phrase",
+    8
+   ],
+   [
+    "missing-heading-name",
+    5
+   ],
+   [
+    "each font name must appear e",
+    5
+   ],
+   [
+    "words-41",
+    2
+   ],
+   [
+    "words-44",
+    1
+   ],
+   [
+    "sentence-length-7",
+    1
+   ],
+   [
+    "words-42",
+    1
+   ],
+   [
+    "sentence-length-28",
+    1
+   ]
+  ],
+  "meter": {
+   "session": 17,
+   "weekly_all": 38
+  }
+ }
+}

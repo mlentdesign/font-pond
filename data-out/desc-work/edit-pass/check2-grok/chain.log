@@ -1,0 +1,15 @@
+13:36 Grok pilot passed: caught 991 of 100 planted errors, flagged 1 of 100 clean. Full run starting.
+14:02 Full run restarted at 10 per call (tested: 98 of 100 planted errors caught).
+14:24 Paused by Meddy at Grok 100%; 8,250 of 50,760 read; resume: CHUNK=10 PAR=40 run-notify.sh
+11-28 15:02 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
+11-28 15:21 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
+11-28 15:21 AUTO Grok reset (meter 0). Checking quality before spending.
+11-28 15:21 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
+11-28 15:21 AUTO Grok reset (meter 0). Checking quality before spending.
+11-28 15:37 AUTO Stopped before spending: quality check failed {"caught": 0, "planted": 30, "answered_p": 0, "false": 0, "clean": 0}
+11-28 15:38 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
+11-28 15:38 AUTO Grok reset (meter 1). Checking quality before spending.
+11-28 15:47 AUTO Waiting for the Grok reset, then up to 4 units of 10%.
+11-28 15:47 AUTO Grok reset (meter 1). Checking quality before spending.
+11-28 16:17 AUTO Unit 1: 5600 read, 126 flagged, check {"caught": 29, "planted": 30, "answered_p": 30, "false": 0, "clean": 30}, meter 12
+11-28 16:17 AUTO Done for this week: 4 units. done 23090 | lock None
