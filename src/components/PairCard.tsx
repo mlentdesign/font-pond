@@ -200,7 +200,8 @@ export const PairCard = memo(function PairCard({ pair, isExploring = false, anim
 
 const MAX_ROWS = 2;
 const CHIP_GAP = 8;
-const CHIP_STYLE = { fontSize: "14px", padding: "4px 12px", lineHeight: "20px" } as const;
+// One line per chip, always: a long tag is trimmed with an ellipsis instead of wrapping into a tall box.
+const CHIP_STYLE = { fontSize: "14px", padding: "4px 12px", lineHeight: "20px", whiteSpace: "nowrap", maxWidth: "100%", overflow: "hidden", textOverflow: "ellipsis" } as const;
 const CHIP_ROW_HEIGHT = 4 + 20 + 4; // padding + line-height
 const CHIP_AREA_HEIGHT = MAX_ROWS * CHIP_ROW_HEIGHT + (MAX_ROWS - 1) * CHIP_GAP;
 
@@ -268,7 +269,7 @@ function ChipRows({ font, peers }: { font: Font; peers: Font[] }) {
   return (
     <div ref={ref} className="flex flex-wrap" style={{ gap: `${CHIP_GAP}px`, minHeight: `${CHIP_AREA_HEIGHT}px`, alignItems: "flex-start", alignContent: "flex-start" }}>
       {chips.map((tag) => (
-        <span key={tag} className="text-neutral-500 bg-neutral-50 rounded-md border border-neutral-100" style={CHIP_STYLE}>
+        <span key={tag} title={chipCase(tag)} className="text-neutral-500 bg-neutral-50 rounded-md border border-neutral-100" style={CHIP_STYLE}>
           {chipCase(tag)}
         </span>
       ))}
