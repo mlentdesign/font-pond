@@ -266,7 +266,7 @@ function ChipRows({ font, peers }: { font: Font; peers: Font[] }) {
     return () => ro.disconnect();
   }, [key, total]);
   return (
-    <div ref={ref} className="flex flex-wrap" style={{ gap: `${CHIP_GAP}px`, minHeight: `${CHIP_AREA_HEIGHT}px` }}>
+    <div ref={ref} className="flex flex-wrap" style={{ gap: `${CHIP_GAP}px`, minHeight: `${CHIP_AREA_HEIGHT}px`, alignItems: "flex-start", alignContent: "flex-start" }}>
       {chips.map((tag) => (
         <span key={tag} className="text-neutral-500 bg-neutral-50 rounded-md border border-neutral-100" style={CHIP_STYLE}>
           {chipCase(tag)}
