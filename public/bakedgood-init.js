@@ -15,7 +15,9 @@
     var a = arguments[0];
     if (a && a[0] === "config" && a[1] === MEASUREMENT_ID) {
       dl.push = basePush; // once is enough
-      window.gtag("config", UMBRELLA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      // Wait for the page to finish showing before fetching the umbrella tag's script (speed audit 2026-12-20).
+      var umbrellaAfterLoad = function () { window.gtag("config", UMBRELLA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false }); };
+      if (document.readyState === "complete") setTimeout(umbrellaAfterLoad, 0); else window.addEventListener("load", function () { setTimeout(umbrellaAfterLoad, 0); }, { once: true });
     }
     return r;
   };
