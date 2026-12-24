@@ -33,6 +33,12 @@ function setHead(html, { title, description, url, jsonLd }) {
   // so swap it there too (payload strings are JSON inside a JS string: quotes double-escaped).
   const inPayload = (s) => String(s).replace(/["\\]/g, "");
   out = out.replace(`{\\"children\\":\\"${DEFAULT_TITLE}\\"}`, `{\\"children\\":\\"${inPayload(title)}\\"}`);
+  // out/404.html is Next's not-found page, which carries <meta name="robots" content="noindex"> in the
+  // HTML and in the RSC payload. These copies are real, sitemap-listed pages, so drop it in both places
+  // (Search Console flagged them "Excluded by noindex tag", 2026-12-23).
+  out = out.replace(/<meta name="robots" content="noindex"\/?>/g, "")
+    .replace(/\[\\"\$\\",\\"meta\\",null,\{\\"name\\":\\"robots\\",\\"content\\":\\"noindex\\"\}\],?/g, "");
+  if (/noindex/.test(out)) throw new Error(`noindex still present on ${url}`);
   if (/<link rel="canonical"[^>]*>/.test(out)) out = out.replace(/<link rel="canonical" href="[^"]*"\/?>/, `<link rel="canonical" href="${u}"/>`);
   else out = out.replace("</head>", `<link rel="canonical" href="${u}"/></head>`);
   if (jsonLd) out = out.replace("</head>", `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script></head>`);
