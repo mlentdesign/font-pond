@@ -123,7 +123,7 @@ export function PairPreviewGrid({
 
   return (
     <div className="detail-subheading">
-      <h3 className="font-semibold text-neutral-700" style={{ fontSize: "16px", marginBottom: "16px" }}>{title}</h3>
+      <h2 className="font-semibold text-neutral-700" style={{ fontSize: "16px", marginBottom: "16px" }}>{title}</h2>
       <div className="pair-grid">
         {visiblePairs.map(({ pair, delay, animate }) => {
           const hFamily = getFontFamily(pair.headerFont.name, pair.headerFont.source);

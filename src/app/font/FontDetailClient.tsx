@@ -504,7 +504,7 @@ export default function FontDetailPage({ slugOverride }: { slugOverride?: string
           if (capped.length === 0) return null;
           return (
             <div className="detail-subheading" style={{ marginBottom: "24px" }}>
-              <h3 className="font-semibold text-neutral-700" style={{ fontSize: "16px", marginBottom: "16px" }}>Similar fonts</h3>
+              <h2 className="font-semibold text-neutral-700" style={{ fontSize: "16px", marginBottom: "16px" }}>Similar fonts</h2>
               <div className={capped.length <= 2 ? "similar-fonts-grid-2" : "similar-fonts-grid"} style={{ display: "grid", gridTemplateColumns: "1fr", gap: "16px" }}>
                 {capped.map((sf) => {
                   const sfFamily = getFontFamily(sf.name, sf.source);
